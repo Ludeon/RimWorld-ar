@@ -1,5 +1,5 @@
 # The one and only build of this repo. It always produces dist/ArabicSupport.zip:
-#   - every Thursday 21:00 UTC (scheduled) it builds, publishes the GitHub release and uploads to NexusMods
+#   - every Friday 00:00 Iraq time (Thursday 21:00 UTC) it builds, publishes the GitHub release and uploads to NexusMods
 #   - "Run workflow" by hand builds the same zip; it is only published when "publish" is ticked,
 #     otherwise the zip is just kept as a downloadable test artifact of the run.
 
@@ -66,10 +66,10 @@ jobs:
           path: dist/ArabicSupport.zip
           if-no-files-found: error
 
-      - name: Get current date
+      - name: Get current date (Iraq time)
         if: ${{ github.event_name == 'schedule' || inputs.publish }}
         id: date
-        run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
+        run: echo "DATE=$(TZ='Asia/Baghdad' date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
 
       - name: Delete existing release (if any)
         if: ${{ github.event_name == 'schedule' || inputs.publish }}
