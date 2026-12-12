@@ -83,31 +83,49 @@ jobs:
         if: ${{ github.event_name == 'schedule' || inputs.publish }}
         run: |
           cat > release-notes.md <<'NOTES'
-          ## تعريب ريمورلد — آخر تحديث: __DATE__
+          <div dir="rtl" align="right">
 
-          يأتي التعريب في ملف واحد باسم **ArabicSupport.zip**، ويحتوي على مودين:
+          ## تعريب ريمورلد — آخر تحديث: <bdi dir="ltr">__DATE__</bdi>
 
-          1. **ArabicSupport**: يحمل ترجمة اللعبة الأساسية وجميع الإضافات (DLCs) بحروف متصلة، ويعرض النصوص العربية من الأعلى إلى الأسفل بطول طبيعي.
-          2. **Arabic AutoTranslation**: يترجم المودات الأخرى إلى العربية بالطريقة نفسها.
+          يأتي التعريب في ملف واحد باسم <bdi dir="ltr">ArabicSupport.zip</bdi>، ويحتوي على مودين:
+
+          1. **ArabicSupport:** يوفّر ترجمة اللعبة الأساسية وجميع الإضافات (DLCs)، مع وصل الحروف العربية وعرض النصوص من الأعلى إلى الأسفل بطول طبيعي.
+
+          2. **Arabic AutoTranslation:** يترجم المودات الأخرى إلى العربية بالطريقة نفسها.
 
           ---
 
           ## 🚀 طريقة التثبيت (Installation)
 
-          1. **حمل ملف ArabicSupport.zip**
-          2. **فك ضغط الملف وألصقه داخل مجلد اللعبة الرئيسي (RimWorld)**، فيدخل المودان داخل مجلد Mods
-          3. **فعل مود ArabicSupport من قائمة المودات** (يتطلب مود Harmony)، وفعل **Arabic AutoTranslation** إذا أردت ترجمة المودات الأخرى
-          4. **اختر العربية من إعدادات اللغة**
+          1. حمّل ملف <bdi dir="ltr">ArabicSupport.zip</bdi>.
 
-          > إذا ثبت نسخة قديمة من التعريب، فاحذف مجلد Arabic القديم من مجلدات Languages داخل مجلد Data في اللعبة قبل التثبيت لتجنب التكرار.
+          2. فك ضغط الملف وانسخ محتوياته إلى مجلد اللعبة الرئيسي، بحيث يوضع المودان داخل مجلد <bdi dir="ltr">Mods</bdi>.
 
-          ### 1. نسخة Steam 🎮
+          3. فعّل مود **ArabicSupport** من قائمة المودات (يتطلب مود <bdi dir="ltr">Harmony</bdi>)، وفعّل **Arabic AutoTranslation** إذا أردت ترجمة المودات الأخرى.
+
+          4. اختر اللغة العربية من إعدادات اللغة داخل اللعبة.
+
+          ---
+
+          ### 🎮 نسخة Steam
+
           المسار الافتراضي:
-          `C:\Program Files (x86)\Steam\steamapps\common\RimWorld\`
 
-          ### 2. نسخة GOG 📂
+          <div dir="ltr" align="left">
+          <code>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\</code>
+          </div>
+
+          ---
+
+          ### 📂 نسخة GOG
+
           المسار الافتراضي:
-          `C:\GOG Games\RimWorld\`
+
+          <div dir="ltr" align="left">
+          <code>C:\GOG Games\RimWorld\</code>
+          </div>
+
+          </div>
           NOTES
           sed -i "s/__DATE__/${{ steps.date.outputs.DATE }}/" release-notes.md
           gh release create latest-release \
