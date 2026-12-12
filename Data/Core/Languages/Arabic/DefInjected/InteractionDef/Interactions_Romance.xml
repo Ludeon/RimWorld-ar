@@ -100,7 +100,7 @@
     <li>romantic_noun(p=2)->[NaturalObject]</li>
   -->
   <RomanceAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [wooed] بـ[wootactic].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] [wootactic].</li>
     <li>wooed(INITIATOR_gender==Female)->حاولت مغازلة</li>
     <li>wooed(INITIATOR_gender!=Female)->حاول مغازلة</li>
     <li>wooed(INITIATOR_gender==Female)->غازلت</li>
@@ -119,12 +119,12 @@
     <li>wooed(INITIATOR_gender!=Female)->سحر</li>
     <li>wooed(INITIATOR_gender==Female)->توددت إلى</li>
     <li>wooed(INITIATOR_gender!=Female)->تودد إلى</li>
-    <li>wootactic(p=4)->[complimenting] [PersonalCharacteristic] الخاصة بـ[RECIPIENT_possessive]</li>
+    <li>wootactic(p=4)->[complimenting] [PersonalCharacteristicOwn] بـ[RECIPIENT_possessive]</li>
     <li>wootactic->بإخبار قصة عن [TalkTopicAny]</li>
     <li>wootactic->برواية حكاية عن [TalkTopicAny]</li>
     <li>wootactic->بالمزاح حول [TalkTopicAny]</li>
     <li>wootactic->بإبداء ملاحظة عن [TalkTopicAny]</li>
-    <li>wootactic(p=2)->[boasting] [PersonalCharacteristic] الخاصة بـ[INITIATOR_possessive]</li>
+    <li>wootactic(p=2)->[boasting] [PersonalCharacteristicOwn] بـ[INITIATOR_possessive]</li>
     <li>wootactic->بمقارنتـ[RECIPIENT_objective] بـ[romantic_adj] [romantic_noun]</li>
     <li>wootactic->بوصفـ[RECIPIENT_objective] كـ[romantic_adj] [romantic_noun]</li>
     <li>boasting->{INITIATOR_gender ? متفاخراً : متفاخرةً} بـ</li>

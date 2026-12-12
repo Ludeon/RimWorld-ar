@@ -12,14 +12,14 @@
     <li>PersonalCharacteristicCube->platonic objects in general</li>
   -->
   <PersonalCharacteristicsCube.rulePack.rulesStrings>
-    <li>PersonalCharacteristicCube->العلاقة مع المكعب</li>
-    <li>PersonalCharacteristicCube->معرفة المكعب</li>
-    <li>PersonalCharacteristicCube->الشكل الهندسي المفضل</li>
-    <li>PersonalCharacteristicCube->فهم الهياكل المكعبة</li>
-    <li>PersonalCharacteristicCube->عبادة المكعب</li>
-    <li>PersonalCharacteristicCube->الراحة المستمدة من صحبة المكعب</li>
-    <li>PersonalCharacteristicCube->ضبط النفس، تجاه المكعب</li>
-    <li>PersonalCharacteristicCube->الأشياء الأفلاطونية عموماً</li>
+    <li>PersonalCharacteristicCube->علاقة [target] بالمكعب</li>
+    <li>PersonalCharacteristicCube->معرفة [target] بالمكعب</li>
+    <li>PersonalCharacteristicCube->الشكل الهندسي المفضل لدى [target]</li>
+    <li>PersonalCharacteristicCube->فهم [target] للهياكل المكعبة</li>
+    <li>PersonalCharacteristicCube->عبادة [target] للمكعب</li>
+    <li>PersonalCharacteristicCube->الراحة المستمدة من صحبة المكعب لدى [target]</li>
+    <li>PersonalCharacteristicCube->ضبط النفس لدى [target] تجاه المكعب</li>
+    <li>PersonalCharacteristicCube->نظرة [target] إلى الأشياء الأفلاطونية عموماً</li>
  </PersonalCharacteristicsCube.rulePack.rulesStrings>
   
   <!-- EN:

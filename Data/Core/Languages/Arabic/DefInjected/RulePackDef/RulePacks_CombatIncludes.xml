@@ -182,7 +182,7 @@
     <li>wince(RECIPIENT_gender!=Female)->يتعثر</li>
     <li>painstate->من</li>
     <li>painstate->من</li>
-    <li>painstate->جرّاء</li>
+    <li>painstate->جراء</li>
     <li>painevent(RECIPIENT_flesh!=Mechanoid)->من الألم</li>
     <li>painevent(RECIPIENT_flesh!=Mechanoid)->من شدة العذاب</li>
     <li>painevent(RECIPIENT_flesh==Normal)->من شدة البؤس</li>

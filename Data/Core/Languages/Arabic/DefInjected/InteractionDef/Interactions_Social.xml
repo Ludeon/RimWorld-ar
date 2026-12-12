@@ -23,7 +23,9 @@
     <li>commentedabout->told a joke about</li>
   -->
   <Chitchat.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDualFem] [subject].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDual] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender!=Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDual] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] مع [RECIPIENT_nameDef].</li>
     <li>r_logentry(p=0.8)->[INITIATOR_nameDef] [commentedabout] [subject] إلى [RECIPIENT_nameDef].</li>
     <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicLight]</li>
@@ -35,6 +37,20 @@
     <li>talkedabout->{INITIATOR_gender ? تحدث : تحدثت} عن</li>
     <li>talkedabout->{INITIATOR_gender ? مزح : مزحت} حول</li>
     <li>talkedabout->{INITIATOR_gender ? أطلق : أطلقت} نكتة حول</li>
+    <li>talkedaboutDual(p=4)->تحدثا عن</li>
+    <li>talkedaboutDual->تبادلا كلمة عن</li>
+    <li>talkedaboutDual->تكلما عن</li>
+    <li>talkedaboutDual->ثرثرا عن</li>
+    <li>talkedaboutDual->تحدثا عن</li>
+    <li>talkedaboutDual->مزحا حول</li>
+    <li>talkedaboutDual->أطلقا نكتة حول</li>
+    <li>talkedaboutDualFem(p=4)->تحدثتا عن</li>
+    <li>talkedaboutDualFem->تبادلتا كلمة عن</li>
+    <li>talkedaboutDualFem->تكلمتا عن</li>
+    <li>talkedaboutDualFem->ثرثرتا عن</li>
+    <li>talkedaboutDualFem->تحدثتا عن</li>
+    <li>talkedaboutDualFem->مزحتا حول</li>
+    <li>talkedaboutDualFem->أطلقتا نكتة حول</li>
     <li>commentedabout(INITIATOR_gender==Female)->قالت شيئاً عن</li>
     <li>commentedabout(INITIATOR_gender!=Female)->قال شيئاً عن</li>
     <li>commentedabout(INITIATOR_gender==Female)->تكلمت بكلمة عن</li>
@@ -66,18 +82,40 @@
     <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
   -->
   <DeepTalk.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDualFem] [subject].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDual] [subject].</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender!=Female)->[INITIATOR_nameDef] و [RECIPIENT_nameDef] [talkedaboutDual] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] مع [RECIPIENT_nameDef].</li>
-    <li>talkedabout->تبادل الأفكار حول</li>
-    <li>talkedabout->تبادل الأفكار حول</li>
-    <li>talkedabout->تبادل الآراء حول</li>
-    <li>talkedabout->شاركوا الآراء حول</li>
-    <li>talkedabout->شاركوا المعتقدات حول</li>
-    <li>talkedabout->ناقشوا موضوع</li>
-    <li>talkedabout->أجروا محادثة صادقة حول</li>
-    <li>talkedabout->تحدثوا بهدوء عن</li>
-    <li>talkedabout->تحدثوا بعمق عن</li>
-    <li>talkedabout->تواصلوا حول موضوع</li>
+    <li>talkedabout->{INITIATOR_gender ? تبادل : تبادلت} الأفكار حول</li>
+    <li>talkedabout->{INITIATOR_gender ? تبادل : تبادلت} الأفكار حول</li>
+    <li>talkedabout->{INITIATOR_gender ? تبادل : تبادلت} الآراء حول</li>
+    <li>talkedabout->{INITIATOR_gender ? شارك : شاركت} الآراء حول</li>
+    <li>talkedabout->{INITIATOR_gender ? شارك : شاركت} المعتقدات حول</li>
+    <li>talkedabout->{INITIATOR_gender ? ناقش : ناقشت} موضوع</li>
+    <li>talkedabout->{INITIATOR_gender ? أجرى : أجرت} محادثة صادقة حول</li>
+    <li>talkedabout->{INITIATOR_gender ? تحدث : تحدثت} بهدوء عن</li>
+    <li>talkedabout->{INITIATOR_gender ? تحدث : تحدثت} بعمق عن</li>
+    <li>talkedabout->{INITIATOR_gender ? تواصل : تواصلت} حول موضوع</li>
+    <li>talkedaboutDual->تبادلا الأفكار حول</li>
+    <li>talkedaboutDual->تبادلا الأفكار حول</li>
+    <li>talkedaboutDual->تبادلا الآراء حول</li>
+    <li>talkedaboutDual->شاركا الآراء حول</li>
+    <li>talkedaboutDual->شاركا المعتقدات حول</li>
+    <li>talkedaboutDual->ناقشا موضوع</li>
+    <li>talkedaboutDual->أجريا محادثة صادقة حول</li>
+    <li>talkedaboutDual->تحدثا بهدوء عن</li>
+    <li>talkedaboutDual->تحدثا بعمق عن</li>
+    <li>talkedaboutDual->تواصلا حول موضوع</li>
+    <li>talkedaboutDualFem->تبادلتا الأفكار حول</li>
+    <li>talkedaboutDualFem->تبادلتا الأفكار حول</li>
+    <li>talkedaboutDualFem->تبادلتا الآراء حول</li>
+    <li>talkedaboutDualFem->شاركتا الآراء حول</li>
+    <li>talkedaboutDualFem->شاركتا المعتقدات حول</li>
+    <li>talkedaboutDualFem->ناقشتا موضوع</li>
+    <li>talkedaboutDualFem->أجرتا محادثة صادقة حول</li>
+    <li>talkedaboutDualFem->تحدثتا بهدوء عن</li>
+    <li>talkedaboutDualFem->تحدثتا بعمق عن</li>
+    <li>talkedaboutDualFem->تواصلتا حول موضوع</li>
     <li>subject(INITIATOR_cubeInterest==false)->[TalkTopicHeavy]</li>
     <li>subject(INITIATOR_cubeInterest==true)->[TalkTopicCube]</li>
  </DeepTalk.logRulesInitiator.rulesStrings>
@@ -112,20 +150,20 @@
     <li>insultcomparison(INITIATOR_cubeInterest==true)->a non-cubic platonic object</li>
   -->
   <Insult.logRulesInitiator.rulesStrings>
-    <li>r_logentry(p=3)->[INITIATOR_nameDef] [insulted] [characteristic] الخاصة بـ[target].</li>
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [insulted] [characteristic].</li>
     <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] قارنت [target] بـ[insultcomparison].</li>
     <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] قارن [target] بـ[insultcomparison].</li>
-    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] دعت [target] [insultcomparison].</li>
-    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] دعا [target] [insultcomparison].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] دعت [target] بـ[insultcomparison].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] دعا [target] بـ[insultcomparison].</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true,INITIATOR_gender==Female)->[INITIATOR_nameDef] دعت [target] عابد صنم زائف.</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true,INITIATOR_gender!=Female)->[INITIATOR_nameDef] دعا [target] عابد صنم زائف.</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true,INITIATOR_gender==Female)->[INITIATOR_nameDef] ألمحت إلى أن [target] قد أصيب بالجنون بسبب المكعب الذهبي.</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true,INITIATOR_gender!=Female)->[INITIATOR_nameDef] ألمح إلى أن [target] قد أصيب بالجنون بسبب المكعب الذهبي.</li>
     <li>r_logentry(INITIATOR_cubeInterest==false,RECIPIENT_cubeInterest==true)->[INITIATOR_nameDef] [insulted] المكعب الذهبي.</li>
-    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristicOwn] بـ[target]</li>
     <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
-    <li>target->[PersonFamily] الخاصة بـ[RECIPIENT_nameDef]</li>
+    <li>target->[PersonFamily] [RECIPIENT_nameDef]</li>
     <li>insulted(p=3,INITIATOR_gender==Female)->أهانت</li>
     <li>insulted(p=3,INITIATOR_gender!=Female)->أهان</li>
     <li>insulted(INITIATOR_gender==Female)->أهانت علناً</li>
@@ -146,8 +184,8 @@
     <li>insulted(INITIATOR_gender!=Female)->وجه شتائم حول</li>
     <li>insulted(INITIATOR_gender==Female)->سخرت من</li>
     <li>insulted(INITIATOR_gender!=Female)->سخر من</li>
-    <li>insultcomparison(INITIATOR_cubeInterest==false,p=2)->بـ[Animal]</li>
-    <li>insultcomparison(INITIATOR_cubeInterest==false)->بـ[Enemy]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false,p=2)->[Animal]</li>
+    <li>insultcomparison(INITIATOR_cubeInterest==false)->[Enemy]</li>
     <li>insultcomparison(INITIATOR_cubeInterest==true)->كرة</li>
     <li>insultcomparison(INITIATOR_cubeInterest==true)->شيء عديم الفائدة تماماً</li>
     <li>insultcomparison(INITIATOR_cubeInterest==true)->جسم أفلاطوني غير مكعب</li>
@@ -174,8 +212,9 @@
     <li>complimented->said good things about</li>
   -->
   <KindWords.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [complimented] [characteristic] الخاصة بـ[RECIPIENT_nameDef].</li>
-    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] [characteristic].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristicOwn] بـ[target]</li>
+    <li>target->[RECIPIENT_nameDef]</li>
     <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>complimented(p=3,INITIATOR_gender==Female)->مدحت</li>
     <li>complimented(p=3,INITIATOR_gender!=Female)->مدح</li>
@@ -227,11 +266,11 @@
     <li>madefunof->offered a backhanded compliment about</li>
   -->
   <Slight.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] [madefunof] [characteristic] الخاصة بـ[target].</li>
-    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristic]</li>
+    <li>r_logentry->[INITIATOR_nameDef] [madefunof] [characteristic].</li>
+    <li>characteristic(INITIATOR_cubeInterest==false)->[PersonalCharacteristicOwn] بـ[target]</li>
     <li>characteristic(INITIATOR_cubeInterest==true)->[PersonalCharacteristicCube]</li>
     <li>target(p=4)->[RECIPIENT_nameDef]</li>
-    <li>target->[PersonFamily] الخاصة بـ[RECIPIENT_nameDef]</li>
+    <li>target->[PersonFamily] [RECIPIENT_nameDef]</li>
     <li>madefunof(INITIATOR_gender==Female)->سخرت من</li>
     <li>madefunof(INITIATOR_gender!=Female)->سخر من</li>
     <li>madefunof(INITIATOR_gender==Female)->أهانت</li>

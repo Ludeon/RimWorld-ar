@@ -179,6 +179,7 @@
     <li>PersonalCharacteristicMale->Words/Nouns/PersonalCharacteristics_Male</li>
     <li>PersonalCharacteristicFem->Words/Nouns/PersonalCharacteristics_Fem</li>
     <li>PersonalCharacteristicPlural->Words/Nouns/PersonalCharacteristics_Plural</li>
+    <li>PersonalCharacteristicOwn->Words/Nouns/PersonalCharacteristics_Own</li>
  </GlobalUtility.rulePack.rulesFiles>
   <!-- EN:
     <li>Trans->of</li>
