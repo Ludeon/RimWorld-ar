@@ -23,8 +23,8 @@
     <li>mercenaries->Fighters</li>
   -->
   <OpportunitySite_AncientMercenaries.questNameRules.rulesStrings>
-    <li>questName->[mercenaries] [ancient]</li>
-    <li>questName->[mercenaries] [ancient]</li>
+    <li>questName->[ancient] [mercenaries]</li>
+    <li>questName->[ancient] [mercenaries]</li>
     <li>ancient->القدامى</li>
     <li>ancient->المستيقظون</li>
     <li>ancient->النائمون في السبات التجميدي</li>

@@ -51,7 +51,7 @@
     <li>meetNoun->parley</li>
   -->
   <SanguophageMeetingHost.questNameRules.rulesStrings>
-    <li>questName->[meetNoun] [meetAdjective]</li>
+    <li>questName->[meetAdjective] [meetNoun]</li>
     <li>meetAdjective->السانغوفاج</li>
     <li>meetAdjective->شهوة الدم</li>
     <li>meetAdjective->الدم</li>

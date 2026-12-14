@@ -11,7 +11,7 @@
     <li>god->Master</li>
   -->
   <DeityTypeMakerGlobal.rulePack.rulesStrings>
-    <li>r_deityType->[god] [memeConcept]</li>
+    <li>r_deityType->[memeConcept] [god]</li>
     <li>god(p=7, gender!=Female)->إله</li>
     <li>god(p=7, gender==Female)->إلهة</li>
     <li>god(p=4)->[memeGod]</li>

@@ -89,8 +89,8 @@
   -->
   <NamerFactionOutlanderPig.rulePack.rulesStrings>
     <li>r_name(p=2)->[nameCore]</li>
-    <li>r_name->[political_union_outlander] [nameCore]</li>
-    <li>r_name->[political_union_outlander] [nameCore]</li>
+    <li>r_name->[nameCore] [political_union_outlander]</li>
+    <li>r_name->[nameCore] [political_union_outlander]</li>
     <li>maybeHyphen(p=3)-></li>
     <li>maybeHyphen->-</li>
     <li>nameCore->[SylP][maybeHyphen][SylP]</li>
@@ -138,8 +138,8 @@
     <li>men->trash</li>
   -->
   <NamerFactionPirateWaster.rulePack.rulesStrings>
-    <li>r_name->[groupname] [poison]</li>
-    <li>r_name->[men] [poison]</li>
+    <li>r_name->[poison] [groupname]</li>
+    <li>r_name->[poison] [men]</li>
     <li>men->رجال</li>
     <li>men->طاقم</li>
     <li>men->عصابة</li>
@@ -171,8 +171,8 @@
   -->
   <NamerFactionPirateYttakin.rulePack.rulesStrings>
     <li>r_name(p=2)->[placeNameCore]</li>
-    <li>r_name->[faction] [placeNameCore]</li>
-    <li>r_name->[faction] [placeNameCore]</li>
+    <li>r_name->[placeNameCore] [faction]</li>
+    <li>r_name->[placeNameCore] [faction]</li>
     <li>faction->عشيرة الزئير</li>
     <li>faction->قبيلة</li>
     <li>faction->عشيرة</li>
@@ -196,8 +196,8 @@
   -->
   <NamerFactionTribalImpid.rulePack.rulesStrings>
     <li>r_name(p=2)->[placeNameCore]</li>
-    <li>r_name->[faction] [placeNameCore]</li>
-    <li>r_name->[faction] [placeNameCore]</li>
+    <li>r_name->[placeNameCore] [faction]</li>
+    <li>r_name->[placeNameCore] [faction]</li>
     <li>faction->سلالة</li>
     <li>faction->رابطة</li>
     <li>faction->رفقة الركض</li>
@@ -222,8 +222,8 @@
   -->
   <NamerFactionTribalNeanderthal.rulePack.rulesStrings>
     <li>r_name(p=2)->[placeNameCore]</li>
-    <li>r_name->[political_union_tribal] [placeNameCore]</li>
-    <li>r_name->[political_union_tribal] [placeNameCore]</li>
+    <li>r_name->[placeNameCore] [political_union_tribal]</li>
+    <li>r_name->[placeNameCore] [political_union_tribal]</li>
  </NamerFactionTribalNeanderthal.rulePack.rulesStrings>
   
   <!-- EN:
@@ -332,7 +332,7 @@
     <li>townEndToxic->پيل</li>
     <li>townEndToxic->اش</li>
     <li>townEndToxic->ڤن</li>
-    <li>townNameCombo->[town] [poison]</li>
+    <li>townNameCombo->[poison] [town]</li>
     <li>town->بلدة</li>
     <li>town->قاعدة</li>
     <li>town->حصن</li>

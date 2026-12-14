@@ -99,20 +99,20 @@
   -->
   <NamerGravship.rulePack.rulesStrings>
     <li>r_name(p=2)->[narrative_name]</li>
-    <li>r_name(p=1)->[ship_word] [narrative_name]</li>
+    <li>r_name(p=1)->[narrative_name] [ship_word]</li>
     <li>r_name(p=0.5)->[ship_prefix][ship_word] [Color]</li>
     <li>r_name(p=0.5)->[ship_prefix][ship_word] [AdjectiveBadass]</li>
     <li>r_name(p=0.5)->[ship_prefix][bird] [AdjectiveBadass]</li>
     <li>r_name(p=0.5)->[ship_prefix][ship_word] [AdjectiveFriendly]</li>
     <li>r_name(p=0.5)->[ship_prefix][AnimalBadass] [flying_adjective]</li>
     <li>r_name(p=0.5)->[storyname]</li>
-    <li>r_name(p=0.2)->[greekmyth_noun] [Color]</li>
+    <li>r_name(p=0.2)->[Color] [greekmyth_noun]</li>
     <li>r_name(p=0.2)->[ship_prefix][greekmyth_noun]</li>
     <li>ship_prefix(p=2)->ال</li>
     <li>ship_prefix(p=2)-></li>
-    <li>narrative_name->[thing_badass] [AdjectiveNatural]</li>
-    <li>narrative_name->[thing_badass] [AdjectiveLarge]</li>
-    <li>narrative_name->[thing_badass] [Direction]</li>
+    <li>narrative_name->[AdjectiveNatural] [thing_badass]</li>
+    <li>narrative_name->[AdjectiveLarge] [thing_badass]</li>
+    <li>narrative_name->[Direction] [thing_badass]</li>
     <li>narrative_name->[thing_badass]</li>
     <li>thing_badass->[AnimalBadass]</li>
     <li>thing_badass->صياد الـ[AnimalBadass]</li>
@@ -128,9 +128,9 @@
     <li>thing_badass->رعب</li>
     <li>thing_badass->فوضى</li>
     <li>thing_badass->فوضى</li>
-    <li>storyname(p=50)->[story_result] [subject]</li>
-    <li>storyname(p=2)->[BodyPart] [subject]</li>
-    <li>storyname->[Gore] [subject]</li>
+    <li>storyname(p=50)->[subject] [story_result]</li>
+    <li>storyname(p=2)->[subject] [BodyPart]</li>
+    <li>storyname->[subject] [Gore]</li>
     <li>subject(p=5)->[NamePerson]</li>
     <li>subject->[Animal]</li>
     <li>subject->[WordTribal]</li>

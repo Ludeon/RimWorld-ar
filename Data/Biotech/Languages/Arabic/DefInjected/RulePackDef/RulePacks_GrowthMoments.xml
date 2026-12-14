@@ -166,7 +166,7 @@
     <li>enemyNameSingular->man with a hook for a hand</li>
   -->
   <GrowthMomentFlavor.rulePack.rulesStrings>
-    <li>r_root->[firstSentence] [secondSentence]</li>
+    <li>r_root->[secondSentence] [firstSentence]</li>
     <li>firstSentence(tierSection==4)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} قدراً ممتازاً من [nounGrowth]، {PAWN_gender ? ولديه : ولديها} [nounAttitudeGood] [adjGood] تجاه [nounFuture].</li>
     <li>firstSentence(tierSection==4)->[PAWN_pronoun] {PAWN_gender ? طوّر : طورت} عدداً من أوجه الشغف الجديدة من خلال [situationLearning].</li>
     <li>firstSentence(tierSection==4)->من خلال [situationLearning]، {PAWN_gender ? اكتسب : اكتسبت} [PAWN_pronoun] عدداً من أوجه الشغف الجديدة.</li>

@@ -13,10 +13,10 @@
     <li>ritNoun->contest</li>
   -->
   <NamerRitualGladiatorDuel.rulePack.rulesStrings>
-    <li>r_ritualName->[ritNoun] [keyDeity]</li>
-    <li>r_ritualName->[ritNoun] [chosenTheme]</li>
-    <li>r_ritualName->[ritNoun] [memeConcept]</li>
-    <li>r_ritualName->[ritNoun] [memeAdjective]</li>
+    <li>r_ritualName->[keyDeity] [ritNoun]</li>
+    <li>r_ritualName->[chosenTheme] [ritNoun]</li>
+    <li>r_ritualName->[memeConcept] [ritNoun]</li>
+    <li>r_ritualName->[memeAdjective] [ritNoun]</li>
     <li>ritNoun->قتال</li>
     <li>ritNoun->نزال</li>
     <li>ritNoun->صدام</li>

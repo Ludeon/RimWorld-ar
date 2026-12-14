@@ -23,7 +23,7 @@
     <li>adj->tenacious</li>
   -->
   <NamerFactionRefugee.rulePack.rulesStrings>
-    <li>r_name->[group] [adj]</li>
+    <li>r_name->[adj] [group]</li>
     <li>group->ناجون</li>
     <li>group->لاجئون</li>
     <li>group->هاربون</li>

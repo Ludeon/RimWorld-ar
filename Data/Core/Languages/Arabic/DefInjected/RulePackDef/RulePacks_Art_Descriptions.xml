@@ -10,9 +10,9 @@
     <li>context_sentence->This [depiction] tells the story of [tale_noun] on [DATE].</li>
   -->
   <ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
-    <li>r_art_description->[physical_description_root] [context_sentence]</li>
+    <li>r_art_description->[context_sentence] [physical_description_root]</li>
     <li>circumstance_group->[circumstance_phrase]</li>
-    <li>desc_sentence_group->[desc_sentence] [style_group]</li>
+    <li>desc_sentence_group->[style_group] [desc_sentence]</li>
     <li>context_sentence->هذا [depiction] يشير إلى [tale_noun] في [DATE].</li>
     <li>context_sentence->هذا [depiction] يتعلق بـ[tale_noun] في [DATE].</li>
     <li>context_sentence->هذا [depiction] يروي قصة [tale_noun] في [DATE].</li>
@@ -223,14 +223,14 @@
     <li>artextra_clause->المشهد يحدث في وسط [Community]</li>
     <li>artextra_clause->المشهد يحدث على مشارف [Community]</li>
     <li>artextra_clause->المشهد يحدث داخل [Community] بالقرب من [TerrainFeature]</li>
-    <li>artextra_clause(p=0.571)->[CharacterMale] [idlesMale] [side_position]</li>
-    <li>artextra_clause(p=0.429)->[CharacterFem] [idlesFem] [side_position]</li>
-    <li>artextra_clause(p=0.571)->[CharacterMale] [pawn_adjMale] [idlesMale] [side_position]</li>
-    <li>artextra_clause(p=0.429)->[CharacterFem] [pawn_adjFem] [idlesFem] [side_position]</li>
+    <li>artextra_clause(p=0.571)->[side_position] [idlesMale] [CharacterMale]</li>
+    <li>artextra_clause(p=0.429)->[side_position] [idlesFem] [CharacterFem]</li>
+    <li>artextra_clause(p=0.571)->[side_position] [idlesMale] [pawn_adjMale] [CharacterMale]</li>
+    <li>artextra_clause(p=0.429)->[side_position] [idlesFem] [pawn_adjFem] [CharacterFem]</li>
     <li>artextra_clause->يوجد [Quantity_of] [CharacterPlural] [side_position]</li>
     <li>artextra_clause->يوجد [Quantity_of] [CharacterPlural] [side_position]</li>
-    <li>artextra_clause(p=0.677)->[AnimalMale] [idlesMale] [side_position]</li>
-    <li>artextra_clause(p=0.323)->[AnimalFem] [idlesFem] [side_position]</li>
+    <li>artextra_clause(p=0.677)->[side_position] [idlesMale] [AnimalMale]</li>
+    <li>artextra_clause(p=0.323)->[side_position] [idlesFem] [AnimalFem]</li>
     <li>artextra_clause->إذا أغمضت عينيك، فإن التكوين [composition] للصورة يكشف عن مخطط [subimageany]</li>
     <li>artextra_clause(p=0.5)->رأس [PersonJobMale] [pawn_adjMale]، وهو [emotional_expression]، يراقب الجميع</li>
     <li>artextra_clause(p=0.5)->رأس [PersonJobFem] [pawn_adjFem]، وهو [emotional_expression]، يراقب الجميع</li>
@@ -247,9 +247,9 @@
     <li>subimagesingle->شجرة [TreeType]</li>
     <li>subimagesingle->[Vegetable]</li>
     <li>subimagesingle->[AnimalGroup] من [AnimalPlural]</li>
-    <li>subimageplural(p=3)->[Quantity_of] [CharacterPlural]</li>
-    <li>subimageplural->[Quantity_of] [VegetablePlural]</li>
-    <li>subimageplural->[Quantity_adjphrase] [Shape]</li>
+    <li>subimageplural(p=3)->[CharacterPlural] [Quantity_of]</li>
+    <li>subimageplural->[VegetablePlural] [Quantity_of]</li>
+    <li>subimageplural->[Shape] [Quantity_adjphrase]</li>
     <li>pawn_adj->ميت</li>
     <li>pawn_adj->يحتضر</li>
     <li>pawn_adj->مصاب</li>
@@ -295,7 +295,7 @@
     <li>side_position->تحت الموضوع الرئيسي</li>
     <li>side_position->خلف النقطة المحورية</li>
     <li>style_clause(p=4)->العمل [symbolizes] [ConceptAny]</li>
-    <li>artextra_clause->[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause->[ConceptAny] [symbolizes] [side_position] [subimagesingle]</li>
     <li>style_clause->العمل مشبع بفكرة [ConceptAny] ومنفذ بأسلوب [artstyle_adj]</li>
     <li>style_clause->العمل منفذ بأسلوب [artstyle_adj]</li>
     <li>style_clause->أسلوب [artstyle_adj] للمشهد المركزي يتعارض مع تصوير [artstyle_adj] للخلفية</li>

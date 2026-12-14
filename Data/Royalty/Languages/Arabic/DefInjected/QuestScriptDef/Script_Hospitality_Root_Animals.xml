@@ -117,8 +117,8 @@
   -->
   <Hospitality_Animals.questNameRules.rulesStrings>
     <li>questName(lodgersCount==1)->الـ[lodgersLabel] [animalAdj]</li>
-    <li>questName(lodgersCount==1)->[lodgersLabel] [animalAdj]</li>
-    <li>questName(lodgersCount==1)->[lodgersLabel] [animalAdj]</li>
+    <li>questName(lodgersCount==1)->[animalAdj] [lodgersLabel]</li>
+    <li>questName(lodgersCount==1)->[animalAdj] [lodgersLabel]</li>
     <li>questName(lodgersCount==1)->رعاية [lodgersLabel]</li>
     <li>questName(lodgersCount==1)->الاعتناء بـ[lodgers0_nameDef]</li>
     <li>questName(lodgersCount==1)->{lodgers0_gender ? المسكين الصغير : المسكينة الصغيرة} [lodgers0_nameDef]</li>

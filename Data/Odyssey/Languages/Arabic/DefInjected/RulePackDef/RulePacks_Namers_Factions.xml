@@ -59,9 +59,9 @@
     <li>r_name->الـ[spaceNoun] الـ[AdjectiveBadass]</li>
     <li>r_name->الـ[spaceCollectiveNoun] الـ[ColorBadass]</li>
     <li>r_name->الـ[spaceCollectiveNoun] الـ[AdjectiveBadass]</li>
-    <li>r_name->[spaceNoun] [ConceptBadass]</li>
-    <li>r_name(p=2)->[spaceNoun] [NamePerson]</li>
-    <li>r_name(p=2)->[spaceCollectiveNoun] [NamePerson]</li>
+    <li>r_name->[ConceptBadass] [spaceNoun]</li>
+    <li>r_name(p=2)->[NamePerson] [spaceNoun]</li>
+    <li>r_name(p=2)->[NamePerson] [spaceCollectiveNoun]</li>
     <li>r_name(p=2)->[spaceCollectiveNoun] [NamePerson] الـ[spaceAdj]</li>
     <li>spaceAdj->مداري</li>
     <li>spaceAdj->كوني</li>
@@ -111,7 +111,7 @@
     <li>tradeNoun->nexus</li>
   -->
   <NamerFactionTradersGuild.rulePack.rulesStrings>
-    <li>r_name->[tradeNoun] [tradeAdj]</li>
+    <li>r_name->[tradeAdj] [tradeNoun]</li>
     <li>tradeAdj->التجار</li>
     <li>tradeAdj->المدار</li>
     <li>tradeAdj->التجارة</li>
@@ -176,7 +176,7 @@
     <li>platform->ring</li>
   -->
   <NamerSettlementTradersGuild.rulePack.rulesStrings>
-    <li>r_name->[platform] [platAdj]</li>
+    <li>r_name->[platAdj] [platform]</li>
     <li>platAdj->ضوء النجوم</li>
     <li>platAdj->شمس ساطعة</li>
     <li>platAdj->سديم</li>

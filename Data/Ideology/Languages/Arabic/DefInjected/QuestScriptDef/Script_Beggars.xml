@@ -123,9 +123,9 @@
     <li>alms->resources</li>
   -->
   <Beggars.questNameRules.rulesStrings>
-    <li>questName(beggarCount==1)->[beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount==1)->[alms] [seekingSingle] [beggarSingle]</li>
     <li>questName(beggarCount==1,childCount==1,priority=1)->[beggarSingle] صغير [seekingSingle] [alms]</li>
-    <li>questName(beggarCount>=2)->[beggarPlural] [seekingPlural] [alms]</li>
+    <li>questName(beggarCount>=2)->[alms] [seekingPlural] [beggarPlural]</li>
     <li>questName(beggarCount>=2,allChildren==true,priority=1)->[beggarPlural] صغار [seekingPlural] [alms]</li>
     <li>beggarSingle->متسول</li>
     <li>beggarSingle->متشرد</li>

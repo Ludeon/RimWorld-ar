@@ -78,7 +78,7 @@
     <li>writingMaterial->dark ink</li>
   -->
   <LabyrinthRamblings.rulePack.rulesStrings>
-    <li>r_root->[textDescSentence] [horrorDescSentence] [maybeSignature]</li>
+    <li>r_root->[maybeSignature] [horrorDescSentence] [textDescSentence]</li>
     <li>maybeSignature(p=3)-></li>
     <li>maybeSignature->{PAWN_gender ? يوقع المؤلف : توقع المؤلفة} اسمـ[PAWN_possessive]: [PAWN_nameDef].</li>
     <li>maybeSignature->ينتهي باسم: [PAWN_nameDef].</li>

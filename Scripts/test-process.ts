@@ -7,7 +7,8 @@
 //
 // Run: npm run test:process
 
-import { processText, processWordInfoText, isWordInfoFile, processXml, definesLogEntries } from './process';
+import { processText, processWordInfoText, isWordInfoFile, processXml, definesLogEntries, definesNameRules } from './process';
+import { arabicKeywordsOf, multilineKeywordsOf, replaceKeywordsOf } from './keywords';
 
 let passed = 0;
 const failures: string[] = [];
@@ -179,6 +180,114 @@ const spacedLeaves = [...unescape(processXml(spacedXml)).matchAll(/<li>(.*?)<\/l
 check('processXml: the space after "->" of a log rule survives as a trailing space', spacedLeaves[1].endsWith(' ') && spacedLeaves[2] === 'adv2->[adv] ', JSON.stringify(spacedLeaves));
 check('processXml: ordinary values are still trimmed', /<K>\S+<\/K>/.test(processXml('<LanguageData><K> بحماس </K></LanguageData>')));
 check('processXml: a rule outside the log files is still trimmed', /<li>adv->\S+<\/li>/.test(unescape(processXml('<LanguageData><li>adv-> بحماس</li></LanguageData>'))));
+
+// --- generated names: "[SylE][place_end]" -----------------------------------------------------------------------
+
+// A name generator is made of pieces that expand into Arabic chunks already in visual order. The first syllable of the
+// name has to come out on the right, so the pieces of the rule are written in the opposite order ("تيد" + "ان" must
+// read "تيدان", not "انتيد"). Only rules whose pieces are all Arabic keywords, written directly against each other.
+const arabicWords = new Set(['SylE', 'place_end', 'syl', 'end', 'firstName', 'Syl', 'End', 'a', 'b', 'c']);
+const names = (text: string): string => processText(text, { arabicKeywords: arabicWords });
+
+equals('name rule: two syllables change sides', 'PlaceOutlander->[place_end][SylE]', names('PlaceOutlander->[SylE][place_end]'));
+equals('name rule: three pieces are reversed', 'x->[c][b][a]', names('x->[a][b][c]'));
+equals('name rule: constraints of the rule are kept', 'townname(p=2)->[end][SylE]', names('townname(p=2)->[SylE][end]'));
+equals('name rule: hyphen between syllables', 'name->[end][syl]-[syl]', names('name->[syl]-[syl][end]'));
+equals('name rule: apostrophe between syllables', "name->[end][syl]'[syl]", names("name->[syl]'[syl][end]"));
+equals('name rule: a spaced piece is reordered together with the glued ones', 'r_name->[End][Syl] [firstName]', names('r_name->[firstName] [Syl][End]'));
+equals('name rule: second paragraph of a rule', 'desc->[b][a]\\n\\n.[c][b] [a]', names('desc->[a][b]\\n\\n[a] [b][c].'));
+equals('name rule: without the keyword list nothing changes', 'PlaceOutlander->[SylE][place_end]', processText('PlaceOutlander->[SylE][place_end]'));
+equals('name rule: pieces only separated by spaces keep their order', 'x->[a] [b]', names('x->[a] [b]'));
+equals('name rule: an unknown piece keeps the rule as it is', 'x->[Digit][Digit]', names('x->[Digit][Digit]'));
+equals('name rule: one unknown piece is enough to keep it', 'x->[SylE][PAWN_nameDef]', names('x->[SylE][PAWN_nameDef]'));
+equals('name rule: Latin letters next to the pieces keep it', 'x->[a][b]x', names('x->[a][b]x'));
+equals('name rule: numbers keep their order', 'x->{0}-{1}', names('x->{0}-{1}'));
+equals('name rule: a hyphen between numbers is still not a name', 'x->[a]-{1}', names('x->[a]-{1}'));
+equals('name rule: a single piece has nothing to reorder', 'x->[a]', names('x->[a]'));
+equals('name rule: a line without a rule prefix is never a name', '[a][b]', names('[a][b]'));
+equals('name rule: rules with Arabic letters are processed as before', processText('x->مرحبا [a][b]'), names('x->مرحبا [a][b]'));
+
+// A name with Arabic letters of its own ("[hyphenPrefix]-[keyDeity]ية") has the same problem across its hyphen.
+const suffixOnly = processText('x->ية');
+equals('hyphen name with Arabic letters: pieces change sides', suffixOnly + '[b]-[a]', names('x->[a]-[b]ية'));
+equals('hyphen name with Arabic letters: apostrophe too', suffixOnly + "[b]'[a]", names("x->[a]'[b]ية"));
+equals('hyphen name with Arabic letters: without the keyword list as before', suffixOnly + '[a]-[b]', processText('x->[a]-[b]ية'));
+equals('hyphen name with Arabic letters: unknown pieces keep the order', suffixOnly + '[Digit]-[Digit]', names('x->[Digit]-[Digit]ية'));
+equals('hyphen name with Arabic letters: one unknown piece is enough', suffixOnly + '[a]-[PAWN_nameDef]', names('x->[a]-[PAWN_nameDef]ية'));
+
+const namerKeywordXml = '<LanguageData><X.rulePack.rulesStrings><li>place->[SylE][place_end]</li><li>SylE->تيد</li><li>digits->[Digit][Digit]</li></X.rulePack.rulesStrings></LanguageData>';
+const namerLeaves = (xml: string): string[] => [...unescape(xml).matchAll(/<li>(.*?)<\/li>/g)].map((m) => m[1]);
+equals('processXml: a name rule is reordered when the keyword list is given', 'place->[place_end][SylE]', namerLeaves(processXml(namerKeywordXml, arabicWords))[0]);
+equals('processXml: ...and untouched without it', 'place->[SylE][place_end]', namerLeaves(processXml(namerKeywordXml))[0]);
+equals('processXml: a rule with unknown pieces stays as written', 'digits->[Digit][Digit]', namerLeaves(processXml(namerKeywordXml, arabicWords))[2]);
+
+check('definesNameRules: a file of nothing but name rules (no Arabic letter at all)', definesNameRules(namerKeywordXml, arabicWords));
+check('definesNameRules: ignores comments', !definesNameRules('<LanguageData><!-- EN: <li>place->[SylE][place_end]</li> --></LanguageData>', arabicWords));
+check('definesNameRules: a file without name rules', !definesNameRules('<LanguageData><li>digits->[Digit][Digit]</li><li>x->[a] [b]</li></LanguageData>', arabicWords));
+
+// Which keywords expand into Arabic: more than half of the alternatives with an Arabic letter, or made of such keywords.
+const alternatives = new Map<string, string[]>([
+  ['SylE', ['تيد', 'أوم', 'سلين']],
+  ['place_end', ['ان', 'ستان']],
+  ['place', ['[SylE][place_end]', '[SylE]']],
+  ['Digit', ['0', '1', '2']],
+  ['digits', ['[Digit][Digit]']],
+  ['mostlyLatin', ['abc', 'def', 'عربي']],
+  ['withEmpty', ['', '', 'عربي']],
+  ['empty', ['']],
+  ['paragraphs', ['\\n\\nنص', '']],
+  ['both', ['[paragraphs][paragraphs]']],
+  ['plain', ['نص']],
+]);
+const arabicSet = arabicKeywordsOf(alternatives);
+check('keywords: plain Arabic lists', arabicSet.has('SylE') && arabicSet.has('place_end'));
+check('keywords: a rule of Arabic keywords is Arabic', arabicSet.has('place'));
+check('keywords: numbers and rules of numbers are not Arabic', !arabicSet.has('Digit') && !arabicSet.has('digits'));
+check('keywords: a mostly Latin keyword is not Arabic', !arabicSet.has('mostlyLatin'));
+check('keywords: empty alternatives do not count', arabicSet.has('withEmpty') && !arabicSet.has('empty'));
+const multilineSet = multilineKeywordsOf(alternatives);
+check('keywords: a keyword with a line break is multi-line', multilineSet.has('paragraphs'));
+check('keywords: ...and so is every rule that uses it', multilineSet.has('both'));
+check('keywords: one-line keywords are not', !multilineSet.has('plain') && !multilineSet.has('SylE'));
+
+// A name joiner ("maybeHyphen->-"), a piece only the game can fill in and a {replace:} directive.
+const joinerAlternatives = new Map<string, string[]>([
+  ['SylE', ['تيد', 'أوم']],
+  ['maybeHyphen', ['', '-', '']],
+  ['connector', ["'", '-']],
+  ['bookCompound', ['[SylE][connector][SylE]', '[SylE][SylE]']],
+  ['storyname', ['[PAWN_nameFull]', 'الكاتب [SylE]']],
+  ['mapish', ['{replace: |F|خريطة; "|M|"-"{1} مُعلّق"}']],
+  ['usesMapish', ['[mapish] [SylE]']],
+]);
+const joinerSet = arabicKeywordsOf(joinerAlternatives);
+check('keywords: a joiner keyword (hyphen / apostrophe only) is a name piece', joinerSet.has('maybeHyphen') && joinerSet.has('connector'));
+check('keywords: ...so a rule that uses it is Arabic too', joinerSet.has('bookCompound'));
+check('keywords: a pawn name does not decide the language of a keyword', joinerSet.has('storyname'));
+check('keywords: ...but another piece that only the game fills in does', !arabicKeywordsOf(new Map([['x', ['[genePrefix]', 'عربي']]])).has('x'));
+const replacedSet = replaceKeywordsOf(joinerAlternatives);
+check('keywords: a keyword with a {replace:} directive is found', replacedSet.has('mapish'));
+check('keywords: ...and so is every rule that uses it', replacedSet.has('usesMapish'));
+check('keywords: other keywords are not', !replacedSet.has('SylE') && !replacedSet.has('connector'));
+
+const joinerWords = new Set(['a', 'b', 'maybeHyphen']);
+equals('name with a joiner keyword: pieces change sides', 'x->[b][maybeHyphen][a]', processText('x->[a][maybeHyphen][b]', { arabicKeywords: joinerWords }));
+
+// A sentence of pieces with punctuation between them is written in reading order: it is reordered; plain spaces are not.
+const phraseWords = new Set(['intro', 'story', 'subtitle']);
+const phrase = (text: string): string => processText(text, { arabicKeywords: phraseWords });
+equals('punctuated phrase: sentences change sides', 'x->.[story] .[intro]', phrase('x->[intro]. [story].'));
+equals('punctuated phrase: a colon too', 'x->[subtitle] :[intro]', phrase('x->[intro]: [subtitle]'));
+equals('punctuated phrase: pieces written against each other stay against each other', 'x->.[story][subtitle] .[intro]', phrase('x->[intro]. [subtitle][story].'));
+equals('punctuated phrase: only spaces between the pieces keeps the order as written', 'x->[intro] [story]', phrase('x->[intro] [story]'));
+equals('punctuated phrase: an unknown piece keeps the rule as written', 'x->[intro]. [PAWN_nameDef].', phrase('x->[intro]. [PAWN_nameDef].'));
+equals('punctuated phrase: text of its own keeps the rule as written', 'x->[intro]. {0}', phrase('x->[intro]. {0}'));
+equals('punctuated phrase: a lone sentence has its full stop moved to the end', 'x->.[intro]', phrase('x->[intro].'));
+equals('punctuated phrase: a lone piece without punctuation is not a phrase', 'x->[intro]', phrase('x->[intro]'));
+equals('punctuated phrase: a rule that starts with its punctuation is already in drawn order', 'x->. [intro]', phrase('x->. [intro]'));
+equals('punctuated phrase: ".[b] .[a]" is already in drawn order', 'x->.[story] .[intro]', phrase('x->.[story] .[intro]'));
+equals('punctuated phrase: spaces between the pieces and a full stop at the end keep the order', 'x->[intro] [story].', phrase('x->[intro] [story].'));
+equals('punctuated phrase: without the keyword list as before', 'x->[intro]. [story].', processText('x->[intro]. [story].'));
 
 // --- result ----------------------------------------------------------------------------------------------
 

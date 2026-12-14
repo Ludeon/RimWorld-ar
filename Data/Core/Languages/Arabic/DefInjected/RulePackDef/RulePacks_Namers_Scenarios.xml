@@ -28,16 +28,16 @@
     <li>r_name->[story] [Trans] الـ[Weapon]</li>
     <li>r_name->[story] [Trans] الـ[Animal]</li>
     <li>r_name->[story] [Trans] الـ[TerrainFeature]</li>
-    <li>r_name->[story] [Trans] [PersonJob]</li>
-    <li>r_name->[story] [Trans] [ConceptAny]</li>
+    <li>r_name->[PersonJob] [Trans] [story]</li>
+    <li>r_name->[ConceptAny] [Trans] [story]</li>
     <li>r_name->[ConceptAny] [story]</li>
-    <li>r_name->[story] [Trans] [Community]</li>
-    <li>r_name(p=0.462)->[storyMale] [AdjectiveAnyMale]</li>
-    <li>r_name(p=0.538)->[storyFem] [AdjectiveAnyFem]</li>
+    <li>r_name->[Community] [Trans] [story]</li>
+    <li>r_name(p=0.462)->[AdjectiveAnyMale] [storyMale]</li>
+    <li>r_name(p=0.538)->[AdjectiveAnyFem] [storyFem]</li>
     <li>r_name->[story] [Trans] الـ[Game]</li>
     <li>r_name->[story] في [Color] و[Color]</li>
-    <li>r_name(p=0.462)->[storyMale] [ColorMale]</li>
-    <li>r_name(p=0.538)->[storyFem] [ColorFem]</li>
+    <li>r_name(p=0.462)->[ColorMale] [storyMale]</li>
+    <li>r_name(p=0.538)->[ColorFem] [storyFem]</li>
     <li>r_name->[story] [RomanNumeral]</li>
  </NamerScenario.rulePack.rulesStrings>
   

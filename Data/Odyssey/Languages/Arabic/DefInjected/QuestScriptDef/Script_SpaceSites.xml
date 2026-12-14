@@ -72,10 +72,10 @@
     <li>PlaceOutlander->[SylE][SylE][place_end]</li>
   -->
   <OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
-    <li>questName(p=3)->[platform] [ancientPlatAdj]</li>
-    <li>questName->[platform] [PlaceOutlander]</li>
-    <li>questName->[platform] [greekLetter]</li>
-    <li>questName->[platform] [platAdj] [RomanNumeral]</li>
+    <li>questName(p=3)->[ancientPlatAdj] [platform]</li>
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[greekLetter] [platform]</li>
+    <li>questName->[RomanNumeral] [platAdj] [platform]</li>
     <li>ancientPlatAdj->مهجورة</li>
     <li>ancientPlatAdj->قديمة</li>
     <li>ancientPlatAdj->[platAdj]</li>
@@ -177,8 +177,8 @@
     <li>mechanoid->cyclops</li>
   -->
   <OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
-    <li>questName->[platform] [platAdj] [designation]</li>
-    <li>questName->[platform] [platAdj]</li>
+    <li>questName->[designation] [platAdj] [platform]</li>
+    <li>questName->[platAdj] [platform]</li>
     <li>platAdj(p=3)->ميكانويد</li>
     <li>platAdj(p=3)->[mechanoid]</li>
     <li>platAdj->جينيسيس</li>
@@ -219,8 +219,8 @@
     <li>stash_noun->Cache</li>
   -->
   <OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
-    <li>questName->[stash_noun] [orbital] [adjective]</li>
-    <li>questName->[stash_noun] [orbital]</li>
+    <li>questName->[adjective] [orbital] [stash_noun]</li>
+    <li>questName->[orbital] [stash_noun]</li>
     <li>adjective->مخفي</li>
     <li>adjective->سري</li>
     <li>orbital->مداري</li>
@@ -300,9 +300,9 @@
   -->
   <OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
     <li>questName(p=2)->أطلال [platform] [platAdj]</li>
-    <li>questName->[wreckage] [platAdj]</li>
-    <li>questName->[wreckage] [PlaceOutlander]</li>
-    <li>questName->[platform] [platAdj] [ruined]</li>
+    <li>questName->[platAdj] [wreckage]</li>
+    <li>questName->[PlaceOutlander] [wreckage]</li>
+    <li>questName->[ruined] [platAdj] [platform]</li>
     <li>platAdj->ستارلايت</li>
     <li>platAdj->نيبولا</li>
     <li>platAdj->هورايزون</li>
@@ -406,8 +406,8 @@
     <li>PlaceOutlander->[SylE][SylE][place_end]</li>
   -->
   <OpportunitySite_Satellite.questNameRules.rulesStrings>
-    <li>questName->[platform] [PlaceOutlander]</li>
-    <li>questName->[platform] [platAdj]</li>
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[platAdj] [platform]</li>
     <li>platAdj(p=4)->مداري</li>
     <li>platAdj->رصدي</li>
     <li>platAdj->شبكي</li>

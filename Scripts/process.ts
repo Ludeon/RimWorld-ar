@@ -193,6 +193,13 @@ const FORMATTING_PLACEHOLDER = /^(?:<.*>|\(\*.*\)|\(\/.*\)|->)$/;
 // join that has to stay in its written order.
 const WORD_GAP = /^[\s.,،:;؛!?؟…]*$/;
 
+// The same inside a generated NAME ("[syl]-[syl][end]", "[syl]'[syl]"): there a hyphen or an apostrophe may join two
+// pieces as well. Not allowed in sentences, where "{0}-{1}" is a range of numbers and has to stay as written.
+const NAME_GAP = /^[\s.,،:;؛!?؟…\-'’]*$/;
+
+// Just the joiner of a name: "[hyphenPrefix]-[keyDeity]ية" has nothing but a hyphen between its two pieces.
+const NAME_JOINER = /^[\-'’]+$/;
+
 // A placeholder written directly against Latin letters or digits ("{1}px", "{0}x", "x{2}") forms one left-to-right
 // unit with them, so it is left alone.
 const LATIN_OR_DIGIT = /[A-Za-z0-9]/;
@@ -211,7 +218,13 @@ interface FoundPlaceholder {
  * be put in the right-to-left order of the sentence, exactly like the words around them. Switch blocks are not
  * listed: they always get a right-to-left marker.
  */
-function consecutiveWordPlaceholders(text: string, found: FoundPlaceholder[], withSwitches: boolean): Set<number> {
+function consecutiveWordPlaceholders(
+  text: string,
+  found: FoundPlaceholder[],
+  withSwitches: boolean,
+  allowedGap: RegExp = WORD_GAP,
+  isArabicPiece?: (placeholder: string) => boolean
+): Set<number> {
   const result = new Set<number>();
   // "{replace: [rule]; "|M|"-"{1} [adj]"; ...}" is a grammar directive, not a sentence: leave its pieces as they are.
   if (text.includes('{replace:')) return result;
@@ -237,7 +250,11 @@ function consecutiveWordPlaceholders(text: string, found: FoundPlaceholder[], wi
         pos = found[j].end;
       }
       gap += text.slice(pos, f.start);
-      if (WORD_GAP.test(gap)) {
+      // Two pieces of a name joined by a hyphen / apostrophe are words of the same phrase too, but only when both are
+      // keywords known to expand into Arabic: "{0}-{1}" and "[Digit]-[Digit]" are number ranges and stay as written.
+      const joinedName = isArabicPiece !== undefined && NAME_JOINER.test(gap) &&
+        isArabicPiece(found[prev].text) && isArabicPiece(f.text);
+      if (allowedGap.test(gap) || joinedName) {
         result.add(prev);
         result.add(k);
       }
@@ -254,12 +271,17 @@ function consecutiveWordPlaceholders(text: string, found: FoundPlaceholder[], wi
  *   - switch blocks and consecutive word placeholders get a right-to-left marker (ordered like Arabic words);
  *   - every other placeholder keeps a left-to-right marker (a lone name / number / tag stays in one piece).
  */
-function protectPlaceholders(text: string, withSwitches: boolean): { marked: string; restore: (visual: string) => string } {
+function protectPlaceholders(
+  text: string,
+  withSwitches: boolean,
+  allowedGap: RegExp = WORD_GAP,
+  isArabicPiece?: (placeholder: string) => boolean
+): { marked: string; restore: (visual: string) => string } {
   const found: FoundPlaceholder[] = [];
   for (const m of text.matchAll(buildPlaceholderRegex(withSwitches))) {
     found.push({ text: m[0], start: m.index!, end: m.index! + m[0].length });
   }
-  const words = consecutiveWordPlaceholders(text, found, withSwitches);
+  const words = consecutiveWordPlaceholders(text, found, withSwitches, allowedGap, isArabicPiece);
 
   const freeRtlMarkers = SWITCH_MARKER_POOL.filter(ch => !text.includes(ch));
   const rtlMarkers = new Map<string, string>(); // right-to-left marker -> text that replaces it
@@ -300,6 +322,13 @@ export interface ProcessOptions {
    * is put into right-to-left order, although it has no Arabic letter of its own.
    */
   logRules?: boolean;
+  /**
+   * The rule keywords that expand into Arabic text (see Scripts/keywords.ts). With it, a rule that is nothing but such
+   * keywords written against each other - a name generator like "PlaceOutlander->[SylE][place_end]" - is put into
+   * right-to-left order as well: its pieces are Arabic syllables / words of one name, and the first syllable has to
+   * come out on the right, like the first letter of a word.
+   */
+  arabicKeywords?: ReadonlySet<string>;
 }
 
 /**
@@ -309,6 +338,18 @@ export interface ProcessOptions {
  */
 export const definesLogEntries = (xml: string): boolean =>
   /<li>\s*(?:r_logentry|damage_source)\s*(?:\([^)]*\))?\s*->/.test(xml.replace(/<!--[\s\S]*?-->/g, ''));
+
+/**
+ * True when an XML file has a generated-name rule (see ProcessOptions.arabicKeywords) that processText would reorder.
+ * Such a file can be made of nothing but "[SylE][place_end]" rules, with no Arabic letter at all, and still needs
+ * processing.
+ */
+export function definesNameRules(xml: string, arabicKeywords: ReadonlySet<string>): boolean {
+  for (const m of xml.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<li>([^<]*)<\/li>/g)) {
+    if (processText(m[1].trim(), { arabicKeywords }) !== m[1].trim()) return true;
+  }
+  return false;
+}
 
 /**
  * A rule made only of word placeholders and spaces / sentence punctuation, with no letters of its own. One placeholder
@@ -328,6 +369,64 @@ function isPlaceholderSentence(body: string): boolean {
 }
 
 /**
+ * A generated name: a rule made only of [keyword] pieces that expand into Arabic, at least two of them written directly
+ * against each other (or joined by a hyphen / apostrophe) - "[SylE][place_end]", "[syl]-[syl][end]", "[firstName]
+ * [Syl][End]". Pieces that are only separated by spaces ("[bandit] [camp]") are not treated as a name: they are words
+ * of a phrase whose order the translation may already have chosen. A piece that is not a known Arabic keyword
+ * ("[Digit][Digit]", "[PAWN_nameDef]") keeps the rule exactly as written.
+ */
+function isNameRule(body: string, keywords: ReadonlySet<string>): boolean {
+  if (/[{}<>]|\(\*|\(\/|->/.test(body)) return false;
+  const refs = [...body.matchAll(/\[([^\[\]]*)\]/g)];
+  if (refs.length < 2) return false;
+  if (!refs.every((m) => keywords.has(m[1].trim()))) return false;
+
+  let glued = false;
+  let rest = '';
+  let pos = 0;
+  for (let k = 0; k < refs.length; k++) {
+    const gap = body.slice(pos, refs[k].index!);
+    rest += gap;
+    if (k > 0 && /^[\-'’]*$/.test(gap)) glued = true;
+    pos = refs[k].index! + refs[k][0].length;
+  }
+  rest += body.slice(pos);
+  return glued && NAME_GAP.test(rest);
+}
+
+/**
+ * A sentence of [keyword] pieces that expand into Arabic, with sentence punctuation after the pieces - "[intro].
+ * [story].", "[title]: [subtitle]", or just "[sentence].". The punctuation is the proof that the rule is written in
+ * reading order: the pieces are sentences / phrases of the text, so they are put into right-to-left order like the
+ * words of a sentence, and the full stop moves to the end of the sentence (its left side).
+ *
+ * Not touched: pieces that are only separated by spaces ("[bandit] [camp]", the translation may have written them in
+ * the order they are drawn in), and a rule that starts with its punctuation (".[b] .[a]" is already in drawn order).
+ */
+function isPunctuatedPhraseRule(body: string, keywords: ReadonlySet<string>): boolean {
+  if (/[{}<>]|\(\*|\(\/|->/.test(body)) return false;
+  if (/^\s*[.,\u060C:;\u061B!?\u061F\u2026]/.test(body)) return false;
+  const refs = [...body.matchAll(/\[([^\[\]]*)\]/g)];
+  if (refs.length < 1) return false;
+  if (!refs.every((m) => keywords.has(m[1].trim()))) return false;
+
+  let rest = '';
+  let pos = 0;
+  let punctuated = false;
+  for (let k = 0; k < refs.length; k++) {
+    const gap = body.slice(pos, refs[k].index!);
+    rest += gap;
+    if (k > 0 && /[.,\u060C:;\u061B!?\u061F\u2026]/.test(gap)) punctuated = true;
+    pos = refs[k].index! + refs[k][0].length;
+  }
+  const tail = body.slice(pos);
+  rest += tail;
+  // "[a]. [b]" has its punctuation between the pieces; a lone "[a]." has it after the piece.
+  if (refs.length === 1 && /[.,\u060C:;\u061B!?\u061F\u2026]/.test(tail)) punctuated = true;
+  return punctuated && WORD_GAP.test(rest);
+}
+
+/**
  * Arabic reshaping + bidi-js for one piece of text (a Keyed / DefInjected value or a line of a .txt file).
  *
  * This is the only transformation the build applies. Lines without Arabic letters are returned unchanged
@@ -339,6 +438,13 @@ export function processText(text: string, options: ProcessOptions = {}): string 
 
   // Split by \n or literal \n, keeping the delimiters
   const parts = text.split(/(\\n|\r\n|\n)/);
+  // "rule->first line\n\nsecond paragraph": the paragraphs after the first one have no "rule->" of their own.
+  const isRule = /^[^\u0600-\u06FF\u0590-\u05FF\uFE70-\uFEFF\uFB50-\uFDFF]+?->/.test(parts[0]);
+
+  const keywords = options.arabicKeywords;
+  const isArabicPiece = keywords
+    ? (placeholder: string): boolean => /^\[[^\[\]]*\]$/.test(placeholder) && keywords.has(placeholder.slice(1, -1).trim())
+    : undefined;
 
   for (let i = 0; i < parts.length; i += 2) {
     let line = parts[i];
@@ -352,15 +458,22 @@ export function processText(text: string, options: ProcessOptions = {}): string 
       line = line.substring(prefix.length);
     }
 
-    if (!RTL_REGEX.test(line) && !(options.logRules && prefix && isPlaceholderSentence(line))) {
-      continue;
+    let gap = WORD_GAP;
+    if (!RTL_REGEX.test(line)) {
+      if ((prefix || isRule) && options.arabicKeywords && isNameRule(line, options.arabicKeywords)) {
+        gap = NAME_GAP;
+      } else if ((prefix || isRule) && options.arabicKeywords && isPunctuatedPhraseRule(line, options.arabicKeywords)) {
+        // Processed like any other sentence of pieces (WORD_GAP).
+      } else if (!(options.logRules && prefix && isPlaceholderSentence(line))) {
+        continue;
+      }
     }
 
     // 1) Arabic reshaping (letters get their joined forms)
     const shaped = reshaper.convertArabic(line);
 
     // 2) Protect everything the game replaces or interprets at runtime
-    const { marked, restore } = protectPlaceholders(shaped, true);
+    const { marked, restore } = protectPlaceholders(shaped, true, gap, isArabicPiece);
 
     // 3) bidi-js (visual order)
     // 4) Put the protected parts back
@@ -413,8 +526,8 @@ export function processWordInfoText(text: string): string {
 }
 
 /** Runs processText on every text value of an XML translation file. Throws if the file is not well-formed XML. */
-export function processXml(xmlString: string): string {
-  const options: ProcessOptions = { logRules: definesLogEntries(xmlString) };
+export function processXml(xmlString: string, arabicKeywords?: ReadonlySet<string>): string {
+  const options: ProcessOptions = { logRules: definesLogEntries(xmlString), arabicKeywords };
   const parseErrors: string[] = [];
   const parser = new DOMParser({
     errorHandler: {

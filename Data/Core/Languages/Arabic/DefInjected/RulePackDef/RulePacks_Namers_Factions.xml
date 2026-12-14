@@ -77,8 +77,8 @@
     <li>r_name(p=3)->[nearnameinitial]</li>
     <li>r_name->[nearnameinitial] [political_union_outlander]</li>
     <li>r_name->[nearnameinitial] [political_adjective] [political_union_outlander]</li>
-    <li>r_name->[political_union_outlander] [nearnameinitial]</li>
-    <li>r_name->[political_adjective] [political_union_outlander] [nearnameinitial]</li>
+    <li>r_name->[nearnameinitial] [political_union_outlander]</li>
+    <li>r_name->[nearnameinitial] [political_adjective] [political_union_outlander]</li>
     <li>nearnameinitial(p=3)->[PlaceOutlander]</li>
     <li>nearnameinitial->[Direction] [PlaceOutlander]</li>
  </NamerFactionOutlander.rulePack.rulesStrings>
@@ -124,14 +124,14 @@
   <NamerFactionPirate.rulePack.rulesStrings>
     <li>r_name->قراصنة [AnimalBadass]</li>
     <li>r_name->رجال [AnimalBadass]</li>
-    <li>r_name->[AnimalBadass] [ConceptBadass]</li>
-    <li>r_name->[PersonBadass] [ConceptBadass]</li>
+    <li>r_name->[ConceptBadass] [AnimalBadass]</li>
+    <li>r_name->[ConceptBadass] [PersonBadass]</li>
     <li>r_name->عصابة [PersonBadass]</li>
     <li>r_name->جماعة [Enemy]</li>
     <li>r_name->رجال [Weapon]</li>
     <li>r_name->عصابة [Weapon]</li>
-    <li>r_name->[AnimalBadass] [Weapon]</li>
-    <li>r_name->[Enemy] [Weapon]</li>
+    <li>r_name->[Weapon] [AnimalBadass]</li>
+    <li>r_name->[Weapon] [Enemy]</li>
     <li>r_name(p=0.717)->[WeaponMale] الـ[ColorBadassMale]</li>
     <li>r_name(p=0.283)->[WeaponFem] الـ[ColorBadassFem]</li>
     <li>r_name(p=0.656)->الـ[AnimalBadassMale] الـ[ColorBadassMale]</li>
@@ -142,19 +142,19 @@
     <li>r_name(p=0.5)->الـ[EnemyFem] الـ[ColorBadassFem]</li>
     <li>r_name->[PersonBadass] [groupname]</li>
     <li>r_name->[Enemy] [Enemy]</li>
-    <li>r_name(p=0.412)->[groupnameMale] [AdjectiveBadassMale]</li>
-    <li>r_name(p=0.588)->[groupnameFem] [AdjectiveBadassFem]</li>
+    <li>r_name(p=0.412)->[AdjectiveBadassMale] [groupnameMale]</li>
+    <li>r_name(p=0.588)->[AdjectiveBadassFem] [groupnameFem]</li>
     <li>r_name(p=0.656)->الـ[AnimalBadassMale] الـ[AdjectiveBadassMale]</li>
     <li>r_name(p=0.344)->الـ[AnimalBadassFem] الـ[AdjectiveBadassFem]</li>
     <li>r_name(p=0.5)->الـ[EnemyMale] الـ[AdjectiveBadassMale]</li>
     <li>r_name(p=0.5)->الـ[EnemyFem] الـ[AdjectiveBadassFem]</li>
     <li>r_name(p=0.5)->الـ[PersonBadassMale] الـ[AdjectiveBadassMale]</li>
     <li>r_name(p=0.5)->الـ[PersonBadassFem] الـ[AdjectiveBadassFem]</li>
-    <li>r_name->[PersonAlly] [ConceptBadass]</li>
+    <li>r_name->[ConceptBadass] [PersonAlly]</li>
     <li>r_name(p=0.4)->آكلو [Gore]</li>
-    <li>r_name->[Enemy] [NamePerson]</li>
-    <li>r_name->[AnimalBadass] [NamePerson]</li>
-    <li>r_name->[Weapon] [NamePerson]</li>
+    <li>r_name->[NamePerson] [Enemy]</li>
+    <li>r_name->[NamePerson] [AnimalBadass]</li>
+    <li>r_name->[NamePerson] [Weapon]</li>
     <li>r_name->[Weapon] [groupname]</li>
     <li>r_name->[ConceptBadass] [groupname]</li>
  </NamerFactionPirate.rulePack.rulesStrings>
@@ -180,10 +180,10 @@
     <li>r_name->[WordTribal] [political_union_tribal]</li>
     <li>r_name->[WordTribal] [political_union_tribal]</li>
     <li>r_name->[Color] [TerrainFeature] [political_union_tribal]</li>
-    <li>r_name->[political_union_tribal] [WordTribal]</li>
-    <li>r_name(p=0.677)->[AnimalMale] [ColorMale] [WordTribal]</li>
-    <li>r_name(p=0.323)->[AnimalFem] [ColorFem] [WordTribal]</li>
-    <li>r_name->[political_union_tribal] [TerrainFeature]</li>
+    <li>r_name->[WordTribal] [political_union_tribal]</li>
+    <li>r_name(p=0.677)->[WordTribal] [ColorMale] [AnimalMale]</li>
+    <li>r_name(p=0.323)->[WordTribal] [ColorFem] [AnimalFem]</li>
+    <li>r_name->[TerrainFeature] [political_union_tribal]</li>
  </NamerFactionTribal.rulePack.rulesStrings>
   
   <!-- EN:
@@ -410,8 +410,8 @@
   <NamerSettlementTribal.rulePack.rulesStrings>
     <li>r_name(p=2)->[WordTribal]</li>
     <li>r_name->[Color] [WordTribal]</li>
-    <li>r_name(p=0.556)->[TerrainFeatureMale] [ColorMale]</li>
-    <li>r_name(p=0.444)->[TerrainFeatureFem] [ColorFem]</li>
+    <li>r_name(p=0.556)->[ColorMale] [TerrainFeatureMale]</li>
+    <li>r_name(p=0.444)->[ColorFem] [TerrainFeatureFem]</li>
     <li>r_name->[WordTribal] [TerrainFeature]</li>
  </NamerSettlementTribal.rulePack.rulesStrings>
   

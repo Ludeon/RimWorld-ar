@@ -321,7 +321,7 @@
     <li>bookTypePlural->حوليات</li>
     <li>bookTypePlural->رؤى</li>
     <li>author(p=3)->{ANYPAWN_gender ? المؤلف : المؤلفة}</li>
-    <li>author(p=3)->[PersonJob] [anAuthorDesc]</li>
+    <li>author(p=3)->[anAuthorDesc] [PersonJob]</li>
     <li>author->{ANYPAWN_gender ? باحث : باحثة} [anAuthorDesc]</li>
     <li>author->{ANYPAWN_gender ? روحاني : روحانية} [anAuthorDesc]</li>
     <li>author->{ANYPAWN_gender ? خبير : خبيرة} بالغيبيات [anAuthorDesc]</li>
@@ -421,7 +421,7 @@
     <li>vision->امتدت شخصيات مظلمة إلى عقلـ[ANYPAWN_possessive] وأخذت ذكرياتـ[ANYPAWN_possessive]</li>
     <li>vision->[ANYPAWN_pronoun] {ANYPAWN_gender ? مطارد : مطاردة} من قبل نفسـ[ANYPAWN_objective]، و{ANYPAWN_gender ? لم يستطع : لم تستطع} الهروب مهما ابتعد</li>
     <li>vision->[ANYPAWN_pronoun] {ANYPAWN_gender ? ممزق : ممزقة} إرباً بواسطة [entity]</li>
-    <li>experiencesWithMonsters->[tellsAStoryOf] [findings] [objective]</li>
+    <li>experiencesWithMonsters->[objective] [findings] [tellsAStoryOf]</li>
     <li>findings->خبرتـ[ANYPAWN_possessive]</li>
     <li>findings->بحثـ[ANYPAWN_possessive]</li>
     <li>objective->في [maybeAdjectiveEvil]طقوس بدأت إثر حادثة حيث [ritual_incident]</li>

@@ -31,9 +31,9 @@
   <Mission_BanditCamp.questNameRules.rulesStrings>
     <li>questName->[questNameInner]</li>
     <li>questName->[questNameInner] لـ[asker_nameDef]</li>
-    <li>questNameInner->[attack] [aerial]</li>
-    <li>questNameInner->[attack] [target]</li>
-    <li>questNameInner->[work] [attack]</li>
+    <li>questNameInner->[aerial] [attack]</li>
+    <li>questNameInner->[target] [attack]</li>
+    <li>questNameInner->[attack] [work]</li>
     <li>target->مخيم</li>
     <li>target->قاعدة</li>
     <li>target->حصن</li>

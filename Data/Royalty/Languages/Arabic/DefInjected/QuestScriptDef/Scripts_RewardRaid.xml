@@ -13,7 +13,7 @@
     <li>questDescription(asker_factionLeader==True)->[asker_nameFull]، [asker_faction_leaderTitle] [asker_faction_name]، {asker_gender ? يريد : تريد} منك المساعدة في إنقاذ إحدى قوافلـ[asker_possessive]. القافلة تتعرض للمطاردة قرب [map_definite] من قبل (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) من [enemyFaction_name]. {asker_gender ? يريد : تريد} [asker_nameDef] منك إرسال إشارة إلى [enemyFaction_pawnsPlural] لجذبهم بعيداً عن القافلة - ونحوك.[endingCommon]</li>
     <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull]، [asker_royalTitleInCurrentFaction] من [asker_faction_name]، {asker_gender ? يطلب : تطلب} منك معروفاً.\n\n(*Threat)[groupsOf](/Threat) من [enemyFaction_name] كانوا يضايقون قوافلـ[asker_possessive] في المنطقة. {asker_gender ? يطلب : تطلب} [asker_nameDef] أن ترسل لهم رسالة تحدي، تجذبهم للهجوم وتقضي على التهديد بنفسك.[endingCommon]</li>
     <li>groupsOf(raidCount==1,priority=1)->[enemyFaction_pawnsPlural]</li>
-    <li>groupsOf->[numGroupsOf] [enemyFaction_pawnsPlural]</li>
+    <li>groupsOf->[enemyFaction_pawnsPlural] [numGroupsOf]</li>
     <li>endingCommon(helpersCount==0)->\n\n[pawnKindsParagraph]\n\nإذا قبلت، سيصل [enemyFaction_pawnsPlural] خلال [firstRaidDelayTicks_duration].</li>
     <li>endingCommon(helpersCount>=1)->\n\n[pawnKindsParagraph][helpersParagraph]إذا قبلت، سيصل [enemyFaction_pawnsPlural] خلال [firstRaidDelayTicks_duration].</li>
  </ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>

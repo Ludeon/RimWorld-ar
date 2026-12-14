@@ -16,13 +16,13 @@
     <li>sacrifice->slaughtering</li>
   -->
   <NamerRitualSacrifice.rulePack.rulesStrings>
-    <li>r_ritualName(p=2)->[sacrifice] [memeAdjective]</li>
-    <li>r_ritualName->[sacrifice] [chosenTheme]</li>
-    <li>r_ritualName->[sacrifice] [chosenAdjective]</li>
-    <li>r_ritualName->[sacrifice] [keyDeity]</li>
-    <li>r_ritualName->[sacrifice] [keyDeity]</li>
-    <li>r_ritualName->[sacrifice] [memeConcept]</li>
-    <li>r_ritualName->[sacrifice] [chosenIdeoName]</li>
+    <li>r_ritualName(p=2)->[memeAdjective] [sacrifice]</li>
+    <li>r_ritualName->[chosenTheme] [sacrifice]</li>
+    <li>r_ritualName->[chosenAdjective] [sacrifice]</li>
+    <li>r_ritualName->[keyDeity] [sacrifice]</li>
+    <li>r_ritualName->[keyDeity] [sacrifice]</li>
+    <li>r_ritualName->[memeConcept] [sacrifice]</li>
+    <li>r_ritualName->[chosenIdeoName] [sacrifice]</li>
     <li>sacrifice->فداء</li>
     <li>sacrifice->قربان</li>
     <li>sacrifice->إحراق</li>

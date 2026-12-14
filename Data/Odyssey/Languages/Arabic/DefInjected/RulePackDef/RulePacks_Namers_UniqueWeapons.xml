@@ -65,9 +65,9 @@
     <li>r_weapon_name(p=0.5)->[weapon_type] الـ[badass_concept]</li>
     <li>r_weapon_name(p=0.5)->[weapon_type] الـ[weapon_adjective]</li>
     <li>r_weapon_name(p=0.5)->[weapon_type] الـ[badass_concept]</li>
-    <li>r_weapon_name(p=0.3)->[weapon_noun] [ANYPAWN_nameIndef]</li>
-    <li>r_weapon_name(p=0.3)->[weapon_noun] [weapon_adjective] [ANYPAWN_nameIndef]</li>
-    <li>r_weapon_name(p=0.3)->[badass_concept] [ANYPAWN_nameIndef]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef] [weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef] [badass_concept]</li>
     <li>weapon_noun(p=2)->[weapon_type]</li>
     <li>weapon_noun->[badass_noun]</li>
     <li>weapon_noun->[badass_concept]</li>

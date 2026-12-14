@@ -461,7 +461,7 @@
     <li>tale_noun->[Community] التابع لـ[PAWN_nameDef] يهاجم من حيوانات مجنونة</li>
     <li>image->قطيع من [Animal]s [circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase] من [Animal]s [circumstance_phrase]</li>
-    <li>image->[AdjectiveLarge] [Animal] [circumstance_phrase]</li>
+    <li>image->[circumstance_phrase] [AdjectiveLarge] [Animal]</li>
     <li>image->[Quantity_adjphrase] هيئات ظلية [circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase] ذوات أربع ظلية [circumstance_phrase]</li>
     <li>circumstance_phrase->تتقدم فوق [TerrainFeature]</li>
@@ -644,7 +644,7 @@
     <li>image->سرب من [Mechanoid]s [circumstance_phrase]</li>
     <li>image->جيش من [Mechanoid]s [circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase] من [Mechanoid]s [circumstance_phrase]</li>
-    <li>image->[AdjectiveLarge] [Mechanoid] [circumstance_phrase]</li>
+    <li>image->[circumstance_phrase] [AdjectiveLarge] [Mechanoid]</li>
     <li>image->[Quantity_adjphrase] صورة ظلية لـ[Mechanoid] [circumstance_phrase]</li>
     <li>image->[Quantity_adjphrase] من [Mechanoid]s بمستشعرات متوهجة [Color] [circumstance_phrase]</li>
     <li>circumstance_phrase->تتقدم فوق [TerrainFeature]</li>

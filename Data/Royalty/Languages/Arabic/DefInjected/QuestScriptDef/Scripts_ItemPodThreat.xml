@@ -52,8 +52,8 @@
   -->
   <ThreatReward_Infestation_ItemPod.questNameRules.rulesStrings>
     <li>questName->كبسولات و[insects]</li>
-    <li>questName->[insects] [asker_nameDef]</li>
-    <li>questName->[insects] [itemPodsTotalMarketValue_money]</li>
+    <li>questName->[asker_nameDef] [insects]</li>
+    <li>questName->[itemPodsTotalMarketValue_money] [insects]</li>
     <li>questName(asker_royalInCurrentFaction==True)->مشهد من [insects]</li>
     <li>questName(p=0.3)->سرب الكبسولات</li>
     <li>insects->حشرات</li>
@@ -112,8 +112,8 @@
   -->
   <ThreatReward_Manhunters_ItemPod.questNameRules.rulesStrings>
     <li>questName(animalCount==1)->الـ[beast] [AdjectiveBadass]</li>
-    <li>questName(animalCount==1)->[beast] [AdjectiveBadass]</li>
-    <li>questName(animalCount==1)->[beast] [AdjectiveBadass]</li>
+    <li>questName(animalCount==1)->[AdjectiveBadass] [beast]</li>
+    <li>questName(animalCount==1)->[AdjectiveBadass] [beast]</li>
     <li>questName(animalCount>=2)->الـ[beasts] [AdjectiveBadass]</li>
     <li>questName(animalCount>=2)->[beasts] [AdjectiveBadass]</li>
     <li>beast(p=4)->[animalKind_label]</li>

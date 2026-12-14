@@ -25,8 +25,8 @@
     <li>bandit->Brigand</li>
   -->
   <OpportunitySite_BanditCamp_Giver.questNameRules.rulesStrings>
-    <li>questName->[camp] [bandit]</li>
-    <li>questName->[camp] [bandit]</li>
+    <li>questName->[bandit] [camp]</li>
+    <li>questName->[bandit] [camp]</li>
     <li>questName->[asker_nameDef] وال[camp]</li>
     <li>camp->مخيم</li>
     <li>camp->مخفر</li>

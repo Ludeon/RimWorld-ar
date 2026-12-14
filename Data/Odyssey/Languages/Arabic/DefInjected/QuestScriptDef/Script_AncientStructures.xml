@@ -19,8 +19,8 @@
     <li>structureName->infested settlement</li>
   -->
   <Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
-    <li>questName->[structureName] [ancient]</li>
-    <li>questName->[structureName] [ancient]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
     <li>questName->[structureName] المكتشفة</li>
     <li>questName->اكتشاف [structureName]</li>
     <li>ancient(p=2)->القديمة</li>
@@ -76,8 +76,8 @@
     <li>structureName->chemfuel refinery</li>
   -->
   <Opportunity_AncientStructureChemfuelRefinery.questNameRules.rulesStrings>
-    <li>questName->[structureName] [ancient]</li>
-    <li>questName->[structureName] [ancient]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
     <li>questName->[structureName] المكتشفة</li>
     <li>questName->اكتشاف [structureName]</li>
     <li>ancient(p=2)->القديمة</li>
@@ -137,8 +137,8 @@
     <li>structureName->garrison</li>
   -->
   <Opportunity_AncientStructureGarrison.questNameRules.rulesStrings>
-    <li>questName->[structureName] [ancient]</li>
-    <li>questName->[structureName] [ancient]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
     <li>questName->[structureName] المكتشفة</li>
     <li>questName->اكتشاف [structureName]</li>
     <li>ancient(p=2)->القديمة</li>
@@ -200,8 +200,8 @@
     <li>structureName->launch site</li>
   -->
   <Opportunity_AncientStructureLaunchSite.questNameRules.rulesStrings>
-    <li>questName->[structureName] [ancient]</li>
-    <li>questName->[structureName] [ancient]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
     <li>questName->[structureName] المكتشف</li>
     <li>questName->اكتشاف [structureName]</li>
     <li>ancient(p=2)->القديم</li>
@@ -259,8 +259,8 @@
     <li>structureName->warehouse</li>
   -->
   <Opportunity_AncientStructureWarehouse.questNameRules.rulesStrings>
-    <li>questName->[structureName] [ancient]</li>
-    <li>questName->[structureName] [ancient]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
     <li>questName->[structureName] المكتشف</li>
     <li>questName->اكتشاف [structureName]</li>
     <li>ancient(p=2)->القديم</li>

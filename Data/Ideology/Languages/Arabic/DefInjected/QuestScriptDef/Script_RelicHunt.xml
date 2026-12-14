@@ -26,9 +26,9 @@
     <li>itemAdj->venerated</li>
   -->
   <RelicHunt.questNameRules.rulesStrings>
-    <li>questName->[hunt] [item]</li>
+    <li>questName->[item] [hunt]</li>
     <li>questName->[itemAdj] [item]</li>
-    <li>questName(classicMode==False)->[item] [ideo_name]</li>
+    <li>questName(classicMode==False)->[ideo_name] [item]</li>
     <li>hunt->بحث</li>
     <li>hunt->تقصي</li>
     <li>hunt->مهمة</li>

@@ -21,7 +21,8 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { processXml, processText, processWordInfoText, isWordInfoFile, hasRtl } from './process';
+import { processXml, processText, processWordInfoText, isWordInfoFile, hasRtl, definesNameRules } from './process';
+import { collectArabicKeywords } from './keywords';
 
 const NAME = 'ArabicSupport';
 
@@ -73,14 +74,21 @@ const rel = (p: string) => path.relative(ROOT, p).replace(/\\/g, '/');
 // Reshaping + bidi-js for one translation file (.xml / .txt)
 // ---------------------------------------------------------------------------
 
-/** Returns the processed content of a file, or null when it needs nothing (not .xml/.txt, or no Arabic letters). */
-function processFile(file: string): string | null {
+/**
+ * Returns the processed content of a file, or null when it needs nothing (not .xml/.txt, or no Arabic letters).
+ * `arabicKeywords` (the rule keywords of Data/ that expand into Arabic, see keywords.ts) lets process.ts also put
+ * generated names such as "[SylE][place_end]" into the right order.
+ */
+function processFile(file: string, arabicKeywords?: ReadonlySet<string>): string | null {
   const ext = path.extname(file).toLowerCase();
   if (ext !== '.xml' && ext !== '.txt') return null;
   const content = fs.readFileSync(file, 'utf-8');
-  if (!hasRtl(content)) return null;
+  // A file of nothing but name rules ('[SylE][place_end]') has no Arabic letter either, and still needs its order fixed.
+  if (!hasRtl(content) && !(ext === '.xml' && arabicKeywords !== undefined && definesNameRules(content, arabicKeywords))) {
+    return null;
+  }
   try {
-    if (ext === '.xml') return processXml(content);
+    if (ext === '.xml') return processXml(content, arabicKeywords);
     // WordInfo tables are `key; value` lines: shaping the whole line would swap key and value.
     return isWordInfoFile(file) ? processWordInfoText(content) : processText(content);
   } catch (err: any) {
@@ -172,6 +180,10 @@ function buildData(modDir: string) {
     .sort((a, b) => (a === 'Core' ? -1 : b === 'Core' ? 1 : a.localeCompare(b)));
   if (!packs.includes('Core')) throw new Error(`${rel(DATA_DIR)}/Core/Languages is missing.`);
 
+  // Rule keywords of ALL packs: a keyword of Core is used by the rules of every DLC, and the other way round.
+  const arabicKeywords = collectArabicKeywords(DATA_DIR);
+  console.log(`  [DATA] ${arabicKeywords.size} rule keyword(s) expand into Arabic text`);
+
   let total = 0;
   for (const pack of packs) {
     const languagesDir = path.join(DATA_DIR, pack, 'Languages');
@@ -180,7 +192,7 @@ function buildData(modDir: string) {
       const destLangDir = path.join(modDir, 'Languages', language);
       let count = 0;
       for (const file of getAllFiles(srcLangDir)) {
-        const processed = processFile(file);
+        const processed = processFile(file, arabicKeywords);
         mergeFile(processed !== null ? processed : fs.readFileSync(file), destLangDir, pack, path.relative(srcLangDir, file));
         count++;
         if (processed !== null) total++;

@@ -84,8 +84,8 @@
     <li>construction->assembly</li>
   -->
   <QuestConstructionNameCommon.rulePack.rulesStrings>
-    <li>questName->[construction] [constAdj]</li>
-    <li>questName->[construction] [constAdj]</li>
+    <li>questName->[constAdj] [construction]</li>
+    <li>questName->[constAdj] [construction]</li>
     <li>questName->الـ[construction] الـ[constAdj]</li>
     <li>constAdj(p=20)->[AdjectiveLarge]</li>
     <li>constAdj->رهيب</li>

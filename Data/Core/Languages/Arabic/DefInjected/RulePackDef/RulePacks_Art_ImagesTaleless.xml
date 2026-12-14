@@ -73,8 +73,8 @@
     <li>image->[Weapon]</li>
     <li>image->شجرة [TreeType]</li>
     <li>image->[NaturalObject]</li>
-    <li>image->[Quantity_of] [WeaponPlural]</li>
-    <li>image->[Quantity_of] [VegetablePlural]</li>
+    <li>image->[WeaponPlural] [Quantity_of]</li>
+    <li>image->[VegetablePlural] [Quantity_of]</li>
     <li>image->[Apparel] بلا صاحب</li>
     <li>image->[Shape]</li>
     <li>image->[Shape] وسط مجموعة من الأشكال المماثلة</li>
@@ -116,12 +116,12 @@
     <li>image(p=0.5)->[noun_random] لـ[concept_random]</li>
     <li>image(p=0.5)->مخاوف شخص ما الدفينة على هيئة [concept_random]</li>
     <li>image(p=0.5)->أحلام شخص ما الدفينة على هيئة [concept_random]</li>
-    <li>image(p=0.571)->[CharacterMale] [action_random] [noun_random_acc]</li>
-    <li>image(p=0.429)->[CharacterFem] [action_randomFem] [noun_random_acc]</li>
-    <li>image(p=0.285)->[CharacterMale] [action_random] [noun_random_acc] [adverb_random]</li>
-    <li>image(p=0.215)->[CharacterFem] [action_randomFem] [noun_random_acc] [adverb_random]</li>
-    <li>image(p=0.057)->[CharacterMale] [action_womit] [Gore]</li>
-    <li>image(p=0.043)->[CharacterFem] [action_womitFem] [Gore]</li>
+    <li>image(p=0.571)->[noun_random_acc] [action_random] [CharacterMale]</li>
+    <li>image(p=0.429)->[noun_random_acc] [action_randomFem] [CharacterFem]</li>
+    <li>image(p=0.285)->[adverb_random] [noun_random_acc] [action_random] [CharacterMale]</li>
+    <li>image(p=0.215)->[adverb_random] [noun_random_acc] [action_randomFem] [CharacterFem]</li>
+    <li>image(p=0.057)->[Gore] [action_womit] [CharacterMale]</li>
+    <li>image(p=0.043)->[Gore] [action_womitFem] [CharacterFem]</li>
  </TalelessImages.rulePack.rulesStrings>
   
 </LanguageData>

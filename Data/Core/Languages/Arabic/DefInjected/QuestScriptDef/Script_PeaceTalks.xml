@@ -31,7 +31,7 @@
     <li>peaceTalks->Meeting</li>
   -->
   <OpportunitySite_PeaceTalks.questNameRules.rulesStrings>
-    <li>questName->[peaceTalks] [faction_leader_nameDef]</li>
+    <li>questName->[faction_leader_nameDef] [peaceTalks]</li>
     <li>questName->[peaceTalks] مع [faction_leader_nameDef]</li>
     <li>questName->الـ[peaceTalks]</li>
     <li>questName->[peaceTalks]</li>

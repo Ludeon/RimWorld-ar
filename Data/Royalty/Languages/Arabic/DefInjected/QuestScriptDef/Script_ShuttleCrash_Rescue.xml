@@ -92,7 +92,7 @@
     <li>andCivilians(civilians_count==1)-></li>
     <li>andCivilians(civilians_count==2)->و[pawnLabel]</li>
     <li>andCivilians(civilians_count>=3)->و[pawnLabelPlural]</li>
-    <li>soldierCountKinds(soldiers_count==1)->[soldiers_count] [soldiers0_kind]</li>
+    <li>soldierCountKinds(soldiers_count==1)->[soldiers0_kind] [soldiers_count]</li>
     <li>soldierCountKinds(soldiers_count>1)->[soldiers_count] [soldiers0_kindPlural]</li>
  </ShuttleCrash_Rescue.questDescriptionRules.rulesStrings>
   <!-- EN:
@@ -117,11 +117,11 @@
     <li>landing->approach</li>
   -->
   <ShuttleCrash_Rescue.questNameRules.rulesStrings>
-    <li>questName->[crash] [shuttle]</li>
-    <li>questName->[crash] [shuttle] [asker_faction_pawnSingular]</li>
-    <li>questName->[shuttle] [damaged]</li>
+    <li>questName->[shuttle] [crash]</li>
+    <li>questName->[asker_faction_pawnSingular] [shuttle] [crash]</li>
+    <li>questName->[damaged] [shuttle]</li>
     <li>questName->[shuttle] [damaged] لـ[asker_nameDef]</li>
-    <li>questName->[landing] [emergency]</li>
+    <li>questName->[emergency] [landing]</li>
     <li>questName->[landing] [emergency] لـ[asker_nameDef]</li>
     <li>shuttle->مكوك</li>
     <li>shuttle->ناقل</li>

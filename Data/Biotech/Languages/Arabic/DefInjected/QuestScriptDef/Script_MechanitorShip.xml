@@ -37,7 +37,7 @@
     <li>shipNoun->transport</li>
   -->
   <MechanitorShip.questNameRules.rulesStrings>
-    <li>questName->[shipNoun] [shipAdjective]</li>
+    <li>questName->[shipAdjective] [shipNoun]</li>
     <li>shipAdjective->الميكانيتور</li>
     <li>shipAdjective->المشرف</li>
     <li>shipAdjective->القدماء</li>

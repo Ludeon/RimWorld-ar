@@ -41,15 +41,15 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <Downed.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present] [KILLER_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
-    <li>tale_noun->[wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present]</li>
     <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
-    <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [VICTIM_nameFull] [wound_name_present] [KILLER_nameFull]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [wound_name_past] [VICTIM_nameFull]</li>
     <li>wound_name_past->{VICTIM_gender ? مُعاق : مُعاقة}</li>
     <li>wound_name_past->{VICTIM_gender ? مُقعد : مُقعدة}</li>
     <li>wound_name_past->{VICTIM_gender ? فاقد الوعي : فاقدة الوعي}</li>
@@ -325,7 +325,7 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <KilledCapacity.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present] [KILLER_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>image->[KILLER_nameFull] [cap_removal] قدرة [VICTIM_nameFull] على [CAPACITY_label] [with_weapon_optional]</li>
     <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] عبر [cap_removal][CAPACITY_label][VICTIM_possessive] [with_weapon_optional]</li>
@@ -404,7 +404,7 @@
     <li>tale_noun->[wound_name_present] عن بعد لـ[VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] عن بعد لـ[VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
     <li>image->[KILLER_nameFull] {KILLER_gender ? يصوب : تصوب} نحو [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [VICTIM_nameFull] [wound_name_present] [KILLER_nameFull]</li>
     <li>image->[KILLER_nameFull] ببرود [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
     <li>wound_name_past->قُتل</li>
     <li>wound_name_past->ذُبح</li>
@@ -480,14 +480,14 @@
     <li>desc_sentence->[KILLER_nameDef] is glowing with a heroic aura.</li>
   -->
   <KilledMajorThreat.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present] [KILLER_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
     <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
-    <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [VICTIM_nameFull] [wound_name_present] [KILLER_nameFull]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [wound_name_past] [VICTIM_nameFull]</li>
     <li>wound_name_past->{VICTIM_gender ? ذُبح : ذُبحت}</li>
     <li>wound_name_past->{VICTIM_gender ? هُزم : هُزمت}</li>
     <li>wound_name_past->{VICTIM_gender ? تم التغلب عليه : تم التغلب عليها}</li>
@@ -568,9 +568,9 @@
     <li>tale_noun->[wound_name_present] خلال اشتباك لـ[VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] في قتال متلاحم لـ[VICTIM_nameDef] على يد [KILLER_nameDef] بـ[WEAPON_label]</li>
     <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
-    <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [VICTIM_nameFull] [wound_name_present] [KILLER_nameFull]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [wound_name_past] [VICTIM_nameFull]</li>
     <li>wound_name_past->{VICTIM_gender ? قُتل : قُتلت}</li>
     <li>wound_name_past->{VICTIM_gender ? ذُبح : ذُبحت}</li>
     <li>wound_name_past->{VICTIM_gender ? جُزِر : جُزِرت}</li>
@@ -753,15 +753,15 @@
     <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
   -->
   <Wounded.rulePack.rulesStrings>
-    <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present] [KILLER_nameDef]</li>
     <li>tale_noun->[KILLER_nameDef] [wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] على يد [KILLER_nameDef]</li>
     <li>tale_noun->[wound_name_present] [VICTIM_nameDef] بـ[WEAPON_label]</li>
-    <li>tale_noun->[wound_name_present] [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] [wound_name_present]</li>
     <li>image->[VICTIM_nameFull] [wound_name_past] على يد [KILLER_nameFull] [with_weapon_optional]</li>
-    <li>image->[KILLER_nameFull] [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [VICTIM_nameFull] [wound_name_present] [KILLER_nameFull]</li>
     <li>image->[KILLER_nameFull] بشكل وحشي [wound_name_present] [VICTIM_nameFull] [with_weapon_optional]</li>
-    <li>image->[VICTIM_nameFull] [wound_name_past] [with_weapon_optional]</li>
+    <li>image->[with_weapon_optional] [wound_name_past] [VICTIM_nameFull]</li>
     <li>wound_name_past->{VICTIM_gender ? جُرح : جُرحت}</li>
     <li>wound_name_past->{VICTIM_gender ? أُصيب : أُصيبت}</li>
     <li>wound_name_past->{VICTIM_gender ? تأذى : تأذت}</li>

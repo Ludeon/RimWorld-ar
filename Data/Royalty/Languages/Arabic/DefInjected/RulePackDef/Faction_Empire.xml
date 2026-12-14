@@ -25,14 +25,14 @@
     <li>ofThing->the Spirit</li>
   -->
   <NamerFactionEmpire.rulePack.rulesStrings>
-    <li>r_name(p=2)->[empire] [ofThing]</li>
+    <li>r_name(p=2)->[ofThing] [empire]</li>
     <li>r_name(p=2)->[empire] [ofThing] العظيمة</li>
     <li>r_name->[empire] الخروج</li>
     <li>r_name->[empire] اللاجئين</li>
     <li>r_name->[empire] المنكسرة</li>
     <li>r_name->[empire] المحطمة</li>
     <li>r_name->[empire] الساقطة</li>
-    <li>r_name->[empire] [Color]</li>
+    <li>r_name->[Color] [empire]</li>
     <li>empire(p=4)->إمبراطورية</li>
     <li>empire->كومنولث</li>
     <li>empire->إمبريوم</li>

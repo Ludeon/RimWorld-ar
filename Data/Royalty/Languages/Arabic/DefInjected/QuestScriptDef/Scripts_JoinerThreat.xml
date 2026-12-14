@@ -138,8 +138,8 @@
     <li>problem->Secret</li>
   -->
   <ThreatReward_MysteryThreat_Joiner.questNameRules.rulesStrings>
-    <li>questName->[problem] [joiner_nameDef]</li>
-    <li>questName->[problem] [joiner_nameDef]</li>
+    <li>questName->[joiner_nameDef] [problem]</li>
+    <li>questName->[joiner_nameDef] [problem]</li>
     <li>problem->مشكلة</li>
     <li>problem->عار</li>
     <li>problem->سر</li>

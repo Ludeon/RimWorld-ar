@@ -1116,12 +1116,12 @@
     <li>title->[map] لـ[mapSubjectGenIndef] [mapSubjectAdj]ة</li>
     <li>title->[map]: [mapSubjectNomIndef] [mapSubjectAdj]ة</li>
     <li>title->[map]: [mapSubjectNomIndef]</li>
-    <li>title(p=0.5)->[mapNounMaybePrefixed] [place]</li>
+    <li>title(p=0.5)->[place] [mapNounMaybePrefixed]</li>
     <li>title(p=0.5)->[mapTypeAdj_place_mapNounMaybePrefixed]</li>
     <li>mit(p=3)->مع</li>
     <li>mit->من</li>
     <li>map->[mapTypeAdj_mapNounMaybePrefixed]</li>
-    <li>map->[mapNounMaybePrefixed] [ANYPAWN_nameIndef]</li>
+    <li>map->[ANYPAWN_nameIndef] [mapNounMaybePrefixed]</li>
     <li>map->[mapNounMaybePrefixed]</li>
     <li>mapNoun(p=5)->خريطة</li>
     <li>mapNoun(p=2)->أطلس</li>

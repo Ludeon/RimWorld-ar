@@ -190,16 +190,16 @@
     <li>suffixEvil->vix</li>
   -->
   <Namer_Tome.rulePack.rulesStrings>
-    <li>title->[maybeThe] [bookEvil] [nounEvilUncountable]</li>
-    <li>title->[maybeThe] [bookEvil] [nounEvilCountable]</li>
-    <li>title->[maybeThe] [bookEvil] [nounEvilCountable]</li>
-    <li>title->[maybeThe] [nounEvilCountable] [inThe] [placeEvil]</li>
-    <li>title->[maybeThe] [bookEvil] [ANYPAWN_nameIndef]</li>
-    <li>title->[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
-    <li>title->[maybeThe] [nounEvilAny] [ANYPAWN_nameIndef]</li>
-    <li>title->[maybeThe] [adjectiveEvil] [nounEvilAny]</li>
+    <li>title->[nounEvilUncountable] [bookEvil] [maybeThe]</li>
+    <li>title->[nounEvilCountable] [bookEvil] [maybeThe]</li>
+    <li>title->[nounEvilCountable] [bookEvil] [maybeThe]</li>
+    <li>title->[placeEvil] [inThe] [nounEvilCountable] [maybeThe]</li>
+    <li>title->[ANYPAWN_nameIndef] [bookEvil] [maybeThe]</li>
+    <li>title->[placeEvil] [inThe] [nounEvilAny] [maybeThe]</li>
+    <li>title->[ANYPAWN_nameIndef] [nounEvilAny] [maybeThe]</li>
+    <li>title->[adjectiveEvil] [nounEvilAny] [maybeThe]</li>
     <li>title->[ANYPAWN_nameIndef] [bookEvil]</li>
-    <li>title->[maybeThe] [bookCompound]</li>
+    <li>title->[bookCompound] [maybeThe]</li>
     <li>title->[ANYPAWN_nameIndef] [bookCompound]</li>
     <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilCountable]</li>
     <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilUncountable]</li>

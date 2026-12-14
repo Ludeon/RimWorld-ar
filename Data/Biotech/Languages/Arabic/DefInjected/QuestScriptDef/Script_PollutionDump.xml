@@ -33,9 +33,9 @@
     <li>dump->problem</li>
   -->
   <PollutionDump.questNameRules.rulesStrings>
-    <li>questName->[dump] [waste]</li>
-    <li>questName(askerIsNull==False)->[dump] [waste] [asker_faction_pawnSingular]</li>
-    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[dump] [waste] [asker_nameDef]</li>
+    <li>questName->[waste] [dump]</li>
+    <li>questName(askerIsNull==False)->[asker_faction_pawnSingular] [waste] [dump]</li>
+    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[asker_nameDef] [waste] [dump]</li>
     <li>waste->نفايات</li>
     <li>waste->تلوث</li>
     <li>waste->سموم</li>

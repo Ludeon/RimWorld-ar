@@ -59,17 +59,17 @@
   <NamerIdeoGlobal.rulePack.rulesStrings>
     <li>r_ideoName->[keyDeity]ية</li>
     <li>r_ideoName->[hyphenPrefix]-[keyDeity]ية</li>
-    <li>r_ideoName->[creed] [keyDeity]</li>
-    <li>r_ideoName->[creed] [keyDeity]</li>
+    <li>r_ideoName->[keyDeity] [creed]</li>
+    <li>r_ideoName->[keyDeity] [creed]</li>
     <li>r_ideoAdjective->[keyDeity]ي</li>
     <li>r_memberName->[keyDeity]ي</li>
     <li>r_memberName->[keyDeity]ي</li>
     <li>r_ideoName(p=6)->[packIdeoName]</li>
     <li>r_ideoName(p=2,forcePrefix==False)->[hyphenPrefix]-[packIdeoName]</li>
     <li>r_ideoName(p=2,forcePrefix==False)->[hyphenPrefix]-[packIdeoNameStructure]</li>
-    <li>r_ideoName(p=2)->[creed] [memeAdjective]</li>
-    <li>r_ideoName(p=1)->[creed] [packTheme]</li>
-    <li>r_ideoName(p=1)->[creed] [place_adjective]</li>
+    <li>r_ideoName(p=2)->[memeAdjective] [creed]</li>
+    <li>r_ideoName(p=1)->[packTheme] [creed]</li>
+    <li>r_ideoName(p=1)->[place_adjective] [creed]</li>
     <li>r_ideoName(p=0.25)->الـ[memeCreed]</li>
     <li>r_ideoAdjective(priority=1)->[packAdjective]</li>
     <li>r_memberName->[packMember]</li>

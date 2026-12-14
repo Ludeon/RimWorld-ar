@@ -219,7 +219,7 @@
     <li>protagHis->{ANYPAWN_gender ? ه : ها}</li>
     <li>protagHim->{ANYPAWN_gender ? ه : ها}</li>
     <li>storyStruggles->[struggles] ضد [opponent]</li>
-    <li>storyStruggles->[seeks] [seekObjective]</li>
+    <li>storyStruggles->[seekObjective] [seeks]</li>
     <li>struggles->{ANYPAWN_gender ? يكافح : تكافح}</li>
     <li>struggles->{ANYPAWN_gender ? يقاتل : تقاتل}</li>
     <li>struggles->{ANYPAWN_gender ? يجاهد : تجاهد}</li>
@@ -2114,7 +2114,7 @@
     <li>production->ملاحظة تقول إن اشتراكاً من باعة الكتب في [coreworld] أنتج الطبعة الأولى من هذا الـ[textbook]</li>
     <li>production->في آخر الكتاب، يعلن الناشر عن سلسلة أكبر تعالج جميع الموضوعات اللازمة للبقاء على الحافة</li>
     <li>production->ربما كان بإمكان الناشرين أن يكونوا أكثر صراحة في واجباتهم التحريرية، نظراً للإهمال النحوي</li>
-    <li>quality_statement->[exterior_quality] [page_quality]</li>
+    <li>quality_statement->[page_quality] [exterior_quality]</li>
     <li>anecdote->نظراً للفجوة الكبيرة بين سنة ميلاد [ANYPAWN_nameFull] وتاريخ نشر هذا الكتاب، فمن غير المرجح أن {ANYPAWN_gender ? يكون : تكون} [ANYPAWN_pronoun] قد {ANYPAWN_gender ? عاش ليرى : عاشت لترى} هذا منشوراً</li>
     <li>anecdote->على [note_location]، قام شخص ما بلصق مراجعة لاذعة للكتاب</li>
     <li>anecdote->يشير الـ[precis_synonym] إلى أن هذا الكتاب مر عبر نظام المكتبات العامة في [urbworld]</li>

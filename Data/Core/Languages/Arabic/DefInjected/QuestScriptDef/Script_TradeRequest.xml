@@ -34,7 +34,7 @@
     <li>questName->تجارة مع [settlement_label]</li>
     <li>questName->بيع إلى [settlement_label]</li>
     <li>questName->مؤن لـ[settlement_label]</li>
-    <li>questName->[trade] [special]</li>
+    <li>questName->[special] [trade]</li>
     <li>special->خاصة</li>
     <li>special->فريدة</li>
     <li>special->غير تقليدية</li>

@@ -18,13 +18,13 @@
     <li>festival->fiesta</li>
   -->
   <NamerFestivalGlobal.rulePack.rulesStrings>
-    <li>festivalName(p=2)->[festival] [memeAdjective]</li>
-    <li>festivalName->[festival] [chosenTheme]</li>
-    <li>festivalName->[festival] [chosenAdjective]</li>
-    <li>festivalName->[festival] [keyDeity]</li>
-    <li>festivalName->[festival] [keyDeity]</li>
-    <li>festivalName->[festival] [memeConcept]</li>
-    <li>festivalName->[festival] [chosenIdeoName]</li>
+    <li>festivalName(p=2)->[memeAdjective] [festival]</li>
+    <li>festivalName->[chosenTheme] [festival]</li>
+    <li>festivalName->[chosenAdjective] [festival]</li>
+    <li>festivalName->[keyDeity] [festival]</li>
+    <li>festivalName->[keyDeity] [festival]</li>
+    <li>festivalName->[memeConcept] [festival]</li>
+    <li>festivalName->[chosenIdeoName] [festival]</li>
     <li>festival->مهرجان</li>
     <li>festival->احتفال</li>
     <li>festival->حفل</li>

@@ -55,38 +55,38 @@
     <li>maybe_adjective->[Color]</li>
   -->
   <NamerArtCommon.rulePack.rulesStrings>
-    <li>r_art_name(p=4)->[Artwork] [Trans] [ConceptAny]</li>
+    <li>r_art_name(p=4)->[ConceptAny] [Trans] [Artwork]</li>
     <li>r_art_name(p=4)->[maybe_a] [maybe_adjective] [Artwork]</li>
-    <li>r_art_name(p=0.639)->[maybe_a] [ConceptAnyMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.361)->[maybe_a] [ConceptAnyFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.556)->[maybe_a] [TerrainFeatureMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.444)->[maybe_a] [TerrainFeatureFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.944)->[maybe_a] [VegetableMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.056)->[maybe_a] [VegetableFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.875)->[maybe_a] [GameMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.125)->[maybe_a] [GameFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.677)->[maybe_a] [AnimalMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.323)->[maybe_a] [AnimalFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.286)->[maybe_a] [GoreMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.714)->[maybe_a] [GoreFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [NaturalObjectMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [NaturalObjectFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [PersonFamilyMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [PersonFamilyFem] [maybe_adjectiveFem]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [EnemyMale] [maybe_adjectiveMale]</li>
-    <li>r_art_name(p=0.5)->[maybe_a] [EnemyFem] [maybe_adjectiveFem]</li>
+    <li>r_art_name(p=0.639)->[maybe_adjectiveMale] [ConceptAnyMale] [maybe_a]</li>
+    <li>r_art_name(p=0.361)->[maybe_adjectiveFem] [ConceptAnyFem] [maybe_a]</li>
+    <li>r_art_name(p=0.556)->[maybe_adjectiveMale] [TerrainFeatureMale] [maybe_a]</li>
+    <li>r_art_name(p=0.444)->[maybe_adjectiveFem] [TerrainFeatureFem] [maybe_a]</li>
+    <li>r_art_name(p=0.944)->[maybe_adjectiveMale] [VegetableMale] [maybe_a]</li>
+    <li>r_art_name(p=0.056)->[maybe_adjectiveFem] [VegetableFem] [maybe_a]</li>
+    <li>r_art_name(p=0.875)->[maybe_adjectiveMale] [GameMale] [maybe_a]</li>
+    <li>r_art_name(p=0.125)->[maybe_adjectiveFem] [GameFem] [maybe_a]</li>
+    <li>r_art_name(p=0.677)->[maybe_adjectiveMale] [AnimalMale] [maybe_a]</li>
+    <li>r_art_name(p=0.323)->[maybe_adjectiveFem] [AnimalFem] [maybe_a]</li>
+    <li>r_art_name(p=0.286)->[maybe_adjectiveMale] [GoreMale] [maybe_a]</li>
+    <li>r_art_name(p=0.714)->[maybe_adjectiveFem] [GoreFem] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveMale] [NaturalObjectMale] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveFem] [NaturalObjectFem] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveMale] [PersonFamilyMale] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveFem] [PersonFamilyFem] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveMale] [EnemyMale] [maybe_a]</li>
+    <li>r_art_name(p=0.5)->[maybe_adjectiveFem] [EnemyFem] [maybe_a]</li>
     <li>r_art_name(p=2)->[Artwork] رقم [art_name_numeric]</li>
     <li>r_art_name->رقم [art_name_numeric]</li>
     <li>r_art_name->[art_name_numeric]</li>
     <li>r_art_name->[Artwork] [art_name_numeric]</li>
     <li>r_art_name->[ConceptAny] رقم [art_name_numeric]</li>
     <li>r_art_name->[art_name_numeric] [Trans] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=6)->[Artwork] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[maybe_a] [ANYPAWN_nameIndef] [Trans] [Color]</li>
-    <li>r_art_name(p=3)->[PersonalCharacteristic] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[PersonalCharacteristic] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[ConceptAny] [Trans] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[maybe_a] [Artwork] [Trans] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=6)->[ANYPAWN_nameIndef] [Artwork]</li>
+    <li>r_art_name(p=3)->[Color] [Trans] [ANYPAWN_nameIndef] [maybe_a]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [PersonalCharacteristic]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [PersonalCharacteristic]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [Trans] [ConceptAny]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [Trans] [Artwork] [maybe_a]</li>
     <li>art_name_numeric->[maybe_letter][Digit][maybe_letter]</li>
     <li>art_name_numeric->[maybe_letter][Digit][Digit][maybe_letter]</li>
     <li>art_name_numeric->[maybe_letter][Digit][Digit][Digit][maybe_letter]</li>
@@ -132,19 +132,19 @@
   <NamerArtWeapon.rulePack.rulesStrings>
     <li>r_art_name->[ConceptBadass]</li>
     <li>r_art_name->الـ[AnimalBadass]</li>
-    <li>r_art_name(p=0.656)->[AnimalBadassMale] [AdjectiveBadassMale]</li>
-    <li>r_art_name(p=0.344)->[AnimalBadassFem] [AdjectiveBadassFem]</li>
-    <li>r_art_name(p=0.656)->[AnimalBadassMale] [ColorBadassMale]</li>
-    <li>r_art_name(p=0.344)->[AnimalBadassFem] [ColorBadassFem]</li>
-    <li>r_art_name(p=0.732)->[ConceptBadassMale] [ColorBadassMale]</li>
-    <li>r_art_name(p=0.268)->[ConceptBadassFem] [ColorBadassFem]</li>
-    <li>r_art_name(p=3)->[ConceptBadass] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[AnimalBadass] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[PersonBadass] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[PersonAlly] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[PersonFamily] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[ConceptBadass] [ANYPAWN_nameIndef]</li>
-    <li>r_art_name(p=3)->[ColorBadass] [ANYPAWN_nameIndef]</li>
+    <li>r_art_name(p=0.656)->[AdjectiveBadassMale] [AnimalBadassMale]</li>
+    <li>r_art_name(p=0.344)->[AdjectiveBadassFem] [AnimalBadassFem]</li>
+    <li>r_art_name(p=0.656)->[ColorBadassMale] [AnimalBadassMale]</li>
+    <li>r_art_name(p=0.344)->[ColorBadassFem] [AnimalBadassFem]</li>
+    <li>r_art_name(p=0.732)->[ColorBadassMale] [ConceptBadassMale]</li>
+    <li>r_art_name(p=0.268)->[ColorBadassFem] [ConceptBadassFem]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [ConceptBadass]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [AnimalBadass]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [PersonBadass]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [PersonAlly]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [PersonFamily]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [ConceptBadass]</li>
+    <li>r_art_name(p=3)->[ANYPAWN_nameIndef] [ColorBadass]</li>
  </NamerArtWeapon.rulePack.rulesStrings>
   
 </LanguageData>

@@ -455,16 +455,16 @@
     <li>r_statue_name->تمثال [SUBJECT_indefinite]</li>
     <li>r_statue_name->دراسة لـ[SUBJECT_indefinite]</li>
     <li>r_statue_name->دراسة في [statueIdea]</li>
-    <li>r_statue_name->[SUBJECT_indefinite] [statueAdjSubject]</li>
+    <li>r_statue_name->[statueAdjSubject] [SUBJECT_indefinite]</li>
     <li>r_statue_name->[SUBJECT_indefinite]، الـ[statueAdjSubject]</li>
-    <li>r_statue_name->[subjectNoun] [statueAdj]</li>
-    <li>r_statue_name->[subjectNoun] [statueAdj]</li>
+    <li>r_statue_name->[statueAdj] [subjectNoun]</li>
+    <li>r_statue_name->[statueAdj] [subjectNoun]</li>
     <li>r_statue_name->شكل [statueIdea]</li>
     <li>r_statue_name->[statueIdea] و[subjectNoun]</li>
-    <li>r_statue_name->[subjectNoun] [SUBJECT_indefinite]</li>
+    <li>r_statue_name->[SUBJECT_indefinite] [subjectNoun]</li>
     <li>r_statue_name->[SUBJECT_indefinite]، الـ[subjectNoun]</li>
     <li>r_statue_name->الـ[subjectNoun]</li>
-    <li>r_statue_name->[subjectNoun] [statueIdea]</li>
+    <li>r_statue_name->[statueIdea] [subjectNoun]</li>
     <li>r_statue_name->[SUBJECT_indefinite] و[talktopicheavyfile]</li>
     <li>statueAdj(p=5)->[AdjectiveAny]</li>
     <li>statueAdj->منحوت</li>

@@ -45,7 +45,7 @@
     <li>shipNoun->wreck</li>
   -->
   <SanguophageShip.questNameRules.rulesStrings>
-    <li>questName->[shipNoun] [shipAdjective]</li>
+    <li>questName->[shipAdjective] [shipNoun]</li>
     <li>shipAdjective->السانغوفاج</li>
     <li>shipAdjective->شهوة الدم</li>
     <li>shipAdjective->الدم</li>

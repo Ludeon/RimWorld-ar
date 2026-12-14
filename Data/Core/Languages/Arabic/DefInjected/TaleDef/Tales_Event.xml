@@ -121,7 +121,7 @@
     <li>target->[RESPONDER_nameDef]</li>
   -->
   <SocialFight.rulePack.rulesStrings>
-    <li>tale_noun->[INITIATOR_nameDef] [fight_name_present] [RESPONDER_nameDef]</li>
+    <li>tale_noun->[RESPONDER_nameDef] [fight_name_present] [INITIATOR_nameDef]</li>
     <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يهين : تهين} [RESPONDER_nameFull] [circumstance_group]</li>
     <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يسخر : تسخر} من [RESPONDER_nameFull] [circumstance_group]</li>
     <li>image->[INITIATOR_nameFull] {INITIATOR_gender ? يهدد : تهدد} [RESPONDER_nameFull] [circumstance_group]</li>

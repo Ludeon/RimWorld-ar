@@ -20,7 +20,7 @@
     <li>treasure->Supplies</li>
   -->
   <OpportunitySite_ItemStash_Giver.questNameRules.rulesStrings>
-    <li>questName->[stash] [treasure]</li>
+    <li>questName->[treasure] [stash]</li>
     <li>stash->مخبأ</li>
     <li>stash->مخزن سري</li>
     <li>stash->مجموعة</li>

@@ -33,8 +33,8 @@
     <li>finalWord->booty</li>
   -->
   <OpportunitySite_AncientComplex_Giver.questNameRules.rulesStrings>
-    <li>questName(p=3)->[finalWord] [complex] [complexAdj]</li>
-    <li>questName->[finalWord] [complex]</li>
+    <li>questName(p=3)->[complexAdj] [complex] [finalWord]</li>
+    <li>questName->[complex] [finalWord]</li>
     <li>complexAdj->سري</li>
     <li>complexAdj->غامض</li>
     <li>complexAdj->قديم</li>

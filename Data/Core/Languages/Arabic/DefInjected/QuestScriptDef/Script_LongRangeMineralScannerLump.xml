@@ -31,7 +31,7 @@
   <LongRangeMineralScannerLump.questNameRules.rulesStrings>
     <li>questName->[lump] من [targetMineableThing_label]</li>
     <li>questName->[targetMineableThing_label] [lump]</li>
-    <li>questName->[lump] [targetMineableThing_label]</li>
+    <li>questName->[targetMineableThing_label] [lump]</li>
     <li>questName->[adj] [targetMineableThing_label]</li>
     <li>questName->[targetMineableThing_label] [discovered]</li>
     <li>lump->كتلة</li>
