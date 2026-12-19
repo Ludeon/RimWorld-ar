@@ -125,7 +125,23 @@ A comprehensive Arabic translation for **RimWorld**, covering the base game and 
 
 ## In-Game Screenshots (ArabicSupport)
 
-[View the screenshot gallery](#screenshots).
+<img src="Images/1.jpg" width="100%" alt="ArabicSupport Screenshot 1">
+<br>
+<img src="Images/2.jpg" width="100%" alt="ArabicSupport Screenshot 2">
+<br>
+<img src="Images/3.jpg" width="100%" alt="ArabicSupport Screenshot 3">
+<br>
+<img src="Images/4.jpg" width="100%" alt="ArabicSupport Screenshot 4">
+<br>
+<img src="Images/5.jpg" width="100%" alt="ArabicSupport Screenshot 5">
+<br>
+<img src="Images/6.jpg" width="100%" alt="ArabicSupport Screenshot 6">
+<br>
+<img src="Images/7.jpg" width="100%" alt="ArabicSupport Screenshot 7">
+<br>
+<img src="Images/8.jpg" width="100%" alt="ArabicSupport Screenshot 8">
+<br>
+<img src="Images/9.jpg" width="100%" alt="ArabicSupport Screenshot 9">
 
 ---
 
