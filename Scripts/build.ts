@@ -1,4 +1,12 @@
-// Builds the one and only output of this repo: dist/ArabicSupport  (zipped as dist/ArabicSupport.zip by the workflow).
+// Builds the outputs of this repo (zipped by the workflow):
+//   dist/ArabicSupport  -> dist/ArabicSupport.zip   the ready-to-play mods
+//   dist/Data           -> dist/Data.zip            the repo's Data/ folder with the SAME reshaping + bidi-js, same layout
+//
+//   dist/Data/<Core|Royalty|...>/Languages/Arabic/       one file for one file of the repo's Data/ folder (nothing merged,
+//                                                        same names, same folders), reshaped + bidi-js exactly like the
+//                                                        merged Languages/Arabic below. Extracting Data.zip into the RimWorld
+//                                                        folder merges it into RimWorld/Data, where the game keeps its
+//                                                        official translations.
 //
 //   dist/ArabicSupport/Mods/ArabicSupport/               the ArabicSupport mod (Mods/ArabicSupport of the repo)
 //     About/About.xml                                    reshaped + bidi-js (the Arabic text of the mod's name / description)
@@ -31,6 +39,7 @@ const DATA_DIR = path.join(ROOT, 'Data');   // Core + DLC translations (repo roo
 const MODS_DIR = path.join(ROOT, 'Mods');   // ArabicSupport (packaging target) + the other mods
 const OUT_DIR = path.join(ROOT, 'dist', NAME);        // zip root
 const OUT_MODS_DIR = path.join(OUT_DIR, 'Mods');      // extract into the RimWorld folder: merges with RimWorld/Mods
+const OUT_DATA_DIR = path.join(ROOT, 'dist', 'Data'); // zip root of Data.zip: extract into the RimWorld folder: merges with RimWorld/Data
 
 const failures: string[] = [];
 
@@ -190,17 +199,25 @@ function buildData(modDir: string) {
     for (const language of subDirs(languagesDir)) {
       const srcLangDir = path.join(languagesDir, language);
       const destLangDir = path.join(modDir, 'Languages', language);
+      const dataLangDir = path.join(OUT_DATA_DIR, pack, 'Languages', language);
       let count = 0;
       for (const file of getAllFiles(srcLangDir)) {
+        // processed ONCE: the same text goes into the merged ArabicSupport language folder and into Data.zip
         const processed = processFile(file, arabicKeywords);
-        mergeFile(processed !== null ? processed : fs.readFileSync(file), destLangDir, pack, path.relative(srcLangDir, file));
+        const content = processed !== null ? processed : fs.readFileSync(file);
+        const relPath = path.relative(srcLangDir, file);
+        mergeFile(content, destLangDir, pack, relPath);
+        // Data.zip: same path as in the repo's Data/ folder, one file for one file, never merged
+        const dataTarget = path.join(dataLangDir, relPath);
+        fs.mkdirSync(path.dirname(dataTarget), { recursive: true });
+        fs.writeFileSync(dataTarget, content);
         count++;
         if (processed !== null) total++;
       }
-      console.log(`  [DATA] ${rel(srcLangDir)} -> ${rel(destLangDir)}: ${count} file(s)`);
+      console.log(`  [DATA] ${rel(srcLangDir)} -> ${rel(destLangDir)} (merged) + ${rel(dataLangDir)} (Data.zip): ${count} file(s)`);
     }
   }
-  console.log(`  [DATA] ${total} file(s) reshaped + bidi-js, merged into ${rel(path.join(modDir, 'Languages'))}`);
+  console.log(`  [DATA] ${total} file(s) reshaped + bidi-js, merged into ${rel(path.join(modDir, 'Languages'))} and copied 1:1 into ${rel(OUT_DATA_DIR)}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -326,6 +343,7 @@ function buildMods() {
 
 function main() {
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
+  fs.rmSync(OUT_DATA_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_MODS_DIR, { recursive: true });
 
   console.log(`\n[1/3] ${NAME} mod (packaging target)`);
@@ -344,7 +362,7 @@ function main() {
     failures.forEach(f => console.error(`  - ${f}`));
     process.exit(1);
   }
-  console.log(`\n✅ Built ${rel(OUT_DIR)}`);
+  console.log(`\n✅ Built ${rel(OUT_DIR)} and ${rel(OUT_DATA_DIR)}`);
 }
 
 try {
