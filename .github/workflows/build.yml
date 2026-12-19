@@ -186,8 +186,6 @@ jobs:
           ### 📦 Official translation file (`Data.zip`)
 
           `Data.zip` contains the Arabic translation files for the base game and all DLCs, using the same structure as the game's `Data` folder, e.g. `Data/Core/Languages/Arabic`. It has the same Arabic letter-joining (reshaping) and bidi processing as `ArabicSupport.zip`.
-
-          When extracted into the main game folder, the files merge directly into the game's own `Data` folder. It is meant for bundling the official translation with the game. For normal in-game use, use `ArabicSupport.zip`.
           NOTES
           sed -i "s/__DATE__/${{ steps.date.outputs.DATE }}/" release-notes.md
           gh release create latest-release \
