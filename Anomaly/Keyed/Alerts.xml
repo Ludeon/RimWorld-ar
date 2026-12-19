@@ -23,6 +23,8 @@
   <CreepJoinerTimeoutDesc>الزوار التالون يشعرون بالتجاهل ويزداد انزعاجهم</CreepJoinerTimeoutDesc>
   <!-- EN: Select a colonist and right-click on the visitor.\n\nAct quickly... they don't like being ignored. -->
   <CreepJoinerTimeoutDescAppended>اختر مستعمراً وانقر بزر الماوس الأيمن على الزائر.\n\nتصرف بسرعة... فهم لا يحبون أن يتم تجاهلهم.</CreepJoinerTimeoutDescAppended>
+  <!-- EN: Select a colonist and press the left trigger button on the visitor.\n\nAct quickly... they don't like being ignored. -->
+  <CreepJoinerTimeoutDescAppendedController>اختر مستعمراً واضغط على زر الزناد الأيسر على الزائر.\n\nتصرف بسرعة... فهم لا يحبون أن يتم تجاهلهم.</CreepJoinerTimeoutDescAppendedController>
 
   <!-- EN: Undercave unstable -->
   <Alert_UndercaveUnstable>الكهف السفلي غير مستقر</Alert_UndercaveUnstable>
