@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chassis -->
+  <DroneChassis.label>هيكل</DroneChassis.label>
+  
+  <!-- EN: core -->
+  <DroneCore.label>نواة</DroneCore.label>
+  
+  <!-- EN: visual sensor -->
+  <DroneEye.label>مستشعر بصري</DroneEye.label>
+  
+  <!-- EN: shell -->
+  <DroneShell.label>غلاف</DroneShell.label>
+  
+  <!-- EN: shell section -->
+  <DroneShellSection.label>قسم الغلاف</DroneShellSection.label>
+  
+  <!-- EN: spiked shell section -->
+  <DroneShellSectionWithSpike.label>قسم الغلاف الشائك</DroneShellSectionWithSpike.label>
+  
+  <!-- EN: tread -->
+  <DroneTreads.label>جنزير</DroneTreads.label>
+  
+</LanguageData>

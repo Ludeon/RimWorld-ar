@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: worshipful village -->
+  <WorshippedTerminal.label>قرية متعبدة</WorshippedTerminal.label>
+  <!-- EN: A village containing an ancient terminal which the locals worship. -->
+  <WorshippedTerminal.description>قرية تحتوي على طرفية أثرية يعبدها السكان المحليون.</WorshippedTerminal.description>
+  <!-- EN: Attacking {0}. -->
+  <WorshippedTerminal.approachingReportString>مهاجمة {0}.</WorshippedTerminal.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <WorshippedTerminal.approachOrderString>تحقيق في {0}</WorshippedTerminal.approachOrderString>
+  <!-- EN: You may stay here for {TIMER} as long as you do not violate their rules. -->
+  <WorshippedTerminal.arrivedLetter>يمكنك البقاء هنا لمدة {TIMER} طالما لا تنتهك قواعدهم.</WorshippedTerminal.arrivedLetter>
+  
+</LanguageData>

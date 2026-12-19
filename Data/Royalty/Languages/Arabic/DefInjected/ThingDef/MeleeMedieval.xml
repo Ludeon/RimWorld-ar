@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: axe -->
+  <MeleeWeapon_Axe.label>فأس</MeleeWeapon_Axe.label>
+  <!-- EN: An advanced form of one of mankind's oldest weapons, the war axe is a short blade attached to a shaft. The simple, ancient design concentrates cutting power generated from strong overhand swings. -->
+  <MeleeWeapon_Axe.description>شكل متقدم لواحد من أقدم أسلحة البشرية، فأس الحرب هو نصل قصير مثبت بعمود. يركز التصميم البسيط والقديم قوة القطع المتولدة من التأرجحات العلوية القوية.</MeleeWeapon_Axe.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Axe.tools.handle.label>مقبض</MeleeWeapon_Axe.tools.handle.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_Axe.tools.edge.label>حد</MeleeWeapon_Axe.tools.edge.label>
+  
+  <!-- EN: warhammer -->
+  <MeleeWeapon_Warhammer.label>مطرقة حرب</MeleeWeapon_Warhammer.label>
+  <!-- EN: A long polearm topped with a brutal hammer. The powerful blunt impacts can pulverize an enemy's insides, even through armor. -->
+  <MeleeWeapon_Warhammer.description>سلاح عمود طويل يعلوه مطرقة وحشية. يمكن للصدمات القوية غير الحادة أن تسحق أحشاء العدو، حتى عبر الدرع.</MeleeWeapon_Warhammer.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Warhammer.tools.handle.label>مقبض</MeleeWeapon_Warhammer.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_Warhammer.tools.head.label>رأس</MeleeWeapon_Warhammer.tools.head.label>
+  
+</LanguageData>

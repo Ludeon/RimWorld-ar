@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: wearing clothes (non-groin) -->
+  <AnyBodyPartButGroinCovered_Disapproved_Female.stages.wearing_clothes_nongroin.label>ارتداء ملابس (غير العانة)</AnyBodyPartButGroinCovered_Disapproved_Female.stages.wearing_clothes_nongroin.label>
+  <!-- EN: To stifle the skin is wrong. Only the groin should be covered. -->
+  <AnyBodyPartButGroinCovered_Disapproved_Female.stages.wearing_clothes_nongroin.description>خنق الجلد خطأ. يجب تغطية العانة فقط.</AnyBodyPartButGroinCovered_Disapproved_Female.stages.wearing_clothes_nongroin.description>
+  
+  <!-- EN: wearing clothes (non-groin) -->
+  <AnyBodyPartButGroinCovered_Disapproved_Male.stages.wearing_clothes_nongroin.label>ارتداء ملابس (غير العانة)</AnyBodyPartButGroinCovered_Disapproved_Male.stages.wearing_clothes_nongroin.label>
+  <!-- EN: To stifle the skin is wrong. Only the groin should be covered. -->
+  <AnyBodyPartButGroinCovered_Disapproved_Male.stages.wearing_clothes_nongroin.description>خنق الجلد خطأ. يجب تغطية العانة فقط.</AnyBodyPartButGroinCovered_Disapproved_Male.stages.wearing_clothes_nongroin.description>
+  
+  <!-- EN: wore clothes (non-groin) -->
+  <AnyBodyPartButGroinCovered_Disapproved_Memory.stages.wore_clothes_nongroin.label>{PAWN_gender ? ارتدى : ارتدت} ملابس (غير العانة)</AnyBodyPartButGroinCovered_Disapproved_Memory.stages.wore_clothes_nongroin.label>
+  <!-- EN: To conceal the skin is wrong, but I did it anyway. Only the groin should be covered. -->
+  <AnyBodyPartButGroinCovered_Disapproved_Memory.stages.wore_clothes_nongroin.description>إخفاء الجلد خطأ، لكنني فعلت ذلك على أي حال. يجب تغطية العانة فقط.</AnyBodyPartButGroinCovered_Disapproved_Memory.stages.wore_clothes_nongroin.description>
+  
+  <!-- EN: wearing clothes (non-groin) -->
+  <AnyBodyPartButGroinCovered_Disapproved_Social_Female.stages.wearing_clothes_nongroin.label>ارتداء ملابس (غير العانة)</AnyBodyPartButGroinCovered_Disapproved_Social_Female.stages.wearing_clothes_nongroin.label>
+  
+  <!-- EN: wearing clothes (non-groin) -->
+  <AnyBodyPartButGroinCovered_Disapproved_Social_Male.stages.wearing_clothes_nongroin.label>ارتداء ملابس (غير العانة)</AnyBodyPartButGroinCovered_Disapproved_Social_Male.stages.wearing_clothes_nongroin.label>
+  
+  <!-- EN: wearing clothes -->
+  <AnyBodyPartCovered_Disapproved_Female.stages.wearing_clothes.label>ارتداء ملابس</AnyBodyPartCovered_Disapproved_Female.stages.wearing_clothes.label>
+  <!-- EN: I don't approve of covering myself, yet here I am doing it. -->
+  <AnyBodyPartCovered_Disapproved_Female.stages.wearing_clothes.description>لا أوافق على تغطية نفسي، لكنني أفعل ذلك هنا.</AnyBodyPartCovered_Disapproved_Female.stages.wearing_clothes.description>
+  
+  <!-- EN: wearing clothes -->
+  <AnyBodyPartCovered_Disapproved_Male.stages.wearing_clothes.label>ارتداء ملابس</AnyBodyPartCovered_Disapproved_Male.stages.wearing_clothes.label>
+  <!-- EN: I don't approve of covering myself, yet here I am doing it. -->
+  <AnyBodyPartCovered_Disapproved_Male.stages.wearing_clothes.description>لا أوافق على تغطية نفسي، لكنني أفعل ذلك هنا.</AnyBodyPartCovered_Disapproved_Male.stages.wearing_clothes.description>
+  
+  <!-- EN: wore clothes -->
+  <AnyBodyPartCovered_Disapproved_Memory.stages.wore_clothes.label>{PAWN_gender ? ارتدى : ارتدت} ملابس</AnyBodyPartCovered_Disapproved_Memory.stages.wore_clothes.label>
+  <!-- EN: I concealed my flesh. It was wrong. -->
+  <AnyBodyPartCovered_Disapproved_Memory.stages.wore_clothes.description>أخفيت جسدي. كان خطأ.</AnyBodyPartCovered_Disapproved_Memory.stages.wore_clothes.description>
+  
+  <!-- EN: wearing clothes -->
+  <AnyBodyPartCovered_Disapproved_Social_Female.stages.wearing_clothes.label>ارتداء ملابس</AnyBodyPartCovered_Disapproved_Social_Female.stages.wearing_clothes.label>
+  
+  <!-- EN: wearing clothes -->
+  <AnyBodyPartCovered_Disapproved_Social_Male.stages.wearing_clothes.label>ارتداء ملابس</AnyBodyPartCovered_Disapproved_Social_Male.stages.wearing_clothes.label>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Female.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestHairOrFaceUncovered_Disapproved_Female.stages.uncovered_any_body_part.label>
+  <!-- EN: To show myself to the world is wrong. I should be completely covered up. -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Female.stages.uncovered_any_body_part.description>إظهار نفسي للعالم خطأ. يجب أن أكون {PAWN_gender ? مغطى : مغطاة} بالكامل.</GroinChestHairOrFaceUncovered_Disapproved_Female.stages.uncovered_any_body_part.description>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Male.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestHairOrFaceUncovered_Disapproved_Male.stages.uncovered_any_body_part.label>
+  <!-- EN: To show myself to the world is wrong. I should be completely covered up. -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Male.stages.uncovered_any_body_part.description>إظهار نفسي للعالم خطأ. يجب أن أكون {PAWN_gender ? مغطى : مغطاة} بالكامل.</GroinChestHairOrFaceUncovered_Disapproved_Male.stages.uncovered_any_body_part.description>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestHairOrFaceUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.label>
+  <!-- EN: uncovered any body part (social) -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} جزءاً من جسمـ{OTHERPAWN_possessive}</GroinChestHairOrFaceUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.labelSocial>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestHairOrFaceUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.label>
+  <!-- EN: uncovered any body part (social) -->
+  <GroinChestHairOrFaceUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} جزءاً من جسمـ{OTHERPAWN_possessive}</GroinChestHairOrFaceUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.labelSocial>
+  
+  <!-- EN: uncovered groin/chest/hair -->
+  <GroinChestOrHairUncovered_Disapproved_Female.stages.uncovered_groinchesthair.label>كشف العانة/الصدر/الشعر</GroinChestOrHairUncovered_Disapproved_Female.stages.uncovered_groinchesthair.label>
+  <!-- EN: It's wrong to be displaying myself like this. Only the face may be visible. -->
+  <GroinChestOrHairUncovered_Disapproved_Female.stages.uncovered_groinchesthair.description>من الخطأ أن أظهر نفسي هكذا. يجب أن يكون الوجه فقط مرئياً.</GroinChestOrHairUncovered_Disapproved_Female.stages.uncovered_groinchesthair.description>
+  
+  <!-- EN: uncovered groin/chest/hair -->
+  <GroinChestOrHairUncovered_Disapproved_Male.stages.uncovered_groinchesthair.label>كشف العانة/الصدر/الشعر</GroinChestOrHairUncovered_Disapproved_Male.stages.uncovered_groinchesthair.label>
+  <!-- EN: It's wrong to be displaying myself like this. Only the face may be visible. -->
+  <GroinChestOrHairUncovered_Disapproved_Male.stages.uncovered_groinchesthair.description>من الخطأ أن أظهر نفسي هكذا. يجب أن يكون الوجه فقط مرئياً.</GroinChestOrHairUncovered_Disapproved_Male.stages.uncovered_groinchesthair.description>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestOrHairUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestOrHairUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.label>
+  <!-- EN: uncovered any body part (social) -->
+  <GroinChestOrHairUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} جزءاً من جسمـ{OTHERPAWN_possessive}</GroinChestOrHairUncovered_Disapproved_Social_Female.stages.uncovered_any_body_part.labelSocial>
+  
+  <!-- EN: uncovered any body part -->
+  <GroinChestOrHairUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.label>كشف أي جزء من الجسم</GroinChestOrHairUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.label>
+  <!-- EN: uncovered any body part (social) -->
+  <GroinChestOrHairUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} جزءاً من جسمـ{OTHERPAWN_possessive}</GroinChestOrHairUncovered_Disapproved_Social_Male.stages.uncovered_any_body_part.labelSocial>
+  
+  <!-- EN: uncovered groin/chest -->
+  <GroinOrChestUncovered_Disapproved_Female.stages.uncovered_groinchest.label>كشف العانة/الصدر</GroinOrChestUncovered_Disapproved_Female.stages.uncovered_groinchest.label>
+  <!-- EN: I don't like displaying my private parts or my chest. -->
+  <GroinOrChestUncovered_Disapproved_Female.stages.uncovered_groinchest.description>لا أحب إظهار أعضائي الخاصة أو صدري.</GroinOrChestUncovered_Disapproved_Female.stages.uncovered_groinchest.description>
+  
+  <!-- EN: uncovered groin/chest -->
+  <GroinOrChestUncovered_Disapproved_Male.stages.uncovered_groinchest.label>كشف العانة/الصدر</GroinOrChestUncovered_Disapproved_Male.stages.uncovered_groinchest.label>
+  <!-- EN: I don't like displaying my private parts or my chest. -->
+  <GroinOrChestUncovered_Disapproved_Male.stages.uncovered_groinchest.description>لا أحب إظهار أعضائي الخاصة أو صدري.</GroinOrChestUncovered_Disapproved_Male.stages.uncovered_groinchest.description>
+  
+  <!-- EN: uncovered groin/chest -->
+  <GroinOrChestUncovered_Disapproved_Social_Female.stages.uncovered_groinchest.label>كشف العانة/الصدر</GroinOrChestUncovered_Disapproved_Social_Female.stages.uncovered_groinchest.label>
+  <!-- EN: uncovered groin/chest (social) -->
+  <GroinOrChestUncovered_Disapproved_Social_Female.stages.uncovered_groinchest.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} عانتـ{OTHERPAWN_possessive} أو صدر{OTHERPAWN_possessive}</GroinOrChestUncovered_Disapproved_Social_Female.stages.uncovered_groinchest.labelSocial>
+  
+  <!-- EN: uncovered groin/chest -->
+  <GroinOrChestUncovered_Disapproved_Social_Male.stages.uncovered_groinchest.label>كشف العانة/الصدر</GroinOrChestUncovered_Disapproved_Social_Male.stages.uncovered_groinchest.label>
+  <!-- EN: uncovered groin/chest (social) -->
+  <GroinOrChestUncovered_Disapproved_Social_Male.stages.uncovered_groinchest.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} عانتـ{OTHERPAWN_possessive} أو صدر{OTHERPAWN_possessive}</GroinOrChestUncovered_Disapproved_Social_Male.stages.uncovered_groinchest.labelSocial>
+  
+  <!-- EN: uncovered groin -->
+  <GroinUncovered_Disapproved_Female.stages.uncovered_groin.label>كشف العانة</GroinUncovered_Disapproved_Female.stages.uncovered_groin.label>
+  <!-- EN: I shouldn't have my private parts hanging out. -->
+  <GroinUncovered_Disapproved_Female.stages.uncovered_groin.description>لا يجب أن تكون أعضائي الخاصة ظاهرة.</GroinUncovered_Disapproved_Female.stages.uncovered_groin.description>
+  
+  <!-- EN: uncovered groin -->
+  <GroinUncovered_Disapproved_Male.stages.uncovered_groin.label>كشف العانة</GroinUncovered_Disapproved_Male.stages.uncovered_groin.label>
+  <!-- EN: I shouldn't have my private parts hanging out. -->
+  <GroinUncovered_Disapproved_Male.stages.uncovered_groin.description>لا يجب أن تكون أعضائي الخاصة ظاهرة.</GroinUncovered_Disapproved_Male.stages.uncovered_groin.description>
+  
+  <!-- EN: uncovered groin -->
+  <GroinUncovered_Disapproved_Social_Female.stages.uncovered_groin.label>كشف العانة</GroinUncovered_Disapproved_Social_Female.stages.uncovered_groin.label>
+  <!-- EN: uncovered groin (social) -->
+  <GroinUncovered_Disapproved_Social_Female.stages.uncovered_groin.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} عانتـ{OTHERPAWN_possessive}</GroinUncovered_Disapproved_Social_Female.stages.uncovered_groin.labelSocial>
+  
+  <!-- EN: uncovered groin -->
+  <GroinUncovered_Disapproved_Social_Male.stages.uncovered_groin.label>كشف العانة</GroinUncovered_Disapproved_Social_Male.stages.uncovered_groin.label>
+  <!-- EN: uncovered groin (social) -->
+  <GroinUncovered_Disapproved_Social_Male.stages.uncovered_groin.labelSocial>{OTHERPAWN_gender ? لم يغطِّ : لم تغطِّ} عانتـ{OTHERPAWN_possessive}</GroinUncovered_Disapproved_Social_Male.stages.uncovered_groin.labelSocial>
+  
+</LanguageData>

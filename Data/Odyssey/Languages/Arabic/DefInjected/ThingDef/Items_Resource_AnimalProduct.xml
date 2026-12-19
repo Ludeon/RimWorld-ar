@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alligator egg (fert.) -->
+  <EggAlligatorFertilized.label>بيضة تمساح (مخصبة)</EggAlligatorFertilized.label>
+  <!-- EN: A fertilized alligator egg. If all goes well, it should hatch into a baby alligator. It can be eaten raw, but it's much better cooked. -->
+  <EggAlligatorFertilized.description>بيضة تمساح مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن تمساح صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggAlligatorFertilized.description>
+  
+  <!-- EN: alligator egg (unfert.) -->
+  <EggAlligatorUnfertilized.label>بيضة تمساح (غير مخصبة)</EggAlligatorUnfertilized.label>
+  <!-- EN: An unfertilized alligator egg. It can be eaten raw, but it's much better cooked. -->
+  <EggAlligatorUnfertilized.description>بيضة تمساح غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggAlligatorUnfertilized.description>
+  
+  <!-- EN: bluebird egg (fert.) -->
+  <EggBluebirdFertilized.label>بيضة طائر أزرق (مخصبة)</EggBluebirdFertilized.label>
+  <!-- EN: A fertilized bluebird egg. If all goes well, it should hatch into a baby bluebird. It can be eaten raw, but it's much better cooked. -->
+  <EggBluebirdFertilized.description>بيضة طائر أزرق مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن طائر أزرق صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggBluebirdFertilized.description>
+  
+  <!-- EN: bluebird egg (unfert.) -->
+  <EggBluebirdUnfertilized.label>بيضة طائر أزرق (غير مخصبة)</EggBluebirdUnfertilized.label>
+  <!-- EN: An unfertilized bluebird egg. It can be eaten raw, but it's much better cooked. -->
+  <EggBluebirdUnfertilized.description>بيضة طائر أزرق غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggBluebirdUnfertilized.description>
+  
+  <!-- EN: crow egg (fert.) -->
+  <EggCrowFertilized.label>بيضة غراب (مخصبة)</EggCrowFertilized.label>
+  <!-- EN: A fertilized crow egg. If all goes well, it should hatch into a baby crow. It can be eaten raw, but it's much better cooked. -->
+  <EggCrowFertilized.description>بيضة غراب مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن غراب صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggCrowFertilized.description>
+  
+  <!-- EN: crow egg (unfert.) -->
+  <EggCrowUnfertilized.label>بيضة غراب (غير مخصبة)</EggCrowUnfertilized.label>
+  <!-- EN: An unfertilized crow egg. It can be eaten raw, but it's much better cooked. -->
+  <EggCrowUnfertilized.description>بيضة غراب غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggCrowUnfertilized.description>
+  
+  <!-- EN: flamingo egg (fert.) -->
+  <EggFlamingoFertilized.label>بيضة فلامنغو (مخصبة)</EggFlamingoFertilized.label>
+  <!-- EN: A fertilized flamingo egg. If all goes well, it should hatch into a baby flamingo. It can be eaten raw, but it's much better cooked. -->
+  <EggFlamingoFertilized.description>بيضة فلامنغو مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن فلامنغو صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggFlamingoFertilized.description>
+  
+  <!-- EN: flamingo egg (unfert.) -->
+  <EggFlamingoUnfertilized.label>بيضة فلامنغو (غير مخصبة)</EggFlamingoUnfertilized.label>
+  <!-- EN: An unfertilized flamingo egg. It can be eaten raw, but it's much better cooked. -->
+  <EggFlamingoUnfertilized.description>بيضة فلامنغو غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggFlamingoUnfertilized.description>
+  
+  <!-- EN: heron egg (fert.) -->
+  <EggHeronFertilized.label>بيضة بلشون (مخصبة)</EggHeronFertilized.label>
+  <!-- EN: A fertilized heron egg. If all goes well, it should hatch into a baby heron. It can be eaten raw, but it's much better cooked. -->
+  <EggHeronFertilized.description>بيضة بلشون مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن بلشون صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggHeronFertilized.description>
+  
+  <!-- EN: heron egg (unfert.) -->
+  <EggHeronUnfertilized.label>بيضة بلشون (غير مخصبة)</EggHeronUnfertilized.label>
+  <!-- EN: An unfertilized heron egg. It can be eaten raw, but it's much better cooked. -->
+  <EggHeronUnfertilized.description>بيضة بلشون غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggHeronUnfertilized.description>
+  
+  <!-- EN: macaw egg (fert.) -->
+  <EggMacawFertilized.label>بيضة مكاو (مخصبة)</EggMacawFertilized.label>
+  <!-- EN: A fertilized macaw egg. If all goes well, it should hatch into a baby parrot. It can be eaten raw, but it's much better cooked. -->
+  <EggMacawFertilized.description>بيضة مكاو مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن ببغاء صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggMacawFertilized.description>
+  
+  <!-- EN: macaw egg (unfert.) -->
+  <EggMacawUnfertilized.label>بيضة مكاو (غير مخصبة)</EggMacawUnfertilized.label>
+  <!-- EN: An unfertilized macaw egg. It can be eaten raw, but it's much better cooked. -->
+  <EggMacawUnfertilized.description>بيضة مكاو غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggMacawUnfertilized.description>
+  
+  <!-- EN: monitor lizard egg (fert.) -->
+  <EggMonitorLizardFertilized.label>بيضة ورل (مخصبة)</EggMonitorLizardFertilized.label>
+  <!-- EN: A fertilized monitor lizard egg. If all goes well, it should hatch into a baby monitor lizard. It can be eaten raw, but it's much better cooked. -->
+  <EggMonitorLizardFertilized.description>بيضة ورل مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن ورل صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggMonitorLizardFertilized.description>
+  
+  <!-- EN: monitor lizard egg (unfert.) -->
+  <EggMonitorLizardUnfertilized.label>بيضة ورل (غير مخصبة)</EggMonitorLizardUnfertilized.label>
+  <!-- EN: An unfertilized monitor lizard egg. It can be eaten raw, but it's much better cooked. -->
+  <EggMonitorLizardUnfertilized.description>بيضة ورل غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggMonitorLizardUnfertilized.description>
+  
+  <!-- EN: peafowl egg (fert.) -->
+  <EggPeacockFertilized.label>بيضة طاووس (مخصبة)</EggPeacockFertilized.label>
+  <!-- EN: A fertilized peafowl egg. If all goes well, it should hatch into a baby peacock. It can be eaten raw, but it's much better cooked. -->
+  <EggPeacockFertilized.description>بيضة طاووس مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن طاووس صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggPeacockFertilized.description>
+  
+  <!-- EN: peafowl egg (unfert.) -->
+  <EggPeacockUnfertilized.label>بيضة طاووس (غير مخصبة)</EggPeacockUnfertilized.label>
+  <!-- EN: An unfertilized peafowl egg. It can be eaten raw, but it's much better cooked. -->
+  <EggPeacockUnfertilized.description>بيضة طاووس غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggPeacockUnfertilized.description>
+  
+  <!-- EN: penguin egg (fert.) -->
+  <EggPenguinFertilized.label>بيضة بطريق (مخصبة)</EggPenguinFertilized.label>
+  <!-- EN: A fertilized penguin egg. If all goes well, it should hatch into a baby penguin. It can be eaten raw, but it's much better cooked. -->
+  <EggPenguinFertilized.description>بيضة بطريق مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن بطريق صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggPenguinFertilized.description>
+  
+  <!-- EN: penguin egg (unfert.) -->
+  <EggPenguinUnfertilized.label>بيضة بطريق (غير مخصبة)</EggPenguinUnfertilized.label>
+  <!-- EN: An unfertilized penguin egg. It can be eaten raw, but it's much better cooked. -->
+  <EggPenguinUnfertilized.description>بيضة بطريق غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggPenguinUnfertilized.description>
+  
+  <!-- EN: quail egg (fert.) -->
+  <EggQuailFertilized.label>بيضة سمان (مخصبة)</EggQuailFertilized.label>
+  <!-- EN: A fertilized quail egg. If all goes well, it should hatch into a baby quail. It can be eaten raw, but it's much better cooked. -->
+  <EggQuailFertilized.description>بيضة سمان مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن سمان صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggQuailFertilized.description>
+  
+  <!-- EN: quail egg (unfert.) -->
+  <EggQuailUnfertilized.label>بيضة سمان (غير مخصبة)</EggQuailUnfertilized.label>
+  <!-- EN: An unfertilized quail egg. It can be eaten raw, but it's much better cooked. -->
+  <EggQuailUnfertilized.description>بيضة سمان غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggQuailUnfertilized.description>
+  
+  <!-- EN: sea turtle egg (fert.) -->
+  <EggSeaTurtleFertilized.label>بيضة سلحفاة بحرية (مخصبة)</EggSeaTurtleFertilized.label>
+  <!-- EN: A fertilized sea turtle egg. If all goes well, it should hatch into a baby sea turtle. It can be eaten raw, but it's much better cooked. -->
+  <EggSeaTurtleFertilized.description>بيضة سلحفاة بحرية مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن سلحفاة بحرية صغيرة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSeaTurtleFertilized.description>
+  
+  <!-- EN: sea turtle egg (unfert.) -->
+  <EggSeaTurtleUnfertilized.label>بيضة سلحفاة بحرية (غير مخصبة)</EggSeaTurtleUnfertilized.label>
+  <!-- EN: An unfertilized sea turtle egg. It can be eaten raw, but it's much better cooked. -->
+  <EggSeaTurtleUnfertilized.description>بيضة سلحفاة بحرية غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSeaTurtleUnfertilized.description>
+  
+  <!-- EN: sparrow egg (fert.) -->
+  <EggSparrowFertilized.label>بيضة عصفور (مخصبة)</EggSparrowFertilized.label>
+  <!-- EN: A fertilized sparrow egg. If all goes well, it should hatch into a baby sparrow. It can be eaten raw, but it's much better cooked. -->
+  <EggSparrowFertilized.description>بيضة عصفور مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن عصفور صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSparrowFertilized.description>
+  
+  <!-- EN: sparrow egg (unfert.) -->
+  <EggSparrowUnfertilized.label>بيضة عصفور (غير مخصبة)</EggSparrowUnfertilized.label>
+  <!-- EN: An unfertilized sparrow egg. It can be eaten raw, but it's much better cooked. -->
+  <EggSparrowUnfertilized.description>بيضة عصفور غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSparrowUnfertilized.description>
+  
+  <!-- EN: swan egg (fert.) -->
+  <EggSwanFertilized.label>بيضة بجعة (مخصبة)</EggSwanFertilized.label>
+  <!-- EN: A fertilized swan egg. If all goes well, it should hatch into a baby swan. It can be eaten raw, but it's much better cooked. -->
+  <EggSwanFertilized.description>بيضة بجعة مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن بجعة صغيرة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSwanFertilized.description>
+  
+  <!-- EN: swan egg (unfert.) -->
+  <EggSwanUnfertilized.label>بيضة بجعة (غير مخصبة)</EggSwanUnfertilized.label>
+  <!-- EN: An unfertilized swan egg. It can be eaten raw, but it's much better cooked. -->
+  <EggSwanUnfertilized.description>بيضة بجعة غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggSwanUnfertilized.description>
+  
+  <!-- EN: vulture egg (fert.) -->
+  <EggVultureFertilized.label>بيضة نسر (مخصبة)</EggVultureFertilized.label>
+  <!-- EN: A fertilized vulture egg. If all goes well, it should hatch into a baby vulture. It can be eaten raw, but it's much better cooked. -->
+  <EggVultureFertilized.description>بيضة نسر مخصبة. إذا سار كل شيء على ما يرام، فمن المفترض أن تفقس عن نسر صغير. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggVultureFertilized.description>
+  
+  <!-- EN: vulture egg (unfert.) -->
+  <EggVultureUnfertilized.label>بيضة نسر (غير مخصبة)</EggVultureUnfertilized.label>
+  <!-- EN: An unfertilized vulture egg. It can be eaten raw, but it's much better cooked. -->
+  <EggVultureUnfertilized.description>بيضة نسر غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطهية.</EggVultureUnfertilized.description>
+  
+  <!-- EN: mastodon wool -->
+  <WoolMastodon.label>صوف ماستودون</WoolMastodon.label>
+  <!-- EN: Thick shaggy wool from a mastodon. Provides excellent insulation against the cold. -->
+  <WoolMastodon.description>صوف كثيف خشن من الماستودون. يوفر عزلاً ممتازاً ضد البرد.</WoolMastodon.description>
+  
+  <!-- EN: muskox wool -->
+  <WoolMuskox.label>صوف ثور المسك</WoolMuskox.label>
+  <!-- EN: Itchy wool from a muskox. Good at keeping the cold out. -->
+  <WoolMuskox.description>صوف يسبب الحكة من ثور المسك. جيد في إبعاد البرد.</WoolMuskox.description>
+  
+</LanguageData>

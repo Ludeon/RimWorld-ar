@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alligator -->
+  <Alligator.label>تمساح</Alligator.label>
+  <Alligator.labelPlural>تماسيح</Alligator.labelPlural>
+  
+  <!-- EN: alpha thrumbo -->
+  <AlphaThrumbo.label>ألفا ثرمبو</AlphaThrumbo.label>
+  <AlphaThrumbo.labelPlural>ألفا ثرمبوات</AlphaThrumbo.labelPlural>
+  <!-- EN: alpha thrumbo calf -->
+  <AlphaThrumbo.lifeStages.alpha_thrumbo_calf.label>عجل ألفا ثرمبو</AlphaThrumbo.lifeStages.alpha_thrumbo_calf.label>
+  <!-- EN: alpha thrumbo calves -->
+  <AlphaThrumbo.lifeStages.alpha_thrumbo_calf.labelPlural>عجول ألفا ثرمبو</AlphaThrumbo.lifeStages.alpha_thrumbo_calf.labelPlural>
+  
+  <!-- EN: armadillo -->
+  <Armadillo.label>أرماديلو</Armadillo.label>
+  <Armadillo.labelPlural>أرماديلوات</Armadillo.labelPlural>
+  
+  <!-- EN: badger -->
+  <Badger.label>غرير</Badger.label>
+  <Badger.labelPlural>غرائر</Badger.labelPlural>
+  
+  <!-- EN: bog hound -->
+  <BogHound.label>كلب المستنقعات</BogHound.label>
+  <BogHound.labelPlural>كلاب المستنقعات</BogHound.labelPlural>
+  <!-- EN: bog hound puppy -->
+  <BogHound.lifeStages.bog_hound_puppy.label>جرو كلب المستنقعات</BogHound.lifeStages.bog_hound_puppy.label>
+  <!-- EN: bog hound puppies -->
+  <BogHound.lifeStages.bog_hound_puppy.labelPlural>جراء كلب المستنقعات</BogHound.lifeStages.bog_hound_puppy.labelPlural>
+  
+  <!-- EN: bullfrog -->
+  <Bullfrog.label>ضفدع الثور</Bullfrog.label>
+  <Bullfrog.labelPlural>ضفادع الثور</Bullfrog.labelPlural>
+  
+  <!-- EN: scimitar cat -->
+  <Cat_Scimitar.label>قط الشمشير</Cat_Scimitar.label>
+  <Cat_Scimitar.labelPlural>قطط الشمشير</Cat_Scimitar.labelPlural>
+  
+  <!-- EN: colossus toad -->
+  <ColossusToad.label>ضفدع عملاق</ColossusToad.label>
+  <ColossusToad.labelPlural>ضفادع عملاقة</ColossusToad.labelPlural>
+  
+  <!-- EN: gorilla -->
+  <Gorilla.label>غوريلا</Gorilla.label>
+  <Gorilla.labelPlural>غوريلات</Gorilla.labelPlural>
+  
+  <!-- EN: hippo -->
+  <Hippo.label>فرس النهر</Hippo.label>
+  <Hippo.labelPlural>أفراس النهر</Hippo.labelPlural>
+  
+  <!-- EN: lava snail -->
+  <LavaSnail.label>حلزون الحمم</LavaSnail.label>
+  <LavaSnail.labelPlural>حلزونات الحمم</LavaSnail.labelPlural>
+  
+  <!-- EN: mastodon -->
+  <Mastodon.label>ماستودون</Mastodon.label>
+  <Mastodon.labelPlural>ماستودونات</Mastodon.labelPlural>
+  <!-- EN: mastodon calf -->
+  <Mastodon.lifeStages.mastodon_calf.label>عجل ماستودون</Mastodon.lifeStages.mastodon_calf.label>
+  <!-- EN: mastodon calves -->
+  <Mastodon.lifeStages.mastodon_calf.labelPlural>عجول ماستودون</Mastodon.lifeStages.mastodon_calf.labelPlural>
+  
+  <!-- EN: megavole -->
+  <Megavole.label>فأر حقل ضخم</Megavole.label>
+  <Megavole.labelPlural>فئران حقل ضخمة</Megavole.labelPlural>
+  
+  <!-- EN: mink -->
+  <Mink.label>منك</Mink.label>
+  <Mink.labelPlural>منكات</Mink.labelPlural>
+  
+  <!-- EN: monitor lizard -->
+  <MonitorLizard.label>ورل</MonitorLizard.label>
+  <MonitorLizard.labelPlural>ورلان</MonitorLizard.labelPlural>
+  
+  <!-- EN: moose -->
+  <Moose.label>موظ</Moose.label>
+  <!-- EN: moose -->
+  <Moose.labelPlural>موظات</Moose.labelPlural>
+  <!-- EN: moose calf -->
+  <Moose.lifeStages.moose_calf.label>عجل الموظ</Moose.lifeStages.moose_calf.label>
+  <!-- EN: moose calves -->
+  <Moose.lifeStages.moose_calf.labelPlural>عجول الموظ</Moose.lifeStages.moose_calf.labelPlural>
+  
+  <!-- EN: muskox -->
+  <Muskox.label>ثور المسك</Muskox.label>
+  <!-- EN: muskoxen -->
+  <Muskox.labelPlural>ثيران المسك</Muskox.labelPlural>
+  <!-- EN: muskox calf -->
+  <Muskox.lifeStages.muskox_calf.label>عجل ثور المسك</Muskox.lifeStages.muskox_calf.label>
+  <!-- EN: muskox calves -->
+  <Muskox.lifeStages.muskox_calf.labelPlural>عجول ثور المسك</Muskox.lifeStages.muskox_calf.labelPlural>
+  
+  <!-- EN: panda -->
+  <Panda.label>باندا</Panda.label>
+  <Panda.labelPlural>باندات</Panda.labelPlural>
+  
+  <!-- EN: porcupine -->
+  <Porcupine.label>نيص</Porcupine.label>
+  <Porcupine.labelPlural>نياص</Porcupine.labelPlural>
+  
+  <!-- EN: prairie dog -->
+  <PrairieDog.label>كلب البراري</PrairieDog.label>
+  <PrairieDog.labelPlural>كلاب البراري</PrairieDog.labelPlural>
+  
+  <!-- EN: tiger -->
+  <Tiger.label>نمر</Tiger.label>
+  <!-- EN: tiger -->
+  <Tiger.labelFemale>نمرة</Tiger.labelFemale>
+  <!-- EN: tiger -->
+  <Tiger.labelMale>نمر</Tiger.labelMale>
+  <Tiger.labelPlural>نمور</Tiger.labelPlural>
+  <!-- EN: tigers -->
+  <Tiger.labelFemalePlural>نمرات</Tiger.labelFemalePlural>
+  <!-- EN: tigers -->
+  <Tiger.labelMalePlural>نمور</Tiger.labelMalePlural>
+  
+  <!-- EN: greatwolf -->
+  <Wolf_Great.label>ذئب عظيم</Wolf_Great.label>
+  <!-- EN: greatwolves -->
+  <Wolf_Great.labelPlural>ذئاب عظيمة</Wolf_Great.labelPlural>
+  <!-- EN: greatwolf puppy -->
+  <Wolf_Great.lifeStages.greatwolf_puppy.label>جرو ذئب عظيم</Wolf_Great.lifeStages.greatwolf_puppy.label>
+  <!-- EN: greatwolf puppies -->
+  <Wolf_Great.lifeStages.greatwolf_puppy.labelPlural>جراء ذئاب عظيمة</Wolf_Great.lifeStages.greatwolf_puppy.labelPlural>
+  
+  <!-- EN: wolverine -->
+  <Wolverine.label>ولفيرين</Wolverine.label>
+  <Wolverine.labelPlural>ولفيرينات</Wolverine.labelPlural>
+  
+</LanguageData>

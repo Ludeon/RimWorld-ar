@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bulrush -->
+  <Plant_Bulrush.label>بردية</Plant_Bulrush.label>
+  <!-- EN: A plant commonly found in swamps, recognizable for its brown cigar-shaped top. -->
+  <Plant_Bulrush.description>نبات يوجد عادة في المستنقعات، يمكن تمييزه بقمته البنية على شكل سيجار.</Plant_Bulrush.description>
+  
+  <!-- EN: lily pad -->
+  <Plant_LilyPad.label>ورقة زنبق الماء</Plant_LilyPad.label>
+  <!-- EN: A water plant with a broad floating leaf. -->
+  <Plant_LilyPad.description>نبات مائي بورقة عائمة عريضة.</Plant_LilyPad.description>
+  
+  <!-- EN: lotus -->
+  <Plant_Lotus.label>لوتس</Plant_Lotus.label>
+  <!-- EN: An aquatic plant known for its fragrant flowers. -->
+  <Plant_Lotus.description>نبات مائي معروف بأزهاره العطرة.</Plant_Lotus.description>
+  
+  <!-- EN: reeds -->
+  <Plant_Reeds.label>قصب</Plant_Reeds.label>
+  <!-- EN: A tall slender plant that grows in water. -->
+  <Plant_Reeds.description>نبات طويل نحيل ينمو في الماء.</Plant_Reeds.description>
+  
+</LanguageData>

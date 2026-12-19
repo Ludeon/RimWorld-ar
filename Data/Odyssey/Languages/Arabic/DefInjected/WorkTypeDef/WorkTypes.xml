@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Catch fish in fishing zones. -->
+  <Fishing.description>اصطياد السمك في مناطق صيد السمك.</Fishing.description>
+  <!-- EN: fishing -->
+  <Fishing.gerundLabel>صيد السمك</Fishing.gerundLabel>
+  <!-- EN: fish -->
+  <Fishing.labelShort>صيد السمك</Fishing.labelShort>
+  <!-- EN: Fisher -->
+  <Fishing.pawnLabel>صياد سمك</Fishing.pawnLabel>
+  <!-- EN: Fishing at -->
+  <Fishing.verb>صيد السمك في</Fishing.verb>
+  
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bandwidth pack -->
+  <Apparel_PackBandwidth.label>حزمة عرض النطاق</Apparel_PackBandwidth.label>
+  <!-- EN: A backpack containing bandwidth-expansion computer and antenna. It can increase a mechanitor's maximum total bandwidth. -->
+  <Apparel_PackBandwidth.description>حقيبة ظهر تحتوي على حاسوب وهوائي لتوسيع عرض النطاق. يمكنها زيادة الحد الأقصى لإجمالي عرض نطاق الميكانيتور.</Apparel_PackBandwidth.description>
+  
+  <!-- EN: control pack -->
+  <Apparel_PackControl.label>حزمة تحكم</Apparel_PackControl.label>
+  <!-- EN: A backpack containing mech control assist computers. It allows a mechanitor to control one additional control group. -->
+  <Apparel_PackControl.description>حقيبة ظهر تحتوي على حواسيب مساعدة للتحكم بالميكانويدات. تتيح للميكانيتور التحكم في مجموعة تحكم إضافية واحدة.</Apparel_PackControl.description>
+  
+  <!-- EN: tox pack -->
+  <Apparel_PackTox.label>حقيبة غاز سام</Apparel_PackTox.label>
+  <!-- EN: A reusable backpack containing canisters of reagents and a mechanism that uses them to generate tox gas. When the wearer activates the pack, it will begin spreading tox gas and continue for several seconds until it runs out of reagents.\n\nOnce used, it must be reloaded with chemfuel before it can be used again.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Apparel_PackTox.description>حقيبة ظهر قابلة لإعادة الاستخدام تحتوي على عبوات كواشف وآلية تستخدمها لتوليد الغاز السام. عندما يفعّل مرتديها الحقيبة، تبدأ بنشر الغاز السام وتواصل ذلك عدة ثوانٍ إلى أن تنفد الكواشف.\n\nبعد استخدامها، يجب إعادة تعبئتها بالوقود الكيميائي قبل أن تصبح جاهزة للاستخدام مرة أخرى.\n\nيحرق الغاز السام الرئتين والعينين، فيسبب ضيقاً مؤقتاً في التنفس وضعفاً في الرؤية. ويؤدي التعرض المستمر للغاز السام إلى تراكم سام قد يكون قاتلاً.</Apparel_PackTox.description>
+  <!-- EN: tox pack -->
+  <Apparel_PackTox.comps.CompApparelReloadable.chargeNoun>حقيبة غاز سام</Apparel_PackTox.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PackTox.comps.CompApparelReloadable.cooldownGerund>في فترة الانتظار</Apparel_PackTox.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: deploy tox pack -->
+  <Apparel_PackTox.verbs.deploy_tox_pack.label>نشر حقيبة غاز سام</Apparel_PackTox.verbs.deploy_tox_pack.label>
+  
+</LanguageData>

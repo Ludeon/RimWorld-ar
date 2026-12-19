@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psychic animal pulser -->
+  <PsychicAnimalPulser.label>نابض الحيوانات النفسي</PsychicAnimalPulser.label>
+  <!-- EN: A one-use broad-wave psychic effector. The psychic pulse fills lower minds with terrifying imagery, driving all animals in the region into a manhunting rage. Animals currently under your control will not be affected. -->
+  <PsychicAnimalPulser.description>مؤثر نفسي واسع الموجة للاستخدام مرة واحدة. يملأ النبض النفسي العقول الدنيا بصور مرعبة، دافعاً جميع الحيوانات في المنطقة إلى هياج صيد البشر. الحيوانات التي تحت سيطرتك حالياً لن تتأثر.</PsychicAnimalPulser.description>
+  <!-- EN: Activate {0_label} -->
+  <PsychicAnimalPulser.comps.CompUsable.useLabel>تفعيل {0_label}</PsychicAnimalPulser.comps.CompUsable.useLabel>
+  
+  <!-- EN: psychic soothe pulser -->
+  <PsychicSoothePulser.label>نابض التهدئة النفسية</PsychicSoothePulser.label>
+  <!-- EN: A one-use broad-wave psychic effector. The psychic pulse induces self-satisfying perceptual distortions, giving a temporary mood boost to everyone in the region. -->
+  <PsychicSoothePulser.description>مؤثر نفسي واسع الموجة للاستخدام مرة واحدة. يحفز النبض النفسي تشوهات إدراكية ترضي الذات، مما يمنح دفعة معنوية مؤقتة للجميع في المنطقة.</PsychicSoothePulser.description>
+  <!-- EN: Activate {0_label} -->
+  <PsychicSoothePulser.comps.CompUsable.useLabel>تفعيل {0_label}</PsychicSoothePulser.comps.CompUsable.useLabel>
+  
+</LanguageData>

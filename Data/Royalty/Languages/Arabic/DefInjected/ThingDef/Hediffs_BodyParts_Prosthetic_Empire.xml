@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drill arm -->
+  <DrillArm.label>ذراع مثقاب</DrillArm.label>
+  <!-- EN: A mechanical arm replacement for speeding up mining. It has a built-in snake drill, which allows the miner to rapidly find and exploit weak lines in the rock. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <DrillArm.description>ذراع ميكانيكية بديلة لتسريع التعدين. تحتوي على مثقاب أفعى مدمج، يسمح للمنقب بإيجاد واستغلال خطوط الضعف في الصخر بسرعة. لديها أيضاً متلاعب للأغراض العامة. إنها خرقاء بعض الشيء، مما يبطئ الحركة قليلاً.</DrillArm.description>
+  
+  <!-- EN: elbow blade -->
+  <ElbowBlade.label>نصل مرفق</ElbowBlade.label>
+  <!-- EN: A razor-sharp blade that extends at will from a hidden opening at the end of the ulna. Appearing without warning, it can be used for devastating slice attacks. -->
+  <ElbowBlade.description>نصل حاد كالموس يمتد حسب الرغبة من فتحة مخفية في نهاية الزند. يظهر دون سابق إنذار، ويمكن استخدامه لهجمات قطعية مدمرة.</ElbowBlade.description>
+  
+  <!-- EN: field hand -->
+  <FieldHand.label>يد حقل</FieldHand.label>
+  <!-- EN: This mechanical hand replacement is made to speed up the sowing and harvesting tasks of a farmer. Multiple telescoping finger-like protrusions can simultaneously harvest from several points on the same plant, or precisely sow several holes at once. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <FieldHand.description>يد ميكانيكية بديلة صُنعت لتسريع مهام البذر والحصاد للمزارع. نتوءات متعددة تشبه الأصابع المتداخلة يمكنها في نفس الوقت الحصاد من عدة نقاط على نفس النبتة، أو بذر عدة حفر بدقة دفعة واحدة. لديها أيضاً متلاعب للأغراض العامة. إنها خرقاء بعض الشيء، مما يبطئ الحركة قليلاً.</FieldHand.description>
+  
+  <!-- EN: hand talon -->
+  <HandTalon.label>مخلب يد</HandTalon.label>
+  <!-- EN: A razor-sharp talon which extends from a hidden opening between the middle and ring fingers. The talon is longer than the palm, but it becomes flexible upon retracting, allowing the user to curl it up and conceal it inside the hand. It can perform rapid slashing attacks, but is poor at penetrating armor. -->
+  <HandTalon.description>مخلب حاد كالموس يمتد من فتحة مخفية بين الإصبعين الوسطى والبنصر. المخلب أطول من راحة اليد، لكنه يصبح مرناً عند الانكماش، سامحاً للمستخدم بلفه وإخفائه داخل اليد. يمكنه تنفيذ هجمات قطع سريعة، لكنه ضعيف في اختراق الدروع.</HandTalon.description>
+  
+  <!-- EN: knee spike -->
+  <KneeSpike.label>شوكة ركبة</KneeSpike.label>
+  <!-- EN: A spike that extends at will from a hidden opening on the front of the knee. Appearing without warning, it can be used for devastating stabbing attacks which penetrate even thick armor. -->
+  <KneeSpike.description>شوكة تمتد حسب الرغبة من فتحة مخفية على مقدمة الركبة. تظهر دون سابق إنذار، ويمكن استخدامها لهجمات طعن مدمرة تخترق حتى الدروع السميكة.</KneeSpike.description>
+  
+  <!-- EN: mindscrew -->
+  <Mindscrew.label>لولب عقل</Mindscrew.label>
+  <!-- EN: Inflicts continuous pain on the user. Mindscrews are used by some authorities as a long-term punishment. Some even install them voluntarily as a demonstration of ideological or religious devotion. -->
+  <Mindscrew.description>يسبب ألماً مستمراً للمستخدم. تُستخدم لوالب العقل من قبل بعض السلطات كعقاب طويل الأمد. البعض يزرعها طواعية كإظهار للتكريس العقائدي أو الديني.</Mindscrew.description>
+  
+  <!-- EN: venom fangs -->
+  <VenomFangs.label>أنياب سم</VenomFangs.label>
+  <!-- EN: A pair of injectors implanted through the canine teeth, connected to a venom pump. The user can bite an enemy, extend the injectors, and pump venom into the target. -->
+  <VenomFangs.description>زوج من الحواقن مزروع عبر الأنياب، متصل بمضخة سم. يمكن للمستخدم عض عدو، ومد الحواقن، وضخ السم في الهدف.</VenomFangs.description>
+  
+  <!-- EN: venom talon -->
+  <VenomTalon.label>مخلب سم</VenomTalon.label>
+  <!-- EN: A retractable finger talon connected to a venom pump in the lower arm. The user can scratch an enemy while squirting venom into the wound. The talon is designed to be installed in the middle finger. It's fast, but poor at penetrating armor. -->
+  <VenomTalon.description>مخلب إصبع قابل للانكماش متصل بمضخة سم في أسفل الذراع. يمكن للمستخدم خدش عدو مع حقن السم في الجرح. صُمم المخلب ليُزرع في الإصبع الوسطى. إنه سريع، لكنه ضعيف في اختراق الدروع.</VenomTalon.description>
+  
+</LanguageData>

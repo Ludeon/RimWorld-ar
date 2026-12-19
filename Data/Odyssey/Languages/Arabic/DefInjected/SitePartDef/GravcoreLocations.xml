@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: abandoned settlement -->
+  <AbandonedSettlement.label>مستوطنة مهجورة</AbandonedSettlement.label>
+  <!-- EN: The gravcore energy signature is coming from somewhere in this settlement. Explore the abandoned buildings to find the gravcore. -->
+  <AbandonedSettlement.description>بصمة طاقة نواة الجاذبية قادمة من مكان ما في هذه المستوطنة. استكشف المباني المهجورة للعثور على نواة الجاذبية.</AbandonedSettlement.description>
+  <!-- EN: Contains: Gravcore -->
+  <AbandonedSettlement.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</AbandonedSettlement.mainPartAllThreatsLabel>
+  
+  <!-- EN: ancient reactor -->
+  <AncientReactor.label>مفاعل قديم</AncientReactor.label>
+  <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is cracked and leaking toxic fallout over the whole region. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
+  <AncientReactor.description>يختبئ مفاعل قديم داخل أطلال قريبة. المفاعل متصدع ويتسرب منه تساقط سام فوق المنطقة بأكملها. حدد موقع المفاعل وعطّله للحصول على نواة الجاذبية ووقف التساقط.</AncientReactor.description>
+  <!-- EN: Contains: Gravcore -->
+  <AncientReactor.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</AncientReactor.mainPartAllThreatsLabel>
+  
+  <!-- EN: ancient stockpile -->
+  <AncientStockpile.label>مخزون قديم</AncientStockpile.label>
+  <!-- EN: You have detected the energy signature of a gravcore emanating from an ancient underground stockpile. The location is marked on the world map.\n\nObtain gravcores and gravlite panels to increase the size of your gravship. -->
+  <AncientStockpile.description>رصدت بصمة طاقة نواة جاذبية تنبعث من مخزون قديم تحت الأرض. الموقع محدد على خريطة العالم.\n\nاحصل على أنوية الجاذبية وألواح الجاذبية الخفيفة لزيادة حجم سفينة الجاذبية.</AncientStockpile.description>
+  <!-- EN: Contains: Gravcore -->
+  <AncientStockpile.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</AncientStockpile.mainPartAllThreatsLabel>
+  
+  <!-- EN: crashed mechanoid platform -->
+  <CrashedMechanoidPlatform.label>منصة ميكانويد متحطمة</CrashedMechanoidPlatform.label>
+  <!-- EN: The remains of an orbital platform are strewn nearby. Be careful, the wreckage contains hostile mechanoids.\n\nThe gravcore signal is coming from somewhere within the crash site. -->
+  <CrashedMechanoidPlatform.description>تتناثر بقايا منصة مدارية في مكان قريب. كن حذراً، فالحطام يحوي ميكانويدات معادية.\n\nإشارة نواة الجاذبية قادمة من مكان ما داخل موقع التحطم.</CrashedMechanoidPlatform.description>
+  <!-- EN: Contains: Gravcore -->
+  <CrashedMechanoidPlatform.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</CrashedMechanoidPlatform.mainPartAllThreatsLabel>
+  
+  <!-- EN: frozen terraformer -->
+  <FrozenTerraformer.label>مُشكّل بيئي متجمد</FrozenTerraformer.label>
+  <!-- EN: You have detected the energy signature of a gravcore. The gravcore is powering a malfunctioning ancient terraformer. Its location is marked on the world map.\n\nThe terraformer is cooling the local region to dangerously low temperatures. Be prepared for cold weather.\n\nObtain gravcores and gravlite panels to increase the size of your gravship. -->
+  <FrozenTerraformer.description>رصدت بصمة طاقة نواة جاذبية. تمد النواة مُشكّلاً بيئياً قديماً معطلاً بالطاقة. موقعه محدد على خريطة العالم.\n\nيبرّد المُشكّل البيئي المنطقة المحيطة إلى درجات حرارة منخفضة بشكل خطير. استعد لطقس بارد.\n\nاحصل على أنوية الجاذبية وألواح الجاذبية الخفيفة لزيادة حجم سفينة الجاذبية.</FrozenTerraformer.description>
+  <!-- EN: Contains: Gravcore -->
+  <FrozenTerraformer.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</FrozenTerraformer.mainPartAllThreatsLabel>
+  
+  <!-- EN: cave system -->
+  <InsectLair.label>نظام كهوف</InsectLair.label>
+  <!-- EN: You have detected the energy signature of a gravcore emanating from a cave system deep underground. The entrance to the cave system is marked on the world map.\n\nObtain gravcores and gravlite paneling to upgrade your gravship. -->
+  <InsectLair.description>رصدت بصمة طاقة نواة جاذبية تنبعث من نظام كهوف في أعماق الأرض. مدخل نظام الكهوف محدد على خريطة العالم.\n\nاحصل على أنوية الجاذبية وألواح الجاذبية الخفيفة لترقية سفينة الجاذبية.</InsectLair.description>
+  <!-- EN: Contains: Gravcore -->
+  <InsectLair.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</InsectLair.mainPartAllThreatsLabel>
+  
+  <!-- EN: mechanoid relay -->
+  <MechanoidRelay.label>مرحّل ميكانويد</MechanoidRelay.label>
+  <!-- EN: The gravcore energy signature is coming from a mechanoid communication relay here. Disassemble it to acquire the gravcore. -->
+  <MechanoidRelay.description>بصمة طاقة نواة الجاذبية قادمة من مرحّل اتصالات ميكانويد هنا. فككه للحصول على نواة الجاذبية.</MechanoidRelay.description>
+  <!-- EN: Contains: Gravcore -->
+  <MechanoidRelay.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</MechanoidRelay.mainPartAllThreatsLabel>
+  
+  <!-- EN: abandoned orbital platform -->
+  <OrbitalAncientPlatform.label>منصة مدارية مهجورة</OrbitalAncientPlatform.label>
+  <!-- EN: You have detected the energy signature of a gravcore.\n\nBe careful - orbital locations are extremely dangerous. Ensure your gravship is fully enclosed with airtight walls and equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+  <OrbitalAncientPlatform.description>رصدت بصمة طاقة تعود لنواة جاذبية.\n\nكن حذراً - فالمواقع المدارية بالغة الخطورة. تأكد من إغلاق سفينة الجاذبية بالكامل بجدران محكمة الإغلاق، وزوّد مستعمريك ببدلات الفراغ. خطط لرحلة العودة لأن العيش في المدار لفترات طويلة صعب للغاية.</OrbitalAncientPlatform.description>
+  <!-- EN: Contains: Gravcore -->
+  <OrbitalAncientPlatform.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</OrbitalAncientPlatform.mainPartAllThreatsLabel>
+  
+  <!-- EN: mechanoid platform -->
+  <OrbitalMechanoidPlatform.label>منصة ميكانويد</OrbitalMechanoidPlatform.label>
+  <!-- EN: You have detected the energy signature of a gravcore on this platform. There is a heavy mechanoid presence.\n\nBe careful, orbital locations are extremely dangerous. Ensure your gravship is fully enclosed with airtight walls and equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
+  <OrbitalMechanoidPlatform.description>رصدت بصمة طاقة تعود لنواة جاذبية على هذه المنصة. هناك وجود كثيف للميكانويدات.\n\nكن حذراً - فالمواقع المدارية بالغة الخطورة. تأكد من إغلاق سفينة الجاذبية بالكامل بجدران محكمة الإغلاق، وزوّد مستعمريك ببدلات الفراغ. خطط لرحلة العودة لأن العيش في المدار لفترات طويلة صعب للغاية.</OrbitalMechanoidPlatform.description>
+  <!-- EN: Contains: Gravcore -->
+  <OrbitalMechanoidPlatform.mainPartAllThreatsLabel>يحتوي على: نواة جاذبية</OrbitalMechanoidPlatform.mainPartAllThreatsLabel>
+  
+  <!-- EN: mechhive -->
+  <OrbitalMechhive.label>خلية ميكانويدات</OrbitalMechhive.label>
+  <!-- EN: You have detected the mechhive in orbit above the planet. Its location is marked on the world map.\n\nThe mechhive is the center of mechanoid intelligence and directs mechanoids across planet. If shut down, it will disable mechanoids planet-wide. Alternatively, you may be able to use the mechhive for your own purposes.\n\nBe warned, mechhives are extremely dangerous. Finish exploring other locations first and ensure you're prepared for a long stay in orbit. -->
+  <OrbitalMechhive.description>رصدت خلية الميكانويدات في المدار فوق الكوكب. موقعها محدد على خريطة العالم.\n\nالخلية هي مركز ذكاء الميكانويدات وتوجه الميكانويدات في أنحاء الكوكب. وإذا أُغلقت، فستتعطل الميكانويدات على مستوى الكوكب. وبدلاً من ذلك، قد تتمكن من استغلال الخلية لأغراضك الخاصة.\n\nكن حذراً، فخلايا الميكانويدات بالغة الخطورة. أنهِ استكشاف المواقع الأخرى أولاً وتأكد من استعدادك لإقامة طويلة في المدار.</OrbitalMechhive.description>
+  
+</LanguageData>

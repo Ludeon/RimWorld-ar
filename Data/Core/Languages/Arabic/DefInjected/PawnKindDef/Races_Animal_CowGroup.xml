@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bison -->
+  <Bison.label>بيسون</Bison.label>
+  <Bison.labelFemale>أنثى البيسون</Bison.labelFemale>
+  <Bison.labelFemalePlural>إناث البيسون</Bison.labelFemalePlural>
+  <Bison.labelMale>بيسون</Bison.labelMale>
+  <Bison.labelMalePlural>بيسونات</Bison.labelMalePlural>
+  <!-- EN: bison -->
+  <Bison.labelPlural>بيسونات</Bison.labelPlural>
+  <!-- EN: bison calf -->
+  <Bison.lifeStages.bison_calf.label>عجل البيسون</Bison.lifeStages.bison_calf.label>
+  <Bison.lifeStages.bison_calf.labelMale>عجل البيسون</Bison.lifeStages.bison_calf.labelMale>
+  <Bison.lifeStages.bison_calf.labelMalePlural>عجول البيسون</Bison.lifeStages.bison_calf.labelMalePlural>
+  <!-- EN: bison calves -->
+  <Bison.lifeStages.bison_calf.labelPlural>عجول البيسون</Bison.lifeStages.bison_calf.labelPlural>
+  
+  <!-- EN: boomalope -->
+  <Boomalope.label>بومالوب</Boomalope.label>
+  <Boomalope.labelFemale>بومالوب</Boomalope.labelFemale>
+  <Boomalope.labelFemalePlural>بومالوبات</Boomalope.labelFemalePlural>
+  <Boomalope.labelMalePlural>بومالوبات</Boomalope.labelMalePlural>
+  <Boomalope.labelPlural>بومالوبات</Boomalope.labelPlural>
+  <!-- EN: boomalope calf -->
+  <Boomalope.lifeStages.boomalope_calf.label>عجل البومالوب</Boomalope.lifeStages.boomalope_calf.label>
+  <Boomalope.lifeStages.boomalope_calf.labelMale>عجل البومالوب</Boomalope.lifeStages.boomalope_calf.labelMale>
+  <Boomalope.lifeStages.boomalope_calf.labelMalePlural>عجول البومالوب</Boomalope.lifeStages.boomalope_calf.labelMalePlural>
+  <!-- EN: boomalope calves -->
+  <Boomalope.lifeStages.boomalope_calf.labelPlural>عجول البومالوب</Boomalope.lifeStages.boomalope_calf.labelPlural>
+  <Boomalope.lifeStages.1.label>بومالوب يافع</Boomalope.lifeStages.1.label>
+  <Boomalope.lifeStages.1.labelFemale>بومالوب يافعة</Boomalope.lifeStages.1.labelFemale>
+  <Boomalope.lifeStages.1.labelFemalePlural>بومالوبات يافعة</Boomalope.lifeStages.1.labelFemalePlural>
+  <Boomalope.lifeStages.1.labelMalePlural>بومالوبات يافعة</Boomalope.lifeStages.1.labelMalePlural>
+  <Boomalope.lifeStages.1.labelPlural>بومالوبات يافعة</Boomalope.lifeStages.1.labelPlural>
+  <Boomalope.lifeStages.2.label>بومالوب</Boomalope.lifeStages.2.label>
+  <Boomalope.lifeStages.2.labelFemale>بومالوب</Boomalope.lifeStages.2.labelFemale>
+  <Boomalope.lifeStages.2.labelFemalePlural>بومالوبات</Boomalope.lifeStages.2.labelFemalePlural>
+  <Boomalope.lifeStages.2.labelMalePlural>بومالوبات</Boomalope.lifeStages.2.labelMalePlural>
+  <Boomalope.lifeStages.2.labelPlural>بومالوبات</Boomalope.lifeStages.2.labelPlural>
+  
+  <!-- EN: caribou -->
+  <Caribou.label>كاريبو</Caribou.label>
+  <Caribou.labelMale>كاريبو</Caribou.labelMale>
+  <Caribou.labelMalePlural>كاريبوات</Caribou.labelMalePlural>
+  <!-- EN: caribou -->
+  <Caribou.labelPlural>كاريبوات</Caribou.labelPlural>
+  <!-- EN: caribou calf -->
+  <Caribou.lifeStages.caribou_calf.label>عجل الكاريبو</Caribou.lifeStages.caribou_calf.label>
+  <Caribou.lifeStages.caribou_calf.labelMale>عجل الكاريبو</Caribou.lifeStages.caribou_calf.labelMale>
+  <Caribou.lifeStages.caribou_calf.labelMalePlural>عجول الكاريبو</Caribou.lifeStages.caribou_calf.labelMalePlural>
+  <!-- EN: caribou calves -->
+  <Caribou.lifeStages.caribou_calf.labelPlural>عجول الكاريبو</Caribou.lifeStages.caribou_calf.labelPlural>
+  <Caribou.lifeStages.1.label>كاريبو يافع</Caribou.lifeStages.1.label>
+  <Caribou.lifeStages.1.labelMale>كاريبو يافع</Caribou.lifeStages.1.labelMale>
+  <Caribou.lifeStages.1.labelMalePlural>كاريبوات يافعة</Caribou.lifeStages.1.labelMalePlural>
+  <Caribou.lifeStages.1.labelPlural>كاريبوات يافعة</Caribou.lifeStages.1.labelPlural>
+  <Caribou.lifeStages.2.label>كاريبو</Caribou.lifeStages.2.label>
+  <Caribou.lifeStages.2.labelMale>كاريبو</Caribou.lifeStages.2.labelMale>
+  <Caribou.lifeStages.2.labelMalePlural>كاريبوات</Caribou.lifeStages.2.labelMalePlural>
+  <Caribou.lifeStages.2.labelPlural>كاريبوات</Caribou.lifeStages.2.labelPlural>
+  
+  <!-- EN: cow -->
+  <Cow.label>بقرة</Cow.label>
+  <Cow.labelFemale>بقرة</Cow.labelFemale>
+  <Cow.labelFemalePlural>أبقار</Cow.labelFemalePlural>
+  <!-- EN: bull -->
+  <Cow.labelMale>ثور</Cow.labelMale>
+  <Cow.labelMalePlural>ثيران</Cow.labelMalePlural>
+  <Cow.labelPlural>أبقار</Cow.labelPlural>
+  <!-- EN: calf -->
+  <Cow.lifeStages.calf.label>عجل</Cow.lifeStages.calf.label>
+  <Cow.lifeStages.calf.labelFemale>عجلة</Cow.lifeStages.calf.labelFemale>
+  <Cow.lifeStages.calf.labelFemalePlural>عجلات</Cow.lifeStages.calf.labelFemalePlural>
+  <Cow.lifeStages.calf.labelMale>عجل</Cow.lifeStages.calf.labelMale>
+  <Cow.lifeStages.calf.labelMalePlural>عجول</Cow.lifeStages.calf.labelMalePlural>
+  <!-- EN: calves -->
+  <Cow.lifeStages.calf.labelPlural>عجول</Cow.lifeStages.calf.labelPlural>
+  <Cow.lifeStages.1.label>بقرة يافعة</Cow.lifeStages.1.label>
+  <Cow.lifeStages.1.labelFemale>بقرة يافعة</Cow.lifeStages.1.labelFemale>
+  <Cow.lifeStages.1.labelFemalePlural>أبقار يافعة</Cow.lifeStages.1.labelFemalePlural>
+  <Cow.lifeStages.1.labelMale>ثور يافع</Cow.lifeStages.1.labelMale>
+  <Cow.lifeStages.1.labelMalePlural>ثيران يافعة</Cow.lifeStages.1.labelMalePlural>
+  <Cow.lifeStages.1.labelPlural>أبقار يافعة</Cow.lifeStages.1.labelPlural>
+  <Cow.lifeStages.2.label>بقرة</Cow.lifeStages.2.label>
+  <Cow.lifeStages.2.labelFemale>بقرة</Cow.lifeStages.2.labelFemale>
+  <Cow.lifeStages.2.labelFemalePlural>أبقار</Cow.lifeStages.2.labelFemalePlural>
+  <Cow.lifeStages.2.labelMale>ثور</Cow.lifeStages.2.labelMale>
+  <Cow.lifeStages.2.labelMalePlural>ثيران</Cow.lifeStages.2.labelMalePlural>
+  <Cow.lifeStages.2.labelPlural>أبقار</Cow.lifeStages.2.labelPlural>
+  
+  <!-- EN: donkey -->
+  <Donkey.label>حمار</Donkey.label>
+  <Donkey.labelFemale>حمارة</Donkey.labelFemale>
+  <Donkey.labelFemalePlural>حمارات</Donkey.labelFemalePlural>
+  <Donkey.labelMale>حمار</Donkey.labelMale>
+  <Donkey.labelMalePlural>حمير</Donkey.labelMalePlural>
+  <Donkey.labelPlural>حمير</Donkey.labelPlural>
+  <!-- EN: donkey foal -->
+  <Donkey.lifeStages.donkey_foal.label>مهر الحمار</Donkey.lifeStages.donkey_foal.label>
+  <Donkey.lifeStages.donkey_foal.labelMale>مهر الحمار</Donkey.lifeStages.donkey_foal.labelMale>
+  <Donkey.lifeStages.donkey_foal.labelMalePlural>مهور الحمير</Donkey.lifeStages.donkey_foal.labelMalePlural>
+  <Donkey.lifeStages.donkey_foal.labelPlural>مهور الحمير</Donkey.lifeStages.donkey_foal.labelPlural>
+  
+  <!-- EN: dromedary -->
+  <Dromedary.label>جمل عربي</Dromedary.label>
+  <Dromedary.labelMale>جمل عربي</Dromedary.labelMale>
+  <Dromedary.labelMalePlural>جمال عربية</Dromedary.labelMalePlural>
+  <!-- EN: dromedaries -->
+  <Dromedary.labelPlural>جمال عربية</Dromedary.labelPlural>
+  <!-- EN: dromedary calf -->
+  <Dromedary.lifeStages.dromedary_calf.label>عجل الجمل العربي</Dromedary.lifeStages.dromedary_calf.label>
+  <Dromedary.lifeStages.dromedary_calf.labelMale>عجل الجمل العربي</Dromedary.lifeStages.dromedary_calf.labelMale>
+  <Dromedary.lifeStages.dromedary_calf.labelMalePlural>عجول الجمال العربية</Dromedary.lifeStages.dromedary_calf.labelMalePlural>
+  <!-- EN: dromedary calves -->
+  <Dromedary.lifeStages.dromedary_calf.labelPlural>عجول الجمال العربية</Dromedary.lifeStages.dromedary_calf.labelPlural>
+  <Dromedary.lifeStages.1.label>جمل عربي يافع</Dromedary.lifeStages.1.label>
+  <Dromedary.lifeStages.1.labelMale>جمل عربي يافع</Dromedary.lifeStages.1.labelMale>
+  <Dromedary.lifeStages.1.labelMalePlural>جمال عربية يافعة</Dromedary.lifeStages.1.labelMalePlural>
+  <Dromedary.lifeStages.1.labelPlural>جمال عربية يافعة</Dromedary.lifeStages.1.labelPlural>
+  <Dromedary.lifeStages.2.label>جمل عربي</Dromedary.lifeStages.2.label>
+  <Dromedary.lifeStages.2.labelMale>جمل عربي</Dromedary.lifeStages.2.labelMale>
+  <Dromedary.lifeStages.2.labelMalePlural>جمال عربية</Dromedary.lifeStages.2.labelMalePlural>
+  <Dromedary.lifeStages.2.labelPlural>جمال عربية</Dromedary.lifeStages.2.labelPlural>
+  
+  <!-- EN: elephant -->
+  <Elephant.label>فيل</Elephant.label>
+  <Elephant.labelFemale>فيلة</Elephant.labelFemale>
+  <Elephant.labelFemalePlural>فيلات</Elephant.labelFemalePlural>
+  <Elephant.labelMale>فيل</Elephant.labelMale>
+  <Elephant.labelMalePlural>أفيال</Elephant.labelMalePlural>
+  <Elephant.labelPlural>أفيال</Elephant.labelPlural>
+  <!-- EN: elephant calf -->
+  <Elephant.lifeStages.elephant_calf.label>عجل الفيل</Elephant.lifeStages.elephant_calf.label>
+  <Elephant.lifeStages.elephant_calf.labelMale>عجل الفيل</Elephant.lifeStages.elephant_calf.labelMale>
+  <Elephant.lifeStages.elephant_calf.labelMalePlural>عجول الأفيال</Elephant.lifeStages.elephant_calf.labelMalePlural>
+  <Elephant.lifeStages.elephant_calf.labelPlural>عجول الأفيال</Elephant.lifeStages.elephant_calf.labelPlural>
+  <Elephant.lifeStages.1.label>فيل يافع</Elephant.lifeStages.1.label>
+  <Elephant.lifeStages.1.labelFemale>فيلة يافعة</Elephant.lifeStages.1.labelFemale>
+  <Elephant.lifeStages.1.labelFemalePlural>فيلات يافعة</Elephant.lifeStages.1.labelFemalePlural>
+  <Elephant.lifeStages.1.labelMale>فيل يافع</Elephant.lifeStages.1.labelMale>
+  <Elephant.lifeStages.1.labelMalePlural>أفيال يافعة</Elephant.lifeStages.1.labelMalePlural>
+  <Elephant.lifeStages.1.labelPlural>أفيال يافعة</Elephant.lifeStages.1.labelPlural>
+  <Elephant.lifeStages.2.label>فيل</Elephant.lifeStages.2.label>
+  <Elephant.lifeStages.2.labelFemale>فيلة</Elephant.lifeStages.2.labelFemale>
+  <Elephant.lifeStages.2.labelFemalePlural>فيلات</Elephant.lifeStages.2.labelFemalePlural>
+  <Elephant.lifeStages.2.labelMale>فيل</Elephant.lifeStages.2.labelMale>
+  <Elephant.lifeStages.2.labelMalePlural>أفيال</Elephant.lifeStages.2.labelMalePlural>
+  <Elephant.lifeStages.2.labelPlural>أفيال</Elephant.lifeStages.2.labelPlural>
+  
+  <!-- EN: elk -->
+  <Elk.label>أيل كندي</Elk.label>
+  <Elk.labelMale>أيل كندي</Elk.labelMale>
+  <Elk.labelMalePlural>أيائل كندية</Elk.labelMalePlural>
+  <!-- EN: elk -->
+  <Elk.labelPlural>أيائل كندية</Elk.labelPlural>
+  <!-- EN: elk calf -->
+  <Elk.lifeStages.elk_calf.label>عجل الأيل الكندي</Elk.lifeStages.elk_calf.label>
+  <Elk.lifeStages.elk_calf.labelMale>عجل الأيل الكندي</Elk.lifeStages.elk_calf.labelMale>
+  <Elk.lifeStages.elk_calf.labelMalePlural>عجول الأيل الكندي</Elk.lifeStages.elk_calf.labelMalePlural>
+  <!-- EN: elk calves -->
+  <Elk.lifeStages.elk_calf.labelPlural>عجول الأيل الكندي</Elk.lifeStages.elk_calf.labelPlural>
+  <Elk.lifeStages.1.label>أيل كندي يافع</Elk.lifeStages.1.label>
+  <Elk.lifeStages.1.labelMale>أيل كندي يافع</Elk.lifeStages.1.labelMale>
+  <Elk.lifeStages.1.labelMalePlural>أيائل كندية يافعة</Elk.lifeStages.1.labelMalePlural>
+  <Elk.lifeStages.1.labelPlural>أيائل كندية يافعة</Elk.lifeStages.1.labelPlural>
+  <Elk.lifeStages.2.label>أيل كندي</Elk.lifeStages.2.label>
+  <Elk.lifeStages.2.labelMale>أيل كندي</Elk.lifeStages.2.labelMale>
+  <Elk.lifeStages.2.labelMalePlural>أيائل كندية</Elk.lifeStages.2.labelMalePlural>
+  <Elk.lifeStages.2.labelPlural>أيائل كندية</Elk.lifeStages.2.labelPlural>
+  
+  <!-- EN: goat -->
+  <Goat.label>ماعز</Goat.label>
+  <!-- EN: goat doe -->
+  <Goat.labelFemale>أنثى الماعز</Goat.labelFemale>
+  <Goat.labelFemalePlural>إناث الماعز</Goat.labelFemalePlural>
+  <Goat.labelMale>ذكر الماعز</Goat.labelMale>
+  <Goat.labelMalePlural>ذكور الماعز</Goat.labelMalePlural>
+  <Goat.labelPlural>ماعز</Goat.labelPlural>
+  <!-- EN: baby goat -->
+  <Goat.lifeStages.baby_goat.label>جدي</Goat.lifeStages.baby_goat.label>
+  <Goat.lifeStages.baby_goat.labelFemale>جدية</Goat.lifeStages.baby_goat.labelFemale>
+  <Goat.lifeStages.baby_goat.labelFemalePlural>جديات</Goat.lifeStages.baby_goat.labelFemalePlural>
+  <Goat.lifeStages.baby_goat.labelMale>جدي</Goat.lifeStages.baby_goat.labelMale>
+  <Goat.lifeStages.baby_goat.labelMalePlural>جداء</Goat.lifeStages.baby_goat.labelMalePlural>
+  <Goat.lifeStages.baby_goat.labelPlural>جداء</Goat.lifeStages.baby_goat.labelPlural>
+  
+  <!-- EN: horse -->
+  <Horse.label>حصان</Horse.label>
+  <!-- EN: mare -->
+  <Horse.labelFemale>فرس</Horse.labelFemale>
+  <Horse.labelFemalePlural>أفراس</Horse.labelFemalePlural>
+  <!-- EN: stallion -->
+  <Horse.labelMale>فحل</Horse.labelMale>
+  <Horse.labelMalePlural>فحول</Horse.labelMalePlural>
+  <Horse.labelPlural>خيول</Horse.labelPlural>
+  <!-- EN: foal -->
+  <Horse.lifeStages.foal.label>مهر</Horse.lifeStages.foal.label>
+  <Horse.lifeStages.foal.labelMale>مهر</Horse.lifeStages.foal.labelMale>
+  <Horse.lifeStages.foal.labelMalePlural>مهور</Horse.lifeStages.foal.labelMalePlural>
+  <Horse.lifeStages.foal.labelPlural>مهور</Horse.lifeStages.foal.labelPlural>
+  
+  <!-- EN: muffalo -->
+  <Muffalo.label>موفالو</Muffalo.label>
+  <Muffalo.labelMale>موفالو</Muffalo.labelMale>
+  <Muffalo.labelMalePlural>موفالوات</Muffalo.labelMalePlural>
+  <!-- EN: muffalo -->
+  <Muffalo.labelPlural>موفالوات</Muffalo.labelPlural>
+  <!-- EN: muffalo calf -->
+  <Muffalo.lifeStages.muffalo_calf.label>عجل الموفالو</Muffalo.lifeStages.muffalo_calf.label>
+  <Muffalo.lifeStages.muffalo_calf.labelFemale>عجلة الموفالو</Muffalo.lifeStages.muffalo_calf.labelFemale>
+  <Muffalo.lifeStages.muffalo_calf.labelFemalePlural>عجلات الموفالو</Muffalo.lifeStages.muffalo_calf.labelFemalePlural>
+  <Muffalo.lifeStages.muffalo_calf.labelMale>عجل الموفالو</Muffalo.lifeStages.muffalo_calf.labelMale>
+  <Muffalo.lifeStages.muffalo_calf.labelMalePlural>عجول الموفالو</Muffalo.lifeStages.muffalo_calf.labelMalePlural>
+  <!-- EN: muffalo calves -->
+  <Muffalo.lifeStages.muffalo_calf.labelPlural>عجول الموفالو</Muffalo.lifeStages.muffalo_calf.labelPlural>
+  <Muffalo.lifeStages.1.label>موفالو يافع</Muffalo.lifeStages.1.label>
+  <Muffalo.lifeStages.1.labelFemale>موفالو يافعة</Muffalo.lifeStages.1.labelFemale>
+  <Muffalo.lifeStages.1.labelFemalePlural>موفالوات يافعة</Muffalo.lifeStages.1.labelFemalePlural>
+  <Muffalo.lifeStages.1.labelMale>موفالو يافع</Muffalo.lifeStages.1.labelMale>
+  <Muffalo.lifeStages.1.labelMalePlural>موفالوات يافعة</Muffalo.lifeStages.1.labelMalePlural>
+  <Muffalo.lifeStages.1.labelPlural>موفالوات يافعة</Muffalo.lifeStages.1.labelPlural>
+  <Muffalo.lifeStages.2.label>موفالو</Muffalo.lifeStages.2.label>
+  <Muffalo.lifeStages.2.labelMale>موفالو</Muffalo.lifeStages.2.labelMale>
+  <Muffalo.lifeStages.2.labelMalePlural>موفالوات</Muffalo.lifeStages.2.labelMalePlural>
+  <Muffalo.lifeStages.2.labelPlural>موفالوات</Muffalo.lifeStages.2.labelPlural>
+  
+  <!-- EN: rhinoceros -->
+  <Rhinoceros.label>وحيد القرن</Rhinoceros.label>
+  <Rhinoceros.labelMale>وحيد القرن</Rhinoceros.labelMale>
+  <Rhinoceros.labelMalePlural>وحيدات القرن</Rhinoceros.labelMalePlural>
+  <!-- EN: rhinoceroses -->
+  <Rhinoceros.labelPlural>وحيدات القرن</Rhinoceros.labelPlural>
+  <Rhinoceros.lifeStages.0.label>صغير وحيد القرن</Rhinoceros.lifeStages.0.label>
+  <Rhinoceros.lifeStages.0.labelMale>صغير وحيد القرن</Rhinoceros.lifeStages.0.labelMale>
+  <Rhinoceros.lifeStages.0.labelMalePlural>صغار وحيد القرن</Rhinoceros.lifeStages.0.labelMalePlural>
+  <Rhinoceros.lifeStages.0.labelPlural>صغار وحيد القرن</Rhinoceros.lifeStages.0.labelPlural>
+  <Rhinoceros.lifeStages.1.label>وحيد القرن يافع</Rhinoceros.lifeStages.1.label>
+  <Rhinoceros.lifeStages.1.labelMale>وحيد القرن يافع</Rhinoceros.lifeStages.1.labelMale>
+  <Rhinoceros.lifeStages.1.labelMalePlural>وحيدات القرن يافعة</Rhinoceros.lifeStages.1.labelMalePlural>
+  <Rhinoceros.lifeStages.1.labelPlural>وحيدات القرن يافعة</Rhinoceros.lifeStages.1.labelPlural>
+  <Rhinoceros.lifeStages.2.label>وحيد القرن</Rhinoceros.lifeStages.2.label>
+  <Rhinoceros.lifeStages.2.labelMale>وحيد القرن</Rhinoceros.lifeStages.2.labelMale>
+  <Rhinoceros.lifeStages.2.labelMalePlural>وحيدات القرن</Rhinoceros.lifeStages.2.labelMalePlural>
+  <Rhinoceros.lifeStages.2.labelPlural>وحيدات القرن</Rhinoceros.lifeStages.2.labelPlural>
+  
+  <!-- EN: yak -->
+  <Yak.label>ياك</Yak.label>
+  <Yak.labelFemale>أنثى الياك</Yak.labelFemale>
+  <Yak.labelFemalePlural>إناث الياك</Yak.labelFemalePlural>
+  <!-- EN: yak -->
+  <Yak.labelMale>ذكر الياك</Yak.labelMale>
+  <Yak.labelMalePlural>ذكور الياك</Yak.labelMalePlural>
+  <Yak.labelPlural>ياكات</Yak.labelPlural>
+  <!-- EN: yak calf -->
+  <Yak.lifeStages.yak_calf.label>عجل الياك</Yak.lifeStages.yak_calf.label>
+  <Yak.lifeStages.yak_calf.labelMale>عجل الياك</Yak.lifeStages.yak_calf.labelMale>
+  <Yak.lifeStages.yak_calf.labelMalePlural>عجول الياك</Yak.lifeStages.yak_calf.labelMalePlural>
+  <!-- EN: yak calves -->
+  <Yak.lifeStages.yak_calf.labelPlural>عجول الياك</Yak.lifeStages.yak_calf.labelPlural>
+  
+</LanguageData>

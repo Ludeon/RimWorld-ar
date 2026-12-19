@@ -1,0 +1,228 @@
+<!-- Traits_Singular.xml translation -->
+<LanguageData>
+  
+  <!-- EN: abrasive -->
+  <Abrasive.degreeDatas.abrasive.label>فظ</Abrasive.degreeDatas.abrasive.label>
+  <!-- EN: abrasive -->
+  <Abrasive.degreeDatas.abrasive.labelFemale>فظة</Abrasive.degreeDatas.abrasive.labelFemale>
+  <!-- EN: {PAWN_nameDef} always says exactly what's on {PAWN_possessive} mind, especially if it's bugging {PAWN_objective}. That tends to rub people the wrong way. -->
+  <Abrasive.degreeDatas.abrasive.description>{PAWN_gender ? يقول : تقول} {PAWN_nameDef} دائماً ما يدور في عقلـ{PAWN_possessive}، خاصة إن كان يضايقـ{PAWN_objective}. وهذا ما يثير حنق الآخرين عادة.</Abrasive.degreeDatas.abrasive.description>
+  
+  <!-- EN: annoying voice -->
+  <AnnoyingVoice.degreeDatas.annoying_voice.label>صوت مزعج</AnnoyingVoice.degreeDatas.annoying_voice.label>
+  <!-- EN: {PAWN_nameDef}'s voice has a particularly grating, nasal quality to it, and {PAWN_pronoun} tends to talk in barked, garbled phrases. This predisposes others to dislike {PAWN_objective}. -->
+  <AnnoyingVoice.degreeDatas.annoying_voice.description>صوت {PAWN_nameDef} حاد ومزعج، يميل إلى الخشونة والأنفية، {PAWN_gender ? ويتحدث : وتتحدث} {PAWN_pronoun} غالباً بعبارات مقتضبة ومشوشة. وهذا يجعل الآخرين ينفرون منـ{PAWN_objective}.</AnnoyingVoice.degreeDatas.annoying_voice.description>
+  
+  <!-- EN: ascetic -->
+  <Ascetic.degreeDatas.ascetic.label>زاهد</Ascetic.degreeDatas.ascetic.label>
+  <!-- EN: ascetic -->
+  <Ascetic.degreeDatas.ascetic.labelFemale>زاهدة</Ascetic.degreeDatas.ascetic.labelFemale>
+  <!-- EN: {PAWN_nameDef} has forsaken physical comforts and enjoyments in favor of a simple, pure lifestyle. {PAWN_pronoun} will become unhappy if {PAWN_pronoun} has a bedroom that's too impressive. {PAWN_pronoun} also dislikes fancy food and prefers to eat raw. {PAWN_pronoun} never judges others by their appearance. -->
+  <Ascetic.degreeDatas.ascetic.description>{PAWN_gender ? نبذ : نبذت} {PAWN_nameDef} الملذات والراحة الجسدية لأسلوب حياة بسيط ونقي. {PAWN_gender ? سيشعر : ستشعر} {PAWN_pronoun} بالاستياء إن {PAWN_gender ? حصل : حصلت} {PAWN_pronoun} على غرفة نوم مبهرة. {PAWN_gender ? يكره : تكره} {PAWN_pronoun} الطعام الفاخر {PAWN_gender ? ويفضل : وتفضل} الأكل النيء. {PAWN_gender ? لا يحكم : لا تحكم} {PAWN_pronoun} على الآخرين بمظهرهم أبداً.</Ascetic.degreeDatas.ascetic.description>
+  
+  <!-- EN: asexual -->
+  <Asexual.degreeDatas.asexual.label>لاجنسي</Asexual.degreeDatas.asexual.label>
+  <!-- EN: asexual -->
+  <Asexual.degreeDatas.asexual.labelFemale>لاجنسية</Asexual.degreeDatas.asexual.labelFemale>
+  <!-- EN: {PAWN_nameDef} has no sexual attraction to anyone at all. -->
+  <Asexual.degreeDatas.asexual.description>{PAWN_gender ? لا يشعر : لا تشعر} {PAWN_nameDef} بأي انجذاب جنسي تجاه أي شخص على الإطلاق.</Asexual.degreeDatas.asexual.description>
+  
+  <!-- EN: bisexual -->
+  <Bisexual.degreeDatas.bisexual.label>مزدوج الميول</Bisexual.degreeDatas.bisexual.label>
+  <!-- EN: bisexual -->
+  <Bisexual.degreeDatas.bisexual.labelFemale>مزدوجة الميول</Bisexual.degreeDatas.bisexual.labelFemale>
+  <!-- EN: {PAWN_nameDef} is romantically attracted to both men and women. -->
+  <Bisexual.degreeDatas.bisexual.description>{PAWN_gender ? ينجذب : تنجذب} {PAWN_nameDef} عاطفياً لكل من الرجال والنساء.</Bisexual.degreeDatas.bisexual.description>
+  
+  <!-- EN: bloodlust -->
+  <Bloodlust.degreeDatas.bloodlust.label>متعطش للدماء</Bloodlust.degreeDatas.bloodlust.label>
+  <!-- EN: bloodlust -->
+  <Bloodlust.degreeDatas.bloodlust.labelFemale>متعطشة للدماء</Bloodlust.degreeDatas.bloodlust.labelFemale>
+  <!-- EN: {PAWN_nameDef} gets a rush from hurting people, and never minds the sight of blood or death. {PAWN_pronoun} is four times as likely to start a social fight as others. -->
+  <Bloodlust.degreeDatas.bloodlust.description>{PAWN_gender ? ينتشي : تنتشي} {PAWN_nameDef} من إيذاء الناس، {PAWN_gender ? ولا يكترث : ولا تكترث} أبداً برؤية الدم أو الموت. واحتمال أن {PAWN_gender ? يبدأ : تبدأ} {PAWN_pronoun} شجاراً اجتماعياً أكبر بأربع مرات من الآخرين.</Bloodlust.degreeDatas.bloodlust.description>
+  
+  <!-- EN: body purist -->
+  <BodyPurist.degreeDatas.body_purist.label>متعصب جسمي</BodyPurist.degreeDatas.body_purist.label>
+  <!-- EN: body purist -->
+  <BodyPurist.degreeDatas.body_purist.labelFemale>متعصبة جسمية</BodyPurist.degreeDatas.body_purist.labelFemale>
+  <!-- EN: {PAWN_nameDef} believes the human body is limited for a reason. To {PAWN_objective}, artificial body parts and xenogenes are unethical and disgusting. -->
+  <BodyPurist.degreeDatas.body_purist.description>{PAWN_gender ? يؤمن : تؤمن} {PAWN_nameDef} بأن الجسم البشري محدود لسبب وجيه. وبالنسبة لـ{PAWN_objective}، فإن الأطراف الاصطناعية والمورثات الدخيلة غير أخلاقية ومقززة.</BodyPurist.degreeDatas.body_purist.description>
+  
+  <!-- EN: brawler -->
+  <Brawler.degreeDatas.brawler.label>ملاكم</Brawler.degreeDatas.brawler.label>
+  <!-- EN: brawler -->
+  <Brawler.degreeDatas.brawler.labelFemale>ملاكمة</Brawler.degreeDatas.brawler.labelFemale>
+  <!-- EN: {PAWN_nameDef} likes to fight up close and personal. {PAWN_possessive} accuracy is greatly increased in melee combat, but {PAWN_pronoun}'ll be very unhappy if asked to carry a ranged weapon. -->
+  <Brawler.degreeDatas.brawler.description>{PAWN_gender ? يفضل : تفضل} {PAWN_nameDef} القتال عن قرب وبشكل شخصي. تزداد دقتـ{PAWN_possessive} كثيراً في الاشتباك المباشر، لكن {PAWN_pronoun} {PAWN_gender ? سيكون شديد : ستكون شديدة} الاستياء إن طُلب منـ{PAWN_objective} حمل سلاح عن بعد.</Brawler.degreeDatas.brawler.description>
+  
+  <!-- EN: cannibal -->
+  <Cannibal.degreeDatas.cannibal.label>آكل لحوم بشر</Cannibal.degreeDatas.cannibal.label>
+  <!-- EN: cannibal -->
+  <Cannibal.degreeDatas.cannibal.labelFemale>آكلة لحوم بشر</Cannibal.degreeDatas.cannibal.labelFemale>
+  <!-- EN: {PAWN_nameDef} was taught that eating human meat is wrong and horrible. But one time, long ago, {PAWN_pronoun} tried it... and {PAWN_pronoun} liked it. -->
+  <Cannibal.degreeDatas.cannibal.description>{PAWN_gender ? تعلّم : تعلّمت} {PAWN_nameDef} أن أكل لحم الإنسان خطأ وفظيع. لكن في مرة، من زمن بعيد، {PAWN_gender ? جرب : جربت} {PAWN_pronoun} ذلك... {PAWN_gender ? وأحب : وأحبت} {PAWN_pronoun} الأمر.</Cannibal.degreeDatas.cannibal.description>
+  
+  <!-- EN: creepy breathing -->
+  <CreepyBreathing.degreeDatas.creepy_breathing.label>تنفس مخيف</CreepyBreathing.degreeDatas.creepy_breathing.label>
+  <!-- EN: {PAWN_nameDef} breathes heavily all the time, and sweats constantly. People find it creepy. -->
+  <CreepyBreathing.degreeDatas.creepy_breathing.description>{PAWN_gender ? يتنفس : تتنفس} {PAWN_nameDef} بصعوبة طوال الوقت، {PAWN_gender ? ويتعرق : وتتعرق} باستمرار. يراه الناس تصرفاً مخيفاً.</CreepyBreathing.degreeDatas.creepy_breathing.description>
+  
+  <!-- EN: misandrist -->
+  <DislikesMen.degreeDatas.misandrist.label>كاره الرجال</DislikesMen.degreeDatas.misandrist.label>
+  <!-- EN: misandrist -->
+  <DislikesMen.degreeDatas.misandrist.labelFemale>كارهة الرجال</DislikesMen.degreeDatas.misandrist.labelFemale>
+  <!-- EN: {PAWN_nameDef} really dislikes and distrusts men. -->
+  <DislikesMen.degreeDatas.misandrist.description>{PAWN_gender ? يكره : تكره} {PAWN_nameDef} الرجال حقاً {PAWN_gender ? ولا يثق : ولا تثق} بهم.</DislikesMen.degreeDatas.misandrist.description>
+  
+  <!-- EN: misogynist -->
+  <DislikesWomen.degreeDatas.misogynist.label>كاره النساء</DislikesWomen.degreeDatas.misogynist.label>
+  <!-- EN: misogynist -->
+  <DislikesWomen.degreeDatas.misogynist.labelFemale>كارهة النساء</DislikesWomen.degreeDatas.misogynist.labelFemale>
+  <!-- EN: {PAWN_nameDef} really dislikes and distrusts women. -->
+  <DislikesWomen.degreeDatas.misogynist.description>{PAWN_gender ? يكره : تكره} {PAWN_nameDef} النساء حقاً {PAWN_gender ? ولا يثق : ولا تثق} بهن.</DislikesWomen.degreeDatas.misogynist.description>
+  
+  <!-- EN: fast learner -->
+  <FastLearner.degreeDatas.fast_learner.label>سريع التعلم</FastLearner.degreeDatas.fast_learner.label>
+  <!-- EN: fast learner -->
+  <FastLearner.degreeDatas.fast_learner.labelFemale>سريعة التعلم</FastLearner.degreeDatas.fast_learner.labelFemale>
+  <!-- EN: {PAWN_nameDef} has a knack for learning. {PAWN_pronoun} picks things up much faster than others. -->
+  <FastLearner.degreeDatas.fast_learner.description>لدى {PAWN_nameDef} موهبة التعلم. {PAWN_gender ? يلتقط : تلتقط} {PAWN_pronoun} الأمور أسرع بكثير من الآخرين.</FastLearner.degreeDatas.fast_learner.description>
+  
+  <!-- EN: gay -->
+  <Gay.degreeDatas.gay.label>مثلي الجنس</Gay.degreeDatas.gay.label>
+  <!-- EN: gay -->
+  <Gay.degreeDatas.gay.labelFemale>مثلية الجنس</Gay.degreeDatas.gay.labelFemale>
+  <!-- EN: {PAWN_nameDef} is romantically attracted to people of {PAWN_possessive} own gender. -->
+  <Gay.degreeDatas.gay.description>{PAWN_gender ? ينجذب : تنجذب} {PAWN_nameDef} عاطفياً {PAWN_gender ? لأبناء : لبنات} جنسـ{PAWN_possessive}.</Gay.degreeDatas.gay.description>
+  
+  <!-- EN: gourmand -->
+  <Gourmand.degreeDatas.gourmand.label>شره</Gourmand.degreeDatas.gourmand.label>
+  <!-- EN: gourmand -->
+  <Gourmand.degreeDatas.gourmand.labelFemale>شرهة</Gourmand.degreeDatas.gourmand.labelFemale>
+  <!-- EN: {PAWN_nameDef}'s life revolves around food. {PAWN_pronoun} gets hungry quickly, and will occasionally be overcome with the urge to eat ravenously, even when not hungry. -->
+  <Gourmand.degreeDatas.gourmand.description>حياة {PAWN_nameDef} تدور حول الطعام. {PAWN_gender ? يجوع : تجوع} {PAWN_pronoun} بسرعة، وتسيطر عليـ{PAWN_objective} أحياناً رغبة في الأكل بنهم، حتى إن {PAWN_gender ? لم يكن جائعاً : لم تكن جائعة}.</Gourmand.degreeDatas.gourmand.description>
+  
+  <!-- EN: great memory -->
+  <GreatMemory.degreeDatas.great_memory.label>ذاكرة عظيمة</GreatMemory.degreeDatas.great_memory.label>
+  <!-- EN: {PAWN_nameDef} has a fantastic memory for detail. {PAWN_pronoun} will lose unused skills at half the rate of other people. -->
+  <GreatMemory.degreeDatas.great_memory.description>لدى {PAWN_nameDef} ذاكرة مذهلة بالتفاصيل. {PAWN_gender ? يفقد : تفقد} {PAWN_pronoun} المهارات غير المستخدمة بنصف سرعة الآخرين.</GreatMemory.degreeDatas.great_memory.description>
+  
+  <!-- EN: greedy -->
+  <Greedy.degreeDatas.greedy.label>طماع</Greedy.degreeDatas.greedy.label>
+  <Greedy.degreeDatas.greedy.labelFemale>طماعة</Greedy.degreeDatas.greedy.labelFemale>
+  <!-- EN: {PAWN_nameDef} needs a really impressive bedroom. {PAWN_pronoun} gets a mood loss if {PAWN_pronoun} doesn't get what {PAWN_pronoun} wants. -->
+  <Greedy.degreeDatas.greedy.description>{PAWN_gender ? يحتاج : تحتاج} {PAWN_nameDef} غرفة نوم مبهرة حقاً. {PAWN_gender ? يعاني : تعاني} {PAWN_pronoun} من تراجع في المزاج إن {PAWN_gender ? لم يحصل : لم تحصل} {PAWN_pronoun} على ما {PAWN_gender ? يرغب : ترغب} {PAWN_pronoun} فيه.</Greedy.degreeDatas.greedy.description>
+  
+  <!-- EN: jealous -->
+  <Jealous.degreeDatas.jealous.label>حسود</Jealous.degreeDatas.jealous.label>
+  <!-- EN: jealous -->
+  <Jealous.degreeDatas.jealous.labelFemale>حسود</Jealous.degreeDatas.jealous.labelFemale>
+  <!-- EN: For {PAWN_nameDef}, it's degrading to have a less impressive bedroom than someone else. {PAWN_pronoun} gets a mood loss if any colonist has a more impressive bedroom. -->
+  <Jealous.degreeDatas.jealous.description>بالنسبة لـ{PAWN_nameDef}، من المهين أن تكون غرفة نومـ{PAWN_possessive} أقل إبهاراً من غيره. {PAWN_gender ? يعاني : تعاني} {PAWN_pronoun} من تراجع في المزاج إن امتلك أي مستعمر غرفة نوم أفخم.</Jealous.degreeDatas.jealous.description>
+  
+  <!-- EN: kind -->
+  <Kind.degreeDatas.kind.label>لطيف</Kind.degreeDatas.kind.label>
+  <!-- EN: kind -->
+  <Kind.degreeDatas.kind.labelFemale>لطيفة</Kind.degreeDatas.kind.labelFemale>
+  <!-- EN: {PAWN_nameDef} is an exceptionally agreeable and giving person. {PAWN_pronoun} rarely insults others and will sometimes offer kind words to brighten the moods of those around {PAWN_objective}. {PAWN_pronoun} also never judges people by their appearance. {PAWN_possessive} agreeableness also makes {PAWN_objective} more likely to conform to prevailing opinions. -->
+  <Kind.degreeDatas.kind.description>{PAWN_nameDef} {PAWN_gender ? شخص متسامح وكريم : شخصية متسامحة وكريمة} للغاية. نادراً ما {PAWN_gender ? يهين : تهين} {PAWN_pronoun} الآخرين، {PAWN_gender ? ويقدم : وتقدم} أحياناً كلمات طيبة لتحسين مزاج من حولـ{PAWN_objective}. كما {PAWN_gender ? لا يحكم : لا تحكم} {PAWN_pronoun} على الناس بمظهرهم أبداً. وتوافقـ{PAWN_possessive} الفطري يجعلـ{PAWN_objective} أكثر ميلاً للانصياع للآراء السائدة.</Kind.degreeDatas.kind.description>
+  
+  <!-- EN: masochist -->
+  <Masochist.degreeDatas.masochist.label>مازوخي</Masochist.degreeDatas.masochist.label>
+  <!-- EN: masochist -->
+  <Masochist.degreeDatas.masochist.labelFemale>مازوخية</Masochist.degreeDatas.masochist.labelFemale>
+  <!-- EN: For {PAWN_nameDef}, there's something exciting about getting hurt. {PAWN_pronoun} doesn't know why, {PAWN_pronoun}'s just wired differently. -->
+  <Masochist.degreeDatas.masochist.description>بالنسبة لـ{PAWN_nameDef}، هناك شيء مثير في التعرض للأذى. {PAWN_gender ? لا يعرف : لا تعرف} {PAWN_pronoun} السبب، لكن {PAWN_pronoun} ببساطة {PAWN_gender ? مختلف : مختلفة} التكوين.</Masochist.degreeDatas.masochist.description>
+  
+  <!-- EN: night owl -->
+  <NightOwl.degreeDatas.night_owl.label>بومة ليلية</NightOwl.degreeDatas.night_owl.label>
+  <!-- EN: {PAWN_nameDef} likes to be up during the night, and sleep during the day.\n\n{PAWN_pronoun} gets a mood bonus if awake at night (23h-6h) and mood loss if awake during the day (11h-18h).\n\n{PAWN_pronoun} doesn't get a mood penalty for being in the dark. -->
+  <NightOwl.degreeDatas.night_owl.description>{PAWN_gender ? يفضل : تفضل} {PAWN_nameDef} السهر في الليل والنوم نهاراً.\n\n{PAWN_gender ? يحصل : تحصل} {PAWN_pronoun} على تحسن مزاجي إن {PAWN_gender ? كان مستيقظاً : كانت مستيقظة} ليلاً (23-6) وسوء مزاجي إن {PAWN_gender ? استيقظ : استيقظت} نهاراً (11-18).\n\n{PAWN_gender ? لا يتلقى : لا تتلقى} {PAWN_pronoun} عقوبة مزاجية بسبب الوجود في الظلام.</NightOwl.degreeDatas.night_owl.description>
+  
+  <!-- EN: nimble -->
+  <Nimble.degreeDatas.nimble.label>رشيق</Nimble.degreeDatas.nimble.label>
+  <!-- EN: nimble -->
+  <Nimble.degreeDatas.nimble.labelFemale>رشيقة</Nimble.degreeDatas.nimble.labelFemale>
+  <!-- EN: {PAWN_nameDef} has remarkable kinesthetic intelligence. {PAWN_pronoun} seems to dance around danger with preternatural grace. -->
+  <Nimble.degreeDatas.nimble.description>لدى {PAWN_nameDef} ذكاء حركي لافت. {PAWN_gender ? يبدو : تبدو} {PAWN_pronoun} وكأنـ{PAWN_objective} {PAWN_gender ? يرقص : ترقص} حول الخطر برشاقة غير طبيعية.</Nimble.degreeDatas.nimble.description>
+  
+  <!-- EN: nudist -->
+  <Nudist.degreeDatas.nudist.label>عاري الجسد</Nudist.degreeDatas.nudist.label>
+  <!-- EN: nudist -->
+  <Nudist.degreeDatas.nudist.labelFemale>عارية الجسد</Nudist.degreeDatas.nudist.labelFemale>
+  <!-- EN: {PAWN_nameDef} enjoys the feeling of freedom that comes from being nude. {PAWN_pronoun} can handle clothing, but will be happier without it. -->
+  <Nudist.degreeDatas.nudist.description>{PAWN_gender ? يستمتع : تستمتع} {PAWN_nameDef} بشعور الحرية الذي يمنحـ{PAWN_objective} التعري. {PAWN_gender ? يستطيع : تستطيع} {PAWN_pronoun} تقبل الملابس، لكنـ{PAWN_objective} أسعد بدونها.</Nudist.degreeDatas.nudist.description>
+  
+  <!-- EN: psychopath -->
+  <Psychopath.degreeDatas.psychopath.label>مضطرب نفسياً</Psychopath.degreeDatas.psychopath.label>
+  <!-- EN: psychopath -->
+  <Psychopath.degreeDatas.psychopath.labelFemale>مضطربة نفسياً</Psychopath.degreeDatas.psychopath.labelFemale>
+  <!-- EN: {PAWN_nameDef} has no empathy. The suffering of others doesn't bother {PAWN_objective} at all. {PAWN_pronoun} doesn't mind if others are butchered, left unburied, imprisoned, or sold to slavery - unless it affects {PAWN_objective}. {PAWN_pronoun} also feels no mood boost from socializing. -->
+  <Psychopath.degreeDatas.psychopath.description>{PAWN_gender ? لا يملك : لا تملك} {PAWN_nameDef} أي تعاطف. معاناة الآخرين لا تزعجـ{PAWN_objective} على الإطلاق. {PAWN_gender ? لا يكترث : لا تكترث} {PAWN_pronoun} إن تم تقطيع الآخرين أو تركهم دون دفن أو سجنهم أو بيعهم كعبيد - ما لم يؤثر ذلك عليـ{PAWN_objective}. كما {PAWN_gender ? لا يشعر : لا تشعر} {PAWN_pronoun} بأي تحسن مزاجي من الاختلاط.</Psychopath.degreeDatas.psychopath.description>
+  
+  <!-- EN: pyromaniac -->
+  <Pyromaniac.degreeDatas.pyromaniac.label>مهووس إحراق</Pyromaniac.degreeDatas.pyromaniac.label>
+  <!-- EN: pyromaniac -->
+  <Pyromaniac.degreeDatas.pyromaniac.labelFemale>مهووسة إحراق</Pyromaniac.degreeDatas.pyromaniac.labelFemale>
+  <!-- EN: {PAWN_nameDef} loves fire. {PAWN_pronoun} will never extinguish fires, and will occasionally go on random fire starting sprees. {PAWN_pronoun} will be happy around flames, and happier when wielding an incendiary weapon. -->
+  <Pyromaniac.degreeDatas.pyromaniac.description>{PAWN_gender ? يعشق : تعشق} {PAWN_nameDef} النار. {PAWN_gender ? لن يطفئ : لن تطفئ} {PAWN_pronoun} الحرائق أبداً، {PAWN_gender ? وسيبدأ : وستبدأ} أحياناً بإشعال النيران عشوائياً. {PAWN_gender ? يسعد : تسعد} {PAWN_pronoun} بوجود النيران، {PAWN_gender ? ويسعد : وتسعد} أكثر عند حملـ{PAWN_possessive} سلاحاً حارقاً.</Pyromaniac.degreeDatas.pyromaniac.description>
+  
+  <!-- EN: quick sleeper -->
+  <QuickSleeper.degreeDatas.quick_sleeper.label>سريع النوم</QuickSleeper.degreeDatas.quick_sleeper.label>
+  <!-- EN: quick sleeper -->
+  <QuickSleeper.degreeDatas.quick_sleeper.labelFemale>سريعة النوم</QuickSleeper.degreeDatas.quick_sleeper.labelFemale>
+  <!-- EN: {PAWN_nameDef} doesn't need as much sleep as the average person. Whether {PAWN_pronoun}'s sleeping on a bed or on the ground, {PAWN_pronoun} will be fully rested in about two thirds the usual time. -->
+  <QuickSleeper.degreeDatas.quick_sleeper.description>{PAWN_gender ? لا يحتاج : لا تحتاج} {PAWN_nameDef} إلى قدر النوم الذي يحتاجه الشخص العادي. سواء {PAWN_gender ? نام : نامت} {PAWN_pronoun} على سرير أو على الأرض، {PAWN_gender ? فسيحصل : فستحصل} {PAWN_pronoun} على راحة كاملة في حوالي ثلثي الوقت المعتاد.</QuickSleeper.degreeDatas.quick_sleeper.description>
+  
+  <!-- EN: slow learner -->
+  <SlowLearner.degreeDatas.slow_learner.label>بطيء التعلم</SlowLearner.degreeDatas.slow_learner.label>
+  <!-- EN: slow learner -->
+  <SlowLearner.degreeDatas.slow_learner.labelFemale>بطيئة التعلم</SlowLearner.degreeDatas.slow_learner.labelFemale>
+  <!-- EN: {PAWN_nameDef} is slow on the uptake. {PAWN_pronoun} learns much slower than others. -->
+  <SlowLearner.degreeDatas.slow_learner.description>{PAWN_gender ? بطيء : بطيئة} {PAWN_nameDef} في الفهم. {PAWN_gender ? يتعلم : تتعلم} {PAWN_pronoun} ببطء أشد كثيراً من الآخرين.</SlowLearner.degreeDatas.slow_learner.description>
+  
+  <!-- EN: too smart -->
+  <TooSmart.degreeDatas.too_smart.label>شديد الذكاء</TooSmart.degreeDatas.too_smart.label>
+  <!-- EN: too smart -->
+  <TooSmart.degreeDatas.too_smart.labelFemale>شديدة الذكاء</TooSmart.degreeDatas.too_smart.labelFemale>
+  <!-- EN: {PAWN_nameDef} is too smart for {PAWN_possessive} own good. {PAWN_pronoun} learns everything much faster than everyone, but can be quite eccentric. -->
+  <TooSmart.degreeDatas.too_smart.description>ذكاء {PAWN_nameDef} يتجاوز حدود مصلحتـ{PAWN_possessive} الذاتية. {PAWN_gender ? يتعلم : تتعلم} {PAWN_pronoun} كل شيء أسرع بكثير من الجميع، لكنـ{PAWN_objective} قد {PAWN_gender ? يكون غريب : تكون غريبة} الأطوار.</TooSmart.degreeDatas.too_smart.description>
+  
+  <!-- EN: tortured artist -->
+  <TorturedArtist.degreeDatas.tortured_artist.label>فنان معذب</TorturedArtist.degreeDatas.tortured_artist.label>
+  <!-- EN: tortured artist -->
+  <TorturedArtist.degreeDatas.tortured_artist.labelFemale>فنانة معذبة</TorturedArtist.degreeDatas.tortured_artist.labelFemale>
+  <!-- EN: {PAWN_nameDef} feels alienated and misunderstood by other human beings. {PAWN_pronoun} will have a constant mood debuff, but gain a chance (50%) to get a creativity inspiration after a mental break. -->
+  <TorturedArtist.degreeDatas.tortured_artist.description>{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بالغربة وسوء الفهم من قبل البشر الآخرين. {PAWN_gender ? يعاني : تعاني} {PAWN_pronoun} من عقوبة مزاجية دائمة، لكنـ{PAWN_objective} {PAWN_gender ? يحصل : تحصل} على فرصة (50%) لإلهام إبداعي بعد انهيار عقلي.</TorturedArtist.degreeDatas.tortured_artist.description>
+  <!-- EN: As a suffering tortured artist, [PAWN_nameIndef] has experienced an inspiration. -->
+  <TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>كـ{PAWN_gender ? فنان معذب يعاني : فنانة معذبة تعاني}، {PAWN_gender ? اختبر : اختبرت} [PAWN_nameIndef] إلهاماً.</TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>
+  
+  <!-- EN: tough -->
+  <Tough.degreeDatas.tough.label>صلب</Tough.degreeDatas.tough.label>
+  <!-- EN: tough -->
+  <Tough.degreeDatas.tough.labelFemale>صلبة</Tough.degreeDatas.tough.labelFemale>
+  <!-- EN: {PAWN_nameDef} has thick skin, dense flesh, and durable bones. {PAWN_pronoun} takes much less damage than other people from the same blows. {PAWN_pronoun} is extremely hard to kill. -->
+  <Tough.degreeDatas.tough.description>{PAWN_gender ? يمتاز : تمتاز} {PAWN_nameDef} بسمك جلد{PAWN_possessive} وكثافة لحمـ{PAWN_possessive} وصلابة عظامـ{PAWN_possessive}. {PAWN_gender ? يتلقى : تتلقى} {PAWN_pronoun} ضرراً أقل بكثير من الآخرين من نفس الضربات. {PAWN_gender ? ويظل : وتظل} {PAWN_pronoun} {PAWN_gender ? عصياً : عصية} على القتل إلى أقصى حد.</Tough.degreeDatas.tough.description>
+  
+  <!-- EN: body modder -->
+  <Transhumanist.degreeDatas.body_modder.label>معدّل جسمي</Transhumanist.degreeDatas.body_modder.label>
+  <!-- EN: body modder -->
+  <Transhumanist.degreeDatas.body_modder.labelFemale>معدّلة جسمية</Transhumanist.degreeDatas.body_modder.labelFemale>
+  <!-- EN: {PAWN_nameDef} feels limited in {PAWN_possessive} feeble human body. {PAWN_pronoun} often dreams of being enhanced with artificial body parts or xenogenetics. -->
+  <Transhumanist.degreeDatas.body_modder.description>{PAWN_gender ? يشعر : تشعر} {PAWN_nameDef} بأن جسمـ{PAWN_possessive} البشري الضعيف مقيد لـ{PAWN_objective}. كثيراً ما {PAWN_gender ? يحلم : تحلم} {PAWN_pronoun} بتعزيزه بأطراف اصطناعية أو مورثات دخيلة.</Transhumanist.degreeDatas.body_modder.description>
+  
+  <!-- EN: undergrounder -->
+  <Undergrounder.degreeDatas.undergrounder.label>متأقلم مع تحت الأرض</Undergrounder.degreeDatas.undergrounder.label>
+  <!-- EN: undergrounder -->
+  <Undergrounder.degreeDatas.undergrounder.labelFemale>متأقلمة مع تحت الأرض</Undergrounder.degreeDatas.undergrounder.labelFemale>
+  <!-- EN: {PAWN_nameDef} has no need to experience the outdoors or light. {PAWN_pronoun} will never feel cooped up or get cabin fever and is not bothered by darkness. However, {PAWN_nameDef} will be unhappy while outdoors. -->
+  <Undergrounder.degreeDatas.undergrounder.description>لا حاجة لـ{PAWN_nameDef} لتجربة الهواء الطلق أو الضوء. {PAWN_gender ? لا يشعر : لا تشعر} {PAWN_pronoun} أبداً بالاختناق أو حمى المكان المغلق ولا يزعجـ{PAWN_objective} الظلام. لكن، {PAWN_gender ? سيكون : ستكون} {PAWN_nameDef} {PAWN_gender ? تعيساً : تعيسة} إن {PAWN_gender ? كان : كانت} في العراء.</Undergrounder.degreeDatas.undergrounder.description>
+  
+  <!-- EN: wimp -->
+  <Wimp.degreeDatas.wimp.label>جبان</Wimp.degreeDatas.wimp.label>
+  <!-- EN: wimp -->
+  <Wimp.degreeDatas.wimp.labelFemale>جبانة</Wimp.degreeDatas.wimp.labelFemale>
+  <!-- EN: {PAWN_nameDef} is weak and cowardly. Even a little pain will immobilize {PAWN_objective}. -->
+  <Wimp.degreeDatas.wimp.description>{PAWN_gender ? ضعيف : ضعيفة} {PAWN_nameDef} {PAWN_gender ? وجبان : وجبانة}. حتى ألم بسيط سيشل حركتـ{PAWN_objective}.</Wimp.degreeDatas.wimp.description>
+  
+</LanguageData>

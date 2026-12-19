@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chopped stump -->
+  <ChoppedStump_Polluted.label>جذع مقطوع</ChoppedStump_Polluted.label>
+  <!-- EN: A stump left behind after a polluted tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Polluted.description>جذع تُرك بعد قطع شجرة ملوثة. يمكن استخراج الجذع لكنه ينتج القليل جداً من الخشب القابل للاستخدام. إذا تُرك في الخارج، سيتدهور الجذع بمرور الوقت.</ChoppedStump_Polluted.description>
+  
+  <!-- EN: gray grass -->
+  <Plant_GrayGrass.label>عشب رمادي</Plant_GrayGrass.label>
+  <!-- EN: Gray grass refers to a variety of species of wild toxin-adapted grass. It grows anywhere there is minimally-fertile polluted ground and the climate isn't overwhelming hostile. -->
+  <Plant_GrayGrass.description>يُطلق اسم العشب الرمادي على مجموعة متنوعة من أنواع العشب البري المتكيف مع السموم. وينمو في أي مكان توجد فيه أرض ملوثة ولو كانت ضئيلة الخصوبة، ما دام المناخ غير شديد العداء.</Plant_GrayGrass.description>
+  
+  <!-- EN: pebble cactus -->
+  <Plant_PebbleCactus.label>صبار حصوي</Plant_PebbleCactus.label>
+  <!-- EN: A small cactus that resembles a cluster of pebbles. It can only grow on polluted terrain. It yields a meager amount of woody fiber when harvested. -->
+  <Plant_PebbleCactus.description>صبار صغير يشبه عنقوداً من الحصى. لا ينمو إلا على الأرض الملوثة، وينتج كمية ضئيلة من الألياف الخشبية عند حصاده.</Plant_PebbleCactus.description>
+  
+  <!-- EN: rat palm tree -->
+  <Plant_RatPalm.label>نخلة الجرذ</Plant_RatPalm.label>
+  <!-- EN: A tree similar to a palm tree with dense surface roots. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_RatPalm.description>شجرة تشبه النخلة ذات جذور سطحية كثيفة. لا تنمو إلا على الأرض الملوثة، وتنتج كمية ضئيلة من الخشب عند حصادها.</Plant_RatPalm.description>
+  
+  <!-- EN: ripthorn -->
+  <Plant_Ripthorn.label>شوكة ممزقة</Plant_Ripthorn.label>
+  <!-- EN: A short toxin-adapted shrub that looks like a dense, tough tangle of thorny branches. Difficult to move through, it slows down anyone moving over it. It can only grow in polluted areas. -->
+  <Plant_Ripthorn.description>شجيرة قصيرة متكيفة مع السموم، تبدو كتشابك كثيف وقاسٍ من الأغصان الشائكة. يصعب السير عبرها، وهي تبطئ كل من يمر فوقها. ولا تنمو إلا في المناطق الملوثة.</Plant_Ripthorn.description>
+  
+  <!-- EN: gray pine tree -->
+  <Plant_TreeGrayPine.label>شجرة صنوبر رمادية</Plant_TreeGrayPine.label>
+  <!-- EN: A small toxin-adapted tree with twisted branches. It can only grow on polluted terrain, and yields a meager amount of wood when harvested. -->
+  <Plant_TreeGrayPine.description>شجرة صغيرة متكيفة مع السموم ذات أغصان ملتوية. لا تنمو إلا على الأرض الملوثة، وتنتج كمية ضئيلة من الخشب عند حصادها.</Plant_TreeGrayPine.description>
+  
+  <!-- EN: witchwood tree -->
+  <Plant_Witchwood.label>شجرة الساحرة</Plant_Witchwood.label>
+  <!-- EN: A small toxin-adapted tree with a twisted trunk. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_Witchwood.description>شجرة صغيرة متكيفة مع السموم ذات جذع ملتوٍ. لا تنمو إلا على الأرض الملوثة، وتنتج كمية ضئيلة من الخشب عند حصادها.</Plant_Witchwood.description>
+  
+  <!-- EN: smashed stump -->
+  <SmashedStump_Polluted.label>جذع محطم</SmashedStump_Polluted.label>
+  <!-- EN: The remnants of a polluted tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Polluted.description>بقايا شجرة ملوثة دُمّرت بفعل الضرر. إنها قبيحة. يمكن استخراج الجذع لكنه ينتج القليل جداً من الخشب القابل للاستخدام. إذا تُرك في الخارج، سيتدهور الجذع بمرور الوقت.</SmashedStump_Polluted.description>
+  
+</LanguageData>

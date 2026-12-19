@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod] the location of an alpha thrumbo.\n\nAlpha thrumbos are exceptionally rare creatures, believed by many to be mere fiction. Too wild for most to tame and too powerful for most to hunt, their horns are worth more than their weight in gold.</li>
+  -->
+  <OpportunitySite_AlphaThrumbo_Giver.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] موقع ألفا ثرمبو.\n\nألفا ثرمبو مخلوقات نادرة للغاية، يظن كثيرون أنها مجرد خرافة. فهي أجمح من أن يروضها معظم الناس، وأقوى من أن يصطادها معظمهم، وقرونها تساوي أكثر من وزنها ذهباً.</li>
+ </OpportunitySite_AlphaThrumbo_Giver.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->alpha thrumbo</li>
+  -->
+  <OpportunitySite_AlphaThrumbo_Giver.questNameRules.rulesStrings>
+    <li>questName->ألفا ثرمبو</li>
+ </OpportunitySite_AlphaThrumbo_Giver.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->alpha thrumbos</li>
+    <li>subject->thrumbos</li>
+    <li>subject->rare thrumbos</li>
+    <li>subject->rare animals</li>
+    <li>subject->legendary creatures</li>
+    <li>questMapFeature->drawing of a thrumbo</li>
+    <li>questMapFeature->sketch of an odd-looking thrumbo</li>
+    <li>questMapText->thrumbo habitat</li>
+    <li>questMapText->alpha thrumbo</li>
+    <li>questMapText->found the beast</li>
+    <li>questMapText->they are real</li>
+  -->
+  <OpportunitySite_AlphaThrumbo_Giver.questSubjectRules.rulesStrings>
+    <li>subject->ألفا ثرمبو</li>
+    <li>subject->ثرمبو</li>
+    <li>subject->ثرمبو نادر</li>
+    <li>subject->حيوانات نادرة</li>
+    <li>subject->مخلوقات أسطورية</li>
+    <li>questMapFeature->رسم لثرمبو</li>
+    <li>questMapFeature->رسم تخطيطي لثرمبو غريب المظهر</li>
+    <li>questMapText->موطن الثرمبو</li>
+    <li>questMapText->ألفا ثرمبو</li>
+    <li>questMapText->وجد الوحش</li>
+    <li>questMapText->إنهم حقيقيون</li>
+ </OpportunitySite_AlphaThrumbo_Giver.questSubjectRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_AlphaThrumbo_Giver.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>لقد اكتشفت</OpportunitySite_AlphaThrumbo_Giver.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_AlphaThrumbo_Giver.LetterLabelQuestExpired.slateRef>انتهت صلاحية المهمة: [resolvedQuestName]</OpportunitySite_AlphaThrumbo_Giver.LetterLabelQuestExpired.slateRef>
+  <!-- EN: Intercepted communications indicate the alpha thrumbo has moved on. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_AlphaThrumbo_Giver.LetterTextQuestExpired.slateRef>تشير الاتصالات المعترضة إلى أن ألفا ثرمبو قد رحل. انتهت صلاحية المهمة [resolvedQuestName].</OpportunitySite_AlphaThrumbo_Giver.LetterTextQuestExpired.slateRef>
+  
+</LanguageData>

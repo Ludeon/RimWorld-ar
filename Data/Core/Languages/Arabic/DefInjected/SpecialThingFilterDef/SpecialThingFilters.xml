@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: allow adult-only apparel -->
+  <AllowAdultOnlyApparel.label>السماح بملابس البالغين فقط</AllowAdultOnlyApparel.label>
+  <!-- EN: Allow clothing that can only be worn by adults. -->
+  <AllowAdultOnlyApparel.description>السماح بالملابس التي لا يمكن ارتداؤها إلا من قبل البالغين.</AllowAdultOnlyApparel.description>
+  
+  <!-- EN: allow biocoded apparel -->
+  <AllowBiocodedApparel.label>السماح بملابس ذات ترميز حيوي</AllowBiocodedApparel.label>
+  
+  <!-- EN: allow biocoded weapons -->
+  <AllowBiocodedWeapons.label>السماح بأسلحة ذات ترميز حيوي</AllowBiocodedWeapons.label>
+  
+  <!-- EN: animals -->
+  <AllowBookAnimals.label>الحيوانات</AllowBookAnimals.label>
+  <!-- EN: Allow books which teach animal-related skills. -->
+  <AllowBookAnimals.description>السماح بالكتب التي تعلّم مهارات متعلقة بالحيوانات.</AllowBookAnimals.description>
+  
+  <!-- EN: artistic -->
+  <AllowBookArtistic.label>الفن</AllowBookArtistic.label>
+  <!-- EN: Allow books which teach art skills. -->
+  <AllowBookArtistic.description>السماح بالكتب التي تعلّم مهارات الفن.</AllowBookArtistic.description>
+  
+  <!-- EN: construction -->
+  <AllowBookConstruction.label>البناء</AllowBookConstruction.label>
+  <!-- EN: Allow books which teach construction skills. -->
+  <AllowBookConstruction.description>السماح بالكتب التي تعلّم مهارات البناء.</AllowBookConstruction.description>
+  
+  <!-- EN: cooking -->
+  <AllowBookCooking.label>الطهي</AllowBookCooking.label>
+  <!-- EN: Allow books which teach cooking skills. -->
+  <AllowBookCooking.description>السماح بالكتب التي تعلّم مهارات الطهي.</AllowBookCooking.description>
+  
+  <!-- EN: crafting -->
+  <AllowBookCrafting.label>الصناعة</AllowBookCrafting.label>
+  <!-- EN: Allow books which teach crafting skills. -->
+  <AllowBookCrafting.description>السماح بالكتب التي تعلّم مهارات الصناعة.</AllowBookCrafting.description>
+  
+  <!-- EN: intellectual -->
+  <AllowBookIntellectual.label>الفكر</AllowBookIntellectual.label>
+  <!-- EN: Allow books which teach intellectual skills. -->
+  <AllowBookIntellectual.description>السماح بالكتب التي تعلّم المهارات الفكرية.</AllowBookIntellectual.description>
+  
+  <!-- EN: medical -->
+  <AllowBookMedicine.label>الطب</AllowBookMedicine.label>
+  <!-- EN: Allow books which teach medical skills. -->
+  <AllowBookMedicine.description>السماح بالكتب التي تعلّم المهارات الطبية.</AllowBookMedicine.description>
+  
+  <!-- EN: melee -->
+  <AllowBookMelee.label>الاشتباك</AllowBookMelee.label>
+  <!-- EN: Allow books which teach melee skills. -->
+  <AllowBookMelee.description>السماح بالكتب التي تعلّم مهارات الاشتباك.</AllowBookMelee.description>
+  
+  <!-- EN: mining -->
+  <AllowBookMining.label>التعدين</AllowBookMining.label>
+  <!-- EN: Allow books which teach mining skills. -->
+  <AllowBookMining.description>السماح بالكتب التي تعلّم مهارات التعدين.</AllowBookMining.description>
+  
+  <!-- EN: plants -->
+  <AllowBookPlants.label>النباتات</AllowBookPlants.label>
+  <!-- EN: Allow books which teach plant-related skills. -->
+  <AllowBookPlants.description>السماح بالكتب التي تعلّم مهارات متعلقة بالنباتات.</AllowBookPlants.description>
+  
+  <!-- EN: shooting -->
+  <AllowBookShooting.label>الرماية</AllowBookShooting.label>
+  <!-- EN: Allow books which teach shooting skills. -->
+  <AllowBookShooting.description>السماح بالكتب التي تعلّم مهارات الرماية.</AllowBookShooting.description>
+  
+  <!-- EN: social -->
+  <AllowBookSocial.label>الاجتماعي</AllowBookSocial.label>
+  <!-- EN: Allow books which teach social skills. -->
+  <AllowBookSocial.description>السماح بالكتب التي تعلّم المهارات الاجتماعية.</AllowBookSocial.description>
+  
+  <!-- EN: allow burnable -->
+  <AllowBurnableApparel.label>السماح بالقابل للحرق</AllowBurnableApparel.label>
+  
+  <!-- EN: allow burnable -->
+  <AllowBurnableWeapons.label>السماح بالقابل للحرق</AllowBurnableWeapons.label>
+  
+  <!-- EN: allow child-only apparel -->
+  <AllowChildOnlyApparel.label>السماح بملابس الأطفال فقط</AllowChildOnlyApparel.label>
+  <!-- EN: Allow clothing that can only be worn by children. -->
+  <AllowChildOnlyApparel.description>السماح بالملابس التي لا يمكن ارتداؤها إلا من قبل الأطفال.</AllowChildOnlyApparel.description>
+  
+  <!-- EN: allow colonist corpses -->
+  <AllowCorpsesColonist.label>السماح بجثث المستعمرين</AllowCorpsesColonist.label>
+  <!-- EN: Allow the dead bodies of colonists. -->
+  <AllowCorpsesColonist.description>السماح بجثث المستعمرين.</AllowCorpsesColonist.description>
+  
+  <!-- EN: allow stranger corpses -->
+  <AllowCorpsesStranger.label>السماح بجثث الغرباء</AllowCorpsesStranger.label>
+  <!-- EN: Allow the dead bodies of strangers and enemies. -->
+  <AllowCorpsesStranger.description>السماح بجثث الغرباء والأعداء.</AllowCorpsesStranger.description>
+  
+  <!-- EN: allow tainted apparel -->
+  <AllowDeadmansApparel.label>السماح بالملابس الملوثة</AllowDeadmansApparel.label>
+  <!-- EN: Allow clothing that was once worn by a corpse. Most humans find corpse-tainted clothing to be disturbing, and traders will not accept it. -->
+  <AllowDeadmansApparel.description>السماح بالملابس التي كان يرتديها جثة. معظم البشر يجدون الملابس الملوثة بالجثث مزعجة، والتجار لن يقبلوها.</AllowDeadmansApparel.description>
+  
+  <!-- EN: allow females -->
+  <AllowFemaleGender.label>السماح بالإناث</AllowFemaleGender.label>
+  <!-- EN: Allow female individuals. -->
+  <AllowFemaleGender.description>السماح بالأفراد الإناث.</AllowFemaleGender.description>
+  
+  <!-- EN: allow fresh -->
+  <AllowFresh.label>السماح بالطازج</AllowFresh.label>
+  <!-- EN: Allow organic things which haven't started to rot yet. -->
+  <AllowFresh.description>السماح بالأشياء العضوية التي لم تبدأ بالتعفن بعد.</AllowFresh.description>
+  
+  <!-- EN: allow large corpses -->
+  <AllowLargeCorpses.label>السماح بالجثث الكبيرة</AllowLargeCorpses.label>
+  <!-- EN: Allow large, dead bodies. -->
+  <AllowLargeCorpses.description>السماح بالجثث الكبيرة.</AllowLargeCorpses.description>
+  
+  <!-- EN: normal research -->
+  <AllowMainResearch.label>الأبحاث العادية</AllowMainResearch.label>
+  <!-- EN: Allow books which advance research of normal research projects. -->
+  <AllowMainResearch.description>السماح بالكتب التي تقدّم بحثاً لمشاريع البحث العادية.</AllowMainResearch.description>
+  
+  <!-- EN: allow males -->
+  <AllowMaleGender.label>السماح بالذكور</AllowMaleGender.label>
+  <!-- EN: Allow male individuals. -->
+  <AllowMaleGender.description>السماح بالأفراد الذكور.</AllowMaleGender.description>
+  
+  <!-- EN: allow non-biocoded apparel -->
+  <AllowNonBiocodedApparel.label>السماح بالملابس غير ذات ترميز حيوي</AllowNonBiocodedApparel.label>
+  
+  <!-- EN: allow non-biocoded weapons -->
+  <AllowNonBiocodedWeapons.label>السماح بالأسلحة غير ذات ترميز حيوي</AllowNonBiocodedWeapons.label>
+  
+  <!-- EN: allow non-burnable -->
+  <AllowNonBurnableApparel.label>السماح بغير القابل للحرق</AllowNonBurnableApparel.label>
+  
+  <!-- EN: allow non-burnable -->
+  <AllowNonBurnableWeapons.label>السماح بغير القابل للحرق</AllowNonBurnableWeapons.label>
+  
+  <!-- EN: allow clean apparel -->
+  <AllowNonDeadmansApparel.label>السماح بالملابس النظيفة</AllowNonDeadmansApparel.label>
+  <!-- EN: Allow clothing that was never worn by a corpse. Most humans find corpse-tainted clothing to be disturbing, and traders will not accept it. -->
+  <AllowNonDeadmansApparel.description>السماح بالملابس التي لم يرتدها جثة أبداً. معظم البشر يجدون الملابس الملوثة بالجثث مزعجة، والتجار لن يقبلوها.</AllowNonDeadmansApparel.description>
+  
+  <!-- EN: allow non-smeltable -->
+  <AllowNonSmeltableApparel.label>السماح بغير القابل للصهر</AllowNonSmeltableApparel.label>
+  
+  <!-- EN: allow non-smeltable -->
+  <AllowNonSmeltableWeapons.label>السماح بغير القابل للصهر</AllowNonSmeltableWeapons.label>
+  <AllowNonSmeltableWeapons.description>السماح بالأسلحة غير القابلة للصهر.</AllowNonSmeltableWeapons.description>
+  
+  <!-- EN: allow plant food -->
+  <AllowPlantFood.label>السماح بطعام النباتات</AllowPlantFood.label>
+  <!-- EN: Allow foods that are of quality equivalent to unharvested plants, like hay. -->
+  <AllowPlantFood.description>السماح بالأطعمة التي تعادل جودتها النباتات غير المحصودة، مثل التبن.</AllowPlantFood.description>
+  
+  <!-- EN: allow rotten -->
+  <AllowRotten.label>السماح بالمتعفن</AllowRotten.label>
+  <!-- EN: Allow organic things which have started to rot. -->
+  <AllowRotten.description>السماح بالأشياء العضوية التي بدأت تتعفن.</AllowRotten.description>
+  
+  <!-- EN: allow smeltable -->
+  <AllowSmeltable.label>السماح بالقابل للصهر</AllowSmeltable.label>
+  <AllowSmeltable.description>السماح بالأسلحة القابلة للصهر.</AllowSmeltable.description>
+  
+  <!-- EN: allow smeltable -->
+  <AllowSmeltableApparel.label>السماح بالقابل للصهر</AllowSmeltableApparel.label>
+  
+  <!-- EN: allow unfinished -->
+  <AllowUnfinished.label>السماح بغير المكتمل</AllowUnfinished.label>
+  <!-- EN: Allow unfinished items. -->
+  <AllowUnfinished.description>السماح بالعناصر غير المكتملة.</AllowUnfinished.description>
+  
+</LanguageData>

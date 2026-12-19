@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: controls -->
+  <Controls.label>أدوات التحكم</Controls.label>
+  
+  <!-- EN: fuel tank -->
+  <FuelStorage.label>خزان وقود</FuelStorage.label>
+  
+  <!-- EN: power cell -->
+  <PowerCell.label>خلية طاقة</PowerCell.label>
+  
+  <!-- EN: signal jammer -->
+  <SignalJammer.label>مشوّش إشارات</SignalJammer.label>
+  
+  <!-- EN: thruster -->
+  <Thruster.label>دافع</Thruster.label>
+  
+</LanguageData>

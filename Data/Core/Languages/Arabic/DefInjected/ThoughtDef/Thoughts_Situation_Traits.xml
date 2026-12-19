@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Situational, ThoughtWorker_Ascetic. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: ascetic has awful bedroom -->
+  <Ascetic.stages.ascetic_has_awful_bedroom.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مروعة</Ascetic.stages.ascetic_has_awful_bedroom.label>
+  <!-- EN: My bedroom is just how I want it to be. Very humble and simple. -->
+  <Ascetic.stages.ascetic_has_awful_bedroom.description>غرفة نومي كما أريدها تماماً. متواضعة وبسيطة جداً.</Ascetic.stages.ascetic_has_awful_bedroom.description>
+  <!-- EN: ascetic has dull bedroom -->
+  <Ascetic.stages.ascetic_has_dull_bedroom.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مملة</Ascetic.stages.ascetic_has_dull_bedroom.label>
+  <!-- EN: My bedroom is just how I want it to be. Very humble and simple. -->
+  <Ascetic.stages.ascetic_has_dull_bedroom.description>غرفة نومي كما أريدها تماماً. متواضعة وبسيطة جداً.</Ascetic.stages.ascetic_has_dull_bedroom.description>
+  <!-- EN: ascetic has mediocre bedroom -->
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم متوسطة</Ascetic.stages.ascetic_has_mediocre_bedroom.label>
+  <!-- EN: My bedroom is very humble and simple. I like it. -->
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.description>غرفة نومي متواضعة وبسيطة جداً. أحبها.</Ascetic.stages.ascetic_has_mediocre_bedroom.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-0.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-0.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-1.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-1.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-2.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-2.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-3.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-3.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-4.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-4.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-5.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-5.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.label>{PAWN_gender ? الزاهد لديه : الزاهدة لديها} غرفة نوم مبهرة</Ascetic.stages.ascetic_has_impressive_bedroom-6.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.description>لا أحب أن يكون لدي غرفة نوم مبهرة.</Ascetic.stages.ascetic_has_impressive_bedroom-6.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsCarryingRangedWeapon. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: brawler has ranged weapon -->
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>{PAWN_gender ? المشاجر لديه : المشاجرة لديها} سلاح بعيد المدى</BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>
+  <!-- EN: I hate shooting from a distance. I want to get up close and personal! -->
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>أكره الرماية من مسافة. أريد الاقتراب والقتال عن قرب!</BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NudistNude. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: constraining clothes -->
+  <ClothedNudist.stages.constraining_clothes.label>ملابس مقيدة</ClothedNudist.stages.constraining_clothes.label>
+  <!-- EN: I'm a nudist but I have to wear these clothes. It's not unbearable - but I still feel constrained and uncomfortable. -->
+  <ClothedNudist.stages.constraining_clothes.description>أنا من دعاة العري لكني {PAWN_gender ? مضطر : مضطرة} لارتداء هذه الملابس. ليس الأمر لا يطاق - لكني ما زلت أشعر بأني {PAWN_gender ? مقيد : مقيدة} و{PAWN_gender ? غير مرتاح : غير مرتاحة}.</ClothedNudist.stages.constraining_clothes.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Greedy. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-0.label>{PAWN_gender ? جشع : جشعة} من أجل غرفة نوم مبهرة</Greedy.stages.greedy_for_impressive_bedroom-0.label>
+  <!-- EN: I'm greedy. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-0.description>أنا {PAWN_gender ? جشع : جشعة}. أريد غرفة نوم مبهرة حقاً.</Greedy.stages.greedy_for_impressive_bedroom-0.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-1.label>{PAWN_gender ? جشع : جشعة} من أجل غرفة نوم مبهرة</Greedy.stages.greedy_for_impressive_bedroom-1.label>
+  <!-- EN: I'm greedy. My room is pathetic! I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-1.description>أنا {PAWN_gender ? جشع : جشعة}. غرفتي مثيرة للشفقة! أريد غرفة نوم مبهرة حقاً.</Greedy.stages.greedy_for_impressive_bedroom-1.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-2.label>{PAWN_gender ? جشع : جشعة} من أجل غرفة نوم مبهرة</Greedy.stages.greedy_for_impressive_bedroom-2.label>
+  <!-- EN: I'm greedy. My room isn't nearly good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-2.description>أنا {PAWN_gender ? جشع : جشعة}. غرفتي ليست جيدة بما يكفي تقريباً. أريد غرفة نوم مبهرة حقاً.</Greedy.stages.greedy_for_impressive_bedroom-2.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-3.label>{PAWN_gender ? جشع : جشعة} من أجل غرفة نوم مبهرة</Greedy.stages.greedy_for_impressive_bedroom-3.label>
+  <!-- EN: I'm greedy. My room isn't good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-3.description>أنا {PAWN_gender ? جشع : جشعة}. غرفتي ليست جيدة بما يكفي. أريد غرفة نوم مبهرة حقاً.</Greedy.stages.greedy_for_impressive_bedroom-3.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-4.label>{PAWN_gender ? جشع : جشعة} من أجل غرفة نوم مبهرة</Greedy.stages.greedy_for_impressive_bedroom-4.label>
+  <!-- EN: I'm greedy. My room isn't quite good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-4.description>أنا {PAWN_gender ? جشع : جشعة}. غرفتي ليست جيدة تماماً بما يكفي. أريد غرفة نوم مبهرة حقاً.</Greedy.stages.greedy_for_impressive_bedroom-4.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NudistNude. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: happily nude -->
+  <HappyNude.stages.happily_nude.label>{PAWN_gender ? عريان : عريانة} بسعادة</HappyNude.stages.happily_nude.label>
+  <!-- EN: I'm nude and loving it! I feel so free and unconstrained and in touch with my surroundings! -->
+  <HappyNude.stages.happily_nude.description>أنا {PAWN_gender ? عريان : عريانة} وأحب ذلك! أشعر بحرية كبيرة وبلا قيود وعلى اتصال بمحيطي!</HappyNude.stages.happily_nude.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_BedroomJealous. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: jealous of {0}'s bedroom -->
+  <Jealous.stages.jealous_of_s_bedroom.label>{PAWN_gender ? غيور : غيورة} من غرفة نوم {0}</Jealous.stages.jealous_of_s_bedroom.label>
+  <!-- EN: I need to have the best one! -->
+  <Jealous.stages.jealous_of_s_bedroom.description>أحتاج للحصول على أفضلها!</Jealous.stages.jealous_of_s_bedroom.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Pain. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: masochist in minor pain -->
+  <MasochistPain.stages.masochist_in_minor_pain.label>{PAWN_gender ? ماسوشي : ماسوشية} بألم طفيف</MasochistPain.stages.masochist_in_minor_pain.label>
+  <!-- EN: Ow... Heh heh heh... I could get used to this! -->
+  <MasochistPain.stages.masochist_in_minor_pain.description>آه... هيه هيه هيه... يمكنني التعود على هذا!</MasochistPain.stages.masochist_in_minor_pain.description>
+  <!-- EN: masochist in serious pain -->
+  <MasochistPain.stages.masochist_in_serious_pain.label>{PAWN_gender ? ماسوشي : ماسوشية} بألم خطير</MasochistPain.stages.masochist_in_serious_pain.label>
+  <!-- EN: Ughhh... It hurts, but I love it! Keep it coming! -->
+  <MasochistPain.stages.masochist_in_serious_pain.description>أخ... يؤلمني، لكني أحبه! استمر!</MasochistPain.stages.masochist_in_serious_pain.description>
+  <!-- EN: masochist in intense pain -->
+  <MasochistPain.stages.masochist_in_intense_pain.label>{PAWN_gender ? ماسوشي : ماسوشية} بألم شديد</MasochistPain.stages.masochist_in_intense_pain.label>
+  <!-- EN: Ouch... I think something's broken... But what an exquisite feeling! -->
+  <MasochistPain.stages.masochist_in_intense_pain.description>أخ... أعتقد أن شيئاً ما مكسور... لكن يا له من شعور رائع!</MasochistPain.stages.masochist_in_intense_pain.description>
+  <!-- EN: masochist in mind-shattering pain -->
+  <MasochistPain.stages.masochist_in_mindshattering_pain.label>{PAWN_gender ? ماسوشي : ماسوشية} بألم مدمّر للعقل</MasochistPain.stages.masochist_in_mindshattering_pain.label>
+  <!-- EN: Ahhh... Am I in heaven? -->
+  <MasochistPain.stages.masochist_in_mindshattering_pain.description>آه... هل أنا في الجنة؟</MasochistPain.stages.masochist_in_mindshattering_pain.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsDayForNightOwl. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: night owl in daytime -->
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.label>بومة ليلية في النهار</NightOwlDuringTheDay.stages.night_owl_in_daytime.label>
+  <!-- EN: I don't like working during the day. -->
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.description>لا أحب العمل أثناء النهار.</NightOwlDuringTheDay.stages.night_owl_in_daytime.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsNightForNightOwl. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: night owl at night -->
+  <NightOwlDuringTheNight.stages.night_owl_at_night.label>بومة ليلية في الليل</NightOwlDuringTheNight.stages.night_owl_at_night.label>
+  <!-- EN: I feel much better at night. -->
+  <NightOwlDuringTheNight.stages.night_owl_at_night.description>أشعر بتحسن كبير في الليل.</NightOwlDuringTheNight.stages.night_owl_at_night.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_HasAddedBodyPart. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: body modder pleased -->
+  <ProsthophileHappy.stages.body_modder_pleased.label>{PAWN_gender ? معدل الجسم مسرور : معدلة الجسم مسرورة}</ProsthophileHappy.stages.body_modder_pleased.label>
+  <!-- EN: This artificial enhancement is cool. I want more. -->
+  <ProsthophileHappy.stages.body_modder_pleased.description>هذا التحسين الاصطناعي رائع. أريد المزيد.</ProsthophileHappy.stages.body_modder_pleased.description>
+  <!-- EN: body modder quite pleased -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.label>{PAWN_gender ? معدل الجسم مسرور : معدلة الجسم مسرورة} جداً</ProsthophileHappy.stages.body_modder_quite_pleased.label>
+  <!-- EN: Two artificial enhancements are better than one. I wish I had more. -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.description>تحسينان اصطناعيان أفضل من واحد. أتمنى لو كان لدي المزيد.</ProsthophileHappy.stages.body_modder_quite_pleased.description>
+  <!-- EN: body modder delighted -->
+  <ProsthophileHappy.stages.body_modder_delighted.label>{PAWN_gender ? معدل الجسم مبتهج : معدلة الجسم مبتهجة}</ProsthophileHappy.stages.body_modder_delighted.label>
+  <!-- EN: Three artificial enhancements, and my weak human flesh is receding. But I still want more machine power. -->
+  <ProsthophileHappy.stages.body_modder_delighted.description>ثلاثة تحسينات اصطناعية، ولحمي البشري الضعيف يتراجع. لكني ما زلت أريد المزيد من قوة الآلة.</ProsthophileHappy.stages.body_modder_delighted.description>
+  <!-- EN: body modder enchanted -->
+  <ProsthophileHappy.stages.body_modder_enchanted.label>{PAWN_gender ? معدل الجسم مفتون : معدلة الجسم مفتونة}</ProsthophileHappy.stages.body_modder_enchanted.label>
+  <!-- EN: Four artificial enhancements and I am becoming more than human. But there's still some flesh that needs replacing. -->
+  <ProsthophileHappy.stages.body_modder_enchanted.description>أربعة تحسينات اصطناعية وأنا أصبح أكثر من إنسان. لكن ما زال هناك بعض اللحم بحاجة للاستبدال.</ProsthophileHappy.stages.body_modder_enchanted.description>
+  <!-- EN: body modder overjoyed -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.label>{PAWN_gender ? معدل الجسم مغمور بالفرح : معدلة الجسم مغمورة بالفرح}</ProsthophileHappy.stages.body_modder_overjoyed.label>
+  <!-- EN: Five artificial enhancements! How could an enhanced being like me ever feel sad? -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.description>خمسة تحسينات اصطناعية! كيف يمكن لكائن معزز مثلي أن يشعر بالحزن؟</ProsthophileHappy.stages.body_modder_overjoyed.description>
+  <!-- EN: machine body is complete -->
+  <ProsthophileHappy.stages.machine_body_is_complete.label>الجسم الآلي مكتمل</ProsthophileHappy.stages.machine_body_is_complete.label>
+  <!-- EN: I asked for this. -->
+  <ProsthophileHappy.stages.machine_body_is_complete.description>لقد طلبت هذا.</ProsthophileHappy.stages.machine_body_is_complete.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_HasAddedBodyPart. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: body modder frustrated -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.label>{PAWN_gender ? معدل الجسم محبط : معدلة الجسم محبطة}</ProsthophileNoProsthetic.stages.body_modder_frustrated.label>
+  <!-- EN: Flesh is so limiting. I wish I had some kind of artificial body part. -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.description>اللحم محدود جداً. أتمنى لو كان لدي جزء جسم اصطناعي.</ProsthophileNoProsthetic.stages.body_modder_frustrated.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_HasAddedBodyPart. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: body purist squeamish -->
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.label>{PAWN_gender ? نقي الجسم شديد الحساسية : نقية الجسم شديدة الحساسية}</ProsthophobeUnhappy.stages.body_purist_squeamish.label>
+  <!-- EN: I hate having this unnatural enhancement. I feel filthy! -->
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.description>أكره وجود هذا التحسين غير الطبيعي. أشعر بالقذارة!</ProsthophobeUnhappy.stages.body_purist_squeamish.description>
+  <!-- EN: body purist disgusted -->
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.label>{PAWN_gender ? نقي الجسم مشمئز : نقية الجسم مشمئزة}</ProsthophobeUnhappy.stages.body_purist_disgusted.label>
+  <!-- EN: Two artificial enhancements are sullying my natural, pure body. It makes me sick to think of it. -->
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.description>تحسينان اصطناعيان يلوثان جسمي الطبيعي النقي. يجعلني أمرض التفكير في ذلك.</ProsthophobeUnhappy.stages.body_purist_disgusted.description>
+  <!-- EN: body purist violated -->
+  <ProsthophobeUnhappy.stages.body_purist_violated.label>{PAWN_gender ? نقي الجسم منتهك : نقية الجسم منتهكة}</ProsthophobeUnhappy.stages.body_purist_violated.label>
+  <!-- EN: Three artificial enhancements violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me. -->
+  <ProsthophobeUnhappy.stages.body_purist_violated.description>ثلاثة تحسينات اصطناعية تنتهك لحم جسمي النقي. أرتعش عندما أفكر في ذلك... وهذه الأشياء ترتعش معي.</ProsthophobeUnhappy.stages.body_purist_violated.description>
+  <!-- EN: body purist horrified -->
+  <ProsthophobeUnhappy.stages.body_purist_horrified.label>{PAWN_gender ? نقي الجسم مرعوب : نقية الجسم مرعوبة}</ProsthophobeUnhappy.stages.body_purist_horrified.label>
+  <!-- EN: I have four artificial enhancements; it's like I'm becoming a robot. What a horrifying sensation. -->
+  <ProsthophobeUnhappy.stages.body_purist_horrified.description>لدي أربعة تحسينات اصطناعية؛ أشعر وكأنني أصبح روبوتاً. يا له من إحساس مرعب.</ProsthophobeUnhappy.stages.body_purist_horrified.description>
+  <!-- EN: body purist nightmare -->
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.label>كابوس نقي الجسم</ProsthophobeUnhappy.stages.body_purist_nightmare.label>
+  <!-- EN: Five artificial enhancements... Is there anything left of me? Or am I just a robot that thinks it's human? -->
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.description>خمسة تحسينات اصطناعية... هل تبقى مني شيء؟ أم أنا مجرد روبوت يعتقد أنه بشر؟</ProsthophobeUnhappy.stages.body_purist_nightmare.description>
+  <!-- EN: I have become what I hate -->
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>لقد أصبحت ما أكرهه</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>
+  <!-- EN: I asked for the exact opposite of this! -->
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>لقد طلبت العكس تماماً لهذا!</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsCarryingIncendiaryWeapon. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: pyromaniac has incendiary weapon -->
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>{PAWN_gender ? مهووس الحرائق لديه : مهووسة الحرائق لديها} سلاح حارق</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>
+  <!-- EN: It makes me think of flame and fire. I can't wait to use it. -->
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>يجعلني أفكر في اللهب والنار. لا أستطيع الانتظار لاستخدامه.</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>
+  
+  <!-- EN: beautiful fire -->
+  <PyromaniacNearFire.stages.beautiful_fire.label>نار جميلة</PyromaniacNearFire.stages.beautiful_fire.label>
+  <!-- EN: The sinuous flame dances, warm like love, bright like freedom, all-consuming. -->
+  <PyromaniacNearFire.stages.beautiful_fire.description>اللهب المتموج يرقص، دافئ كالحب، مشرق كالحرية، ملتهم كل شيء.</PyromaniacNearFire.stages.beautiful_fire.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsIndoorsForUndergrounder. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: undergrounder indoors -->
+  <UndergrounderIndoors.stages.undergrounder_indoors.label>{PAWN_gender ? ساكن : ساكنة} تحت الأرض في الداخل</UndergrounderIndoors.stages.undergrounder_indoors.label>
+  <!-- EN: I like working or simply being indoors. -->
+  <UndergrounderIndoors.stages.undergrounder_indoors.description>أحب العمل أو ببساطة التواجد في الداخل.</UndergrounderIndoors.stages.undergrounder_indoors.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsOutdoorsForUndergrounder. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: undergrounder outdoors -->
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.label>{PAWN_gender ? ساكن : ساكنة} تحت الأرض في الخارج</UndergrounderOutdoors.stages.undergrounder_outdoors.label>
+  <!-- EN: I don't like being outside. I want to get back to the underground. -->
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.description>لا أحب التواجد في الخارج. أريد العودة إلى تحت الأرض.</UndergrounderOutdoors.stages.undergrounder_outdoors.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_IsUndergroundForUndergrounder. Label: {REASON} {PAWN}. Description: {PAWN} -->
+  <!-- EN: underground -->
+  <UndergrounderUnderground.stages.underground.label>تحت الأرض</UndergrounderUnderground.stages.underground.label>
+  <!-- EN: I love working or simply being in the underground. -->
+  <UndergrounderUnderground.stages.underground.description>أحب العمل أو ببساطة التواجد تحت الأرض.</UndergrounderUnderground.stages.underground.description>
+  
+</LanguageData>

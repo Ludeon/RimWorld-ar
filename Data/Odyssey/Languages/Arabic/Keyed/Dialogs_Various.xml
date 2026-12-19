@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Grav engine/substructrues -->
+  <!-- EN: Are you sure you want to launch?\n\nYour current map, as well as anything not on gravship substructure, will be permanently lost. The launch process is destructive, meaning you won't be able to return. Build a grav anchor to prevent this map from being destroyed. -->
+  <ConfirmGravEngineLaunch>هل أنت متأكد من رغبتك في الإطلاق؟\n\nستُفقد خريطتك الحالية نهائياً، وكذلك كل ما ليس على البنية التحتية لسفينة الجاذبية. الإطلاق عملية تدميرية، أي أنك لن تتمكن من العودة. ابنِ مرساة جاذبية لمنع تدمير هذه الخريطة.</ConfirmGravEngineLaunch>
+  <!-- EN: Warning -->
+  <GravEngineWarning>تحذير</GravEngineWarning>
+  <!-- EN: The following people will be left behind -->
+  <PeopleWillBeLeftBehind>سيُترك الأشخاص التاليون خلفك</PeopleWillBeLeftBehind>
+  <!-- EN: The following will be left behind -->
+  <AnimalsWillBeLeftBehind>ستُترك الحيوانات التالية خلفك</AnimalsWillBeLeftBehind>
+  <!-- EN: The following people and animals from another faction will be taken with you. This will upset their faction, potentially turning them hostile -->
+  <PawnsKidnappedOnGravship>سيُؤخذ معك الأشخاص والحيوانات التالية من فصيل آخر. سيُغضب ذلك فصيلهم، وقد يتحول إلى عدو لك</PawnsKidnappedOnGravship>
+  <!-- EN: The following buildings are not fully on the gravship and will be left behind -->
+  <BuildingsWillBeLeftBehind>المباني التالية ليست بكاملها على سفينة الجاذبية وستُترك خلفك</BuildingsWillBeLeftBehind>
+  <!-- EN: Some substructure has invalid placement and will be left behind -->
+  <SubstructureWillBeLeftBehind>بعض أجزاء البنية التحتية في موضع غير صالح وستُترك خلفك</SubstructureWillBeLeftBehind>
+  <!-- EN: Disconnected from grav engine -->
+  <DisconnectedSubstructure>منفصل عن محرك الجاذبية</DisconnectedSubstructure>
+  <!-- EN: Under rock roof -->
+  <SubstructureUnderRockRoof>تحت سقف صخري</SubstructureUnderRockRoof>
+  <!-- EN: Out of range -->
+  <SubstructureOutsideFootprint>خارج النطاق</SubstructureOutsideFootprint>
+
+  <!-- EN: {0} has high hopes for your new gravship and wants to christen it with a good name. What should your gravship be called? -->
+  <NamePlayerGravshipMessage>لدى {0} آمال كبيرة بشأن سفينة الجاذبية الجديدة، ورغبة في تدشينها باسم لائق. ماذا ستسمي سفينة الجاذبية؟</NamePlayerGravshipMessage>
+  <!-- EN: The gravship is now known as {0}. -->
+  <PlayerGravshipGainsName>أصبحت سفينة الجاذبية تُعرف الآن باسم {0}.</PlayerGravshipGainsName>
+  <!-- EN: That name isn't valid. -->
+  <PlayerGravshipNameIsInvalid>هذا الاسم غير صالح.</PlayerGravshipNameIsInvalid>
+
+  <!-- EN: Force visitors to leave -->
+  <GravshipForceVisitorsToLeaveLabel>إجبار الزوار على المغادرة</GravshipForceVisitorsToLeaveLabel>
+  <!-- EN: Wait for all visitors to leave the gravship before launching. This won’t affect enemies, prisoners, or downed visitors. -->
+  <GravshipForceVisitorsToLeaveTooltip>انتظر حتى يغادر جميع الزوار سفينة الجاذبية قبل الإطلاق. لن يؤثر هذا على الأعداء أو السجناء أو الزوار العاجزين عن الحركة.</GravshipForceVisitorsToLeaveTooltip>
+  <!-- EN: Board colony animals -->
+  <GravshipBoardColonyAnimalsLabel>إركاب حيوانات المستعمرة</GravshipBoardColonyAnimalsLabel>
+  <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyAnimalsTooltip>إصدار أمر لجميع حيوانات المستعمرة بصعود سفينة الجاذبية. لن تنطلق السفينة حتى تصعد جميعها.</GravshipBoardColonyAnimalsTooltip>
+  <!-- EN: Board colony mechanoids -->
+  <GravshipBoardColonyMechsLabel>إركاب ميكانويدات المستعمرة</GravshipBoardColonyMechsLabel>
+  <!-- EN: Order all colony mechanoids to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyMechsTooltip>إصدار أمر لجميع ميكانويدات المستعمرة بصعود سفينة الجاذبية. لن تنطلق السفينة حتى تصعد جميعها.</GravshipBoardColonyMechsTooltip>
+
+  <!-- EN: {0} are hostile. If you land here they will attack you. -->
+  <ConfirmLandOnHostileFactionBase>فصيل {0} معادٍ لك. إذا هبطت هنا فسيهاجمك أفراده.</ConfirmLandOnHostileFactionBase>
+  <!-- EN: Landing here will be seen as an aggressive act by {0}. They will become hostile and attack. -->
+  <ConfirmLandOnNeutralFactionBase>سيُعدّ هبوطك هنا عملاً عدوانياً من فصيل {0}، وسيصبح أفراده أعداءً ويهاجمونك.</ConfirmLandOnNeutralFactionBase>
+
+  <!-- EN: Land here anyway? -->
+  <ConfirmLand>هل تريد الهبوط هنا رغم ذلك؟</ConfirmLand>
+
+  <!-- EN: Orbital locations are dangerous. Make sure you're prepared:\n - Equip your colonists with vacsuits or other advanced armors.\n - Plan your return trip. Living in orbit for extended periods is extremely challenging. -->
+  <OrbitalWarning>المواقع المدارية خطيرة. تأكد من جاهزيتك:\n - زوّد مستعمريك ببدلات فراغ أو دروع متقدمة أخرى.\n - خطط لرحلة العودة؛ فالعيش في المدار لفترات طويلة بالغ الصعوبة.</OrbitalWarning>
+  <!-- EN: Prepare your gravship for orbit:\n- Use airtight walls and doors.\n- Ensure rooms are well heated and fully roofed.\n- Construct oxygen pumps. -->
+  <OrbitalWarning_Gravship>جهز سفينة الجاذبية للمدار:\n- استخدم جدراناً وأبواباً محكمة الإغلاق.\n- تأكد من تدفئة الغرف جيداً وتسقيفها بالكامل.\n- ابنِ مضخات أكسجين.</OrbitalWarning_Gravship>
+  <!-- EN: Warning -->
+  <OrbitalWarning_Warning>تحذير</OrbitalWarning_Warning>
+  <!-- EN: Some exterior walls or doors are not airtight. -->
+  <OrbitalWarning_Vacuum>بعض الجدران أو الأبواب الخارجية ليست محكمة الإغلاق.</OrbitalWarning_Vacuum>
+  <!-- EN: No functional heat sources. -->
+  <OrbitalWarning_NoHeatSources>لا توجد مصادر تدفئة صالحة للعمل.</OrbitalWarning_NoHeatSources>
+  <!-- EN: Few functional heat sources -->
+  <OrbitalWarning_FewHeatSources>مصادر التدفئة الصالحة للعمل قليلة</OrbitalWarning_FewHeatSources>
+  <!-- EN: No functional oxygen pumps. -->
+  <OrbitalWarning_NoOxygenPumps>لا توجد مضخات أكسجين صالحة للعمل.</OrbitalWarning_NoOxygenPumps>
+  <!-- EN: Few functional oxygen pumps -->
+  <OrbitalWarning_FewOxygenPumps>مضخات الأكسجين الصالحة للعمل قليلة</OrbitalWarning_FewOxygenPumps>
+
+  <!-- EN: The shuttle does not have enough fuel to return from this destination. It may be stranded.\n\nYou currently have {0} fuel but need {1} fuel for a return flight.\n\nAre you sure you want to continue? -->
+  <ConfirmShuttleNotEnoughFuelToReturn>لا يملك المكوك وقوداً كافياً للعودة من هذه الوجهة، وقد يعلق هناك.\n\nلديك حالياً {0} من الوقود، لكنك تحتاج إلى {1} لرحلة العودة.\n\nهل أنت متأكد من رغبتك في المتابعة؟</ConfirmShuttleNotEnoughFuelToReturn>
+  <!-- EN: Caravan is immobile due to shuttle -->
+  <CaravanMovementSpeedShuttle>القافلة غير قادرة على الحركة بسبب المكوك</CaravanMovementSpeedShuttle>
+  <!-- EN: Refuel {0}x chemfuel -->
+  <RefuelShuttleCount>تزويد بـ {0}x من الوقود الكيميائي</RefuelShuttleCount>
+  <!-- EN: Zoom range (gravship) {0} -->
+  <ZoomRangeGravshipCutscene>نطاق التقريب (سفينة الجاذبية) {0}</ZoomRangeGravshipCutscene>
+
+</LanguageData>

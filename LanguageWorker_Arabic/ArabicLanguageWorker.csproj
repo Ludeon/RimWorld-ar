@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Arabic language worker for RimWorld.
+
+      dotnet build -c Release        builds the DLL and installs it into
+                                    Mods/ArabicSupport/1.6 and 1.7 Assemblies
+    dotnet run (in tests/)        runs the grammar tests (no RimWorld needed)
+
+    Target framework: net472, the same as the ArabicSupport DLLs this repository already ships.
+    RimWorld 1.5 loads the 1.6 folder (see Mods/ArabicSupport/LoadFolders.xml), 1.6 loads 1.6 and 1.7 loads 1.7,
+    so one DLL built against the 1.6 API is used by all three supported versions. Verse.LanguageWorker has the
+    same shape in 1.5.4104, 1.6.4871 and 1.7.5028 (checked against the Krafs reference assemblies), and the
+    only members used here are the public virtual ones that exist unchanged in all three.
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>ArabicLanguageWorker</AssemblyName>
+    <RootNamespace>ArabicLanguageWorker</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <Version>1.0.0</Version>
+    <Authors>Mushussu babylon</Authors>
+    <Product>RimWorld Arabic Language Worker</Product>
+    <Description>Arabic LanguageWorker for the RimWorld Arabic translation (plurals, duals, tamyiz).</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="ArabicGrammar.cs" />
+    <Compile Include="LanguageWorker_Arabic.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compile-time reference to the game assembly only: nothing is copied into the mod. -->
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- The mod folder ships prebuilt DLLs (the release zip is built from Mods/ as-is), so a normal build
+       installs the result next to ArabicSupport.dll in both supported version folders. -->
+  <Target Name="InstallIntoMod" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)"
+          DestinationFiles="$(MSBuildThisFileDirectory)../Mods/ArabicSupport/1.6/Assemblies/ArabicLanguageWorker.dll"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(TargetPath)"
+          DestinationFiles="$(MSBuildThisFileDirectory)../Mods/ArabicSupport/1.7/Assemblies/ArabicLanguageWorker.dll"
+          SkipUnchangedFiles="true" />
+    <Message Importance="high" Text="ArabicLanguageWorker.dll installed into Mods/ArabicSupport/1.6|1.7/Assemblies" />
+  </Target>
+
+</Project>

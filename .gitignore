@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ts/
+
+# Language worker build output (the shipped DLLs are in Mods/ArabicSupport/*/Assemblies)
+LanguageWorker_Arabic/bin/
+LanguageWorker_Arabic/obj/
+LanguageWorker_Arabic/tests/bin/
+LanguageWorker_Arabic/tests/obj/

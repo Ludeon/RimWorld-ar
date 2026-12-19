@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: archotech arm -->
+  <ArchotechArm.label>ذراع آركوتيكية</ArchotechArm.label>
+  <!-- EN: An installed archotech arm. It's strong enough to crush a thick hardwood branch in its hand, and precise enough to write a sonnet on a grain of rice. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <ArchotechArm.description>ذراع آركوتيكية مزروعة. إنها قوية بما يكفي لسحق غصن صلب بيدها، ودقيقة بما يكفي لكتابة قصيدة على حبة أرز. تبدو وكأنها لحم طبيعي، لكنها أصعب في التلف من البلاستيل. حتى لو تضررت، فهي تصلح نفسها مع مرور الوقت. أعمالها الداخلية لغز لكل العقول البشرية.</ArchotechArm.description>
+  <!-- EN: fist -->
+  <ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>قبضة</ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <!-- EN: an archotech arm -->
+  <ArchotechArm.labelNoun>ذراع آركوتيكية</ArchotechArm.labelNoun>
+  
+  <!-- EN: archotech eye -->
+  <ArchotechEye.label>عين آركوتيكية</ArchotechEye.label>
+  <!-- EN: An installed archotech eye. It perceives every type of electromagnetic radiation, including radio waves, infrared, light, x-rays, and gamma rays. Its visual acuity is precise enough to read handwriting from twenty meters away. It can emit various wavelengths of radiation like a flashlight, and has an internal subpersona AI which helps highlight useful visual information. Its internal workings are a mystery to human minds. -->
+  <ArchotechEye.description>عين آركوتيكية مزروعة. ترصد كل أنواع الإشعاع الكهرومغناطيسي، بما في ذلك الموجات الراديوية والأشعة تحت الحمراء والضوء والأشعة السينية وأشعة غاما. حدتها البصرية دقيقة كفاية لقراءة الكتابة اليدوية من على بعد عشرين متراً. يمكنها إصدار أطوال موجية متنوعة من الإشعاع مثل المصباح، ولديها ذكاء اصطناعي شبه شخصي داخلي يساعد في إبراز المعلومات البصرية المفيدة. أعمالها الداخلية لغز للعقول البشرية.</ArchotechEye.description>
+  <!-- EN: an archotech eye -->
+  <ArchotechEye.labelNoun>عين آركوتيكية</ArchotechEye.labelNoun>
+  
+  <!-- EN: archotech leg -->
+  <ArchotechLeg.label>ساق آركوتيكية</ArchotechLeg.label>
+  <!-- EN: An installed archotech leg. It looks and feels like natural flesh, but a pair of these can move the user as fast as a decent car, and it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <ArchotechLeg.description>ساق آركوتيكية مزروعة. تبدو وكأنها لحم طبيعي، لكن زوجاً منها يمكنه تحريك المستخدم بسرعة سيارة محترمة، وهي أصعب في التلف من البلاستيل. حتى لو تضررت، فهي تصلح نفسها مع مرور الوقت. أعمالها الداخلية لغز لكل العقول البشرية.</ArchotechLeg.description>
+  <!-- EN: an archotech leg -->
+  <ArchotechLeg.labelNoun>ساق آركوتيكية</ArchotechLeg.labelNoun>
+  
+</LanguageData>

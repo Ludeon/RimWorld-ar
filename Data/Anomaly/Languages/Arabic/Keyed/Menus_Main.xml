@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Anomaly -->
+  <DifficultyAnomalySection>الشذوذ</DifficultyAnomalySection>
+  <!-- EN: Anomaly threats -->
+  <Difficulty_AnomalyThreats_Label>تهديدات الشذوذ</Difficulty_AnomalyThreats_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related. -->
+  <Difficulty_AnomalyThreats_Info>تعديل النسبة المئوية للتهديدات الكبرى المتعلقة بالشذوذ.</Difficulty_AnomalyThreats_Info>
+  <!-- EN: Anomaly threats (inactive) -->
+  <Difficulty_AnomalyThreatsInactive_Label>تهديدات الشذوذ (غير نشطة)</Difficulty_AnomalyThreatsInactive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is not active. Only certain minor Anomaly incidents can occur when the monolith is inactive. -->
+  <Difficulty_AnomalyThreatsInactive_Info>تعديل النسبة المئوية للتهديدات الكبرى المتعلقة بالشذوذ عندما تكون المسلة غير نشطة. لا تحدث عندئذٍ سوى بعض حوادث الشذوذ البسيطة.</Difficulty_AnomalyThreatsInactive_Info>
+  <!-- EN: Anomaly threats (active) -->
+  <Difficulty_AnomalyThreatsActive_Label>تهديدات الشذوذ (نشطة)</Difficulty_AnomalyThreatsActive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is active. With the current settings:\n  - {0} of major threats will be Anomaly-related at monolith level 1 and 5\n  - {1} of major threats will be Anomaly-related at monolith levels 2-4 -->
+  <Difficulty_AnomalyThreatsActive_Info>تعديل النسبة المئوية للتهديدات الكبرى المتعلقة بالشذوذ عندما تكون المسلة نشطة. بالإعدادات الحالية:\n  - {0} من التهديدات الكبرى ستكون متعلقة بالشذوذ في المستويين 1 و5 من المسلة\n  - {1} من التهديدات الكبرى ستكون متعلقة بالشذوذ في المستويات 2-4</Difficulty_AnomalyThreatsActive_Info>
+  <!-- EN: Study efficiency -->
+  <Difficulty_StudyEfficiency_Label>كفاءة الدراسة</Difficulty_StudyEfficiency_Label>
+  <!-- EN: Add a multiplier to how much research is gained when studying unnatural entities. -->
+  <Difficulty_StudyEfficiency_Info>إضافة مضاعف لمقدار البحث المُكتسب عند دراسة الكيانات غير الطبيعية.</Difficulty_StudyEfficiency_Info>
+
+  <!-- EN: Child shamblers -->
+  <Difficulty_ChildShamblersAllowed_Label>مترنحون أطفال</Difficulty_ChildShamblersAllowed_Label>
+  <!-- EN: Reanimated child shamblers will sometimes appear. -->
+  <Difficulty_ChildShamblersAllowed_Info>ستظهر أحياناً جثث أطفال مترنحة مُعاد إحياؤها.</Difficulty_ChildShamblersAllowed_Info>
+  
+  <!-- EN: Anomaly settings -->
+  <AnomalySettings>إعدادات الشذوذ</AnomalySettings>
+  <!-- EN: Choose how you'd like to integrate Anomaly horror into your game: -->
+  <ChooseAnomalyPlaystyle>اختر كيفية دمج رعب الشذوذ في لعبتك:</ChooseAnomalyPlaystyle>
+  <!-- EN: Update Anomaly storyteller settings. These can be modified during the game -->
+  <CanBeEditedInStorytellerSettings>تعديل إعدادات راوي الشذوذ. يمكن تعديلها أثناء اللعب.</CanBeEditedInStorytellerSettings>
+  <!-- EN: Set to standard playstyle -->
+  <SetToStandardPlaystyle>ضبط على نمط اللعب القياسي</SetToStandardPlaystyle>
+
+</LanguageData>

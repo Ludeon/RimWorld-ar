@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] worked on factory assembly lines, putting together products with the help of robots. -->
+  <Assembler69.description>{PAWN_gender ? عمل : عملت} [PAWN_nameDef] على خطوط تجميع المصانع، {PAWN_gender ? مجمّعاً : مجمّعة} المنتجات بمساعدة الروبوتات.</Assembler69.description>
+  <!-- EN: assembler -->
+  <Assembler69.title>مُجمّع</Assembler69.title>
+  <Assembler69.titleFemale>مُجمّعة</Assembler69.titleFemale>
+  <!-- EN: assembler -->
+  <Assembler69.titleShort>مُجمّع</Assembler69.titleShort>
+  <Assembler69.titleShortFemale>مُجمّعة</Assembler69.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a dancer in a traditional ballet troupe. [PAWN_pronoun] mastered the ancient motions and entertained thousands. -->
+  <BalletDancer81.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? راقصاً : راقصة} في فرقة باليه تقليدية. {PAWN_gender ? أتقن : أتقنت} [PAWN_pronoun] الحركات القديمة {PAWN_gender ? وأمتع : وأمتعت} الآلاف.</BalletDancer81.description>
+  <!-- EN: ballet dancer -->
+  <BalletDancer81.title>راقص باليه</BalletDancer81.title>
+  <BalletDancer81.titleFemale>راقصة باليه</BalletDancer81.titleFemale>
+  <!-- EN: dancer -->
+  <BalletDancer81.titleShort>راقص</BalletDancer81.titleShort>
+  <!-- EN: ballerina -->
+  <BalletDancer81.titleShortFemale>راقصة باليه</BalletDancer81.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked on construction sites, building everyday structures according to [PAWN_possessive] boss' instructions. -->
+  <Builder96.description>{PAWN_gender ? عمل : عملت} [PAWN_nameDef] في مواقع البناء، {PAWN_gender ? مشيّداً : مشيّدة} هياكل يومية وفقاً لتعليمات رئيسـ[PAWN_possessive].</Builder96.description>
+  <!-- EN: builder -->
+  <Builder96.title>بنّاء</Builder96.title>
+  <Builder96.titleFemale>بنّاءة</Builder96.titleFemale>
+  <!-- EN: builder -->
+  <Builder96.titleShort>بنّاء</Builder96.titleShort>
+  <Builder96.titleShortFemale>بنّاءة</Builder96.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a psychic in the imperial church's psychic school.\n\n[PAWN_nameDef] trained [PAWN_possessive] mind to sense the collective emotions and impressions of the people. It was a way to touch the spirit of the empire. It was also a way to root out heretical trends in thought. -->
+  <ChurchPsychic98.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? وسيطاً نفسياً : وسيطة نفسية} في مدرسة النفسيين بالكنيسة الإمبراطورية.\n\n{PAWN_gender ? درّب : درّبت} [PAWN_nameDef] عقلـ[PAWN_possessive] لاستشعار المشاعر والانطباعات الجماعية للناس. كانت وسيلة للمس روح الإمبراطورية. وكانت أيضاً وسيلة لاستئصال التيارات الهرطقية في الفكر.</ChurchPsychic98.description>
+  <!-- EN: church psychic -->
+  <ChurchPsychic98.title>وسيط نفسي كنسي</ChurchPsychic98.title>
+  <ChurchPsychic98.titleFemale>وسيطة نفسية كنسية</ChurchPsychic98.titleFemale>
+  <!-- EN: psychic -->
+  <ChurchPsychic98.titleShort>وسيط نفسي</ChurchPsychic98.titleShort>
+  <ChurchPsychic98.titleShortFemale>وسيطة نفسية</ChurchPsychic98.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked in a very large office complex along with thousands of other suited drones.\n\nThe work itself consisted of endless organizational drudgery and pointless meetings, punctuated by the occasional performance review. -->
+  <CorporateDrone10.description>{PAWN_gender ? عمل : عملت} [PAWN_nameDef] في مجمع مكاتب كبير جداً مع آلاف من الموظفين الآليين الآخرين.\n\nكان العمل نفسه عبارة عن كدح تنظيمي لا ينتهي واجتماعات لا معنى لها، تتخللها مراجعة أداء عرضية.</CorporateDrone10.description>
+  <!-- EN: corporate drone -->
+  <CorporateDrone10.title>موظف آلي مؤسسي</CorporateDrone10.title>
+  <CorporateDrone10.titleFemale>موظفة آلية مؤسسية</CorporateDrone10.titleFemale>
+  <!-- EN: drone -->
+  <CorporateDrone10.titleShort>آلي</CorporateDrone10.titleShort>
+  <CorporateDrone10.titleShortFemale>آلية</CorporateDrone10.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a fixer for an energy corporation. [PAWN_pronoun] work required knowing when to push, when to pull, when to back down and when to strike. The job fit [PAWN_possessive] natural lack of empathy.\n\nWhile violence was unusual, [PAWN_nameDef] stayed prepared for anything. -->
+  <CorporateFixer36.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? مصلحاً : مصلحة} لشركة طاقة. تطلّب عملـ[PAWN_possessive] معرفة متى يضغط ومتى يسحب ومتى يتراجع ومتى يضرب. الوظيفة ناسبت افتقار[PAWN_possessive] الطبيعي للتعاطف.\n\nورغم أن العنف كان غير معتاد، {PAWN_gender ? بقي : بقيت} [PAWN_nameDef] {PAWN_gender ? مستعداً : مستعدة} لأي شيء.</CorporateFixer36.description>
+  <!-- EN: corporate fixer -->
+  <CorporateFixer36.title>مصلح شركاتي</CorporateFixer36.title>
+  <CorporateFixer36.titleFemale>مصلحة شركاتية</CorporateFixer36.titleFemale>
+  <!-- EN: fixer -->
+  <CorporateFixer36.titleShort>مصلح</CorporateFixer36.titleShort>
+  <CorporateFixer36.titleShortFemale>مصلحة</CorporateFixer36.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was the head servant in a royal house.\n\n[PAWN_pronoun] managed the other servants to ensure the lord's will was done, even before the lord knew what it was. -->
+  <HeadButler50.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? كبير : كبيرة} الخدم في بيت ملكي.\n\n{PAWN_gender ? أدار : أدارت} [PAWN_pronoun] الخدم الآخرين {PAWN_gender ? ليضمن : لتضمن} تنفيذ إرادة السيد، حتى قبل أن يعرف السيد ما هي.</HeadButler50.description>
+  <!-- EN: head butler -->
+  <HeadButler50.title>كبير الخدم</HeadButler50.title>
+  <HeadButler50.titleFemale>كبيرة الخدم</HeadButler50.titleFemale>
+  <!-- EN: butler -->
+  <HeadButler50.titleShort>مدير منزل</HeadButler50.titleShort>
+  <HeadButler50.titleShortFemale>مديرة منزل</HeadButler50.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a low-level servant in a royal house.\n\n[PAWN_pronoun] cleaned rooms and moved items as directed by the senior staff, while attempting to remain invisible to the lords and ladies of the house. -->
+  <HouseServant86.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? خادماً منخفض : خادمة منخفضة} المستوى في بيت ملكي.\n\n{PAWN_gender ? نظّف : نظّفت} [PAWN_pronoun] الغرف {PAWN_gender ? ونقل : ونقلت} العناصر حسب توجيهات كبار الموظفين، {PAWN_gender ? محاولاً : محاولة} البقاء {PAWN_gender ? غير مرئي : غير مرئية} للوردات والسيدات في المنزل.</HouseServant86.description>
+  <!-- EN: house servant -->
+  <HouseServant86.title>خادم منزلي</HouseServant86.title>
+  <HouseServant86.titleFemale>خادمة منزلية</HouseServant86.titleFemale>
+  <!-- EN: servant -->
+  <HouseServant86.titleShort>خادم</HouseServant86.titleShort>
+  <HouseServant86.titleShortFemale>خادمة</HouseServant86.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was an inquisitor in the imperial church's anti-heresy school.\n\n[PAWN_nameDef] hunted unorthodox thoughts wherever they could be found - art, music, code, even private conversations. Upon finding deviance, [PAWN_pronoun] exposed it to bring on the punishment of the collective. And [PAWN_pronoun] could always find the deviance if [PAWN_pronoun] looked hard enough. -->
+  <ImperialInquisitor53.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? محققاً : محققة} في مدرسة مكافحة الهرطقة بالكنيسة الإمبراطورية.\n\n{PAWN_gender ? طارد : طاردت} [PAWN_nameDef] الأفكار غير التقليدية أينما وُجدت - الفن، الموسيقى، الشيفرات، وحتى المحادثات الخاصة. عند العثور على انحراف، {PAWN_gender ? كشفه : كشفته} [PAWN_pronoun] {PAWN_gender ? ليجلب : لتجلب} عقاب الجماعة. {PAWN_gender ? وكان : وكانت} [PAWN_pronoun] {PAWN_gender ? قادراً : قادرة} دوماً على إيجاد الانحراف إذا {PAWN_gender ? بحث : بحثت} [PAWN_pronoun] بما فيه الكفاية.</ImperialInquisitor53.description>
+  <!-- EN: imperial inquisitor -->
+  <ImperialInquisitor53.title>محقق إمبراطوري</ImperialInquisitor53.title>
+  <ImperialInquisitor53.titleFemale>محققة إمبراطورية</ImperialInquisitor53.titleFemale>
+  <!-- EN: inquisitor -->
+  <ImperialInquisitor53.titleShort>محقق</ImperialInquisitor53.titleShort>
+  <!-- EN: inquisitress -->
+  <ImperialInquisitor53.titleShortFemale>محققة</ImperialInquisitor53.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a priest in the imperial church.\n\n[PAWN_pronoun] spent half [PAWN_possessive] time studying books to understand the relationship between God's aspects and the facets of [PAWN_possessive] society. The other half was spent preaching the evils of sloth and drink. -->
+  <ImperialPriest24.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? كاهناً : كاهنة} في الكنيسة الإمبراطورية.\n\n{PAWN_gender ? أمضى : أمضت} [PAWN_pronoun] نصف وقتـ[PAWN_possessive] في دراسة الكتب لفهم العلاقة بين أوجه الإله وجوانب مجتمعـ[PAWN_possessive]. {PAWN_gender ? وأمضى : وأمضت} النصف الآخر في الوعظ ضد شرور الكسل والشراب.</ImperialPriest24.description>
+  <!-- EN: imperial priest -->
+  <ImperialPriest24.title>كاهن إمبراطوري</ImperialPriest24.title>
+  <ImperialPriest24.titleFemale>كاهنة إمبراطورية</ImperialPriest24.titleFemale>
+  <!-- EN: priest -->
+  <ImperialPriest24.titleShort>كاهن</ImperialPriest24.titleShort>
+  <!-- EN: priestess -->
+  <ImperialPriest24.titleShortFemale>كاهنة</ImperialPriest24.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] carried mail on [PAWN_possessive] assigned routes. Sometimes [PAWN_pronoun] was even sent to deliver special packages to stylish corporate offices or mansions.\n\n[PAWN_nameDef] got pretty good at avoiding and fighting off angry dogs. -->
+  <Mailman2.description>{PAWN_gender ? نقل : نقلت} [PAWN_nameDef] البريد على طرقـ[PAWN_possessive] المحددة. أحياناً {PAWN_gender ? كان يُرسل : كانت تُرسل} [PAWN_pronoun] لتوصيل طرود خاصة إلى مكاتب أو قصور شركات أنيقة.\n\n{PAWN_gender ? أصبح : أصبحت} [PAWN_nameDef] {PAWN_gender ? جيداً : جيدة} جداً في تجنب ومقاتلة الكلاب الغاضبة.</Mailman2.description>
+  <!-- EN: mailman -->
+  <Mailman2.title>ساعي بريد</Mailman2.title>
+  <!-- EN: mail carrier -->
+  <Mailman2.titleFemale>ساعية بريد</Mailman2.titleFemale>
+  <!-- EN: mailman -->
+  <Mailman2.titleShort>ساعي بريد</Mailman2.titleShort>
+  <!-- EN: mailwoman -->
+  <Mailman2.titleShortFemale>ساعية بريد</Mailman2.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] managed the royal menagerie of a powerful family at their estate.\n\n[PAWN_nameDef]'s job saw [PAWN_pronoun] feeding elephants, tranquilizing lions, and training birds to display their plumage to titled visitors. -->
+  <MenagerieKeeper1.description>{PAWN_gender ? أدار : أدارت} [PAWN_nameDef] حديقة الحيوانات الملكية لعائلة قوية في ممتلكاتهم.\n\nشملت وظيفة [PAWN_nameDef] إطعام الفيلة، وتخدير الأسود، وتدريب الطيور لاستعراض ريشها للزوار ذوي الألقاب.</MenagerieKeeper1.description>
+  <!-- EN: menagerie keeper -->
+  <MenagerieKeeper1.title>حارس حديقة حيوانات ملكية</MenagerieKeeper1.title>
+  <MenagerieKeeper1.titleFemale>حارسة حديقة حيوانات ملكية</MenagerieKeeper1.titleFemale>
+  <!-- EN: zookeeper -->
+  <MenagerieKeeper1.titleShort>حارس حديقة حيوانات</MenagerieKeeper1.titleShort>
+  <MenagerieKeeper1.titleShortFemale>حارسة حديقة حيوانات</MenagerieKeeper1.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] crafted watches, medals, machined jewelry and other complex curios for royal patrons. -->
+  <OrnamentMaker56.description>{PAWN_gender ? صنع : صنعت} [PAWN_nameDef] الساعات والميداليات والمجوهرات المصنعة آلياً وغيرها من التحف المعقدة للرعاة الملكيين.</OrnamentMaker56.description>
+  <!-- EN: ornament maker -->
+  <OrnamentMaker56.title>صانع حلي</OrnamentMaker56.title>
+  <OrnamentMaker56.titleFemale>صانعة حلي</OrnamentMaker56.titleFemale>
+  <!-- EN: ornamenter -->
+  <OrnamentMaker56.titleShort>صانع حلي</OrnamentMaker56.titleShort>
+  <OrnamentMaker56.titleShortFemale>صانعة حلي</OrnamentMaker56.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a mining engineer for a major planetary mining corporation. [PAWN_pronoun] work kept [PAWN_objective] underground for weeks at a time, and [PAWN_pronoun] grew to appreciate the darkness. -->
+  <PlanetaryMiner64.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? مهندس : مهندسة} تعدين في شركة تعدين كوكبية كبرى. أبقا[PAWN_objective] عملـ[PAWN_possessive] تحت الأرض لأسابيع متواصلة، {PAWN_gender ? وصار : وصارت} [PAWN_pronoun] {PAWN_gender ? يقدّر : تقدّر} الظلام.</PlanetaryMiner64.description>
+  <!-- EN: planetary miner -->
+  <PlanetaryMiner64.title>عامل منجم كوكبي</PlanetaryMiner64.title>
+  <PlanetaryMiner64.titleFemale>عاملة منجم كوكبية</PlanetaryMiner64.titleFemale>
+  <!-- EN: miner -->
+  <PlanetaryMiner64.titleShort>عامل منجم</PlanetaryMiner64.titleShort>
+  <PlanetaryMiner64.titleShortFemale>عاملة منجم</PlanetaryMiner64.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] made meals for [PAWN_possessive] aristocratic patrons.\n\nOnly the finest food was acceptable, so [PAWN_nameDef] tended a small garden on the mansion grounds to get the freshest herbs and vegetables. [PAWN_pronoun] fell in love with the food [PAWN_objective]self. -->
+  <RoyalCook18.description>{PAWN_gender ? أعدّ : أعدّت} [PAWN_nameDef] وجبات لرعاتـ[PAWN_possessive] الأرستقراطيين.\n\nفقط أرقى الأطعمة كانت مقبولة، لذا {PAWN_gender ? اعتنى : اعتنت} [PAWN_nameDef] بحديقة صغيرة في أرض القصر للحصول على أطزج الأعشاب والخضروات. {PAWN_gender ? وقع : وقعت} [PAWN_pronoun] في حب الطعام نفسـ[PAWN_objective].</RoyalCook18.description>
+  <!-- EN: royal cook -->
+  <RoyalCook18.title>طباخ ملكي</RoyalCook18.title>
+  <RoyalCook18.titleFemale>طباخة ملكية</RoyalCook18.titleFemale>
+  <!-- EN: cook -->
+  <RoyalCook18.titleShort>طباخ</RoyalCook18.titleShort>
+  <RoyalCook18.titleShortFemale>طباخة</RoyalCook18.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a massage artist for an extended royal house. [PAWN_pronoun] serviced many members of the royal family, and their guests.\n\n[PAWN_nameDef] occasionally offered something extra, if the lord or lady was in the mood. Advancing in this line of work meant having refined social skills. -->
+  <RoyalMasseuse43.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? فنان : فنانة} تدليك لبيت ملكي ممتد. {PAWN_gender ? خدم : خدمت} [PAWN_pronoun] العديد من أفراد العائلة المالكة وضيوفهم.\n\n{PAWN_gender ? قدم : قدمت} [PAWN_nameDef] أحياناً شيئاً إضافياً، إذا كان اللورد أو السيدة في مزاج يسمح. التقدم في هذا المجال كان يتطلب مهارات اجتماعية راقية.</RoyalMasseuse43.description>
+  <!-- EN: royal masseuse -->
+  <RoyalMasseuse43.title>مدلك ملكي</RoyalMasseuse43.title>
+  <RoyalMasseuse43.titleFemale>مدلكة ملكية</RoyalMasseuse43.titleFemale>
+  <!-- EN: masseuse -->
+  <RoyalMasseuse43.titleShort>مدلك</RoyalMasseuse43.titleShort>
+  <RoyalMasseuse43.titleShortFemale>مدلكة</RoyalMasseuse43.titleShortFemale>
+  
+</LanguageData>

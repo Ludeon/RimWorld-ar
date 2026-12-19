@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_deityType->Creator of [all]</li>
+    <li>r_deityType->[adj] god</li>
+    <li>all->everything</li>
+    <li>all->all</li>
+    <li>all->the universe</li>
+    <li>adj->all-powerful</li>
+    <li>adj->omnipotent</li>
+    <li>adj->universal</li>
+  -->
+  <DietyTypeMakerAbrahamic.rulePack.rulesStrings>
+    <li>r_deityType(gender!=Female)->خالق [all]</li>
+    <li>r_deityType(gender==Female)->خالقة [all]</li>
+    <li>r_deityType(gender!=Female)->إله [adj]</li>
+    <li>r_deityType(gender==Female)->إلهة [adj]</li>
+    <li>all->كل شيء</li>
+    <li>all->الكل</li>
+    <li>all->الكون</li>
+    <li>adj(gender!=Female)->قادر على كل شيء</li>
+    <li>adj(gender==Female)->قادرة على كل شيء</li>
+    <li>adj(gender!=Female)->كلي القدرة</li>
+    <li>adj(gender==Female)->كلية القدرة</li>
+    <li>adj(gender!=Female)->كوني</li>
+    <li>adj(gender==Female)->كونية</li>
+ </DietyTypeMakerAbrahamic.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_deityName(p=3)->God</li>
+    <li>r_deityName->Christ-Lord</li>
+    <li>r_deityName->Christ</li>
+    <li>r_deityName->[color] Jesus</li>
+    <li>r_deityName->[color] Christ</li>
+  -->
+  <NamerDeityChristian.rulePack.rulesStrings>
+    <li>r_deityName(p=3)->الله</li>
+    <li>r_deityName->المسيح الرب</li>
+    <li>r_deityName->المسيح</li>
+    <li>r_deityName->[color] يسوع</li>
+    <li>r_deityName->[color] المسيح</li>
+ </NamerDeityChristian.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_deityName(p=8)->Allah</li>
+    <li>r_deityName->Al-Ilah</li>
+    <li>r_deityName->Ar-Rahman</li>
+    <li>r_deityName->Al-Malik</li>
+    <li>r_deityName->Al-Qudus</li>
+    <li>r_deityName->As-Salam</li>
+    <li>r_deityName->Al-Mumin</li>
+    <li>r_deityName->Al-Aziz</li>
+    <li>r_deityName->Al-Jabbar</li>
+    <li>r_deityName->Al-Khaliq</li>
+    <li>r_deityName->Al-Ghaffar</li>
+    <li>r_deityName->Al-Qahar</li>
+    <li>r_deityName->Al-Wahhab</li>
+    <li>r_deityName->Al-Fattah</li>
+    <li>r_deityName->Al-Alim</li>
+    <li>r_deityName->Al-Hakam</li>
+  -->
+  <NamerDeityIslamic.rulePack.rulesStrings>
+    <li>r_deityName(p=8)->الله</li>
+    <li>r_deityName->الإله</li>
+    <li>r_deityName->الرحمن</li>
+    <li>r_deityName->الملك</li>
+    <li>r_deityName->القدوس</li>
+    <li>r_deityName->السلام</li>
+    <li>r_deityName->المؤمن</li>
+    <li>r_deityName->العزيز</li>
+    <li>r_deityName->الجبار</li>
+    <li>r_deityName->الخالق</li>
+    <li>r_deityName->الغفار</li>
+    <li>r_deityName->القهار</li>
+    <li>r_deityName->الوهاب</li>
+    <li>r_deityName->الفتاح</li>
+    <li>r_deityName->العليم</li>
+    <li>r_deityName->الحكم</li>
+ </NamerDeityIslamic.rulePack.rulesStrings>
+  
+</LanguageData>

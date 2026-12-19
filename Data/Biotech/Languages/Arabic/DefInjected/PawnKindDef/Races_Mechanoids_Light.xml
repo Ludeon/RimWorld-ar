@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: agrihand -->
+  <Mech_Agrihand.label>يد زراعية</Mech_Agrihand.label>
+  <Mech_Agrihand.labelPlural>أيدٍ زراعية</Mech_Agrihand.labelPlural>
+  
+  <!-- EN: cleansweeper -->
+  <Mech_Cleansweeper.label>منظف</Mech_Cleansweeper.label>
+  <Mech_Cleansweeper.labelPlural>منظفون</Mech_Cleansweeper.labelPlural>
+  
+  <!-- EN: constructoid -->
+  <Mech_Constructoid.label>بنّاء</Mech_Constructoid.label>
+  <Mech_Constructoid.labelPlural>بناؤون</Mech_Constructoid.labelPlural>
+  
+  <!-- EN: fabricor -->
+  <Mech_Fabricor.label>صانع</Mech_Fabricor.label>
+  <Mech_Fabricor.labelPlural>صناع</Mech_Fabricor.labelPlural>
+  
+  <!-- EN: lifter -->
+  <Mech_Lifter.label>ناقل</Mech_Lifter.label>
+  <Mech_Lifter.labelPlural>ناقلون</Mech_Lifter.labelPlural>
+  
+  <!-- EN: militor -->
+  <Mech_Militor.label>ميليتور</Mech_Militor.label>
+  <Mech_Militor.labelPlural>ميليتورات</Mech_Militor.labelPlural>
+  
+  <!-- EN: paramedic -->
+  <Mech_Paramedic.label>مسعف</Mech_Paramedic.label>
+  <Mech_Paramedic.labelPlural>مسعفون</Mech_Paramedic.labelPlural>
+  
+  <!-- EN: war urchin -->
+  <Mech_WarUrchin.label>قنفذ الحرب</Mech_WarUrchin.label>
+  <!-- EN: war urchins -->
+  <Mech_WarUrchin.labelPlural>قنافذ الحرب</Mech_WarUrchin.labelPlural>
+  
+</LanguageData>

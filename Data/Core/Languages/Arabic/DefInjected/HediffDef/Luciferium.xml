@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: luciferium need -->
+  <LuciferiumAddiction.label>حاجة اللوسيفيريوم</LuciferiumAddiction.label>
+  <!-- EN: Luciferium mechanites in the body. Luciferium mechanites decohere over time; only regular doses of fresh luciferium can prevent this process.\n\nWithout luciferium, the mechanite decoherence will reach a critical state, causing the victim to go insane and die. -->
+  <LuciferiumAddiction.description>ميكانيتات اللوسيفيريوم في الجسم. تفقد ميكانيتات اللوسيفيريوم تماسكها مع مرور الوقت؛ فقط الجرعات المنتظمة من اللوسيفيريوم الطازج يمكنها منع هذه العملية.\n\nبدون اللوسيفيريوم، سيصل فقدان تماسك الميكانيتات إلى حالة حرجة، مما يؤدي إلى جنون المصاب وموته.</LuciferiumAddiction.description>
+  <LuciferiumAddiction.labelNoun>حاجة اللوسيفيريوم</LuciferiumAddiction.labelNoun>
+  <!-- EN: unmet -->
+  <LuciferiumAddiction.stages.unmet.label>غير مُلبّى</LuciferiumAddiction.stages.unmet.label>
+  
+  <!-- EN: luciferium -->
+  <LuciferiumHigh.label>لوسيفيريوم</LuciferiumHigh.label>
+  <!-- EN: Active luciferium mechanites in the body. They improve the body's functioning in all respects. However, if they are not regularly replenished with more doses of luciferium, they lose cohesion and drive the user insane. -->
+  <LuciferiumHigh.description>ميكانيتات لوسيفيريوم نشطة في الجسم. تحسن وظائف الجسم من جميع النواحي. لكن، إذا لم يتم تجديدها بانتظام بجرعات إضافية من اللوسيفيريوم، فإنها تفقد تماسكها وتدفع المستخدم للجنون.</LuciferiumHigh.description>
+  <LuciferiumHigh.labelNoun>لوسيفيريوم</LuciferiumHigh.labelNoun>
+  
+</LanguageData>

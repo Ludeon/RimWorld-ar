@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Biosculpting sickness -->
+  <BiosculptingSickness.label>مرض النحت الحيوي</BiosculptingSickness.label>
+  <!-- EN: The after-effects of an incomplete biosculpting cycle. It causes nausea, dizziness, and fuzzy thinking. -->
+  <BiosculptingSickness.description>الآثار اللاحقة لدورة نحت حيوي غير مكتملة. تسبب الغثيان والدوار والتفكير المشوش.</BiosculptingSickness.description>
+  
+  <!-- EN: blindfolded -->
+  <Blindfold.label>معصوب العينين</Blindfold.label>
+  <!-- EN: A blindfold is blocking this person's vision. -->
+  <Blindfold.description>عصابة العينين تحجب رؤية هذا الشخص.</Blindfold.description>
+  
+  <!-- EN: neural supercharge -->
+  <NeuralSupercharge.label>شحن عصبي فائق</NeuralSupercharge.label>
+  <!-- EN: An externally-induced increase in sensitivity and synchronicity of neurons. This boosts consciousness and learning rate at the cost of increased hunger. -->
+  <NeuralSupercharge.description>زيادة مستحثة خارجياً في حساسية وتزامن الخلايا العصبية. هذا يعزز الوعي ومعدل التعلم على حساب زيادة الجوع.</NeuralSupercharge.description>
+  
+  <!-- EN: torture crown -->
+  <TortureCrown.label>تاج التعذيب</TortureCrown.label>
+  <!-- EN: A crown-like headpiece with stubby spikes that poke the head uncomfortably. It is used to put the wearer in pain. -->
+  <TortureCrown.description>قطعة رأس تشبه التاج بمسامير قصيرة تنخز الرأس بشكل غير مريح. تُستخدم لوضع مرتديها في ألم.</TortureCrown.description>
+  
+  <!-- EN: work focus -->
+  <WorkFocus.label>تركيز العمل</WorkFocus.label>
+  <!-- EN: This person was energized by a ritual or event they participated in. The energy means they can now work harder. -->
+  <WorkFocus.description>نشّطه طقس أو حدث شارك فيه. وهذه الطاقة تمكّنه الآن من العمل بجهد أكبر.</WorkFocus.description>
+  
+</LanguageData>

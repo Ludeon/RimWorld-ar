@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: animals -->
+  <Animals.label>الحيوانات</Animals.label>
+  <!-- EN: Configure how the colony's tame animals should be treated. -->
+  <Animals.description>ضبط كيفية معاملة حيوانات المستعمرة الأليفة.</Animals.description>
+  
+  <!-- EN: architect -->
+  <Architect.label>مهندس</Architect.label>
+  <!-- EN: Designate where to build, farm, store items, and so on. -->
+  <Architect.description>تحديد أماكن البناء والزراعة وتخزين العناصر وغيرها.</Architect.description>
+  
+  <!-- EN: assign -->
+  <Assign.label>تخصيص</Assign.label>
+  <!-- EN: Assign behaviors to colonists like what they should wear, what drugs to take, or how to respond to enemies. -->
+  <Assign.description>تخصيص سلوكيات المستعمرين مثل ما يجب عليهم ارتداؤه، وما هي العقاقير التي يجب تناولها، أو كيفية الرد على الأعداء.</Assign.description>
+  
+  <!-- EN: factions -->
+  <Factions.label>فصائل</Factions.label>
+  <!-- EN: Review the other factions on this world and their relationships. -->
+  <Factions.description>مراجعة الفصائل الأخرى على هذا العالم وعلاقاتهم.</Factions.description>
+  
+  <!-- EN: history -->
+  <History.label>تاريخ</History.label>
+  <!-- EN: Review historical records. -->
+  <History.description>مراجعة السجلات التاريخية.</History.description>
+  
+  <!-- EN: inspect -->
+  <Inspect.label>فحص</Inspect.label>
+  
+  <!-- EN: menu -->
+  <Menu.label>قائمة</Menu.label>
+  <!-- EN: Change options, save, load, or quit the game. -->
+  <Menu.description>تغيير الخيارات، حفظ، تحميل، أو إنهاء اللعبة.</Menu.description>
+  
+  <!-- EN: quests -->
+  <Quests.label>مهام</Quests.label>
+  <!-- EN: View available, active, and historical quests. -->
+  <Quests.description>عرض المهام المتاحة والنشطة والتاريخية.</Quests.description>
+  
+  <!-- EN: research -->
+  <Research.label>بحث</Research.label>
+  <!-- EN: Examine and decide on research projects. -->
+  <Research.description>فحص واختيار مشاريع البحث.</Research.description>
+  
+  <!-- EN: schedule -->
+  <Schedule.label>جدول</Schedule.label>
+  <!-- EN: Schedule colonists' activities to certain times of day, and set their allowed areas. -->
+  <Schedule.description>جدولة أنشطة المستعمرين إلى أوقات معينة من اليوم، وتعيين مناطقهم المسموح بها.</Schedule.description>
+  
+  <!-- EN: wildlife -->
+  <Wildlife.label>الحياة البرية</Wildlife.label>
+  <!-- EN: List wild animals in the area and designate them for hunting or taming. -->
+  <Wildlife.description>عرض قائمة بالحيوانات البرية في المنطقة وتحديدها للصيد أو الترويض.</Wildlife.description>
+  
+  <!-- EN: work -->
+  <Work.label>عمل</Work.label>
+  <!-- EN: Choose which colonist does what kinds of work, and in what order. -->
+  <Work.description>اختيار أي مستعمر يقوم بأي نوع من العمل، وبأي ترتيب.</Work.description>
+  
+  <!-- EN: world -->
+  <World.label>عالم</World.label>
+  <!-- EN: Examine the world map, form, and manage caravans. -->
+  <World.description>فحص خريطة العالم، وتشكيل وإدارة القوافل.</World.description>
+  
+</LanguageData>

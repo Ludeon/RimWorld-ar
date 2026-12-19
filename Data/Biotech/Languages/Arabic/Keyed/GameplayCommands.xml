@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Auto-repair -->
+  <CommandAutoRepair>إصلاح تلقائي</CommandAutoRepair>
+  <!-- EN: If active, a mechanitor will automatically repair this mechanoid. Repairing a mechanoid drains its energy. -->
+  <CommandAutoRepairDesc>عند التفعيل، سيصلح الميكانيتور هذا الميكانويد تلقائياً. يستنزف إصلاح الميكانويد طاقته.</CommandAutoRepairDesc>
+
+  <!-- EN: {0_labelShort} is deathresting. -->
+  <CommandDisabledDeathresting>{0_labelShort} في سبات الموت.</CommandDisabledDeathresting>
+
+  <!-- EN: Cancel vatgrowth -->
+  <CommandCancelGrowth>إلغاء النمو في الحوض</CommandCancelGrowth>
+  <!-- EN: Cancel vatgrowth for the current occupant. The occupant will be ejected. -->
+  <CommandCancelGrowthDesc>إلغاء النمو في الحوض للشاغل الحالي. سيتم إخراج الشاغل.</CommandCancelGrowthDesc>
+
+  <!-- EN: Select overseer -->
+  <CommandSelectOverseer>اختيار المشرف</CommandSelectOverseer>
+  <!-- EN: Select the mechanitor who is the overseer of this mech. -->
+  <CommandSelectOverseerDesc>اختيار الميكانيتور المشرف على هذا الميكانويد.</CommandSelectOverseerDesc>
+  <!-- EN: No overseer. -->
+  <CommandSelectOverseerDisabledDesc>لا يوجد مشرف.</CommandSelectOverseerDisabledDesc>
+
+  <!-- EN: Cancel extraction -->
+  <CommandCancelExtraction>إلغاء الاستخراج</CommandCancelExtraction>
+  <!-- EN: Cancel the extraction process. The contained person will be ejected. -->
+  <CommandCancelExtractionDesc>إلغاء عملية الاستخراج. سيتم إخراج الشخص الموجود بداخله.</CommandCancelExtractionDesc>
+
+  <!-- EN: Summon mech threat... -->
+  <CommandCallBossgroup>استدعاء تهديد الميكانويد...</CommandCallBossgroup>
+  <!-- EN: Summon an enemy leader mechanoid along with escorts.\n\nIf you defeat the leader mechanoid, it will drop a special chip which you can use to advance your own mechanoid technology.\n\nThere are three leader mechanoid types, each summoned a different way, each dropping a different type of chip. -->
+  <CommandCallBossgroupDesc>استدعاء ميكانويد قائد معادٍ برفقة مرافقين.\n\nإذا هزمت الميكانويد القائد، فسيخلّف شريحة خاصة يمكنك استخدامها لتطوير تقنية الميكانويدات لديك.\n\nيوجد ثلاثة أنواع من الميكانويدات القائدة، يُستدعى كل منها بطريقة مختلفة ويخلّف نوعاً مختلفاً من الشرائح.</CommandCallBossgroupDesc>
+
+  <!-- EN: Toggle auto load {0} -->
+  <CommandAutoLoad>تبديل التحميل التلقائي لـ{0}</CommandAutoLoad>
+  <!-- EN: If active, colonists will automatically load this with {0}. -->
+  <CommandAutoLoadDesc>إذا كان نشطاً، سيحمّل المستعمرون هذا تلقائياً بـ{0}.</CommandAutoLoadDesc>
+
+  <!-- EN: Eject contents -->
+  <CommandEjectContents>إخراج المحتويات</CommandEjectContents>
+  <!-- EN: Eject all contained {0} onto the ground. -->
+  <CommandEjectContentsDesc>إخراج جميع {0} الموجودة إلى الأرض.</CommandEjectContentsDesc>
+
+  <!-- EN: Select all mechs -->
+  <CommandSelectAllMechs>اختيار كل الميكانويدات</CommandSelectAllMechs>
+  <!-- EN: Select all mechanoids controlled by this mechanitor. -->
+  <CommandSelectAllMechsDesc>اختيار كل الميكانويدات التي يتحكم بها هذا الميكانيتور.</CommandSelectAllMechsDesc>
+
+  <!-- EN: Turret enabled -->
+  <CommandToggleTurret>البرج مفعل</CommandToggleTurret>
+  <!-- EN: Toggle turret being able to fire at will.\n\nWhen disabled, the turret will not automatically fire. This is useful while sneaking up on enemies. -->
+  <CommandToggleTurretDesc>تبديل وضع الإطلاق التلقائي للبرج.\n\nعند التعطيل، لن يطلق البرج النار تلقائياً. يفيد هذا أثناء التسلل نحو الأعداء.</CommandToggleTurretDesc>
+
+  <!-- EN: Cancel scan -->
+  <CommandCancelSubcoreScan>إلغاء المسح</CommandCancelSubcoreScan>
+  <!-- EN: Cancel the scan process. The contained person will be ejected. -->
+  <CommandCancelSubcoreScanDesc>إلغاء عملية المسح. سيتم إخراج الشخص الموجود بداخله.</CommandCancelSubcoreScanDesc>
+
+  <!-- EN: Force xenogerm implantation -->
+  <ForceXenogermImplantation>إجبار زرع الزينوجرم</ForceXenogermImplantation>
+  <!-- EN: Force this person to implant their xenogenes into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <ForceXenogermImplantationDesc>إجبار هذا الشخص على زرع مورثاته الدخيلة في فرد آخر باستخدام عضو حاقن خاص. إذا كانت مورثات هذا الشخص تعاود النمو حالياً، فسيموت أثناء العملية.\n\nعند الزرع، سيستبدل الزينوجرم المورثات الدخيلة لدى الهدف. أما المورثات السلالية فلن تتأثر.</ForceXenogermImplantationDesc>
+</LanguageData>

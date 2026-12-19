@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Bioferrite generator -->
+  <BioferriteGenerator.stages.Bioferrite_generator.label>مولد البايوفيرايت</BioferriteGenerator.stages.Bioferrite_generator.label>
+  <!-- EN: The buzz of that blasted machine will make me mad. It's like nails on a chalkboard. -->
+  <BioferriteGenerator.stages.Bioferrite_generator.description>طنين تلك الآلة اللعينة سيجعلني {PAWN_gender ? مجنوناً : مجنونةً}. إنه مثل أظافر على سبورة.</BioferriteGenerator.stages.Bioferrite_generator.description>
+  
+  <!-- EN: blood rage -->
+  <BloodRage.stages.blood_rage-0.label>غضب الدم</BloodRage.stages.blood_rage-0.label>
+  <!-- EN: blood rage -->
+  <BloodRage.stages.blood_rage-1.label>غضب الدم</BloodRage.stages.blood_rage-1.label>
+  <!-- EN: I'm really angry. I feel like I could hit someone. -->
+  <BloodRage.stages.blood_rage-1.description>أنا {PAWN_gender ? غاضب : غاضبة} حقاً. أشعر أنني قد أضرب أحداً.</BloodRage.stages.blood_rage-1.description>
+  <!-- EN: blood rage -->
+  <BloodRage.stages.blood_rage-2.label>غضب الدم</BloodRage.stages.blood_rage-2.label>
+  <!-- EN: I want to hurt something. I want to hurt something so much. -->
+  <BloodRage.stages.blood_rage-2.description>أريد أن أؤذي شيئاً. أريد أن أؤذي شيئاً بشدة.</BloodRage.stages.blood_rage-2.description>
+  <!-- EN: blood rage -->
+  <BloodRage.stages.blood_rage-3.label>غضب الدم</BloodRage.stages.blood_rage-3.label>
+  <!-- EN: Smash everything into pieces! You all deserve it! -->
+  <BloodRage.stages.blood_rage-3.description>حطموا كل شيء إلى قطع! أنتم جميعاً تستحقون ذلك!</BloodRage.stages.blood_rage-3.description>
+  <!-- EN: blood rage -->
+  <BloodRage.stages.blood_rage-4.label>غضب الدم</BloodRage.stages.blood_rage-4.label>
+  <!-- EN: I'll destroy you! I'll kill you! -->
+  <BloodRage.stages.blood_rage-4.description>سأدمرك! سأقتلك!</BloodRage.stages.blood_rage-4.description>
+  
+  <!-- EN: cube sculpture -->
+  <CubeSculptures.stages.cube_sculpture.label>منحوتة المكعب</CubeSculptures.stages.cube_sculpture.label>
+  <!-- EN: My sculpture... my beautiful sculpture! -->
+  <CubeSculptures.stages.cube_sculpture.description>منحوتتي... منحوتتي الجميلة!</CubeSculptures.stages.cube_sculpture.description>
+  
+  <!-- EN: cube withdrawal -->
+  <CubeWithdrawl.stages.cube_withdrawal-0.label>انسحاب المكعب</CubeWithdrawl.stages.cube_withdrawal-0.label>
+  <!-- EN: I need to see the golden cube. Just once more. Please. -->
+  <CubeWithdrawl.stages.cube_withdrawal-0.description>أحتاج إلى رؤية المكعب الذهبي. مرة واحدة فقط. أرجوك.</CubeWithdrawl.stages.cube_withdrawal-0.description>
+  <!-- EN: cube withdrawal -->
+  <CubeWithdrawl.stages.cube_withdrawal-1.label>انسحاب المكعب</CubeWithdrawl.stages.cube_withdrawal-1.label>
+  <!-- EN: Where's that cube? I miss it. I need it! -->
+  <CubeWithdrawl.stages.cube_withdrawal-1.description>أين ذلك المكعب؟ أفتقده. أحتاجه!</CubeWithdrawl.stages.cube_withdrawal-1.description>
+  <!-- EN: cube withdrawal -->
+  <CubeWithdrawl.stages.cube_withdrawal-2.label>انسحاب المكعب</CubeWithdrawl.stages.cube_withdrawal-2.label>
+  <!-- EN: Where is my cube? Where is it? -->
+  <CubeWithdrawl.stages.cube_withdrawal-2.description>أين مكعبي؟ أين هو؟</CubeWithdrawl.stages.cube_withdrawal-2.description>
+  
+  <!-- EN: deadlife dust -->
+  <DeadlifeDust.stages.deadlife_dust-0.label>غبار الحياة الميتة</DeadlifeDust.stages.deadlife_dust-0.label>
+  <!-- EN: This dust itches bad. -->
+  <DeadlifeDust.stages.deadlife_dust-0.description>هذا الغبار يسبب حكة شديدة.</DeadlifeDust.stages.deadlife_dust-0.description>
+  <!-- EN: deadlife dust -->
+  <DeadlifeDust.stages.deadlife_dust-1.label>غبار الحياة الميتة</DeadlifeDust.stages.deadlife_dust-1.label>
+  <!-- EN: I'm breaking out in rashes from this dust. It's burning my skin. -->
+  <DeadlifeDust.stages.deadlife_dust-1.description>أصبت بطفح جلدي من هذا الغبار. إنه يحرق جلدي.</DeadlifeDust.stages.deadlife_dust-1.description>
+  <!-- EN: deadlife dust -->
+  <DeadlifeDust.stages.deadlife_dust-2.label>غبار الحياة الميتة</DeadlifeDust.stages.deadlife_dust-2.label>
+  <!-- EN: This dust stings! I can feel it in my eyes and lungs. -->
+  <DeadlifeDust.stages.deadlife_dust-2.description>هذا الغبار يلسع! أشعر به في عيني ورئتي.</DeadlifeDust.stages.deadlife_dust-2.description>
+  
+  <!-- EN: death pall -->
+  <DeathPall.stages.death_pall.label>كفن الموت</DeathPall.stages.death_pall.label>
+  <!-- EN: It smells like death. -->
+  <DeathPall.stages.death_pall.description>رائحته كرائحة الموت.</DeathPall.stages.death_pall.description>
+  <!-- EN: death pall exposure -->
+  <DeathPall.stages.death_pall_exposure.label>التعرض لكفن الموت</DeathPall.stages.death_pall_exposure.label>
+  <!-- EN: It smells like death. My eyes sting and the air grits between my teeth. -->
+  <DeathPall.stages.death_pall_exposure.description>رائحته كرائحة الموت. عيناي تلسعان والهواء يطحن بين أسناني.</DeathPall.stages.death_pall_exposure.description>
+  
+  <!-- EN: death refusal -->
+  <DeathRefusalSickness.stages.death_refusal.label>رفض الموت</DeathRefusalSickness.stages.death_refusal.label>
+  <!-- EN: I was dead... I died. It was cold and terrifying. -->
+  <DeathRefusalSickness.stages.death_refusal.description>كنت {PAWN_gender ? ميتاً : ميتةً}... لقد مت. كان الجو بارداً ومرعباً.</DeathRefusalSickness.stages.death_refusal.description>
+  
+  <!-- EN: my cube sculpture destroyed -->
+  <DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>تحطمت منحوتة المكعب الخاصة بي</DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.label>
+  <!-- EN: My sculpture... my beautiful sculpture... -->
+  <DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.description>منحوتتي... منحوتتي الجميلة...</DestroyedCubeSculpture.stages.my_cube_sculpture_destroyed.description>
+  
+  <!-- EN: monster by my bed -->
+  <EntityInRoom.stages.monster_by_my_bed.label>وحش بجانب سريري</EntityInRoom.stages.monster_by_my_bed.label>
+  <!-- EN: I'll never be able to sleep with that twisted thing around! -->
+  <EntityInRoom.stages.monster_by_my_bed.description>لن أتمكن أبداً من النوم وهذا الشيء الملتوي حولي!</EntityInRoom.stages.monster_by_my_bed.description>
+  
+  <!-- EN: flesh tentacle -->
+  <FleshTentacle.stages.flesh_tentacle.label>مجس لحمي</FleshTentacle.stages.flesh_tentacle.label>
+  <!-- EN: Get this thing off of me! -->
+  <FleshTentacle.stages.flesh_tentacle.description>أبعد هذا الشيء عني!</FleshTentacle.stages.flesh_tentacle.description>
+  
+  <!-- EN: flesh whip -->
+  <FleshWhip.stages.flesh_whip.label>سوط لحمي</FleshWhip.stages.flesh_whip.label>
+  <!-- EN: It never stops squirming. I hate it. -->
+  <FleshWhip.stages.flesh_whip.description>لا يتوقف عن التلوي. أكرهه.</FleshWhip.stages.flesh_whip.description>
+  
+  <!-- EN: gray pall -->
+  <GrayPall.stages.gray_pall.label>كفن رمادي</GrayPall.stages.gray_pall.label>
+  <!-- EN: It feels like the world is sick and dying. -->
+  <GrayPall.stages.gray_pall.description>أشعر بأن العالم مريض ويحتضر.</GrayPall.stages.gray_pall.description>
+  <!-- EN: gray pall exposure -->
+  <GrayPall.stages.gray_pall_exposure.label>التعرض للكفن الرمادي</GrayPall.stages.gray_pall_exposure.label>
+  <!-- EN: It feels like the world is sick and dying. The putrid air makes me want to vomit. -->
+  <GrayPall.stages.gray_pall_exposure.description>أشعر بأن العالم مريض ويحتضر. الهواء العفن يجعلني أرغب في التقيؤ.</GrayPall.stages.gray_pall_exposure.description>
+  
+  <!-- EN: harbinger tree scream -->
+  <HarbingerScream.stages.harbinger_tree_scream.label>صرخة شجرة النذير</HarbingerScream.stages.harbinger_tree_scream.label>
+  <!-- EN: I've had a pounding headache ever since that tree died. I can still hear it... -->
+  <HarbingerScream.stages.harbinger_tree_scream.description>لدي صداع شديد منذ أن ماتت تلك الشجرة. ما زلت أسمعها...</HarbingerScream.stages.harbinger_tree_scream.description>
+  
+  <!-- EN: hate chant whispers -->
+  <HateChantDrone.stages.hate_chant_whispers.label>همسات هتاف الكراهية</HateChantDrone.stages.hate_chant_whispers.label>
+  <!-- EN: I hear their whispers, no matter where I am. Saying wrong things to me over and over. -->
+  <HateChantDrone.stages.hate_chant_whispers.description>أسمع همساتهم، أينما كنت. يقولون لي أشياء خاطئة مراراً وتكراراً.</HateChantDrone.stages.hate_chant_whispers.description>
+  <!-- EN: quiet hate chanting -->
+  <HateChantDrone.stages.quiet_hate_chanting.label>هتاف كراهية هادئ</HateChantDrone.stages.quiet_hate_chanting.label>
+  <!-- EN: I can hear them muttering, filling my mind with hatred, inside my head. -->
+  <HateChantDrone.stages.quiet_hate_chanting.description>أستطيع سماعهم يتمتمون، يملؤون عقلي بالكراهية، داخل رأسي.</HateChantDrone.stages.quiet_hate_chanting.description>
+  <!-- EN: hate chanting -->
+  <HateChantDrone.stages.hate_chanting.label>هتاف كراهية</HateChantDrone.stages.hate_chanting.label>
+  <!-- EN: Those words being screamed into me, muttered, guttural moans of rage. Inside my head. It's driving me mad! -->
+  <HateChantDrone.stages.hate_chanting.description>تلك الكلمات التي تُصرخ في وجهي، متمتمة، أنين غضب حلقي. داخل رأسي. إنها تدفعني للجنون!</HateChantDrone.stages.hate_chanting.description>
+  <!-- EN: loud hate chanting -->
+  <HateChantDrone.stages.loud_hate_chanting.label>هتاف كراهية عالٍ</HateChantDrone.stages.loud_hate_chanting.label>
+  <!-- EN: The screaming doesn't stop, the chanting, inside me, in my head! -->
+  <HateChantDrone.stages.loud_hate_chanting.description>الصراخ لا يتوقف، الهتاف، بداخلي، في رأسي!</HateChantDrone.stages.loud_hate_chanting.description>
+  <!-- EN: extreme hate chanting -->
+  <HateChantDrone.stages.extreme_hate_chanting.label>هتاف كراهية شديد</HateChantDrone.stages.extreme_hate_chanting.label>
+  <!-- EN: Rage in my head murderous rip the skin deserves it the black ocean terror deep... -->
+  <HateChantDrone.stages.extreme_hate_chanting.description>غضب في رأسي تمزيق قاتل للجلد يستحقونه الرعب الأسود للمحيط عميق...</HateChantDrone.stages.extreme_hate_chanting.description>
+  
+  <!-- EN: imprisoned with entity -->
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.label>{PAWN_gender ? مسجون : مسجونة} مع كيان</ImprisonedWithEntity.stages.imprisoned_with_entity.label>
+  <!-- EN: I'm trapped in here with that twisted thing! -->
+  <ImprisonedWithEntity.stages.imprisoned_with_entity.description>أنا {PAWN_gender ? محاصر : محاصرة} هنا مع ذلك الشيء الملتوي!</ImprisonedWithEntity.stages.imprisoned_with_entity.description>
+  
+  <!-- EN: Joyous presence -->
+  <JoyousPresence.stages.Joyous_presence.label>حضور مبتهج</JoyousPresence.stages.Joyous_presence.label>
+  <!-- EN: Wherever I go, I can feel the joyous one in the back of my mind. It makes me feel good. Very good. -->
+  <JoyousPresence.stages.Joyous_presence.description>أينما ذهبت، أشعر بذلك المبتهج في عقلي الباطن. يجعلني أشعر بشعور جيد. جيد جداً.</JoyousPresence.stages.Joyous_presence.description>
+  
+  <!-- EN: juggernaut serum -->
+  <JuggernautSerum.stages.juggernaut_serum.label>مصل الجبار</JuggernautSerum.stages.juggernaut_serum.label>
+  <!-- EN: This stuff messes with my head. I can't stop thinking the worst things. -->
+  <JuggernautSerum.stages.juggernaut_serum.description>هذه المادة تعبث برأسي. لا أستطيع التوقف عن التفكير في أسوأ الأشياء.</JuggernautSerum.stages.juggernaut_serum.description>
+  
+  <!-- EN: neurosis pulse -->
+  <NeurosisPulse.stages.neurosis_pulse.label>نبضة عصاب</NeurosisPulse.stages.neurosis_pulse.label>
+  <!-- EN: Leave me alone! I have work to do! -->
+  <NeurosisPulse.stages.neurosis_pulse.description>اتركني وحدي! لدي عمل لأقوم به!</NeurosisPulse.stages.neurosis_pulse.description>
+  
+  <!-- EN: pleasure pulse -->
+  <PleasurePulse.stages.pleasure_pulse.label>نبضة متعة</PleasurePulse.stages.pleasure_pulse.label>
+  <!-- EN: My body ripples with joy. The world is a soft and fuzzy place. -->
+  <PleasurePulse.stages.pleasure_pulse.description>جسمي يتموج فرحاً. العالم مكان ناعم وغائم.</PleasurePulse.stages.pleasure_pulse.description>
+  
+  <!-- EN: Fascinating tome -->
+  <ReadingTome.stages.Fascinating_tome.label>سفر فاتن</ReadingTome.stages.Fascinating_tome.label>
+  <!-- EN: Its almost as if it's speaking out to me personally. -->
+  <ReadingTome.stages.Fascinating_tome.description>يكاد يكون كما لو أنه يتحدث إلي شخصياً.</ReadingTome.stages.Fascinating_tome.description>
+  
+  <!-- EN: Sleep suppressor -->
+  <SleepSuppressor.stages.Sleep_suppressor.label>مثبط النوم</SleepSuppressor.stages.Sleep_suppressor.label>
+  <!-- EN: The hum of that devilish device grates. I feel it inside my head. What an evil piece of machinery. -->
+  <SleepSuppressor.stages.Sleep_suppressor.description>طنين ذلك الجهاز الشيطاني يزعج. أشعر به داخل رأسي. يا لها من آلة شريرة.</SleepSuppressor.stages.Sleep_suppressor.description>
+  
+  <!-- EN: unsettling conversation -->
+  <SpokeToDisturbingMood.stages.unsettling_conversation.label>محادثة مزعجة</SpokeToDisturbingMood.stages.unsettling_conversation.label>
+  <!-- EN: An unsettling conversation made me very creeped out. Nobody should think or speak of such things. -->
+  <SpokeToDisturbingMood.stages.unsettling_conversation.description>محادثة مزعجة جعلتني أشعر بالقشعريرة. لا ينبغي لأحد أن يفكر أو يتحدث عن مثل هذه الأشياء.</SpokeToDisturbingMood.stages.unsettling_conversation.description>
+  
+  <!-- EN: swallowed by darkness -->
+  <SwallowedByDarkness.stages.swallowed_by_darkness.label>ابتلعني الظلام</SwallowedByDarkness.stages.swallowed_by_darkness.label>
+  <!-- EN: The darkness is suffocating. I can't see or think! -->
+  <SwallowedByDarkness.stages.swallowed_by_darkness.description>الظلام خانق. لا أستطيع الرؤية أو التفكير!</SwallowedByDarkness.stages.swallowed_by_darkness.description>
+  
+  <!-- EN: unnatural corpse -->
+  <UnnaturalCorpse.stages.unnatural_corpse.label>جثة غير طبيعية</UnnaturalCorpse.stages.unnatural_corpse.label>
+  <!-- EN: Wherever I go, I can feel it watching me. It never stops. -->
+  <UnnaturalCorpse.stages.unnatural_corpse.description>أينما ذهبت، أشعر بأنها تراقبني. لا تتوقف أبداً.</UnnaturalCorpse.stages.unnatural_corpse.description>
+  
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.stages.unnatural_darkness.label>ظلام غير طبيعي</UnnaturalDarkness.stages.unnatural_darkness.label>
+  <!-- EN: I am suffocated under a blanket of darkness. -->
+  <UnnaturalDarkness.stages.unnatural_darkness.description>أنا {PAWN_gender ? مختنق : مختنقة} تحت غطاء من الظلام.</UnnaturalDarkness.stages.unnatural_darkness.description>
+  <!-- EN: unnatural sky -->
+  <UnnaturalDarkness.stages.unnatural_sky.label>سماء غير طبيعية</UnnaturalDarkness.stages.unnatural_sky.label>
+  <!-- EN: The truth finally comes and swallows this false world. -->
+  <UnnaturalDarkness.stages.unnatural_sky.description>الحقيقة تأتي أخيراً وتبتلع هذا العالم الزائف.</UnnaturalDarkness.stages.unnatural_sky.description>
+  
+  <!-- EN: captured entity -->
+  <VoidFascination.stages.captured_entity.label>كيان مأسور</VoidFascination.stages.captured_entity.label>
+  <!-- EN: Such a magnificent creature. So much mystery. So much power. -->
+  <VoidFascination.stages.captured_entity.description>يا له من مخلوق رائع. الكثير من الغموض. الكثير من القوة.</VoidFascination.stages.captured_entity.description>
+  
+  <!-- EN: void pleasure -->
+  <VoidPleasure.stages.void_pleasure.label>متعة الفراغ</VoidPleasure.stages.void_pleasure.label>
+  <!-- EN: The vibrations of reality pulse into me and soothe everything. -->
+  <VoidPleasure.stages.void_pleasure.description>ذبذبات الواقع تنبض في داخلي وتهدئ كل شيء.</VoidPleasure.stages.void_pleasure.description>
+  
+  <!-- EN: voidsight -->
+  <Voidsight.stages.voidsight.label>بصيرة الفراغ</Voidsight.stages.voidsight.label>
+  <!-- EN: The serum makes me see so much more. Connections everywhere, emotions flowing. Faces in the shadows. So much... -->
+  <Voidsight.stages.voidsight.description>المصل يجعلني أرى الكثير. اتصالات في كل مكان، عواطف تتدفق. وجوه في الظلال. الكثير...</Voidsight.stages.voidsight.description>
+  
+  <!-- EN: dread leather {0} -->
+  <WearingDreadLeather.stages.dread_leather.label>جلد الرعب {0}</WearingDreadLeather.stages.dread_leather.label>
+  <!-- EN: I hate this stuff. It stinks. -->
+  <WearingDreadLeather.stages.dread_leather.description>أكره هذه المادة. رائحتها كريهة.</WearingDreadLeather.stages.dread_leather.description>
+  <!-- EN: dread leather {0} (+1) -->
+  <WearingDreadLeather.stages.dread_leather_1.label>جلد الرعب {0} (+1)</WearingDreadLeather.stages.dread_leather_1.label>
+  <!-- EN: Two dread leather items. These make me uncomfortable. -->
+  <WearingDreadLeather.stages.dread_leather_1.description>عنصران من جلد الرعب. يجعلانني {PAWN_gender ? غير مرتاح : غير مرتاحة}.</WearingDreadLeather.stages.dread_leather_1.description>
+  <!-- EN: dread leather {0} (+2) -->
+  <WearingDreadLeather.stages.dread_leather_2.label>جلد الرعب {0} (+2)</WearingDreadLeather.stages.dread_leather_2.label>
+  <!-- EN: These three dread leather items make me squirm. They smell awful. -->
+  <WearingDreadLeather.stages.dread_leather_2.description>ثلاثة عناصر من جلد الرعب تجعلني أتلوى. رائحتها فظيعة.</WearingDreadLeather.stages.dread_leather_2.description>
+  <!-- EN: dread leather {0} etc -->
+  <WearingDreadLeather.stages.dread_leather_etc.label>جلد الرعب {0} إلخ</WearingDreadLeather.stages.dread_leather_etc.label>
+  <!-- EN: I'm covered in this horrible stuff. -->
+  <WearingDreadLeather.stages.dread_leather_etc.description>أنا {PAWN_gender ? مغطى : مغطاة} بهذه الأشياء الفظيعة.</WearingDreadLeather.stages.dread_leather_etc.description>
+  
+</LanguageData>

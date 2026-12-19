@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] was a professional assassin. [PAWN_pronoun] was cold, calculating, and made a good profit. In this business, an utter lack of empathy was an asset. -->
+  <Assassin20.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? مغتالاً : مغتالة} {PAWN_gender ? محترفاً : محترفة}. {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? بارداً : باردة} {PAWN_gender ? وحسابياً : وحسابية}، {PAWN_gender ? وجنى : وجنت} أرباحاً طائلة. في هذه المهنة، كان الافتقار التام للتعاطف ميزة.</Assassin20.description>
+  <!-- EN: assassin -->
+  <Assassin20.title>مغتال</Assassin20.title>
+  <Assassin20.titleFemale>مغتالة</Assassin20.titleFemale>
+  <!-- EN: assassin -->
+  <Assassin20.titleShort>مغتال</Assassin20.titleShort>
+  <Assassin20.titleShortFemale>مغتالة</Assassin20.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was used for [PAWN_possessive] body by hundreds of customers in brothels on several planets. [PAWN_pronoun] gained some mental marks and a special kind of street smarts. -->
+  <Gigolo30.description>{PAWN_gender ? استُغل : استُغلت} [PAWN_nameDef] في جسمـ[PAWN_possessive] على يد مئات الزبائن في بيوت الدعارة على عدة كواكب. {PAWN_gender ? اكتسب : اكتسبت} [PAWN_pronoun] بعض الندوب النفسية ونوعاً خاصاً من دهاء الشارع.</Gigolo30.description>
+  <!-- EN: gigolo -->
+  <Gigolo30.title>قواد</Gigolo30.title>
+  <!-- EN: gigolo -->
+  <Gigolo30.titleFemale>محظية</Gigolo30.titleFemale>
+  <!-- EN: courtesan -->
+  <Gigolo30.titleShort>قواد</Gigolo30.titleShort>
+  <!-- EN: courtesan -->
+  <Gigolo30.titleShortFemale>محظية</Gigolo30.titleShortFemale>
+  
+  <!-- EN: There is a law that says that you're not allowed to put terawatt-range grasers on a cargo scow. Especially if you hide them under what looks like a communications dish for better ambush potential. [PAWN_nameDef] discovered that there is great profit to be made, however, from those who are uninterested in these laws. -->
+  <IllegalShipwright76.description>يوجد قانون ينص على أنه لا يُسمح بوضع مدافع غريزر بقدرة تيراواط على زورق شحن. خصوصاً إذا أخفيتها تحت ما يشبه طبق اتصالات لتحسين إمكانية الكمين. إلا أن [PAWN_nameDef] {PAWN_gender ? اكتشف : اكتشفت} أن هناك أرباحاً كبيرة يمكن جنيها من أولئك الذين لا يهتمون بهذه القوانين.</IllegalShipwright76.description>
+  <!-- EN: illegal shipwright -->
+  <IllegalShipwright76.title>صانع سفن غير قانوني</IllegalShipwright76.title>
+  <IllegalShipwright76.titleFemale>صانعة سفن غير قانونية</IllegalShipwright76.titleFemale>
+  <!-- EN: shipwright -->
+  <IllegalShipwright76.titleShort>صانع سفن</IllegalShipwright76.titleShort>
+  <IllegalShipwright76.titleShortFemale>صانعة سفن</IllegalShipwright76.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was nine years old when [PAWN_pronoun] got in [PAWN_possessive] first fight. [PAWN_pronoun] won, but more important was the enjoyment of [PAWN_possessive] audience. Pit fighting turned out to be a lucrative career for those who could survive it. And it was even mostly legal. -->
+  <PitBrawler76.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] في التاسعة من العمر عندما {PAWN_gender ? خاض : خاضت} [PAWN_pronoun] أول نزالـ[PAWN_possessive]. {PAWN_gender ? فاز : فازت} [PAWN_pronoun]، لكن الأهم كان استمتاع جمهور[PAWN_possessive]. تبين أن القتال في الحفر مسار مهني مربح لمن يستطيع النجاة منه. بل وكان قانونياً في الغالب.</PitBrawler76.description>
+  <!-- EN: pit brawler -->
+  <PitBrawler76.title>مقاتل حفر</PitBrawler76.title>
+  <PitBrawler76.titleFemale>مقاتلة حفر</PitBrawler76.titleFemale>
+  <!-- EN: brawler -->
+  <PitBrawler76.titleShort>مشاجر</PitBrawler76.titleShort>
+  <PitBrawler76.titleShortFemale>مشاجرة</PitBrawler76.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a warrior in an Imperial navy. [PAWN_possessive] job was to punch into enemy starships, gun down the crew, and capture the ship intact. And [PAWN_pronoun] was good at it. -->
+  <SpaceMarine16.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? محارباً : محاربة} في البحرية الإمبراطورية. كانت مهمتـ[PAWN_possessive] هي اختراق سفن العدو النجمية، والقضاء على طاقمها، والاستيلاء على السفينة سليمة. {PAWN_gender ? وكان : وكانت} [PAWN_pronoun] {PAWN_gender ? بارعاً : بارعة} في ذلك.</SpaceMarine16.description>
+  <!-- EN: space marine -->
+  <SpaceMarine16.title>جندي فضاء</SpaceMarine16.title>
+  <SpaceMarine16.titleFemale>جندية فضاء</SpaceMarine16.titleFemale>
+  <!-- EN: marine -->
+  <SpaceMarine16.titleShort>جندي بحري</SpaceMarine16.titleShort>
+  <SpaceMarine16.titleShortFemale>جندية بحرية</SpaceMarine16.titleShortFemale>
+  
+  <!-- EN: Piracy appears everywhere that governments are weak and society spread thin. [PAWN_nameDef] was part of this age-old part of human existence, extorting and smashing peaceful trade ships for profit. -->
+  <SpacePirate55.description>تظهر القرصنة حيثما تضعف الحكومات ويتفرق المجتمع. {PAWN_gender ? كان : كانت} [PAWN_nameDef] جزءاً من هذا الجانب القديم من الوجود البشري، يبتز ويدمر سفن التجارة المسالمة من أجل الربح.</SpacePirate55.description>
+  <!-- EN: space pirate -->
+  <SpacePirate55.title>قرصان فضاء</SpacePirate55.title>
+  <SpacePirate55.titleFemale>قرصانة فضاء</SpacePirate55.titleFemale>
+  <!-- EN: pirate -->
+  <SpacePirate55.titleShort>قرصان</SpacePirate55.titleShort>
+  <SpacePirate55.titleShortFemale>قرصانة</SpacePirate55.titleShortFemale>
+  
+</LanguageData>

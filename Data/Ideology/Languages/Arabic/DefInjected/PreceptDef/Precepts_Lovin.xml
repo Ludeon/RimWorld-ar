@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: free and approved -->
+  <Lovin_FreeApproved.label>حر ومقبول</Lovin_FreeApproved.label>
+  <!-- EN: The physical act of love is a noble thing, no matter who does it with whom. -->
+  <Lovin_FreeApproved.description>الفعل الجسدي للحب هو شيء نبيل، بغض النظر عمن يفعله مع من.</Lovin_FreeApproved.description>
+  
+  <!-- EN: horrible -->
+  <Lovin_Horrible.label>مريع</Lovin_Horrible.label>
+  <!-- EN: The physical act of lust is vile, though within marriage it is necessary. -->
+  <Lovin_Horrible.description>فعل الشهوة الجسدي خسيس، لكنه ضروري في إطار الزواج.</Lovin_Horrible.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_Horrible.comps.1.description>فعل شهواني مع غير الزوج/الزوجة</Lovin_Horrible.comps.1.description>
+  <!-- EN: Lustful act with spouse -->
+  <Lovin_Horrible.comps.3.description>فعل شهواني مع الزوج/الزوجة</Lovin_Horrible.comps.3.description>
+  
+  <!-- EN: prohibited -->
+  <Lovin_Prohibited.label>محظور</Lovin_Prohibited.label>
+  <!-- EN: The physical act of lust is always vile, disgusting, and wrong. -->
+  <Lovin_Prohibited.description>فعل الشهوة الجسدي دائماً خسيس ومقزز وخاطئ.</Lovin_Prohibited.description>
+  <!-- EN: Lustful act -->
+  <Lovin_Prohibited.comps.1.description>فعل شهواني</Lovin_Prohibited.comps.1.description>
+  
+  <!-- EN: spouse only (mild) -->
+  <Lovin_SpouseOnly_Mild.label>الزوج/الزوجة فقط (خفيف)</Lovin_SpouseOnly_Mild.label>
+  <!-- EN: Though it's understandable to make love with another outside of marriage, it's not a good thing. -->
+  <Lovin_SpouseOnly_Mild.description>رغم أنه من المفهوم ممارسة الحب مع شخص آخر خارج الزواج، فإنه ليس أمراً جيداً.</Lovin_SpouseOnly_Mild.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Mild.comps.1.description>فعل شهواني مع غير الزوج/الزوجة</Lovin_SpouseOnly_Mild.comps.1.description>
+  
+  <!-- EN: spouse only (moderate) -->
+  <Lovin_SpouseOnly_Moderate.label>الزوج/الزوجة فقط (متوسط)</Lovin_SpouseOnly_Moderate.label>
+  <!-- EN: To make love with another outside of marriage is wrong. -->
+  <Lovin_SpouseOnly_Moderate.description>ممارسة الحب مع آخر خارج الزواج خطأ.</Lovin_SpouseOnly_Moderate.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Moderate.comps.1.description>فعل شهواني مع غير الزوج/الزوجة</Lovin_SpouseOnly_Moderate.comps.1.description>
+  
+  <!-- EN: spouse only (strict) -->
+  <Lovin_SpouseOnly_Strict.label>الزوج/الزوجة فقط (صارم)</Lovin_SpouseOnly_Strict.label>
+  <!-- EN: To make love with another outside of marriage is deeply immoral. -->
+  <Lovin_SpouseOnly_Strict.description>ممارسة الحب مع آخر خارج الزواج غير أخلاقي بشدة.</Lovin_SpouseOnly_Strict.description>
+  <!-- EN: Lustful act with non-spouse -->
+  <Lovin_SpouseOnly_Strict.comps.1.description>فعل شهواني مع غير الزوج/الزوجة</Lovin_SpouseOnly_Strict.comps.1.description>
+  
+</LanguageData>

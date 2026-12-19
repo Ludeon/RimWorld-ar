@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: starting people -->
+  <ConfigurePawnsKindDefs.label>الأشخاص البادئون</ConfigurePawnsKindDefs.label>
+  
+  <!-- EN: starting people -->
+  <ConfigurePawnsXenotypes.label>الأشخاص البادئون</ConfigurePawnsXenotypes.label>
+  
+  <!-- EN: disable exostrider remains -->
+  <DisableExostriderRemains.label>تعطيل بقايا المتجول الخارجي</DisableExostriderRemains.label>
+  
+  <!-- EN: start with mechanoid -->
+  <StartingMech.label>البدء مع ميكانويد</StartingMech.label>
+  
+</LanguageData>

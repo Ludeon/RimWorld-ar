@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: blood rain frenzy -->
+  <BloodRain.label>هياج مطر الدم</BloodRain.label>
+  <!-- EN: Blood-like fluid falls from the sky. Anyone outside will be driven into a berserk frenzy. -->
+  <BloodRain.description>يتساقط سائل يشبه الدم من السماء. وسيُدفع كل من يوجد في الخارج إلى هياج جنوني.</BloodRain.description>
+  <!-- EN: The blood rain is ending. -->
+  <BloodRain.endMessage>مطر الدم ينتهي.</BloodRain.endMessage>
+  <!-- EN: Drops of thick blood-like fluid have begun falling from the sky.\n\nAnyone exposed feels a growing anger which strengthens melee attacks but will eventually become a berserk rage. Exposed animals will eventually become manhunters. The intensity of the effect varies between individuals depending on their traits, psychic sensitivity, and random individual factors. -->
+  <BloodRain.letterText>بدأت قطرات من سائل كثيف يشبه الدم تتساقط من السماء.\n\nكل من يتعرض لها يشعر بغضب متزايد يقوي هجمات الاشتباك لكنه سيتحول في النهاية إلى هياج عنيف. وستتحول الحيوانات المعرضة في النهاية إلى صائدة للبشر. وتتفاوت شدة التأثير بين الأفراد بحسب صفاتهم والحساسية النفسية لديهم والعوامل الفردية العشوائية.</BloodRain.letterText>
+  
+  <!-- EN: death pall resurrection -->
+  <DeathPall.label>بعث كفن الموت</DeathPall.label>
+  <!-- EN: The dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.description>سيعود الموتى! أحرق، ادفن، دمر، أو انقل الجثث إلى الداخل لمنعها من البعث.</DeathPall.description>
+  <!-- EN: A death-gray cloud has descended on the area.\n\nThe cloud is made of microscopic self-powered archites created by some unknown superintelligence. Where they land on dead flesh, they will enter the body and reanimate it to create a twisted imitation of life.\n\nThe dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.letterText>سحابة رمادية بلون الموت قد حلت بالمنطقة.\n\nالسحابة مكونة من آركايتات مجهرية ذاتية الطاقة صُنعت بواسطة ذكاء فائق مجهول. عندما تهبط على لحم ميت، ستدخل الجسم وتعيد تحريكه لتخلق تقليداً مشوهاً للحياة.\n\nسيعود الموتى! أحرق، ادفن، دمر، أو انقل الجثث إلى الداخل لمنعها من البعث.</DeathPall.letterText>
+  
+  <!-- EN: gray pall stench -->
+  <GrayPall.label>نتن الكفن الرمادي</GrayPall.label>
+  <!-- EN: A putrid stench fills the air, making people unhappy. The smell is worse outside. -->
+  <GrayPall.description>رائحة كريهة تملأ الهواء، مما يجعل الناس غير سعداء. الرائحة أسوأ في الخارج.</GrayPall.description>
+  <!-- EN: A blanket of gritty fog has descended on this area. It smells somehow ancient and stings the skin. The unnatural grayness of it invokes a sense of dread. -->
+  <GrayPall.letterText>هبط على هذه المنطقة غطاء من الضباب الرملي الخشن. تفوح من الضباب رائحة عتيقة بطريقة ما، ويلسع الجلد. وتثير رماديته غير الطبيعية شعوراً بالرهبة.</GrayPall.letterText>
+  
+  <!-- EN: hate chanting -->
+  <HateChantDrone.label>هتاف الكراهية</HateChantDrone.label>
+  <!-- EN: Cultists of Horax are performing a psychically tuned chant. The ominous chanting conveys a dark and dreamlike hatred. It makes your head pound and your skin crawl. So long as the drone continues, colonists will be unhappy.\n\nThe chant will continue to grow more powerful as long as the cultists are not stopped. -->
+  <HateChantDrone.description>يؤدي أتباع هوراكس هتافاً مضبوطاً نفسياً. ينقل الهتاف المشؤوم كراهية مظلمة أشبه بالحلم. يجعل رأسك ينبض وجلدك يقشعر. وما دام الطنين مستمراً، سيبقى المستعمرون غير سعداء.\n\nوسيزداد الهتاف قوة ما لم يتم إيقاف الأتباع.</HateChantDrone.description>
+  
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.label>ظلام غير طبيعي</UnnaturalDarkness.label>
+  <!-- EN: The world is blanketed by a layer of unnatural darkness. From the inky blackness, one can hear the inhuman groaning of deadly creatures. Stay in the light. -->
+  <UnnaturalDarkness.description>العالم مغطى بطبقة من الظلام غير الطبيعي. ومن السواد الحالك، يمكن سماع الأنين غير البشري لمخلوقات مميتة. ابق في الضوء.</UnnaturalDarkness.description>
+  
+  <!-- EN: unnatural heat -->
+  <UnnaturalHeat.label>حر غير طبيعي</UnnaturalHeat.label>
+  <!-- EN: A thermal projection device is agitating gas molecules in the atmosphere, raising outdoor temperatures. -->
+  <UnnaturalHeat.description>جهاز إسقاط حراري يهيّج جزيئات الغاز في الغلاف الجوي، مما يرفع درجات الحرارة الخارجية.</UnnaturalHeat.description>
+  
+</LanguageData>

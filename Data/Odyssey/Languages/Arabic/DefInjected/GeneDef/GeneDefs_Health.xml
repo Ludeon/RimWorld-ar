@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: low gravity adapted -->
+  <MoveSpeed_Space.label>متكيف مع الجاذبية المنخفضة</MoveSpeed_Space.label>
+  <!-- EN: Carriers of this gene move and work more easily in low-gravity environments. However, they're slower and less efficient when planetside. -->
+  <MoveSpeed_Space.description>حاملو هذه المورثة يتحركون ويعملون بسهولة أكبر في بيئات الجاذبية المنخفضة. ومع ذلك، فهم أبطأ وأقل كفاءة على سطح الكوكب.</MoveSpeed_Space.description>
+  <!-- EN: low-gravity -->
+  <MoveSpeed_Space.labelShortAdj>منخفض الجاذبية</MoveSpeed_Space.labelShortAdj>
+  
+  <!-- EN: vacuum resistant -->
+  <VacuumResistance_Partial.label>مقاوم للفراغ</VacuumResistance_Partial.label>
+  <!-- EN: Carriers of this gene have skin that releases a waxy substance when air pressure is low, preventing vacuum burns and allowing them to survive longer when exposed to vacuum. -->
+  <VacuumResistance_Partial.description>حاملو هذه المورثة لديهم جلد يفرز مادة شمعية عندما يكون ضغط الهواء منخفضاً، مما يمنع حروق الفراغ ويسمح لهم بالنجاة لفترة أطول عند التعرض للفراغ.</VacuumResistance_Partial.description>
+  <!-- EN: vacuum-resistant -->
+  <VacuumResistance_Partial.labelShortAdj>مقاوم للفراغ</VacuumResistance_Partial.labelShortAdj>
+  
+  <!-- EN: breathless -->
+  <VacuumResistance_Total.label>عديم التنفس</VacuumResistance_Total.label>
+  <!-- EN: Carriers of this gene can store concentrated oxygen in their bodies. Their cells consume much less oxygen, meaning they rarely need to breathe. These adaptations make them immune to the harmful effects of space, as well as environmental toxins, tox gas, acidic smog, and rot stink. -->
+  <VacuumResistance_Total.description>حاملو هذه المورثة يستطيعون تخزين الأكسجين المركز في أجسامهم. تستهلك خلاياهم كمية أقل بكثير من الأكسجين، ما يعني أنهم نادراً ما يحتاجون إلى التنفس. وتجعلهم هذه التكيفات محصنين ضد الآثار الضارة للفضاء، وضد السموم البيئية والغاز السام والضباب الحمضي ورائحة التعفن.</VacuumResistance_Total.description>
+  <!-- EN: Tox gas immunity -->
+  <VacuumResistance_Total.customEffectDescriptions.0>مناعة ضد الغاز السام</VacuumResistance_Total.customEffectDescriptions.0>
+  <!-- EN: breathless -->
+  <VacuumResistance_Total.labelShortAdj>عديم التنفس</VacuumResistance_Total.labelShortAdj>
+  
+</LanguageData>

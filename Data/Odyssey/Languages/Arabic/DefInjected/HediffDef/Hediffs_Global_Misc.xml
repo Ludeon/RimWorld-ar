@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: grav nausea -->
+  <GravNausea.label>غثيان الجاذبية</GravNausea.label>
+  <!-- EN: Intense nausea caused by sudden acceleration or deceleration on a gravship. -->
+  <GravNausea.description>غثيان شديد ناتج عن تسارع أو تباطؤ مفاجئ على سفينة الجاذبية.</GravNausea.description>
+  
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>زئير الثرمبو</ThrumboRoar.label>
+  <!-- EN: This creature has been shaken by the powerful roar of a thrumbo. -->
+  <ThrumboRoar.description>اهتز هذا المخلوق بفعل الزئير القوي لثرمبو.</ThrumboRoar.description>
+  
+  <!-- EN: vacuum exposure -->
+  <VacuumExposure.label>التعرض للفراغ</VacuumExposure.label>
+  <!-- EN: This creature is suffering a variety of negative effects caused by exposure to the vacuum of space, including hypoxia and decompression sickness. They will soon die unless they can get to a pressurized area. -->
+  <VacuumExposure.description>يعاني هذا المخلوق من آثار سلبية متعددة ناجمة عن التعرض لفراغ الفضاء، منها نقص الأكسجين وداء تخفيف الضغط. وسيموت قريباً ما لم يصل إلى منطقة مضغوطة.</VacuumExposure.description>
+  <!-- EN: initial -->
+  <VacuumExposure.stages.initial-0.label>أولي</VacuumExposure.stages.initial-0.label>
+  <!-- EN: initial -->
+  <VacuumExposure.stages.initial-1.label>أولي</VacuumExposure.stages.initial-1.label>
+  <!-- EN: mild -->
+  <VacuumExposure.stages.mild.label>خفيف</VacuumExposure.stages.mild.label>
+  <!-- EN: moderate -->
+  <VacuumExposure.stages.moderate.label>متوسط</VacuumExposure.stages.moderate.label>
+  <!-- EN: extreme -->
+  <VacuumExposure.stages.extreme.label>شديد</VacuumExposure.stages.extreme.label>
+  
+  <!-- EN: volcanic ash -->
+  <VolcanicAsh.label>رماد بركاني</VolcanicAsh.label>
+  <!-- EN: Ash from a volcanic eruption. -->
+  <VolcanicAsh.description>رماد ناتج عن ثوران بركاني.</VolcanicAsh.description>
+  
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>بوق الحرب</WarTrumpet.label>
+  <!-- EN: This creature has been shaken by the powerful trumpeting of a mighty beast. -->
+  <WarTrumpet.description>اهتز هذا المخلوق بفعل النفير القوي لوحش عظيم.</WarTrumpet.description>
+  
+</LanguageData>

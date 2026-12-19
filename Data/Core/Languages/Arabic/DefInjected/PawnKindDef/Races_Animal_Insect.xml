@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: megascarab -->
+  <Megascarab.label>جعران ضخم</Megascarab.label>
+  <Megascarab.labelMale>جعران ضخم</Megascarab.labelMale>
+  <Megascarab.labelMalePlural>جعارين ضخمة</Megascarab.labelMalePlural>
+  <Megascarab.labelPlural>جعارين ضخمة</Megascarab.labelPlural>
+  <Megascarab.lifeStages.0.label>يرقة الجعران الضخم</Megascarab.lifeStages.0.label>
+  <Megascarab.lifeStages.0.labelMale>يرقة الجعران الضخم</Megascarab.lifeStages.0.labelMale>
+  <Megascarab.lifeStages.0.labelMalePlural>يرقات الجعران الضخم</Megascarab.lifeStages.0.labelMalePlural>
+  <Megascarab.lifeStages.0.labelPlural>يرقات الجعران الضخم</Megascarab.lifeStages.0.labelPlural>
+  <Megascarab.lifeStages.1.label>حورية الجعران الضخم</Megascarab.lifeStages.1.label>
+  <Megascarab.lifeStages.1.labelMale>حورية الجعران الضخم</Megascarab.lifeStages.1.labelMale>
+  <Megascarab.lifeStages.1.labelMalePlural>حوريات الجعران الضخم</Megascarab.lifeStages.1.labelMalePlural>
+  <Megascarab.lifeStages.1.labelPlural>حوريات الجعران الضخم</Megascarab.lifeStages.1.labelPlural>
+  <Megascarab.lifeStages.2.label>جعران ضخم</Megascarab.lifeStages.2.label>
+  <Megascarab.lifeStages.2.labelMale>جعران ضخم</Megascarab.lifeStages.2.labelMale>
+  <Megascarab.lifeStages.2.labelMalePlural>جعارين ضخمة</Megascarab.lifeStages.2.labelMalePlural>
+  <Megascarab.lifeStages.2.labelPlural>جعارين ضخمة</Megascarab.lifeStages.2.labelPlural>
+  
+  <!-- EN: megaspider -->
+  <Megaspider.label>عنكبوت ضخم</Megaspider.label>
+  <Megaspider.labelFemale>عنكبوت ضخم</Megaspider.labelFemale>
+  <Megaspider.labelFemalePlural>عناكب ضخمة</Megaspider.labelFemalePlural>
+  <Megaspider.labelMalePlural>عناكب ضخمة</Megaspider.labelMalePlural>
+  <Megaspider.labelPlural>عناكب ضخمة</Megaspider.labelPlural>
+  <Megaspider.lifeStages.0.label>يرقة العنكبوت الضخم</Megaspider.lifeStages.0.label>
+  <Megaspider.lifeStages.0.labelMale>يرقة العنكبوت الضخم</Megaspider.lifeStages.0.labelMale>
+  <Megaspider.lifeStages.0.labelMalePlural>يرقات العنكبوت الضخم</Megaspider.lifeStages.0.labelMalePlural>
+  <Megaspider.lifeStages.0.labelPlural>يرقات العنكبوت الضخم</Megaspider.lifeStages.0.labelPlural>
+  <Megaspider.lifeStages.1.label>حورية العنكبوت الضخم</Megaspider.lifeStages.1.label>
+  <Megaspider.lifeStages.1.labelFemale>حورية العنكبوت الضخم</Megaspider.lifeStages.1.labelFemale>
+  <Megaspider.lifeStages.1.labelFemalePlural>حوريات العنكبوت الضخم</Megaspider.lifeStages.1.labelFemalePlural>
+  <Megaspider.lifeStages.1.labelMalePlural>حوريات العنكبوت الضخم</Megaspider.lifeStages.1.labelMalePlural>
+  <Megaspider.lifeStages.1.labelPlural>حوريات العنكبوت الضخم</Megaspider.lifeStages.1.labelPlural>
+  <Megaspider.lifeStages.2.label>عنكبوت ضخم</Megaspider.lifeStages.2.label>
+  <Megaspider.lifeStages.2.labelFemale>عنكبوت ضخم</Megaspider.lifeStages.2.labelFemale>
+  <Megaspider.lifeStages.2.labelFemalePlural>عناكب ضخمة</Megaspider.lifeStages.2.labelFemalePlural>
+  <Megaspider.lifeStages.2.labelMalePlural>عناكب ضخمة</Megaspider.lifeStages.2.labelMalePlural>
+  <Megaspider.lifeStages.2.labelPlural>عناكب ضخمة</Megaspider.lifeStages.2.labelPlural>
+  
+  <!-- EN: spelopede -->
+  <Spelopede.label>خنفساء كهوف</Spelopede.label>
+  <Spelopede.labelMale>خنفساء كهوف</Spelopede.labelMale>
+  <Spelopede.labelMalePlural>خنافس كهوف</Spelopede.labelMalePlural>
+  <Spelopede.labelPlural>خنافس كهوف</Spelopede.labelPlural>
+  <Spelopede.lifeStages.0.label>يرقة خنفساء الكهوف</Spelopede.lifeStages.0.label>
+  <Spelopede.lifeStages.0.labelMale>يرقة خنفساء الكهوف</Spelopede.lifeStages.0.labelMale>
+  <Spelopede.lifeStages.0.labelMalePlural>يرقات خنفساء الكهوف</Spelopede.lifeStages.0.labelMalePlural>
+  <Spelopede.lifeStages.0.labelPlural>يرقات خنفساء الكهوف</Spelopede.lifeStages.0.labelPlural>
+  <Spelopede.lifeStages.1.label>حورية خنفساء الكهوف</Spelopede.lifeStages.1.label>
+  <Spelopede.lifeStages.1.labelMale>حورية خنفساء الكهوف</Spelopede.lifeStages.1.labelMale>
+  <Spelopede.lifeStages.1.labelMalePlural>حوريات خنفساء الكهوف</Spelopede.lifeStages.1.labelMalePlural>
+  <Spelopede.lifeStages.1.labelPlural>حوريات خنفساء الكهوف</Spelopede.lifeStages.1.labelPlural>
+  <Spelopede.lifeStages.2.label>خنفساء كهوف</Spelopede.lifeStages.2.label>
+  <Spelopede.lifeStages.2.labelMale>خنفساء كهوف</Spelopede.lifeStages.2.labelMale>
+  <Spelopede.lifeStages.2.labelMalePlural>خنافس كهوف</Spelopede.lifeStages.2.labelMalePlural>
+  <Spelopede.lifeStages.2.labelPlural>خنافس كهوف</Spelopede.lifeStages.2.labelPlural>
+  
+</LanguageData>

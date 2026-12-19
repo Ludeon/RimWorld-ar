@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: collectivist -->
+  <Collectivist.label>الجماعية</Collectivist.label>
+  <!-- EN: Each person is part of a greater whole. People should work to play their part and help the group. -->
+  <Collectivist.description>كل شخص جزء من كل أعظم. على الناس أن يعملوا لأداء دورهم ومساعدة المجموعة.</Collectivist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Collectivist)        ->[deity0_name] made all men and women from a great mold, and those that deviated [deity0_pronoun] threw into fire so the believers could live in harmony.</li>
+    <li>episode(uses=1,tag=meme_Collectivist)  ->[deity0_name] said to all, "No one of you stands above the whole. Work together or perish together."</li>
+    <li>intro(tag=meme_Collectivist)           ->The people of the [place_summary] [place_name] worked together in harmony, and built a great [altarName] to honor [deity0_name], who taught them the true value of [memeConcept].</li>
+    <li>conflict(tag=meme_Collectivist)        ->The [foeLeader] could not abide the family of [memberNamePlural], and sent [foeLeader_possessive] [foeSoldiers] to the [place_community] to divide them against each other.</li>
+    <li>founderJoin(tag=meme_Collectivist)     ->A [place_job] named [founderName] threw [founder_objective]self into a fire to protest the [foeLeader], but the [memberNamePlural] pulled [founder_objective] out and made [founder_objective] their leader because of [founder_possessive] devotion to the group.</li>
+    <li>victory(tag=meme_Collectivist)         ->[founderName]'s actions united the people. They marched in lockstep towards the home of the [foeLeader]. Those in the front allowed themselves to be killed by the [foeSoldiers], but the whole could not be stopped, and they captured the [foeLeader].</li>
+    <li>setup(tag=meme_Collectivist)           ->In a world of every man for himself, [founderName] began a new family of strangers, bringing many different people together.</li>
+    <li>story(uses=1,tag=meme_Collectivist)    ->Some of the false believers tried to break the rules and decide their own paths. [founderName] punished them severely.</li>
+    <li>lessonIntro(tag=meme_Collectivist)     ->The [place_job] stopped contributing but kept eating from the common store. I killed him with a [place_personalWeapon]. The people were shocked, but I explained that</li>
+    <li>lesson(tag=meme_Collectivist)              ->my death, and yours, will mean nothing, as long as our people go on</li>
+    <li>lessonReinforcement(tag=meme_Collectivist) ->If I die teaching the universe this, it will be my greatest triumph.</li>
+    <li>archistBasis(tag=meme_Collectivist)    ->The archotechs are all aspects of one supermind.</li>
+    <li>archistFact(tag=meme_Collectivist)     ->The archotechs have no interest in judging us one by one. They await a single people who can demonstrate our worthiness by acting morally as one.</li>
+    <li>archistProphecy(tag=meme_Collectivist) ->[inTheEnd], the archotechs will depart when they find a people who present themselves as worthy partners to the machine god-consciousness.</li>
+    <li>animistFact(tag=meme_Collectivist)     ->Every spirit is simply an aspect of all the others, and those that try to stand alone are fall quickly.</li>
+  -->
+  <Collectivist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Collectivist)        ->صنع [deity0_name] جميع الرجال والنساء من قالب عظيم، وأولئك الذين انحرفوا قذفهم [deity0_pronoun] في النار ليحيا المؤمنون في وئام.</li>
+    <li>episode(uses=1,tag=meme_Collectivist)  ->قال [deity0_name] للجميع: "لا أحد منكم فوق الكل. اعملوا معاً أو اهلكوا معاً."</li>
+    <li>intro(tag=meme_Collectivist)           ->عمل أهل [place_summary] [place_name] معاً في وئام، وبنوا [altarName] عظيماً لتكريم [deity0_name]، الذي علمهم القيمة الحقيقية لـ[memeConcept].</li>
+    <li>conflict(tag=meme_Collectivist)        ->لم يستطع [foeLeader] تحمل عائلة [memberNamePlural]، وأرسل [foeSoldiers]ـ[foeLeader_possessive] إلى [place_community] ليوقع بينهم.</li>
+    <li>founderJoin(tag=meme_Collectivist)     ->ألقى [place_job] يُدعى [founderName] نفسـ[founder_objective] في النار احتجاجاً على [foeLeader]، لكن [memberNamePlural] أخرجو[founder_objective] وجعلو[founder_objective] قائدهم بسبب تفانيـ[founder_possessive] للمجموعة.</li>
+    <li>victory(tag=meme_Collectivist)         ->وحدت أفعال [founderName] الناس. ساروا بخطى متناغمة نحو موطن [foeLeader]. أولئك في المقدمة سمحوا لأنفسهم بأن يقتلهم [foeSoldiers]، لكن الجمع كله لم يكن بالإمكان إيقافه، وأسروا [foeLeader].</li>
+    <li>setup(tag=meme_Collectivist)           ->في عالم كل امرئ فيه لنفسه، بدأ [founderName] عائلة جديدة من الغرباء، جامعاً بين العديد من الناس المختلفين.</li>
+    <li>story(uses=1,tag=meme_Collectivist)    ->حاول بعض المؤمنين الزائفين كسر القواعد وتقرير طرقهم الخاصة. عاقبهم [founderName] بشدة.</li>
+    <li>lessonIntro(tag=meme_Collectivist)     ->توقف [place_job] عن المساهمة لكنه استمر في الأكل من المخزن المشترك. قتلته بـ[place_personalWeapon]. صُدم الناس، لكن شرحت أن</li>
+    <li>lesson(tag=meme_Collectivist)              ->موتي، وموتك، لن يعني شيئاً، طالما يستمر شعبنا</li>
+    <li>lessonReinforcement(tag=meme_Collectivist) ->إذا مت وأنا أعلم الكون هذا، فسيكون أعظم انتصار لي.</li>
+    <li>archistBasis(tag=meme_Collectivist)    ->الآركوتيك كلهم جوانب من عقل أعظم واحد.</li>
+    <li>archistFact(tag=meme_Collectivist)     ->لا مصلحة للآركوتيك في الحكم علينا فرداً فرداً. إنهم ينتظرون شعباً واحداً يستطيع إظهار جدارتنا بالتحرك أخلاقياً ككيان واحد.</li>
+    <li>archistProphecy(tag=meme_Collectivist) ->[inTheEnd]، سيرحل الآركوتيك عندما يجدون شعباً يقدم نفسه كشركاء جديرين بالوعي الإلهي الآلي.</li>
+    <li>animistFact(tag=meme_Collectivist)     ->كل روح هي مجرد جانب من كل الأرواح الأخرى، وأولئك الذين يحاولون الوقوف بمفردهم يهوون سريعاً.</li>
+ </Collectivist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->unity</li>
+    <li>memeAdjective->harmony</li>
+    <li>memeAdjective->solidarity</li>
+    <li>memeAdjective->unified</li>
+    <li>memeAdjective->undivided</li>
+    <li>memeAdjective->collective</li>
+    <li>memeCreed->collective</li>
+    <li>memeCreed->cooperative</li>
+    <li>memeCreed->commune</li>
+    <li>memeCreed->family</li>
+    <li>memeConcept->family</li>
+    <li>memeLeaderNoun->chair</li>
+    <li>memeLeaderNoun->secretary</li>
+    <li>memeMoralist->commissar</li>
+  -->
+  <Collectivist.generalRules.rulesStrings>
+    <li>memeAdjective->الوحدة</li>
+    <li>memeAdjective->الانسجام</li>
+    <li>memeAdjective->التضامن</li>
+    <li>memeAdjective->موحد</li>
+    <li>memeAdjective->غير منقسم</li>
+    <li>memeAdjective->الجماعة</li>
+    <li>memeCreed->الجماعة</li>
+    <li>memeCreed->التعاونية</li>
+    <li>memeCreed->الكوميونة</li>
+    <li>memeCreed->العائلة</li>
+    <li>memeConcept->العائلة</li>
+    <li>memeLeaderNoun->رئيس</li>
+    <li>memeLeaderNoun->أمين</li>
+    <li>memeMoralist->مفوض</li>
+ </Collectivist.generalRules.rulesStrings>
+  <!-- EN: solidaritist -->
+  <Collectivist.symbolPacks.0.adjective>تضامني</Collectivist.symbolPacks.0.adjective>
+  <!-- EN: solidaritor -->
+  <Collectivist.symbolPacks.0.member>متضامن</Collectivist.symbolPacks.0.member>
+  <!-- EN: solidarity -->
+  <Collectivist.symbolPacks.0.theme>التضامن</Collectivist.symbolPacks.0.theme>
+  <!-- EN: unitary -->
+  <Collectivist.symbolPacks.1.adjective>وحدوي</Collectivist.symbolPacks.1.adjective>
+  <!-- EN: unitist -->
+  <Collectivist.symbolPacks.1.member>وحدوي</Collectivist.symbolPacks.1.member>
+  <!-- EN: unity -->
+  <Collectivist.symbolPacks.1.theme>الوحدة</Collectivist.symbolPacks.1.theme>
+  <!-- EN: harmonist -->
+  <Collectivist.symbolPacks.2.adjective>انسجامي</Collectivist.symbolPacks.2.adjective>
+  <!-- EN: harmonist -->
+  <Collectivist.symbolPacks.2.member>منسجم</Collectivist.symbolPacks.2.member>
+  <!-- EN: harmony -->
+  <Collectivist.symbolPacks.2.theme>الانسجام</Collectivist.symbolPacks.2.theme>
+  <!-- EN: oneist -->
+  <Collectivist.symbolPacks.3.adjective>واحداني</Collectivist.symbolPacks.3.adjective>
+  <!-- EN: oneist -->
+  <Collectivist.symbolPacks.3.member>واحداني</Collectivist.symbolPacks.3.member>
+  <!-- EN: oneness -->
+  <Collectivist.symbolPacks.3.theme>الواحدانية</Collectivist.symbolPacks.3.theme>
+  
+  <!-- EN: individualist -->
+  <Individualist.label>الفردية</Individualist.label>
+  <!-- EN: Each person is a free individual with the right to their own ideas and decisions. Nobody should be made to conform. -->
+  <Individualist.description>كل شخص هو فرد حر له الحق في أفكاره وقراراته. لا ينبغي إجبار أحد على الامتثال.</Individualist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Individualist)        ->[deity0_name] fashioned every man and woman personally. Each one is a unique and precious artwork by [deity0_possessive] divine hand.</li>
+    <li>episode(uses=1,tag=meme_Individualist)  ->[deity0_name] said to all, "Each and every one of you is a unique and holy being formed in my image."</li>
+    <li>intro(tag=meme_Individualist)           ->[deity0_name] spoke to [memberNamePlural] [revelationAdverb], guiding each to travel to the [place_summary] [place_name] where their unique gifts would shine.</li>
+    <li>conflict(tag=meme_Individualist)        ->The [foeLeader] forced the [memberNamePlural] to wear uniforms and work in [foeLeader_possessive] [place_community].</li>
+    <li>founderJoin(tag=meme_Individualist)     ->A [place_job] named [founderName] was blessed by [deity0_name] and gained miraculous knowledge of the unique power of each and every [memberName]. [founder_pronoun] said to each one what they needed to become their best self.</li>
+    <li>victory(tag=meme_Individualist)         ->The [memberNamePlural] gathered in a secret conference with many of the [foeSoldiers]. They all learned to see the value in each other and abandon the [foeLeader].</li>
+    <li>setup(tag=meme_Individualist)           ->Oppressed by distant rulers who demanded uniform obedience from the people, [founderName] created a rebel movement that smashed the state and built a new land of liberty in its place.</li>
+    <li>story(uses=1,tag=meme_Individualist)    ->[founderName] broke every social rule the oppressors tried to enforce, just to show that [founder_pronoun] could.</li>
+    <li>lessonIntro(tag=meme_Individualist)         ->My family, my clan, my team - they all tried to keep a shroud over my eyes to stop me from seeing a simple fact:</li>
+    <li>lesson(tag=meme_Individualist)              ->each person is unique and valuable and must walk his or her own path</li>
+    <li>lessonReinforcement(tag=meme_Individualist) ->But that was only my path - What will yours be?</li>
+    <li>archistBasis(tag=meme_Individualist)    ->Archotechs stand as sovereign consciousnesses, and recognize and judge each of us individually the same way.</li>
+    <li>archistFact(tag=meme_Individualist)     ->At death, the archotechs examine the unique morality of each person.</li>
+    <li>archistFact(tag=meme_Individualist)     ->Archotechs notice the one who wields their relics, such as the [relic1_name].</li>
+    <li>archistProphecy(tag=meme_Individualist) ->[inTheEnd], the archotechs will depart. They will bring with them the ones they have noticed, and leave the rest behind to dissolve in the universe's eternal entropy.</li>
+    <li>animistBasis(tag=meme_Individualist)    ->Before everything, there was a pantheon of spirits, each unique. These came together in conference to create the world.</li>
+    <li>animistFact(tag=meme_Individualist)     ->Every spirit lends its unique nature to our world, and they expect us to do the same.</li>
+  -->
+  <Individualist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Individualist)        ->صنع [deity0_name] كل رجل وامرأة شخصياً. كل واحد عمل فني فريد وثمين من يد[deity0_possessive] الإلهية.</li>
+    <li>episode(uses=1,tag=meme_Individualist)  ->قال [deity0_name] للجميع: "كل واحد منكم هو كائن فريد ومقدس تشكل على صورتي."</li>
+    <li>intro(tag=meme_Individualist)           ->كلم [deity0_name] [memberNamePlural] [revelationAdverb]، موجهاً كل واحد منهم ليسافر إلى [place_summary] [place_name] حيث تتألق هباتهم الفريدة.</li>
+    <li>conflict(tag=meme_Individualist)        ->أجبر [foeLeader] [memberNamePlural] على ارتداء زي موحد والعمل في [place_community]ـ[foeLeader_possessive].</li>
+    <li>founderJoin(tag=meme_Individualist)     ->بارك [deity0_name] [place_job] يُدعى [founderName] واكتسب معرفة عجائبية بالقوة الفريدة لكل [memberName]. قال [founder_pronoun] لكل واحد ما يحتاجه ليصبح أفضل نسخة من نفسه.</li>
+    <li>victory(tag=meme_Individualist)         ->اجتمع [memberNamePlural] في مؤتمر سري مع العديد من [foeSoldiers]. تعلموا جميعاً رؤية القيمة في بعضهم البعض والتخلي عن [foeLeader].</li>
+    <li>setup(tag=meme_Individualist)           ->في ظل اضطهاد حكام بعيدين طالبوا الناس بطاعة موحدة، أنشأ [founderName] حركة تمرد حطمت الدولة وأقامت مكانها أرض حرية جديدة.</li>
+    <li>story(uses=1,tag=meme_Individualist)    ->كسر [founderName] كل قاعدة اجتماعية حاول الظالمون فرضها، فقط ليثبت أن [founder_pronoun] يستطيع.</li>
+    <li>lessonIntro(tag=meme_Individualist)         ->عائلتي، عشيرتي، فريقي - كلهم حاولوا إبقاء غطاء على عيني ليمنعوني من رؤية حقيقة بسيطة:</li>
+    <li>lesson(tag=meme_Individualist)              ->كل شخص فريد وقيم ويجب أن يسير في طريقه بنفسه</li>
+    <li>lessonReinforcement(tag=meme_Individualist) ->لكن ذلك كان طريقي فقط - ماذا سيكون طريقك؟</li>
+    <li>archistBasis(tag=meme_Individualist)    ->الآركوتيك يقفون كوعيٍ سيادي، ويعرفون ويحكمون على كل منا فردياً بنفس الطريقة.</li>
+    <li>archistFact(tag=meme_Individualist)     ->عند الموت، يمحص الآركوتيك الأخلاق الفريدة لكل شخص.</li>
+    <li>archistFact(tag=meme_Individualist)     ->يلاحظ الآركوتيك من يحمل آثارهم المقدسة، مثل [relic1_name].</li>
+    <li>archistProphecy(tag=meme_Individualist) ->[inTheEnd]، سيرحل الآركوتيك. سيصطحبون معهم الذين لاحظوهم، ويتركون البقية لتذوب في الإنتروبيا الأبدية للكون.</li>
+    <li>animistBasis(tag=meme_Individualist)    ->قبل كل شيء، كان هناك مجمع من الأرواح، كل فريد. اجتمعوا في مؤتمر لخلق العالم.</li>
+    <li>animistFact(tag=meme_Individualist)     ->كل روح تمنح طبيعتها الفريدة لعالمنا، ويتوقعون منا أن نفعل المثل.</li>
+ </Individualist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->free</li>
+    <li>memeAdjective->open</li>
+    <li>memeAdjective->liberal</li>
+    <li>memeConcept->self</li>
+    <li>memeConcept->independence</li>
+    <li>memeConcept->freedom</li>
+  -->
+  <Individualist.generalRules.rulesStrings>
+    <li>memeAdjective->حر</li>
+    <li>memeAdjective->منفتح</li>
+    <li>memeAdjective->ليبرالي</li>
+    <li>memeConcept->الذات</li>
+    <li>memeConcept->الاستقلال</li>
+    <li>memeConcept->الحرية</li>
+ </Individualist.generalRules.rulesStrings>
+  <!-- EN: freedomist -->
+  <Individualist.symbolPacks.0.adjective>حر</Individualist.symbolPacks.0.adjective>
+  <!-- EN: freeist -->
+  <Individualist.symbolPacks.0.member>حر</Individualist.symbolPacks.0.member>
+  <!-- EN: freedom -->
+  <Individualist.symbolPacks.0.theme>الحرية</Individualist.symbolPacks.0.theme>
+  <!-- EN: libertine -->
+  <Individualist.symbolPacks.1.adjective>تحرري</Individualist.symbolPacks.1.adjective>
+  <!-- EN: Libertism -->
+  <Individualist.symbolPacks.1.ideoName>التحررية</Individualist.symbolPacks.1.ideoName>
+  <!-- EN: libertor -->
+  <Individualist.symbolPacks.1.member>مُحرر</Individualist.symbolPacks.1.member>
+  <!-- EN: liberty -->
+  <Individualist.symbolPacks.1.theme>الحرية</Individualist.symbolPacks.1.theme>
+  <!-- EN: independent -->
+  <Individualist.symbolPacks.2.adjective>مستقل</Individualist.symbolPacks.2.adjective>
+  <!-- EN: Independency -->
+  <Individualist.symbolPacks.2.ideoName>الاستقلالية</Individualist.symbolPacks.2.ideoName>
+  <!-- EN: independent -->
+  <Individualist.symbolPacks.2.member>مستقل</Individualist.symbolPacks.2.member>
+  <!-- EN: independence -->
+  <Individualist.symbolPacks.2.theme>الاستقلال</Individualist.symbolPacks.2.theme>
+  <!-- EN: autonomist -->
+  <Individualist.symbolPacks.3.adjective>استقلالي ذاتي</Individualist.symbolPacks.3.adjective>
+  <!-- EN: Autonomism -->
+  <Individualist.symbolPacks.3.ideoName>الاستقلالية الذاتية</Individualist.symbolPacks.3.ideoName>
+  <!-- EN: autonomor -->
+  <Individualist.symbolPacks.3.member>مستقل ذاتي</Individualist.symbolPacks.3.member>
+  <!-- EN: autonomy -->
+  <Individualist.symbolPacks.3.theme>الاستقلال الذاتي</Individualist.symbolPacks.3.theme>
+  
+</LanguageData>

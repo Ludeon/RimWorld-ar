@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ancient chemfuel refinery -->
+  <OpportunitySite_AncientChemfuelRefinery.label>مصفاة وقود كيميائي قديمة</OpportunitySite_AncientChemfuelRefinery.label>
+  <!-- EN: An abandoned industrial installation containing large quantities of chemfuel. It may also contain active security systems. -->
+  <OpportunitySite_AncientChemfuelRefinery.description>منشأة صناعية مهجورة تحتوي على كميات كبيرة من الوقود الكيميائي. قد تحتوي أيضاً على أنظمة أمنية نشطة.</OpportunitySite_AncientChemfuelRefinery.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientChemfuelRefinery.approachingReportString>تحقيق في {0}.</OpportunitySite_AncientChemfuelRefinery.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientChemfuelRefinery.approachOrderString>تحقيق في {0}</OpportunitySite_AncientChemfuelRefinery.approachOrderString>
+  
+  <!-- EN: ancient garrison -->
+  <OpportunitySite_AncientGarrison.label>حامية قديمة</OpportunitySite_AncientGarrison.label>
+  <!-- EN: A long-abandoned military structure. It may still contain valuable items, as well as active security systems. Use caution while exploring these ruins. -->
+  <OpportunitySite_AncientGarrison.description>منشأة عسكرية مهجورة منذ زمن بعيد. قد تظل تحتوي على عناصر قيّمة، وعلى أنظمة أمنية نشطة أيضاً. توخَّ الحذر أثناء استكشاف هذه الأطلال.</OpportunitySite_AncientGarrison.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientGarrison.approachingReportString>تحقيق في {0}.</OpportunitySite_AncientGarrison.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientGarrison.approachOrderString>تحقيق في {0}</OpportunitySite_AncientGarrison.approachOrderString>
+  
+  <!-- EN: infested settlement -->
+  <OpportunitySite_AncientInfestedSettlement.label>مستوطنة مجتاحة بالحشرات</OpportunitySite_AncientInfestedSettlement.label>
+  <!-- EN: A once-prosperous settlement that's succumb to an insect infestation. It may still contain valuable resources. -->
+  <OpportunitySite_AncientInfestedSettlement.description>مستوطنة كانت مزدهرة ذات يوم، ثم سقطت فريسة لاجتياح الحشرات. قد تظل تحتوي على موارد قيّمة.</OpportunitySite_AncientInfestedSettlement.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientInfestedSettlement.approachingReportString>تحقيق في {0}.</OpportunitySite_AncientInfestedSettlement.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientInfestedSettlement.approachOrderString>تحقيق في {0}</OpportunitySite_AncientInfestedSettlement.approachOrderString>
+  
+  <!-- EN: ancient launch site -->
+  <OpportunitySite_AncientLaunchSite.label>موقع إطلاق قديم</OpportunitySite_AncientLaunchSite.label>
+  <!-- EN: An abandoned collection of launch pads used to deliver supplies to orbital platforms. It contains working transport pods. -->
+  <OpportunitySite_AncientLaunchSite.description>مجموعة مهجورة من منصات الإطلاق كانت تُستخدم لنقل الإمدادات إلى المنصات المدارية. وتحتوي على كبسولات نقل صالحة للعمل.</OpportunitySite_AncientLaunchSite.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientLaunchSite.approachingReportString>تحقيق في {0}.</OpportunitySite_AncientLaunchSite.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientLaunchSite.approachOrderString>تحقيق في {0}</OpportunitySite_AncientLaunchSite.approachOrderString>
+  
+  <!-- EN: ancient warehouse -->
+  <OpportunitySite_AncientWarehouse.label>مستودع قديم</OpportunitySite_AncientWarehouse.label>
+  <!-- EN: An abandoned warehouse. It still contains valuables. It may also contain active security systems. -->
+  <OpportunitySite_AncientWarehouse.description>مستودع مهجور. لا يزال يحتوي على نفائس. قد يحتوي أيضاً على أنظمة أمنية نشطة.</OpportunitySite_AncientWarehouse.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientWarehouse.approachingReportString>تحقيق في {0}.</OpportunitySite_AncientWarehouse.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientWarehouse.approachOrderString>تحقيق في {0}</OpportunitySite_AncientWarehouse.approachOrderString>
+  
+</LanguageData>

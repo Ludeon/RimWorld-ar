@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: ancient bridge -->
+  <AncientBridge.label>جسر عتيق</AncientBridge.label>
+  <!-- EN: An ancient bridge made of wood. You can build light structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well. -->
+  <AncientBridge.description>جسر عتيق مصنوع من الخشب. يمكنك بناء هياكل خفيفة على الجسور، لكن كن حذراً - الجسور هشة. إذا سقط الجسر، تسقط المباني التي فوقه أيضاً.</AncientBridge.description>
+
+  <!-- EN: ancient tile -->
+  <AncientTile.label>بلاط قديم</AncientTile.label>
+  <!-- EN: Ancient metal tiles. -->
+  <AncientTile.description>بلاط معدني قديم.</AncientTile.description>
+  
+  <!-- EN: ancient concrete -->
+  <AncientConcrete.label>خرسانة قديمة</AncientConcrete.label>
+  <!-- EN: Ancient concrete flooring. -->
+  <AncientConcrete.description>أرضية خرسانية قديمة.</AncientConcrete.description>
+  
+  <!-- EN: ancient wood floor -->
+  <AncientWoodPlankFloor.label>أرضية خشبية قديمة</AncientWoodPlankFloor.label>
+  
+  <!-- EN: underwall -->
+  <Underwall.label>تحت الجدار</Underwall.label>
+  
+</LanguageData>

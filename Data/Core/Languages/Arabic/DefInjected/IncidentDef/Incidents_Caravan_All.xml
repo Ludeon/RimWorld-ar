@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ambush -->
+  <Ambush.label>كمين</Ambush.label>
+  <!-- EN: Caravan ambushed -->
+  <Ambush.letterLabel>قافلة تعرضت لكمين</Ambush.letterLabel>
+  <!-- EN: {0} has been ambushed by {1} from {2}! -->
+  <Ambush.letterText>تعرضت {0} لكمين من {1} من {2}!</Ambush.letterText>
+  
+  <!-- EN: payment demand -->
+  <CaravanDemand.label>طلب دفع</CaravanDemand.label>
+  <!-- EN: Caravan ambushed -->
+  <CaravanDemand.letterLabel>قافلة تعرضت لكمين</CaravanDemand.letterLabel>
+  <!-- EN: {0} was ambushed by {1} from the {2} faction! They are demanding a toll for passage. -->
+  <CaravanDemand.letterText>{0} تعرضت لكمين من {1} من فصيل {2}! يطالبون بدفع رسوم المرور.</CaravanDemand.letterText>
+  
+  <!-- EN: caravan meeting -->
+  <CaravanMeeting.label>لقاء قافلة</CaravanMeeting.label>
+  
+  <!-- EN: manhunter ambush -->
+  <ManhunterAmbush.label>كمين صائد البشر</ManhunterAmbush.label>
+  <!-- EN: Caravan ambushed (manhunters) -->
+  <ManhunterAmbush.letterLabel>قافلة تعرضت لكمين (صائدي البشر)</ManhunterAmbush.letterLabel>
+  <!-- EN: {0} has been ambushed by scaria-infected manhunting {1}! -->
+  <ManhunterAmbush.letterText>تعرضت {0} لكمين من {1} المصابة بداء السعار والصائدة للبشر!</ManhunterAmbush.letterText>
+  
+</LanguageData>

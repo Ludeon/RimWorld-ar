@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: salvager elite -->
+  <Salvager_Elite.label>ناهب نخبوي</Salvager_Elite.label>
+  <!-- EN: salvager elite -->
+  <Salvager_Elite.labelFemale>ناهبة نخبوية</Salvager_Elite.labelFemale>
+  <!-- EN: salvager elite -->
+  <Salvager_Elite.labelMale>ناهب نخبوي</Salvager_Elite.labelMale>
+  <!-- EN: salvager elites -->
+  <Salvager_Elite.labelPlural>ناهبون نخبويون</Salvager_Elite.labelPlural>
+  <!-- EN: salvager elites -->
+  <Salvager_Elite.labelFemalePlural>ناهبات نخبويات</Salvager_Elite.labelFemalePlural>
+  <!-- EN: salvager elites -->
+  <Salvager_Elite.labelMalePlural>ناهبون نخبويون</Salvager_Elite.labelMalePlural>
+  
+  <!-- EN: salvager pirate -->
+  <Salvager_Pirate.label>قرصان ناهب</Salvager_Pirate.label>
+  <Salvager_Pirate.labelFemale>قرصانة ناهبة</Salvager_Pirate.labelFemale>
+  <Salvager_Pirate.labelFemalePlural>قرصانات ناهبات</Salvager_Pirate.labelFemalePlural>
+  <Salvager_Pirate.labelMalePlural>قراصنة ناهبون</Salvager_Pirate.labelMalePlural>
+  <Salvager_Pirate.labelPlural>قراصنة ناهبون</Salvager_Pirate.labelPlural>
+  
+  <!-- EN: scrapper -->
+  <Salvager_Scrapper.label>جامع خردة</Salvager_Scrapper.label>
+  <!-- EN: scrapper -->
+  <Salvager_Scrapper.labelMale>جامع خردة</Salvager_Scrapper.labelMale>
+  <Salvager_Scrapper.labelFemale>جامعة خردة</Salvager_Scrapper.labelFemale>
+  <Salvager_Scrapper.labelPlural>جامعو خردة</Salvager_Scrapper.labelPlural>
+  <!-- EN: scrappers -->
+  <Salvager_Scrapper.labelFemalePlural>جامعات خردة</Salvager_Scrapper.labelFemalePlural>
+  <!-- EN: scrappers -->
+  <Salvager_Scrapper.labelMalePlural>جامعو خردة</Salvager_Scrapper.labelMalePlural>
+  
+</LanguageData>

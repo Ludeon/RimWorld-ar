@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: abhorrent -->
+  <Slavery_Abhorrent.label>مقيت</Slavery_Abhorrent.label>
+  <!-- EN: Owning or trading human beings is deeply evil. -->
+  <Slavery_Abhorrent.description>امتلاك البشر أو الاتجار بهم شر عميق.</Slavery_Abhorrent.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Abhorrent.comps.0.description>كل عبد في المستعمرة</Slavery_Abhorrent.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Abhorrent.comps.5.description>باع أحدهم عبداً</Slavery_Abhorrent.comps.5.description>
+  
+  <!-- EN: acceptable -->
+  <Slavery_Acceptable.label>مقبول</Slavery_Acceptable.label>
+  <!-- EN: Slavery is a normal, unremarkable part of life. -->
+  <Slavery_Acceptable.description>العبودية جزء عادي من الحياة لا يستدعي الانتباه.</Slavery_Acceptable.description>
+  
+  <!-- EN: disapproved -->
+  <Slavery_Disapproved.label>مرفوض</Slavery_Disapproved.label>
+  <!-- EN: Slavery is part of life, though it is extremely distasteful. -->
+  <Slavery_Disapproved.description>العبودية جزء من الحياة، رغم أنها غير مستساغة للغاية.</Slavery_Disapproved.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Disapproved.comps.0.description>كل عبد في المستعمرة</Slavery_Disapproved.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Disapproved.comps.5.description>باع أحدهم عبداً</Slavery_Disapproved.comps.5.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Disapproved.comps.6.description>استعبد أحدهم سجيناً</Slavery_Disapproved.comps.6.description>
+  
+  <!-- EN: honorable -->
+  <Slavery_Honorable.label>مشرف</Slavery_Honorable.label>
+  <!-- EN: One who owns and trades slaves should be honored and respected. -->
+  <Slavery_Honorable.description>من يملك ويتاجر بالعبيد يجب أن يُكرّم ويُحترم.</Slavery_Honorable.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Honorable.comps.0.description>كل عبد في المستعمرة</Slavery_Honorable.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Honorable.comps.6.description>باع أحدهم عبداً</Slavery_Honorable.comps.6.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Honorable.comps.7.description>استعبد أحدهم سجيناً</Slavery_Honorable.comps.7.description>
+  <!-- EN: enslaved a prisoner -->
+  <Slavery_Honorable.comps.8.eventLabel>استعبد سجيناً</Slavery_Honorable.comps.8.eventLabel>
+  
+  <!-- EN: horrible -->
+  <Slavery_Horrible.label>مريع</Slavery_Horrible.label>
+  <!-- EN: Owning or trading human beings is a horrible thing. -->
+  <Slavery_Horrible.description>امتلاك البشر أو الاتجار بهم أمر مريع.</Slavery_Horrible.description>
+  <!-- EN: Each slave in colony -->
+  <Slavery_Horrible.comps.0.description>كل عبد في المستعمرة</Slavery_Horrible.comps.0.description>
+  <!-- EN: Someone sold a slave -->
+  <Slavery_Horrible.comps.5.description>باع أحدهم عبداً</Slavery_Horrible.comps.5.description>
+  <!-- EN: Someone enslaved a prisoner -->
+  <Slavery_Horrible.comps.6.description>استعبد أحدهم سجيناً</Slavery_Horrible.comps.6.description>
+  
+</LanguageData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Crashlanded -->
+  <Crashlanded.label>تحطم المركبة</Crashlanded.label>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Crashlanded.description>تستيقظون ثلاثتكم في توابيت السبات العميق على صوت صفارات الإنذار وتمزق المعادن. تصلون بالكاد إلى كبسولات النجاة قبل أن تتمزق السفينة. بعد فترة، تهبطون على عالم حافة مجهول.</Crashlanded.description>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Crashlanded.scenario.description>تستيقظون ثلاثتكم في توابيت السبات العميق على صوت صفارات الإنذار وتمزق المعادن. تصلون بالكاد إلى كبسولات النجاة قبل أن تتمزق السفينة. بعد فترة، تهبطون على عالم حافة مجهول.</Crashlanded.scenario.description>
+  <!-- EN: Crashlanded -->
+  <Crashlanded.scenario.name>تحطم المركبة</Crashlanded.scenario.name>
+  <!-- EN: Three crashlanded survivors - the classic RimWorld experience. -->
+  <Crashlanded.scenario.summary>ثلاثة ناجين من تحطم مركبة - تجربة RimWorld الكلاسيكية.</Crashlanded.scenario.summary>
+  
+  <!-- EN: Lost Tribe -->
+  <LostTribe.label>القبيلة المفقودة</LostTribe.label>
+  <!-- EN: Your tribe was destroyed by the great blood machines sent by the gods. Five of you managed to escape. Now, it's time to build up a new home.\n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <LostTribe.description>دُمّرت قبيلتكم بواسطة آلات الدم العظيمة التي أرسلتها الآلهة. تمكن خمسة منكم من الفرار. الآن، حان الوقت لبناء وطن جديد.\n\nملاحظة: نظراً لأنكم ستبدأون فقراء وتفتقرون إلى التكنولوجيا، فهذا سيناريو صعب.</LostTribe.description>
+  <!-- EN: Your tribe was destroyed by the great blood machines sent by the gods. Five of you managed to escape. Now, it's time to build up a new home.\n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <LostTribe.scenario.description>دُمّرت قبيلتكم بواسطة آلات الدم العظيمة التي أرسلتها الآلهة. تمكن خمسة منكم من الفرار. الآن، حان الوقت لبناء وطن جديد.\n\nملاحظة: نظراً لأنكم ستبدأون فقراء وتفتقرون إلى التكنولوجيا، فهذا سيناريو صعب.</LostTribe.scenario.description>
+  <!-- EN: Lost Tribe -->
+  <LostTribe.scenario.name>القبيلة المفقودة</LostTribe.scenario.name>
+  <!-- EN: The gods were very angry. The blood machines came at night. They swept through your village, cutting and burning your people with their blades and devil-fire.\n\nOnly a few of you escaped.\n\nNow, after a harrowing journey, with no friends to turn to, you must build a new home in the wilderness - like your ancestors did. -->
+  <LostTribe.scenario.parts.GameStartDialog.text>كانت الآلهة غاضبة جداً. جاءت آلات الدم ليلاً. اجتاحوا قريتكم، يقطعون ويحرقون شعبكم بشفراتهم ونيرانهم الشيطانية.\n\nلم ينج منكم إلا قلة.\n\nالآن، بعد رحلة مروعة، دون أصدقاء تلجؤون إليهم، يجب أن تبنوا وطناً جديداً في البرية - كما فعل أسلافكم.</LostTribe.scenario.parts.GameStartDialog.text>
+  <!-- EN: Five lost tribespeople attempt to rebuild. Difficult. -->
+  <LostTribe.scenario.summary>خمسة من أفراد قبيلة مفقودة يحاولون إعادة البناء. صعب.</LostTribe.scenario.summary>
+  
+  <!-- EN: Naked Brutality -->
+  <NakedBrutality.label>الوحشية العارية</NakedBrutality.label>
+  <!-- EN: You went under anesthetic for a minor surgery. Now you've awoken in a drop pod crashing into a distant planet. You're naked, alone, and totally unprepared. Can you survive?\n\nWarning: There is nothing fair about this scenario - it is extremely difficult and death can happen for any reason. -->
+  <NakedBrutality.description>خضعت لتخدير من أجل عملية جراحية طفيفة. الآن استيقظت في كبسولة هبوط تصطدم بكوكب بعيد. أنت عارٍ، وحيد، وغير مستعد تماماً. هل يمكنك النجاة؟\n\nتحذير: لا يوجد شيء عادل في هذا السيناريو - إنه صعب للغاية ويمكن أن يحدث الموت لأي سبب.</NakedBrutality.description>
+  <!-- EN: You went under anesthetic for a minor surgery. Now you've awoken in a drop pod crashing into a distant planet. You're naked, alone, and totally unprepared. Can you survive?\n\nWarning: There is nothing fair about this scenario - it is extremely difficult and death can happen for any reason. -->
+  <NakedBrutality.scenario.description>خضعت لتخدير من أجل عملية جراحية طفيفة. الآن استيقظت في كبسولة هبوط تصطدم بكوكب بعيد. أنت عارٍ، وحيد، وغير مستعد تماماً. هل يمكنك النجاة؟\n\nتحذير: لا يوجد شيء عادل في هذا السيناريو - إنه صعب للغاية ويمكن أن يحدث الموت لأي سبب.</NakedBrutality.scenario.description>
+  <!-- EN: Naked Brutality -->
+  <NakedBrutality.scenario.name>الوحشية العارية</NakedBrutality.scenario.name>
+  <!-- EN: It was supposed to be a minor surgery. Just an hour under anesthetic. You felt totally safe.\n\nNow you've awoken inside a drop pod punching through the atmosphere of a distant rimworld.\n\nAside from a slick of mysterious goo all over your body, you are totally naked. With no preparation, no supplies, and no tools, can you survive? -->
+  <NakedBrutality.scenario.parts.GameStartDialog.text>كان من المفترض أن تكون عملية جراحية طفيفة. مجرد ساعة تحت التخدير. شعرت بأمان تام.\n\nالآن استيقظت داخل كبسولة هبوط تشق طريقها عبر الغلاف الجوي لعالم حافة بعيد.\n\nبصرف النظر عن طبقة لزجة من مادة غريبة تغطي جسمك بالكامل، أنت عارٍ تماماً. بدون استعداد، وبدون مؤن، وبدون أدوات، هل يمكنك النجاة؟</NakedBrutality.scenario.parts.GameStartDialog.text>
+  <!-- EN: Naked, alone, and utterly unprepared. Can you survive? Extremely difficult and unfair. -->
+  <NakedBrutality.scenario.summary>عارٍ، وحيد، وغير مستعد على الإطلاق. هل يمكنك النجاة؟ صعب للغاية وغير عادل.</NakedBrutality.scenario.summary>
+  
+  <!-- EN: The Rich Explorer -->
+  <TheRichExplorer.label>المستكشف الثري</TheRichExplorer.label>
+  <!-- EN: People called you crazy for leaving your glitterworld home, but you always yearned to explore the stars - outside the neurosimulator. Now you're at the end of your long journey in cryptosleep, landing on an unknown rimworld to see what it's like.\n\nNote: Since your starting character will lack some skills, this is an especially difficult scenario in the early game. -->
+  <TheRichExplorer.description>دعاك الناس بالمجنون لتركك عالمك اللامع، ولكنك طالما اشتقت لاستكشاف النجوم - خارج المحاكي العصبي. الآن أنت في نهاية رحلتك الطويلة في السبات العميق، تهبط على عالم حافة مجهول لترى كيف هو.\n\nملاحظة: نظراً لأن شخصيتك البادئة ستفتقر إلى بعض المهارات، فهذا سيناريو صعب بشكل خاص في بداية اللعبة.</TheRichExplorer.description>
+  <!-- EN: People called you crazy for leaving your glitterworld home, but you always yearned to explore the stars - outside the neurosimulator. Now you're at the end of your long journey in cryptosleep, landing on an unknown rimworld to see what it's like.\n\nNote: Since your starting character will lack some skills, this is an especially difficult scenario in the early game. -->
+  <TheRichExplorer.scenario.description>دعاك الناس بالمجنون لتركك عالمك اللامع، ولكنك طالما اشتقت لاستكشاف النجوم - خارج المحاكي العصبي. الآن أنت في نهاية رحلتك الطويلة في السبات العميق، تهبط على عالم حافة مجهول لترى كيف هو.\n\nملاحظة: نظراً لأن شخصيتك البادئة ستفتقر إلى بعض المهارات، فهذا سيناريو صعب بشكل خاص في بداية اللعبة.</TheRichExplorer.scenario.description>
+  <!-- EN: The Rich Explorer -->
+  <TheRichExplorer.scenario.name>المستكشف الثري</TheRichExplorer.scenario.name>
+  <!-- EN: The neurosimulations, holo-games, and free-orgies were never enough for you. You wanted more - the grit and consequence of real life, like they talk about in the history books. You wanted to know what real challenge and consequence feel like.\n\nNow, after a journey of decades in cryptosleep, you're landing on this unknown rimworld. Real consequences await you. -->
+  <TheRichExplorer.scenario.parts.GameStartDialog.text>المحاكاة العصبية، والألعاب التجسيمية، والمجون المجاني لم تكن كافية لك أبداً. أردت المزيد - خشونة وعواقب الحياة الحقيقية، كما يتحدثون عنها في كتب التاريخ. أردت أن تعرف كيف يكون شعور التحدي والعواقب الحقيقية.\n\nالآن، بعد رحلة دامت عقوداً في السبات العميق، تهبط على عالم حافة مجهول. العواقب الحقيقية تنتظرك.</TheRichExplorer.scenario.parts.GameStartDialog.text>
+  <!-- EN: One rich explorer out to experience the universe. Extra difficult. -->
+  <TheRichExplorer.scenario.summary>مستكشف ثري واحد في رحلة لتجربة الكون. صعوبة إضافية.</TheRichExplorer.scenario.summary>
+  
+  <!-- EN: tutorial -->
+  <Tutorial.label>البرنامج التعليمي</Tutorial.label>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Tutorial.description>تستيقظون ثلاثتكم في توابيت السبات العميق على صوت صفارات الإنذار وتمزق المعادن. تصلون بالكاد إلى كبسولات النجاة قبل أن تتمزق السفينة. بعد فترة، تهبطون على عالم حافة مجهول.</Tutorial.description>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Tutorial.scenario.description>تستيقظون ثلاثتكم في توابيت السبات العميق على صوت صفارات الإنذار وتمزق المعادن. تصلون بالكاد إلى كبسولات النجاة قبل أن تتمزق السفينة. بعد فترة، تهبطون على عالم حافة مجهول.</Tutorial.scenario.description>
+  <!-- EN: tutorial -->
+  <Tutorial.scenario.name>البرنامج التعليمي</Tutorial.scenario.name>
+  <!-- EN: Three crashlanded survivors - the classic RimWorld experience. -->
+  <Tutorial.scenario.summary>ثلاثة ناجين من تحطم مركبة - تجربة RimWorld الكلاسيكية.</Tutorial.scenario.summary>
+  
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: tunneler -->
+  <Mech_Tunneler.label>حفار</Mech_Tunneler.label>
+  <!-- EN: A heavy mechanoid built for mining in treacherous locations. While intended for excavation, the tunneler's gigantic power claws and ultra-thick armor makes it a dangerous force in combat. -->
+  <Mech_Tunneler.description>ميكانويد ثقيل مصمم للتعدين في المواقع الغادرة. ومع أنه مخصص للحفر، فإن الحفار بمخالب الطاقة الضخمة ودرعه بالغ السماكة قوة خطيرة في القتال.</Mech_Tunneler.description>
+  <!-- EN: left power claw -->
+  <Mech_Tunneler.tools.left_power_claw.label>مخلب الطاقة الأيسر</Mech_Tunneler.tools.left_power_claw.label>
+  <!-- EN: power claw -->
+  <Mech_Tunneler.tools.left_power_claw.labelNoLocation>مخلب الطاقة</Mech_Tunneler.tools.left_power_claw.labelNoLocation>
+  <!-- EN: right power claw -->
+  <Mech_Tunneler.tools.right_power_claw.label>مخلب الطاقة الأيمن</Mech_Tunneler.tools.right_power_claw.label>
+  <!-- EN: power claw -->
+  <Mech_Tunneler.tools.right_power_claw.labelNoLocation>مخلب الطاقة</Mech_Tunneler.tools.right_power_claw.labelNoLocation>
+  
+</LanguageData>

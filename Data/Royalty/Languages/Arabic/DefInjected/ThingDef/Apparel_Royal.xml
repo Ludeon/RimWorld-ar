@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: beret -->
+  <Apparel_Beret.label>بَريه</Apparel_Beret.label>
+  <!-- EN: A soft, round, flat-crowned hat. -->
+  <Apparel_Beret.description>قبعة ناعمة مستديرة ذات قمة مسطحة.</Apparel_Beret.description>
+  
+  <!-- EN: coronet -->
+  <Apparel_Coronet.label>تاج صغير</Apparel_Coronet.label>
+  <!-- EN: A small crown-like piece of headwear made of metal. -->
+  <Apparel_Coronet.description>قطعة رأس صغيرة تشبه التاج مصنوعة من المعدن.</Apparel_Coronet.description>
+  
+  <!-- EN: corset -->
+  <Apparel_Corset.label>مِشَدّ</Apparel_Corset.label>
+  <!-- EN: An embroidered corset with strong wire support to maintain a ladylike shape. -->
+  <Apparel_Corset.description>مِشَدّ مطرز بدعامة سلكية قوية للحفاظ على قوام أنثوي.</Apparel_Corset.description>
+  
+  <!-- EN: crown -->
+  <Apparel_Crown.label>تاج</Apparel_Crown.label>
+  <!-- EN: A crown of metal with an elaborate design. -->
+  <Apparel_Crown.description>تاج معدني بتصميم مُعقّد.</Apparel_Crown.description>
+  
+  <!-- EN: stellic crown -->
+  <Apparel_CrownStellic.label>تاج نجمي</Apparel_CrownStellic.label>
+  <!-- EN: A grand crown of metal with an elaborate, overbearing design. -->
+  <Apparel_CrownStellic.description>تاج معدني عظيم بتصميم معقد ومهيب.</Apparel_CrownStellic.description>
+  
+  <!-- EN: ladies hat -->
+  <Apparel_HatLadies.label>قبعة سيدات</Apparel_HatLadies.label>
+  <!-- EN: A decorative traditional hat with complex embroidery. -->
+  <Apparel_HatLadies.description>قبعة تقليدية مزخرفة بتطريز معقد.</Apparel_HatLadies.description>
+  
+  <!-- EN: top hat -->
+  <Apparel_HatTop.label>قبعة أسطوانية</Apparel_HatTop.label>
+  <!-- EN: A tall, stiff, shiny hat. -->
+  <Apparel_HatTop.description>قبعة طويلة صلبة ولامعة.</Apparel_HatTop.description>
+  
+  <!-- EN: prestige robe -->
+  <Apparel_RobeRoyal.label>رداء الهيبة</Apparel_RobeRoyal.label>
+  <!-- EN: A long, flowing robe embroidered with complex decorative designs. -->
+  <Apparel_RobeRoyal.description>رداء طويل منسدل مطرز بتصاميم زخرفية معقدة.</Apparel_RobeRoyal.description>
+  
+  <!-- EN: formal shirt -->
+  <Apparel_ShirtRuffle.label>قميص رسمي</Apparel_ShirtRuffle.label>
+  <!-- EN: A decorated formal shirt with buttons. -->
+  <Apparel_ShirtRuffle.description>قميص رسمي مزخرف بأزرار.</Apparel_ShirtRuffle.description>
+  
+  <!-- EN: formal vest -->
+  <Apparel_VestRoyal.label>صدرية رسمية</Apparel_VestRoyal.label>
+  <!-- EN: A vest embroidered with complex decorative designs. -->
+  <Apparel_VestRoyal.description>صدرية مطرزة بتصاميم زخرفية معقدة.</Apparel_VestRoyal.description>
+  
+</LanguageData>

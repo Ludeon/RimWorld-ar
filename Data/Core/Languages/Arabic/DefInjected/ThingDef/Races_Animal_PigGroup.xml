@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chinchilla -->
+  <Chinchilla.label>شينشيلا</Chinchilla.label>
+  <!-- EN: A small, nimble rodent. Its fur is softer than just about anything in the universe, making it very valuable as a trade good. -->
+  <Chinchilla.description>قارض صغير ورشيق. فراؤه أنعم من أي شيء آخر في الكون تقريباً، مما يجعله قيّماً جداً كسلعة تجارية.</Chinchilla.description>
+  <!-- EN: left claw -->
+  <Chinchilla.tools.left_claw.label>المخلب الأيسر</Chinchilla.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.left_claw.labelNoLocation>مخلب</Chinchilla.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Chinchilla.tools.right_claw.label>المخلب الأيمن</Chinchilla.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.right_claw.labelNoLocation>مخلب</Chinchilla.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Chinchilla.tools.head.label>رأس</Chinchilla.tools.head.label>
+  
+  <!-- EN: deer -->
+  <Deer.label>أيل</Deer.label>
+  <!-- EN: A medium-sized herding herbivore which prefers to live in mixed forests and plains. Deer are very quick. -->
+  <Deer.description>عاشب قطعي متوسط الحجم يفضل العيش في الغابات المختلطة والسهول. الأيائل سريعة جداً.</Deer.description>
+  <!-- EN: venison -->
+  <Deer.race.meatLabel>لحم أيل</Deer.race.meatLabel>
+  <!-- EN: left hoof -->
+  <Deer.tools.left_hoof.label>الحافر الأيسر</Deer.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.left_hoof.labelNoLocation>حافر</Deer.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Deer.tools.right_hoof.label>الحافر الأيمن</Deer.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.right_hoof.labelNoLocation>حافر</Deer.tools.right_hoof.labelNoLocation>
+  <!-- EN: teeth -->
+  <Deer.tools.teeth.label>أسنان</Deer.tools.teeth.label>
+  <!-- EN: head -->
+  <Deer.tools.head.label>رأس</Deer.tools.head.label>
+  
+  <!-- EN: gazelle -->
+  <Gazelle.label>غزال</Gazelle.label>
+  <!-- EN: A small, extremely quick antelope known for its amazingly long leap. -->
+  <Gazelle.description>ظبي صغير سريع جداً معروف بقفزته الطويلة بشكل مدهش.</Gazelle.description>
+  <!-- EN: left hoof -->
+  <Gazelle.tools.left_hoof.label>الحافر الأيسر</Gazelle.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.left_hoof.labelNoLocation>حافر</Gazelle.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Gazelle.tools.right_hoof.label>الحافر الأيمن</Gazelle.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.right_hoof.labelNoLocation>حافر</Gazelle.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Gazelle.tools.head.label>رأس</Gazelle.tools.head.label>
+  
+  <!-- EN: ibex -->
+  <Ibex.label>وعل</Ibex.label>
+  <!-- EN: The wild ancestor of the domesticated goat. Ibexes live on marginal territory where most antelopes couldn't survive, eating lichens and sparse mountain plants. They're famous for dextrously hopping across bare cliff faces - and for their violent ramming attack. -->
+  <Ibex.description>السلف البري للماعز المستأنس. يعيش الوعل في مناطق هامشية لا تستطيع معظم الظباء البقاء فيها، ويتغذى على الأشنات ونباتات الجبل المتناثرة. يشتهر بقفزه الرشيق عبر وجوه الجروف الجرداء - وبهجومه العنيف بالنطح.</Ibex.description>
+  <!-- EN: left hoof -->
+  <Ibex.tools.left_hoof.label>الحافر الأيسر</Ibex.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.left_hoof.labelNoLocation>حافر</Ibex.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Ibex.tools.right_hoof.label>الحافر الأيمن</Ibex.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.right_hoof.labelNoLocation>حافر</Ibex.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Ibex.tools.head.label>رأس</Ibex.tools.head.label>
+  
+  <!-- EN: pig -->
+  <Pig.label>خنزير</Pig.label>
+  <!-- EN: Pigs were one of the first animals domesticated by humans. They are an efficient source of meat, and are easy to feed because they will eat almost anything. -->
+  <Pig.description>كانت الخنازير من أوائل الحيوانات التي استأنسها البشر. إنها مصدر فعال للحوم، وسهلة الإطعام لأنها تأكل أي شيء تقريباً.</Pig.description>
+  <!-- EN: pork -->
+  <Pig.race.meatLabel>لحم خنزير</Pig.race.meatLabel>
+  <!-- EN: head -->
+  <Pig.tools.head.label>رأس</Pig.tools.head.label>
+  
+  <!-- EN: wild boar -->
+  <WildBoar.label>خنزير بري</WildBoar.label>
+  <!-- EN: This hairy omnivore is descended from escaped pigs and evolved for living in the wild.\n\nIts tusks make it a better fighter than its domesticated pig cousins. Unfortunately, it is too unruly to be trained in the most complex tasks. -->
+  <WildBoar.description>هذا القارت المشعر ينحدر من خنازير هاربة وتطور للعيش في البرية.\n\nأنيابه تجعله مقاتلاً أفضل من أبناء عمومته من الخنازير المستأنسة. للأسف، إنه جامح جداً لتدريبه على أكثر المهام تعقيداً.</WildBoar.description>
+  <!-- EN: tusk -->
+  <WildBoar.tools.tusk.label>ناب</WildBoar.tools.tusk.label>
+  <!-- EN: head -->
+  <WildBoar.tools.head.label>رأس</WildBoar.tools.head.label>
+  
+</LanguageData>

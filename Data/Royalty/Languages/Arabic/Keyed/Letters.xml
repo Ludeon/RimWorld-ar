@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Royal titles -->
+  <!-- EN: {TITLE} title lost: {PAWN_labelShort} -->
+  <LetterLabelLostRoyalTitle>فقد لقب {TITLE}: {PAWN_labelShort}</LetterLabelLostRoyalTitle>
+  <!-- EN: {TITLE} title gained: {PAWN_labelShort} -->
+  <LetterLabelGainedRoyalTitle>اكتساب لقب {TITLE}: {PAWN_labelShort}</LetterLabelGainedRoyalTitle>
+
+  <!-- EN: Permit points awarded: {0}. -->
+  <PermitPointsAwarded>نقاط التصريح الممنوحة: {0}.</PermitPointsAwarded>
+
+  <!-- EN: This title requires apparel of {1} quality or better. -->
+  <LetterRoyalTitleApparelQualityRequirement>يتطلب هذا اللقب ملابس بجودة {1} أو أفضل.</LetterRoyalTitleApparelQualityRequirement>
+  <!-- EN: This title requires apparel appropriate to {PAWN_possessive} title: -->
+  <LetterRoyalTitleApparelRequirement>يتطلب هذا اللقب ملابس تليق بلقبـ{PAWN_possessive}:</LetterRoyalTitleApparelRequirement>
+  <!-- EN: {PAWN_possessive} expectations will never be less than {1}. -->
+  <LetterRoyalTitleExpectation>لن تقل توقعاتـ{PAWN_possessive} أبداً عن {1}.</LetterRoyalTitleExpectation>
+
+  <!-- EN: Because {PAWN_labelShort} is {1}, {PAWN_pronoun} will demand that this title's privileges be fully respected. {PAWN_pronoun} may refuse to do certain work types, eat low-class food and will issue decrees. -->
+  <LetterRoyalTitleConceitedTrait>بما أن {PAWN_labelShort} {1}، {PAWN_gender ? فسيطالب : فستطالب} {PAWN_pronoun} باحترام امتيازات هذا اللقب كاملة. قد {PAWN_gender ? يرفض : ترفض} {PAWN_pronoun} أداء أنواع معينة من العمل، وتناول طعام الطبقات الدنيا، {PAWN_gender ? وسيُصدر : وستُصدر} مراسيم.</LetterRoyalTitleConceitedTrait>
+
+  <!-- EN: {PAWN_labelShort} received the title of {TITLE} from {FACTION_name}! -->
+  <LetterGainedRoyalTitle>{PAWN_gender ? حصل : حصلت} {PAWN_labelShort} على لقب {TITLE} من {FACTION_name}!</LetterGainedRoyalTitle>
+  <!-- EN: {PAWN_labelShort} no longer holds the title of {TITLE} with {FACTION_name}. -->
+  <LetterLostRoyalTitle>لم {PAWN_gender ? يعد : تعد} {PAWN_labelShort} {PAWN_gender ? يحمل : تحمل} لقب {TITLE} لدى {FACTION_name}.</LetterLostRoyalTitle>
+  <!-- EN: Title rewards -->
+  <LetterLabelRewardsForNewTitle>مكافآت اللقب</LetterLabelRewardsForNewTitle>
+  <!-- EN: To honor {PAWN_labelShort} advancing to the title of {TITLE}, {FACTION_name} has sent {PAWN_objective} the following reward(s): -->
+  <LetterRewardsForNewTitle>تكريماً لترقية {PAWN_labelShort} إلى لقب {TITLE}، أرسلت {FACTION_name} لـ{PAWN_objective} المكافأة (المكافآت) التالية:</LetterRewardsForNewTitle>
+  <!-- EN: Rewards have arrived to your colony via transport pods. -->
+  <LetterRewardsForNewTitleDeliveryBase>وصلت المكافآت إلى مستعمرتك عبر كبسولات نقل.</LetterRewardsForNewTitleDeliveryBase>
+  <!-- EN: Rewards were delivered directly to {PAWN_labelShort}'s inventory. -->
+  <LetterRewardsForNewTitleDeliveryDirect>سُلمت المكافآت مباشرة إلى مخزون {PAWN_labelShort}.</LetterRewardsForNewTitleDeliveryDirect>
+
+  <!-- EN: {PAWN_pronoun} has these permissions: -->
+  <LetterRoyalTitlePermits>{PAWN_gender ? يملك : تملك} {PAWN_pronoun} التصاريح التالية:</LetterRoyalTitlePermits>
+  <!-- EN: {PAWN_pronoun} lost these permissions: -->
+  <LetterRoyalTitleLostPermits>{PAWN_gender ? فقد : فقدت} {PAWN_pronoun} التصاريح التالية:</LetterRoyalTitleLostPermits>
+
+  <!-- EN: {PAWN_pronoun} is not willing to do these work types:\n{1} -->
+  <LetterRoyalTitleDisabledWorkTag>{PAWN_gender ? يرفض : ترفض} {PAWN_pronoun} القيام بأنواع العمل هذه:\n{1}</LetterRoyalTitleDisabledWorkTag>
+
+  <!-- EN: {PAWN_pronoun} can now use this recreation: -->
+  <LetterRoyalTitleEnabledJoyKind>أصبح بإمكان {PAWN_pronoun} الآن استخدام هذا الترفيه:</LetterRoyalTitleEnabledJoyKind>
+  <!-- EN: This title forbids using this recreation: -->
+  <LetterRoyalTitleDisabledJoyKind>يمنع هذا اللقب استخدام هذا الترفيه:</LetterRoyalTitleDisabledJoyKind>
+
+  <!-- EN: {PAWN_pronoun} is allowed to use these implants:{1} -->
+  <LetterRoyalTitleAllowedImplants>مسموح لـ{PAWN_objective} استخدام هذه الزرعات:{1}</LetterRoyalTitleAllowedImplants>
+  <!-- EN: {PAWN_pronoun} is no longer allowed to use these implants:{1} -->
+  <LetterRoyalTitleImplantsMustBeRemoved>لم يعد مسموحاً لـ{PAWN_objective} استخدام هذه الزرعات:{1}</LetterRoyalTitleImplantsMustBeRemoved>
+  <!-- EN: The implants must be extracted within a five-day grace period to avoid diplomatic consequences. -->
+  <LetterRoyalTitleImplantGracePeriod>يجب استخراج الزرعات خلال فترة سماح مدتها خمسة أيام لتجنب عواقب دبلوماسية.</LetterRoyalTitleImplantGracePeriod>
+  <!-- EN: {PAWN_pronoun} can now give speeches from the throne. If it goes well, listeners will feel inspired. If it goes poorly, the speech will do social damage. The outcome depends on {PAWN_labelShort}'s social abilities. -->
+  <LetterRoyalTitleSpeechAbilityGained>أصبح بإمكان {PAWN_pronoun} الآن إلقاء خطابات من العرش. إن سارت الأمور على ما يرام، سيشعر المستمعون بالإلهام. وإن سارت بشكل سيء، فسيُلحق الخطاب ضرراً اجتماعياً. تعتمد النتيجة على قدرات {PAWN_labelShort} الاجتماعية.</LetterRoyalTitleSpeechAbilityGained>
+  <!-- EN: This title requires a throneroom that meets these requirements:{1} -->
+  <LetterRoyalTitleThroneroomRequirements>يتطلب هذا اللقب غرفة عرش تستوفي المتطلبات التالية:{1}</LetterRoyalTitleThroneroomRequirements>
+  <!-- EN: This title requires a bedroom that meets these requirements:{1} -->
+  <LetterRoyalTitleBedroomRequirements>يتطلب هذا اللقب غرفة نوم تستوفي المتطلبات التالية:{1}</LetterRoyalTitleBedroomRequirements>
+  <!-- EN: This title says that {PAWN_pronoun} should only eat these foods:{1} -->
+  <LetterRoyalTitleFoodRequirements>ينص هذا اللقب على أن يقتصر ما يتناوله {PAWN_pronoun} من طعام على:{1}</LetterRoyalTitleFoodRequirements>
+
+  <!-- EN: {PAWN_pronoun} will receive the following items via transport pod:{1} -->
+  <LetterRoyalTitleRewardGranted>{PAWN_gender ? سيتلقى : ستتلقى} {PAWN_pronoun} العناصر التالية عبر كبسولة نقل:{1}</LetterRoyalTitleRewardGranted>
+  <!-- EN: {PAWN_labelShort} has gained {1} {FACTION_royalFavorLabel} from {FACTION_name}. -->
+  <PeaceTalksRoyalFavorGain>{PAWN_gender ? اكتسب : اكتسبت} {PAWN_labelShort} {1} {FACTION_royalFavorLabel} من {FACTION_name}.</PeaceTalksRoyalFavorGain>
+
+  <!-- Royal heritage-->
+  <!-- EN: If {PAWN_pronoun} dies, this title will be inherited by {HEIR_nameFull}. -->
+  <LetterRoyalTitleHeir>إذا {PAWN_gender ? مات : ماتت} {PAWN_pronoun}، سيرث هذا اللقب {HEIR_nameFull}.</LetterRoyalTitleHeir>
+  <!-- EN: If {PAWN_pronoun} dies, no one will inherit this title. -->
+  <LetterRoyalTitleNoHeir>إذا {PAWN_gender ? مات : ماتت} {PAWN_pronoun}، لن يرث هذا اللقب أحد.</LetterRoyalTitleNoHeir>
+  <!-- EN: {PAWN_nameFull} is a member of {FACTION_name}. -->
+  <LetterRoyalTitleHeirFactionWarning>{PAWN_nameFull} {PAWN_gender ? عضو : عضوة} في {FACTION_name}.</LetterRoyalTitleHeirFactionWarning>
+  <!-- EN: A new heir can be chosen by contacting {FACTION_name} through a comms console. -->
+  <LetterRoyalTitleChangingHeir>يمكن اختيار وريث جديد بالاتصال بـ{FACTION_name} عبر وحدة الاتصالات.</LetterRoyalTitleChangingHeir>
+  <!-- EN: Heir lost -->
+  <LetterTitleHeirLostLabel>فُقد الوريث</LetterTitleHeirLostLabel>
+  <!-- EN: {HEIR_nameFull} has died, leaving {HOLDER_labelShort} with no heir for the title received from {FACTION_name}. You can contact {FACTION_name} through a comms console to designate a new heir. -->
+  <LetterTitleHeirLost>{HEIR_gender ? مات : ماتت} {HEIR_nameFull}، {HEIR_gender ? تاركاً : تاركة} {HOLDER_labelShort} بلا وريث للقب الممنوح من {FACTION_name}. يمكنك الاتصال بـ{FACTION_name} عبر وحدة الاتصالات لتعيين وريث جديد.</LetterTitleHeirLost>
+  <!-- EN: The title of {TITLE} cannot be inherited. -->
+  <LetterRoyalTitleCantBeInherited>لقب {TITLE} لا يمكن توريثه.</LetterRoyalTitleCantBeInherited>
+
+  <!-- EN: Title inheritance -->
+  <LetterTitleInheritance>توريث اللقب</LetterTitleInheritance>
+  <!-- EN: Since {PAWN_nameFull} died, {PAWN_possessive} titles will be transferred to {PAWN_possessive} heirs. -->
+  <LetterTitleInheritance_Base>بوفاة {PAWN_nameFull}، ستُنقل ألقابـ{PAWN_possessive} إلى ورثتـ{PAWN_possessive}.</LetterTitleInheritance_Base>
+  <!-- EN: {PAWN_possessive} {TITLE} title was inherited by {HEIR_nameFull}, according to the succession laws of {FACTION_name}. It will replace {HEIR_possessive} {REPLACEDTITLE} title upon completion of a bestowing ceremony. -->
+  <LetterTitleInheritance_AsReplacement>ورث {HEIR_nameFull} لقبـ{PAWN_possessive} {TITLE}، وفقاً لقوانين الخلافة في {FACTION_name}. سيستبدل لقبـ{HEIR_possessive} {REPLACEDTITLE} عند اكتمال حفل المنح.</LetterTitleInheritance_AsReplacement>
+  <!-- EN: {PAWN_possessive} {TITLE} title would have been inherited by {HEIR_nameFull} according to the succession laws of {FACTION_name}, but {HEIR_pronoun} already had a {HIGHERTITLE} title. -->
+  <LetterTitleInheritance_NoEffectHigherTitle>{HEIR_gender ? كان سيرث : كانت سترث} {HEIR_nameFull} لقبـ{PAWN_possessive} {TITLE} وفقاً لقوانين الخلافة في {FACTION_name}، لكن {HEIR_pronoun} {HEIR_gender ? كان يحمل : كانت تحمل} مسبقاً لقب {HIGHERTITLE}.</LetterTitleInheritance_NoEffectHigherTitle>
+  <!-- EN: {PAWN_possessive} {TITLE} title will be inherited by {HEIR_nameFull} upon completion of a bestowing ceremony, according to the succession laws of {FACTION_name}. -->
+  <LetterTitleInheritance_WasInherited>سيرث {HEIR_nameFull} لقبـ{PAWN_possessive} {TITLE} عند اكتمال حفل المنح، وفقاً لقوانين الخلافة في {FACTION_name}.</LetterTitleInheritance_WasInherited>
+  <!-- EN: {PAWN_possessive} {TITLE} title was not inherited by anyone, since {PAWN_pronoun} had no designated heir for this title. -->
+  <LetterTitleInheritance_NoHeirFound>لم يرث أحد لقبـ{PAWN_possessive} {TITLE}، إذ لم يكن لـ{PAWN_objective} وريث معين لهذا اللقب.</LetterTitleInheritance_NoHeirFound>
+
+  <!-- Royal implant violations -->
+  <!-- EN: Lawbreaker: {PAWN_labelShort} -->
+  <LetterLawViolationDetectedLabel>مخالف للقانون: {PAWN_labelShort}</LetterLawViolationDetectedLabel>
+  <!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
+  <LetterLawViolationDetectedForbiddenThingUse>رصدت {FACTION_name} استخدام {PAWN_labelShort} غير القانوني لـ: {CULPRIT} (فرصة الاكتشاف {CHANCE}).\n\nوفقاً لقوانين {FACTION_name}، لا يُسمح باستخدام {CULPRIT} إلا لمن يحملون لقب {TITLE}.\n\nكعقوبة، انخفضت علاقات فصيلك بمقدار {GOODWILL}.</LetterLawViolationDetectedForbiddenThingUse>
+
+  <!-- Wild decree mental break -->
+  <!-- EN: Wild decree -->
+  <WildDecree>مرسوم طائش</WildDecree>
+  <!-- EN: {0_nameIndef} issues decree -->
+  <LetterLabelRandomDecree>{0_gender ? أصدر : أصدرت} {0_nameIndef} مرسوماً</LetterLabelRandomDecree>
+  <!-- EN: {0_nameIndef}, in an attempt to release {0_possessive} stress, has issued a wild royal decree and is now demanding that it be carried out.
+    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterDecreeMentalBreak>{0_nameIndef}، في محاولة للتخفيف من توتر{0_possessive}، {0_gender ? أصدر : أصدرت} مرسوماً ملكياً طائشاً {0_gender ? ويطالب : وتطالب} الآن بتنفيذه.
+    \nإذا لم يُنفذ في الوقت المناسب، {0_gender ? سيصبح : ستصبح} {0_nameIndef} {0_gender ? تعيساً : تعيسة} للغاية.</LetterDecreeMentalBreak>
+  <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.
+    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterRandomDecree>{0_nameIndef}، بغرض تأكيد لقبـ{0_possessive} كـ{0_bestRoyalTitleIndef}، {0_gender ? أصدر : أصدرت} مرسوماً {0_gender ? ويطالب : وتطالب} الآن بتنفيذه.
+    \nإذا لم يُنفذ في الوقت المناسب، {0_gender ? سيصبح : ستصبح} {0_nameIndef} {0_gender ? تعيساً : تعيسة} للغاية.</LetterRandomDecree>
+  <!-- EN: The decree is titled "{0}". -->
+  <LetterDecree_Quest>عنوان المرسوم هو "{0}".</LetterDecree_Quest>
+
+  <!-- Lent colonist died -->
+  <!-- EN: {PAWN_nameDef} was lent to {FACTION}. They will return the body of {PAWN_nameDef} shortly. -->
+  <LentColonistDied>{PAWN_gender ? أُعير : أُعيرت} {PAWN_nameDef} إلى {FACTION}. سيعيدون جثة {PAWN_nameDef} قريباً.</LentColonistDied>
+
+  <!-- Psylink -->
+  <!-- EN: Psylink gained -->
+  <LetterLabelPsylinkLevelGained>اكتساب وصلة نفسية</LetterLabelPsylinkLevelGained>
+  <!-- EN: {USER_labelShort} has gained {USER_possessive} first level of psylink! {USER_pronoun} is now a psycaster.\n\nTo use psychic powers, {USER_labelShort} must build up psyfocus through meditation. The effectiveness of this meditation is increased if the person can focus on a specific object while meditating.\n\nDifferent people are able to focus on different objects. This depend on the person's backstories, traits, and titles. For example:\n\n- Psycasters with royal titles meditate on their thrones.\n- Psycasters with tribal childhoods meditate to anima trees and nature shrines.\n- Ascetic psycasters meditate to blank walls.\n- Psychopathic psycasters meditate to graves, ideally with a loved one inside.\n\nYou can see someone's meditation focus types by looking at their info card with the 'i' button. -->
+  <LetterPsylinkLevelGained_First>{USER_gender ? اكتسب : اكتسبت} {USER_labelShort} المستوى الأول من وصلتـ{USER_possessive} النفسية! {USER_gender ? أصبح : أصبحت} {USER_pronoun} الآن {USER_gender ? مستخدم : مستخدمة} قدرات نفسية.\n\nلاستخدام القوى النفسية، ينبغي على {USER_labelShort} بناء تركيز نفسي عبر التأمل. يزداد أثر التأمل إن استطاع الشخص التركيز على غرض محدد أثناء التأمل.\n\nيستطيع الأشخاص التركيز على أغراض مختلفة حسب قصصهم الخلفية وسماتهم وألقابهم. على سبيل المثال:\n\n- مستخدمو القدرات النفسية ذوو الألقاب الملكية يتأملون على عروشهم.\n- ذوو النشأة القبلية يتأملون عند أشجار الأنيما والأضرحة الطبيعية.\n- الزاهدون يتأملون تجاه الجدران الفارغة.\n- المعتلون نفسياً يتأملون عند القبور، ويفضل أن يكون بداخلها شخص عزيز.\n\nيمكنك الاطلاع على أنواع تركيز التأمل لأي شخص بفتح بطاقة معلوماته عبر الزر 'i'.</LetterPsylinkLevelGained_First>
+  <!-- EN: {USER_labelShort} has gained a new level of psylink! {USER_pronoun} can now use psychic powers of that higher level, but {USER_pronoun} needs to learn them first. -->
+  <LetterPsylinkLevelGained_NotFirst>{USER_gender ? اكتسب : اكتسبت} {USER_labelShort} مستوى جديداً من الوصلة النفسية! و{USER_pronoun} {USER_gender ? يستطيع : تستطيع} الآن استخدام قوى نفسية من ذلك المستوى الأعلى، لكن {USER_pronoun} {USER_gender ? يحتاج : تحتاج} إلى تعلمها أولاً.</LetterPsylinkLevelGained_NotFirst>
+  <!-- EN: Upon gaining the new psylink level, {USER_labelShort} automatically learned these psychic powers: {2} -->
+  <LetterPsylinkLevelGained_PsycastLearned>عند اكتساب المستوى الجديد للوصلة النفسية، تعلم {USER_labelShort} تلقائياً هذه القوى النفسية: {2}</LetterPsylinkLevelGained_PsycastLearned>
+
+  <!-- Abilities -->
+  <!-- EN: Thanks to {CASTER_nameIndef}'s psychic suggestion, {PAWN_nameIndef} has experienced an inspiration! -->
+  <LetterPsychicInspiration>بفضل الإيحاء النفسي من {CASTER_nameIndef}، انتاب {PAWN_nameIndef} إلهام!</LetterPsychicInspiration>
+
+  <!-- EN: Bestowing ceremony expired -->
+  <LetterLabelBestowingCeremonyExpired>انتهت صلاحية حفل المنح</LetterLabelBestowingCeremonyExpired>
+  <!-- EN: {TARGET_definite} did not show up to the bestowing ceremony. The ceremony has been cancelled. -->
+  <LetterTextBestowingCeremonyExpired>تخلف {TARGET_definite} عن حضور حفل المنح. أُلغي الحفل.</LetterTextBestowingCeremonyExpired>
+
+  <!-- EN: {TARGET_definite}'s title changed -->
+  <LetterLabelBestowingCeremonyTitleUpdated>تغير لقب {TARGET_definite}</LetterLabelBestowingCeremonyTitleUpdated>
+  <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
+  <LetterTextBestowingCeremonyTitleUpdated>حصل {TARGET_definite} على لقب جديد منذ جدولة حفل المنح. لكي يتوافق المنح مع اللقب الجديد، ستتم جدولة حفل آخر قريباً.\n\nسيتضمن الحفل الجديد مكافآت الوصلة النفسية لجميع الألقاب التي لم تُمنح بعد.</LetterTextBestowingCeremonyTitleUpdated>
+
+  <!-- EN: {PAWN_labelShort} received {1} honor as a sign of respect from {FACTION_name}, for gathering {3} spectators. -->
+  <LetterPartBestowingExtraHonor>{PAWN_gender ? نال : نالت} {PAWN_labelShort} {1} شرفاً من {FACTION_name} تقديراً لجمع {3} متفرج.</LetterPartBestowingExtraHonor>
+  <!-- EN: {PAWN_labelShort} received no extra honor since there weren't many spectators. -->
+  <LetterPartNoExtraHonor>لم {PAWN_gender ? ينل : تنل} {PAWN_labelShort} شرفاً إضافياً لقلة المتفرجين.</LetterPartNoExtraHonor>
+  <!-- EN: All viewers of the ceremony received a mood bonus. -->
+  <LetterPartMoodBonus>حصل كل من شاهد الحفل على تعزيز للمزاج.</LetterPartMoodBonus>
+
+  <!-- EN: Who should be credited with {0} for defeating the bandit camp? -->
+  <LetterTextHonorAward_BanditCamp>من يستحق أن يُنسب إليه {0} لهزيمة مخيم قطاع الطرق؟</LetterTextHonorAward_BanditCamp>
+
+  <!-- Shuttle crash -->
+  <!-- EN: Shuttle crashed -->
+  <LetterLabelShuttleCrashed>تحطم مكوك</LetterLabelShuttleCrashed>
+  <!-- EN: A shuttle has crashed nearby -->
+  <LetterTextShuttleCrashed>تحطم مكوك بالقرب منك</LetterTextShuttleCrashed>
+
+  <!-- Wanderer joins -->
+  <!-- EN: Transport pod crash: {0_nameDef} -->
+  <LetterLabelWandererJoinsAbasia>تحطم كبسولة نقل: {0_nameDef}</LetterLabelWandererJoinsAbasia>
+  <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport pod nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
+  <LetterTextWandererJoinsAbasia>{0_title} {0_gender ? يُدعى : تُدعى} {0_nameDef} {0_gender ? يتحطم : تتحطم} في كبسولة نقل قريبة.\n\n{0_nameDef} {0_gender ? يعاني : تعاني} من {1_label} ولن {0_gender ? يستطيع : تستطيع} المشي.\n\n{0_gender ? سيتعافى : ستتعافى} {0_pronoun} طبيعياً بعد عدة أيام. كما توجد فرصة لتعافٍ سريع مفاجئ. يمكن أيضاً علاج {1_label} بعملية خاصة تتطلب كمية كبيرة من أدوية العالم اللامع.\n\n{0_pronoun} {0_gender ? مستعد : مستعدة} للمساعدة بعد أن {0_gender ? يتعافى : تتعافى} {0_pronoun}، {0_gender ? لكنه : لكنها} لن {0_gender ? يرحل : ترحل} طواعية. إن لم ترغب في {0_nameDef}، يمكنك نفيـ{0_objective} أو بيعـ{0_objective} كعبد أو تركـ{0_objective} {0_gender ? ليواجه : لتواجه} مصيره. غير أن مستعمرينك الآخرين قد يستاؤون من ذلك.</LetterTextWandererJoinsAbasia>
+
+</LanguageData>

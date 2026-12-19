@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chicken -->
+  <Chicken.label>دجاجة</Chicken.label>
+  <!-- EN: hen -->
+  <Chicken.labelFemale>دجاجة</Chicken.labelFemale>
+  <Chicken.labelFemalePlural>دجاجات</Chicken.labelFemalePlural>
+  <!-- EN: rooster -->
+  <Chicken.labelMale>ديك</Chicken.labelMale>
+  <Chicken.labelMalePlural>ديوك</Chicken.labelMalePlural>
+  <Chicken.labelPlural>دجاج</Chicken.labelPlural>
+  <!-- EN: chick -->
+  <Chicken.lifeStages.chick.label>كتكوت</Chicken.lifeStages.chick.label>
+  <Chicken.lifeStages.chick.labelPlural>كتاكيت</Chicken.lifeStages.chick.labelPlural>
+  <Chicken.lifeStages.cockerel.label>فرخ</Chicken.lifeStages.cockerel.label>
+  <Chicken.lifeStages.cockerel.labelFemale>فرخة</Chicken.lifeStages.cockerel.labelFemale>
+  <Chicken.lifeStages.cockerel.labelFemalePlural>فراخ</Chicken.lifeStages.cockerel.labelFemalePlural>
+  <!-- EN: cockerel -->
+  <Chicken.lifeStages.cockerel.labelMale>ديك صغير</Chicken.lifeStages.cockerel.labelMale>
+  <Chicken.lifeStages.cockerel.labelMalePlural>ديوك صغيرة</Chicken.lifeStages.cockerel.labelMalePlural>
+  <Chicken.lifeStages.cockerel.labelPlural>فراخ</Chicken.lifeStages.cockerel.labelPlural>
+  <Chicken.lifeStages.2.label>دجاجة</Chicken.lifeStages.2.label>
+  <Chicken.lifeStages.2.labelFemale>دجاجة</Chicken.lifeStages.2.labelFemale>
+  <Chicken.lifeStages.2.labelFemalePlural>دجاجات</Chicken.lifeStages.2.labelFemalePlural>
+  <Chicken.lifeStages.2.labelMale>ديك</Chicken.lifeStages.2.labelMale>
+  <Chicken.lifeStages.2.labelMalePlural>ديوك</Chicken.lifeStages.2.labelMalePlural>
+  <Chicken.lifeStages.2.labelPlural>دجاج</Chicken.lifeStages.2.labelPlural>
+  
+  <!-- EN: duck -->
+  <Duck.label>بطة</Duck.label>
+  <Duck.labelFemale>بطة</Duck.labelFemale>
+  <Duck.labelFemalePlural>بطات</Duck.labelFemalePlural>
+  <Duck.labelMale>ذكر البط</Duck.labelMale>
+  <Duck.labelMalePlural>ذكور البط</Duck.labelMalePlural>
+  <Duck.labelPlural>بط</Duck.labelPlural>
+  <!-- EN: duckling -->
+  <Duck.lifeStages.duckling.label>صغير البطة</Duck.lifeStages.duckling.label>
+  <Duck.lifeStages.duckling.labelFemale>صغيرة البطة</Duck.lifeStages.duckling.labelFemale>
+  <Duck.lifeStages.duckling.labelFemalePlural>صغيرات البط</Duck.lifeStages.duckling.labelFemalePlural>
+  <Duck.lifeStages.duckling.labelMale>صغير البطة</Duck.lifeStages.duckling.labelMale>
+  <Duck.lifeStages.duckling.labelMalePlural>صغار البط</Duck.lifeStages.duckling.labelMalePlural>
+  <Duck.lifeStages.duckling.labelPlural>صغار البط</Duck.lifeStages.duckling.labelPlural>
+  
+  <!-- EN: goose -->
+  <Goose.label>إوزة</Goose.label>
+  <Goose.labelFemale>إوزة</Goose.labelFemale>
+  <Goose.labelFemalePlural>إوزات</Goose.labelFemalePlural>
+  <Goose.labelMale>ذكر الإوز</Goose.labelMale>
+  <Goose.labelMalePlural>ذكور الإوز</Goose.labelMalePlural>
+  <!-- EN: geese -->
+  <Goose.labelPlural>إوز</Goose.labelPlural>
+  <Goose.lifeStages.0.label>صغير الإوزة</Goose.lifeStages.0.label>
+  <Goose.lifeStages.0.labelPlural>صغار الإوز</Goose.lifeStages.0.labelPlural>
+  <Goose.lifeStages.1.label>إوزة يافعة</Goose.lifeStages.1.label>
+  <Goose.lifeStages.1.labelPlural>إوز يافع</Goose.lifeStages.1.labelPlural>
+  
+  <!-- EN: turkey -->
+  <Turkey.label>ديك رومي</Turkey.label>
+  <Turkey.labelFemale>دجاجة رومية</Turkey.labelFemale>
+  <Turkey.labelFemalePlural>دجاجات رومية</Turkey.labelFemalePlural>
+  <Turkey.labelMale>ديك رومي</Turkey.labelMale>
+  <Turkey.labelMalePlural>ديوك رومية</Turkey.labelMalePlural>
+  <Turkey.labelPlural>ديوك رومية</Turkey.labelPlural>
+  <Turkey.lifeStages.0.label>صغير الديك الرومي</Turkey.lifeStages.0.label>
+  <Turkey.lifeStages.0.labelMale>صغير الديك الرومي</Turkey.lifeStages.0.labelMale>
+  <Turkey.lifeStages.0.labelMalePlural>صغار الديوك الرومية</Turkey.lifeStages.0.labelMalePlural>
+  <Turkey.lifeStages.0.labelPlural>صغار الديوك الرومية</Turkey.lifeStages.0.labelPlural>
+  <Turkey.lifeStages.1.label>ديك رومي يافع</Turkey.lifeStages.1.label>
+  <Turkey.lifeStages.1.labelFemale>دجاجة رومية يافعة</Turkey.lifeStages.1.labelFemale>
+  <Turkey.lifeStages.1.labelFemalePlural>دجاجات رومية يافعة</Turkey.lifeStages.1.labelFemalePlural>
+  <Turkey.lifeStages.1.labelMale>ديك رومي يافع</Turkey.lifeStages.1.labelMale>
+  <Turkey.lifeStages.1.labelMalePlural>ديوك رومية يافعة</Turkey.lifeStages.1.labelMalePlural>
+  <Turkey.lifeStages.1.labelPlural>ديوك رومية يافعة</Turkey.lifeStages.1.labelPlural>
+  <Turkey.lifeStages.2.label>ديك رومي</Turkey.lifeStages.2.label>
+  <Turkey.lifeStages.2.labelFemale>دجاجة رومية</Turkey.lifeStages.2.labelFemale>
+  <Turkey.lifeStages.2.labelFemalePlural>دجاجات رومية</Turkey.lifeStages.2.labelFemalePlural>
+  <Turkey.lifeStages.2.labelMale>ديك رومي</Turkey.lifeStages.2.labelMale>
+  <Turkey.lifeStages.2.labelMalePlural>ديوك رومية</Turkey.lifeStages.2.labelMalePlural>
+  <Turkey.lifeStages.2.labelPlural>ديوك رومية</Turkey.lifeStages.2.labelPlural>
+  
+</LanguageData>

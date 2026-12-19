@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: awoken corpse -->
+  <AwokenCorpse.label>جثة مستيقظة</AwokenCorpse.label>
+  
+  <!-- EN: ghoul -->
+  <Ghoul.label>غول</Ghoul.label>
+  <!-- EN: A person who has been turned into a ghoul.\n\nAbout ghouls: Ghouls are engineered murder machines, twisted by dark psychic influences.\n\nGhouls are very dangerous in melee combat. However, the process of their creation leaves them incapable of higher levels of thought, preventing them from holding weapons or tools. They cannot work and outside combat they wander in a half-conscious stupor.\n\nMany people find the constant twitching of ghouls disturbing. More disturbing is their dependence on raw meat. If they go hungry they will turn hostile, even attacking their creators to sate their hunger. -->
+  <Ghoul.description>شخص تحول إلى غول.\n\nعن الغيلان: الغيلان آلات قتل مُهندَسة شوّهتها تأثيرات نفسية مظلمة.\n\nالغيلان شديدو الخطورة في قتال الاشتباك. غير أن عملية صنعهم تتركهم عاجزين عن مستويات التفكير العليا، مما يمنعهم من حمل الأسلحة أو الأدوات. ولا يمكنهم العمل، وخارج القتال يتجولون في ذهول شبه واعٍ.\n\nيجد كثيرون ارتعاش الغيلان المستمر مقلقاً. والأكثر إقلاقاً هو اعتمادهم على اللحم النيء. وإذا جاعوا فسيصبحون معادين، بل ويهاجمون صانعيهم لإشباع جوعهم.</Ghoul.description>
+  <!-- EN: One of your ghouls has died. -->
+  <Ghoul.deathLetter>لقد مات أحد غيلانك.</Ghoul.deathLetter>
+  <!-- EN: Unlike regular colonists, ghouls do not need to be buried and their death will not upset others. You may choose to bury them should you wish. -->
+  <Ghoul.deathLetterExtra>على عكس المستعمرين العاديين، لا يحتاج الغيلان إلى الدفن، ولن يؤدي موتهم إلى إزعاج الآخرين. يمكنك اختيار دفنهم إذا رغبت.</Ghoul.deathLetterExtra>
+  <!-- EN: teeth -->
+  <Ghoul.tools.teeth.label>أسنان</Ghoul.tools.teeth.label>
+  <!-- EN: left claw -->
+  <Ghoul.tools.left_claw.label>المخلب الأيسر</Ghoul.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Ghoul.tools.left_claw.labelNoLocation>مخلب</Ghoul.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Ghoul.tools.right_claw.label>المخلب الأيمن</Ghoul.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Ghoul.tools.right_claw.labelNoLocation>مخلب</Ghoul.tools.right_claw.labelNoLocation>
+  
+  <!-- EN: shambler -->
+  <Shambler.label>مترنح</Shambler.label>
+  <!-- EN: A creature who has been raised from the dead by corrupted nano-scale archites.\n\nAbout shamblers: Shamblers are corpses which have been reanimated by archotechnology. They attack living creatures relentlessly and their immunity to pain makes them difficult to kill. However, the archites which animate them cannot sustain the rotting body for long, so shamblers expire after a few days of movement.\n\nThere are ways to raise your own shamblers and make yourself invisible to them, so they attack only outsiders. -->
+  <Shambler.description>مخلوق أُعيد إحياؤه من الموت بواسطة آركايتات نانوية فاسدة.\n\nعن المترنحين: المترنحون جثث أُعيد إحياؤها بواسطة التكنولوجيا الآركوتيكية. يهاجمون المخلوقات الحية بلا هوادة، ومناعتهم ضد الألم تجعل قتلهم صعباً. لكن الآركايتات التي تحركهم لا تستطيع إبقاء الجسم المتعفن حياً طويلاً، لذا يموت المترنحون بعد بضعة أيام من الحركة.\n\nهناك طرق لإنشاء مترنحيك الخاصين وجعل نفسك غير مرئي لهم، بحيث يهاجمون الغرباء فقط.</Shambler.description>
+  <!-- EN: shambler  -->
+  <Shambler.namePrefix>مترنح </Shambler.namePrefix>
+  <!-- EN: Shambler wounds -->
+  <Shambler.renderNodeProperties.0.debugLabel>جروح مترنح</Shambler.renderNodeProperties.0.debugLabel>
+  <!-- EN: Shambler wounds -->
+  <Shambler.renderNodeProperties.1.debugLabel>جروح مترنح</Shambler.renderNodeProperties.1.debugLabel>
+  <!-- EN: teeth -->
+  <Shambler.tools.teeth.label>أسنان</Shambler.tools.teeth.label>
+  <!-- EN: left hand -->
+  <Shambler.tools.left_hand.label>اليد اليسرى</Shambler.tools.left_hand.label>
+  <!-- EN: hand -->
+  <Shambler.tools.left_hand.labelNoLocation>يد</Shambler.tools.left_hand.labelNoLocation>
+  <!-- EN: right hand -->
+  <Shambler.tools.right_hand.label>اليد اليمنى</Shambler.tools.right_hand.label>
+  <!-- EN: hand -->
+  <Shambler.tools.right_hand.labelNoLocation>يد</Shambler.tools.right_hand.labelNoLocation>
+  
+</LanguageData>

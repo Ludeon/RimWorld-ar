@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: crisis of belief -->
+  <IdeoChange.label>أزمة عقيدة</IdeoChange.label>
+  <!-- EN: Mental state: Crisis of belief -->
+  <IdeoChange.baseInspectLine>حالة عقلية: أزمة عقيدة</IdeoChange.baseInspectLine>
+  <!-- EN: {PAWN_nameDef}'s spirit has broken. As a result, {PAWN_pronoun} was forced to question everything. -->
+  <IdeoChange.beginLetter>انكسرت روح {PAWN_nameDef}. ونتيجة لذلك، {PAWN_gender ? أُجبر : أُجبرت} {PAWN_pronoun} على التشكيك في كل شيء.</IdeoChange.beginLetter>
+  
+  <!-- EN: rebelling -->
+  <Rebellion.label>تمرد</Rebellion.label>
+  <!-- EN: Mental state: Rebelling -->
+  <Rebellion.baseInspectLine>حالة عقلية: تمرد</Rebellion.baseInspectLine>
+  <!-- EN: {0} has reached a psychological limit and is going to induce other slaves to rebel. -->
+  <Rebellion.beginLetter>وصل {0} إلى حد نفسي وسيحرض عبيداً آخرين على التمرد.</Rebellion.beginLetter>
+  <!-- EN: rebel -->
+  <Rebellion.beginLetterLabel>متمرد</Rebellion.beginLetterLabel>
+  
+</LanguageData>

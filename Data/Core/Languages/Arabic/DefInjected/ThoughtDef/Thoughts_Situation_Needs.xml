@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Situational, ThoughtWorker_DrugDesireUnsatisfied. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: chemical want -->
+  <DrugDesireFascination.stages.chemical_want.label>رغبة كيميائية</DrugDesireFascination.stages.chemical_want.label>
+  <!-- EN: I'm fascinated by drugs. I want to experience them more. -->
+  <DrugDesireFascination.stages.chemical_want.description>أنا {PAWN_gender ? مفتون : مفتونة} بالعقاقير. أريد تجربتها أكثر.</DrugDesireFascination.stages.chemical_want.description>
+  <!-- EN: chemical hunger -->
+  <DrugDesireFascination.stages.chemical_hunger.label>جوع كيميائي</DrugDesireFascination.stages.chemical_hunger.label>
+  <!-- EN: I'm fascinated by drugs. I want to experience them a lot harder. -->
+  <DrugDesireFascination.stages.chemical_hunger.description>أنا {PAWN_gender ? مفتون : مفتونة} بالعقاقير. أريد تجربتها بشكل أقوى بكثير.</DrugDesireFascination.stages.chemical_hunger.description>
+  <!-- EN: chemical starvation -->
+  <DrugDesireFascination.stages.chemical_starvation.label>تجويع كيميائي</DrugDesireFascination.stages.chemical_starvation.label>
+  <!-- EN: I'm fascinated by drugs. I want them! More intensity! -->
+  <DrugDesireFascination.stages.chemical_starvation.description>أنا {PAWN_gender ? مفتون : مفتونة} بالعقاقير. أريدها! بمزيد من الشدة!</DrugDesireFascination.stages.chemical_starvation.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_DrugDesireSatisfied. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: chemical comfort -->
+  <DrugDesireFascinationSatisfied.stages.chemical_comfort.label>راحة كيميائية</DrugDesireFascinationSatisfied.stages.chemical_comfort.label>
+  <!-- EN: I'm fascinated by drugs, and I love satisfying my desires. -->
+  <DrugDesireFascinationSatisfied.stages.chemical_comfort.description>أنا {PAWN_gender ? مفتون : مفتونة} بالعقاقير، وأحب إشباع رغباتي.</DrugDesireFascinationSatisfied.stages.chemical_comfort.description>
+  <!-- EN: chemical satisfaction -->
+  <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>شبع كيميائي</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.label>
+  <!-- EN: I'm fascinated by drugs, and I am fully satisfied with my drug consumption. -->
+  <DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>أنا {PAWN_gender ? مفتون : مفتونة} بالعقاقير، وأنا {PAWN_gender ? راضٍ : راضية} تماماً عن استهلاكي للعقاقير.</DrugDesireFascinationSatisfied.stages.chemical_satisfaction.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_DrugDesireUnsatisfied. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: chemical want -->
+  <DrugDesireInterest.stages.chemical_want.label>رغبة كيميائية</DrugDesireInterest.stages.chemical_want.label>
+  <!-- EN: I'm interested in drugs. I want to try more. -->
+  <DrugDesireInterest.stages.chemical_want.description>أنا {PAWN_gender ? مهتم : مهتمة} بالعقاقير. أريد تجربة المزيد.</DrugDesireInterest.stages.chemical_want.description>
+  <!-- EN: chemical hunger -->
+  <DrugDesireInterest.stages.chemical_hunger.label>جوع كيميائي</DrugDesireInterest.stages.chemical_hunger.label>
+  <!-- EN: I'm interested in drugs. I want to experience a lot more. -->
+  <DrugDesireInterest.stages.chemical_hunger.description>أنا {PAWN_gender ? مهتم : مهتمة} بالعقاقير. أريد تجربة الكثير.</DrugDesireInterest.stages.chemical_hunger.description>
+  <!-- EN: chemical starvation -->
+  <DrugDesireInterest.stages.chemical_starvation.label>تجويع كيميائي</DrugDesireInterest.stages.chemical_starvation.label>
+  <!-- EN: I'm interested in drugs. I want to consume drugs really badly. -->
+  <DrugDesireInterest.stages.chemical_starvation.description>أنا {PAWN_gender ? مهتم : مهتمة} بالعقاقير. أريد استهلاك العقاقير بشدة.</DrugDesireInterest.stages.chemical_starvation.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_DrugDesireSatisfied. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: chemical comfort -->
+  <DrugDesireInterestSatisfied.stages.chemical_comfort.label>راحة كيميائية</DrugDesireInterestSatisfied.stages.chemical_comfort.label>
+  <!-- EN: I'm interested in drugs. I enjoyed satisfying my desire. -->
+  <DrugDesireInterestSatisfied.stages.chemical_comfort.description>أنا {PAWN_gender ? مهتم : مهتمة} بالعقاقير. استمتعت بإشباع رغبتي.</DrugDesireInterestSatisfied.stages.chemical_comfort.description>
+  <!-- EN: chemical satisfaction -->
+  <DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>شبع كيميائي</DrugDesireInterestSatisfied.stages.chemical_satisfaction.label>
+  <!-- EN: I'm interested in drugs. I am really satisfied with all the drugs I've gotten recently. -->
+  <DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>أنا {PAWN_gender ? مهتم : مهتمة} بالعقاقير. أنا {PAWN_gender ? راضٍ : راضية} حقاً عن كل العقاقير التي حصلت عليها مؤخراً.</DrugDesireInterestSatisfied.stages.chemical_satisfaction.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedBeauty. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: hideous environment -->
+  <NeedBeauty.stages.hideous_environment.label>بيئة بشعة</NeedBeauty.stages.hideous_environment.label>
+  <!-- EN: This place is unbearably grotesque. I can't look at this any more. -->
+  <NeedBeauty.stages.hideous_environment.description>هذا المكان بشع بشكل لا يطاق. لم أعد أحتمل النظر إليه.</NeedBeauty.stages.hideous_environment.description>
+  <!-- EN: ugly environment -->
+  <NeedBeauty.stages.ugly_environment.label>بيئة قبيحة</NeedBeauty.stages.ugly_environment.label>
+  <!-- EN: This place is really ugly. I wish I didn't have to look at this any more. -->
+  <NeedBeauty.stages.ugly_environment.description>هذا المكان قبيح حقاً. أتمنى لو لم أضطر للنظر إليه أكثر.</NeedBeauty.stages.ugly_environment.description>
+  <!-- EN: unsightly environment -->
+  <NeedBeauty.stages.unsightly_environment.label>بيئة غير جميلة</NeedBeauty.stages.unsightly_environment.label>
+  <!-- EN: This place is kind of unsightly. I wish I didn't have to look at all this. -->
+  <NeedBeauty.stages.unsightly_environment.description>هذا المكان غير جميل نوعاً ما. أتمنى لو لم أضطر للنظر إلى كل هذا.</NeedBeauty.stages.unsightly_environment.description>
+  <!-- EN: pretty environment -->
+  <NeedBeauty.stages.pretty_environment.label>بيئة جميلة</NeedBeauty.stages.pretty_environment.label>
+  <!-- EN: This place looks nice. -->
+  <NeedBeauty.stages.pretty_environment.description>هذا المكان يبدو لطيفاً.</NeedBeauty.stages.pretty_environment.description>
+  <!-- EN: beautiful environment -->
+  <NeedBeauty.stages.beautiful_environment.label>بيئة جميلة</NeedBeauty.stages.beautiful_environment.label>
+  <!-- EN: I really like this place. It's beautiful. -->
+  <NeedBeauty.stages.beautiful_environment.description>أحب هذا المكان حقاً. إنه جميل.</NeedBeauty.stages.beautiful_environment.description>
+  <!-- EN: gorgeous environment -->
+  <NeedBeauty.stages.gorgeous_environment.label>بيئة رائعة</NeedBeauty.stages.gorgeous_environment.label>
+  <!-- EN: This place is beautiful. It lifts me up and makes me love life. -->
+  <NeedBeauty.stages.gorgeous_environment.description>هذا المكان جميل. يرفع من معنوياتي ويجعلني أحب الحياة.</NeedBeauty.stages.gorgeous_environment.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedComfort. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: uncomfortable -->
+  <NeedComfort.stages.uncomfortable.label>{PAWN_gender ? غير مرتاح : غير مرتاحة}</NeedComfort.stages.uncomfortable.label>
+  <!-- EN: I've been kind of uncomfortable recently. We need to get something soft to sit on around here. -->
+  <NeedComfort.stages.uncomfortable.description>لقد كنت {PAWN_gender ? غير مرتاح : غير مرتاحة} نوعاً ما مؤخراً. نحتاج للحصول على شيء ناعم للجلوس عليه هنا.</NeedComfort.stages.uncomfortable.description>
+  <!-- EN: comfortable -->
+  <NeedComfort.stages.comfortable.label>{PAWN_gender ? مرتاح : مرتاحة}</NeedComfort.stages.comfortable.label>
+  <!-- EN: I've been comfortable recently. -->
+  <NeedComfort.stages.comfortable.description>لقد كنت {PAWN_gender ? مرتاحاً : مرتاحةً} مؤخراً.</NeedComfort.stages.comfortable.description>
+  <!-- EN: quite comfortable -->
+  <NeedComfort.stages.quite_comfortable.label>{PAWN_gender ? مرتاح : مرتاحة} جداً</NeedComfort.stages.quite_comfortable.label>
+  <!-- EN: I've been very comfortable recently. -->
+  <NeedComfort.stages.quite_comfortable.description>لقد كنت {PAWN_gender ? مرتاحاً : مرتاحةً} جداً مؤخراً.</NeedComfort.stages.quite_comfortable.description>
+  <!-- EN: extremely comfortable -->
+  <NeedComfort.stages.extremely_comfortable.label>{PAWN_gender ? مرتاح : مرتاحة} للغاية</NeedComfort.stages.extremely_comfortable.label>
+  <!-- EN: I've been extremely comfortable recently. This place is so cushy! -->
+  <NeedComfort.stages.extremely_comfortable.description>لقد كنت {PAWN_gender ? مرتاحاً : مرتاحةً} للغاية مؤخراً. هذا المكان وثير جداً!</NeedComfort.stages.extremely_comfortable.description>
+  <!-- EN: luxuriantly comfortable -->
+  <NeedComfort.stages.luxuriantly_comfortable.label>{PAWN_gender ? مرتاح : مرتاحة} بترف</NeedComfort.stages.luxuriantly_comfortable.label>
+  <!-- EN: I am resting on clouds of heaven. -->
+  <NeedComfort.stages.luxuriantly_comfortable.description>أنا {PAWN_gender ? مستريح : مستريحة} على سحاب الجنة.</NeedComfort.stages.luxuriantly_comfortable.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedFood. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: hungry -->
+  <NeedFood.stages.hungry.label>{PAWN_gender ? جائع : جائعة}</NeedFood.stages.hungry.label>
+  <!-- EN: I'm really hungry. -->
+  <NeedFood.stages.hungry.description>أنا {PAWN_gender ? جائع : جائعة} حقاً.</NeedFood.stages.hungry.description>
+  <!-- EN: ravenously hungry -->
+  <NeedFood.stages.ravenously_hungry.label>{PAWN_gender ? جائع : جائعة} بشدة</NeedFood.stages.ravenously_hungry.label>
+  <!-- EN: These hunger pangs are hard to ignore. -->
+  <NeedFood.stages.ravenously_hungry.description>آلام الجوع هذه يصعب تجاهلها.</NeedFood.stages.ravenously_hungry.description>
+  <!-- EN: malnourished -->
+  <NeedFood.stages.malnourished.label>سوء تغذية</NeedFood.stages.malnourished.label>
+  <!-- EN: It's been so long since I ate. I'm all fuzzy and it's hard to focus. My body is starting to waste away. -->
+  <NeedFood.stages.malnourished.description>لقد مر وقت طويل منذ أن أكلت. أشعر بالتشوش وصعوبة في التركيز. جسمي بدأ يهزل.</NeedFood.stages.malnourished.description>
+  <!-- EN: badly malnourished -->
+  <NeedFood.stages.badly_malnourished.label>سوء تغذية حاد</NeedFood.stages.badly_malnourished.label>
+  <!-- EN: I can feel my body wasting away. My stomach hurts like never before. -->
+  <NeedFood.stages.badly_malnourished.description>أشعر بأن جسمي يهزل. معدتي تؤلمني كما لم يحدث من قبل.</NeedFood.stages.badly_malnourished.description>
+  <!-- EN: starving -->
+  <NeedFood.stages.starving.label>{PAWN_gender ? يتضور : تتضور} جوعاً</NeedFood.stages.starving.label>
+  <!-- EN: I can barely think about anything but food. My skin is stretching over my bones. Am I going to die? -->
+  <NeedFood.stages.starving.description>بالكاد أستطيع التفكير في أي شيء سوى الطعام. بشرتي تتمدد فوق عظامي. هل سأموت؟</NeedFood.stages.starving.description>
+  <!-- EN: advanced starvation -->
+  <NeedFood.stages.advanced_starvation.label>جوع متقدم</NeedFood.stages.advanced_starvation.label>
+  <!-- EN: I can barely move or think about anything but food. My stomach hurts like never before. I feel like I'm going to pass out. -->
+  <NeedFood.stages.advanced_starvation.description>بالكاد أستطيع التحرك أو التفكير في أي شيء سوى الطعام. معدتي تؤلمني كما لم يحدث من قبل. أشعر بأنني سأغمى علي.</NeedFood.stages.advanced_starvation.description>
+  <!-- EN: extreme starvation -->
+  <NeedFood.stages.extreme_starvation.label>جوع شديد</NeedFood.stages.extreme_starvation.label>
+  <!-- EN: Food... food... anything... please... -->
+  <NeedFood.stages.extreme_starvation.description>طعام... طعام... أي شيء... أرجوك...</NeedFood.stages.extreme_starvation.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedIndoors. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: just outdoors -->
+  <NeedIndoors.stages.just_outdoors.label>في الخارج للتو</NeedIndoors.stages.just_outdoors.label>
+  <!-- EN: I shouldn't be outdoors. -->
+  <NeedIndoors.stages.just_outdoors.description>لا ينبغي أن أكون في الخارج.</NeedIndoors.stages.just_outdoors.description>
+  <!-- EN: outdoors -->
+  <NeedIndoors.stages.outdoors.label>في الخارج</NeedIndoors.stages.outdoors.label>
+  <!-- EN: I've been outside too much recently. -->
+  <NeedIndoors.stages.outdoors.description>لقد كنت في الخارج كثيراً مؤخراً.</NeedIndoors.stages.outdoors.description>
+  <!-- EN: long outdoors -->
+  <NeedIndoors.stages.long_outdoors.label>طويل في الخارج</NeedIndoors.stages.long_outdoors.label>
+  <!-- EN: Being outside so much is wrong for me. -->
+  <NeedIndoors.stages.long_outdoors.description>التواجد في الخارج كثيراً غير مناسب لي.</NeedIndoors.stages.long_outdoors.description>
+  <!-- EN: very long outdoors -->
+  <NeedIndoors.stages.very_long_outdoors.label>طويل جداً في الخارج</NeedIndoors.stages.very_long_outdoors.label>
+  <!-- EN: I've been outside way too much recently. This open space is so disturbing. -->
+  <NeedIndoors.stages.very_long_outdoors.description>لقد كنت في الخارج كثيراً جداً مؤخراً. هذا الفضاء المفتوح مزعج للغاية.</NeedIndoors.stages.very_long_outdoors.description>
+  <!-- EN: brutal outdoors -->
+  <NeedIndoors.stages.brutal_outdoors.label>خارجي وحشي</NeedIndoors.stages.brutal_outdoors.label>
+  <!-- EN: These open spaces are driving me insane! -->
+  <NeedIndoors.stages.brutal_outdoors.description>هذه الفضاءات المفتوحة تدفعني للجنون!</NeedIndoors.stages.brutal_outdoors.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedJoy. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: recreation-starved -->
+  <NeedJoy.stages.recreationstarved.label>{PAWN_gender ? محروم : محرومة} من الترفيه</NeedJoy.stages.recreationstarved.label>
+  <!-- EN: It's been so long since I did anything for fun on my own time. -->
+  <NeedJoy.stages.recreationstarved.description>لقد مر وقت طويل منذ أن فعلت أي شيء للمتعة في وقت فراغي.</NeedJoy.stages.recreationstarved.description>
+  <!-- EN: recreation-deprived -->
+  <NeedJoy.stages.recreationdeprived.label>{PAWN_gender ? محروم : محرومة} من الترفيه</NeedJoy.stages.recreationdeprived.label>
+  <!-- EN: We need more variation in recreation activities, and I need time to enjoy them. This place is really dull. -->
+  <NeedJoy.stages.recreationdeprived.description>نحن بحاجة إلى مزيد من التنوع في أنشطة الترفيه، وأحتاج وقتاً للاستمتاع بها. هذا المكان ممل حقاً.</NeedJoy.stages.recreationdeprived.description>
+  <!-- EN: recreation unfulfilled -->
+  <NeedJoy.stages.recreation_unfulfilled.label>ترفيه غير مكتمل</NeedJoy.stages.recreation_unfulfilled.label>
+  <!-- EN: We need more variation in the recreation activities, and I need time to enjoy them. -->
+  <NeedJoy.stages.recreation_unfulfilled.description>نحن بحاجة إلى مزيد من التنوع في أنشطة الترفيه، وأحتاج وقتاً للاستمتاع بها.</NeedJoy.stages.recreation_unfulfilled.description>
+  <!-- EN: recreation satisfied -->
+  <NeedJoy.stages.recreation_satisfied.label>ترفيه مُرضٍ</NeedJoy.stages.recreation_satisfied.label>
+  <!-- EN: I've been having a great time doing various things I like to do. -->
+  <NeedJoy.stages.recreation_satisfied.description>لقد كنت أقضي وقتاً رائعاً في فعل أشياء متنوعة أحب القيام بها.</NeedJoy.stages.recreation_satisfied.description>
+  <!-- EN: recreation fully satisfied -->
+  <NeedJoy.stages.recreation_fully_satisfied.label>ترفيه مُرضٍ تماماً</NeedJoy.stages.recreation_fully_satisfied.label>
+  <!-- EN: I've been enjoying myself so much, I love it! -->
+  <NeedJoy.stages.recreation_fully_satisfied.description>لقد كنت أستمتع بنفسي كثيراً، أحب ذلك!</NeedJoy.stages.recreation_fully_satisfied.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedOutdoors. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: entombed underground -->
+  <NeedOutdoors.stages.entombed_underground.label>{PAWN_gender ? مدفون : مدفونة} تحت الأرض</NeedOutdoors.stages.entombed_underground.label>
+  <!-- EN: I've been underground too long. I feel like the weight of this mountain is crushing me. I need to see the sky and feel the wind. -->
+  <NeedOutdoors.stages.entombed_underground.description>لقد كنت تحت الأرض لفترة طويلة جداً. أشعر بأن وزن هذا الجبل يسحقني. أحتاج لرؤية السماء والشعور بالرياح.</NeedOutdoors.stages.entombed_underground.description>
+  <!-- EN: trapped underground -->
+  <NeedOutdoors.stages.trapped_underground.label>{PAWN_gender ? محاصر : محاصرة} تحت الأرض</NeedOutdoors.stages.trapped_underground.label>
+  <!-- EN: How long have I been underground? I need to get out in the fresh air and spend some time under the sky. -->
+  <NeedOutdoors.stages.trapped_underground.description>كم مضى عليّ تحت الأرض؟ أحتاج للخروج في الهواء النقي وقضاء بعض الوقت تحت السماء.</NeedOutdoors.stages.trapped_underground.description>
+  <!-- EN: cabin fever -->
+  <NeedOutdoors.stages.cabin_fever.label>حمى المقصورة</NeedOutdoors.stages.cabin_fever.label>
+  <!-- EN: I've spent so long indoors I feel like the roof is pressing in. I need to get out and see the sky. -->
+  <NeedOutdoors.stages.cabin_fever.description>لقد قضيت وقتاً طويلاً في الداخل حتى أنني أشعر بأن السقف يضغط عليّ. أحتاج للخروج ورؤية السماء.</NeedOutdoors.stages.cabin_fever.description>
+  <!-- EN: trapped indoors -->
+  <NeedOutdoors.stages.trapped_indoors.label>{PAWN_gender ? محاصر : محاصرة} في الداخل</NeedOutdoors.stages.trapped_indoors.label>
+  <!-- EN: It's been too long since I've seen the sky. -->
+  <NeedOutdoors.stages.trapped_indoors.description>لقد مر وقت طويل منذ أن رأيت السماء.</NeedOutdoors.stages.trapped_indoors.description>
+  <!-- EN: stuck indoors -->
+  <NeedOutdoors.stages.stuck_indoors.label>{PAWN_gender ? عالق : عالقة} في الداخل</NeedOutdoors.stages.stuck_indoors.label>
+  <!-- EN: I'd like to go outside and get some fresh air. -->
+  <NeedOutdoors.stages.stuck_indoors.description>أود الخروج والحصول على بعض الهواء النقي.</NeedOutdoors.stages.stuck_indoors.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedRest. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: drowsy -->
+  <NeedRest.stages.drowsy.label>{PAWN_gender ? نعسان : نعسى}</NeedRest.stages.drowsy.label>
+  <!-- EN: I haven't slept in a while. It's hard to keep focus. -->
+  <NeedRest.stages.drowsy.description>لم أنم منذ فترة. من الصعب الحفاظ على التركيز.</NeedRest.stages.drowsy.description>
+  <!-- EN: tired -->
+  <NeedRest.stages.tired.label>{PAWN_gender ? متعب : متعبة}</NeedRest.stages.tired.label>
+  <!-- EN: I'm so tired. I just want to lay down and rest for a few minutes... -->
+  <NeedRest.stages.tired.description>أنا {PAWN_gender ? متعب : متعبة} جداً. أريد فقط الاستلقاء والراحة لبضع دقائق...</NeedRest.stages.tired.description>
+  <!-- EN: exhausted -->
+  <NeedRest.stages.exhausted.label>{PAWN_gender ? مرهق : مرهقة}</NeedRest.stages.exhausted.label>
+  <!-- EN: I'm so exhausted I can barely stand. My eyelids have lead weights on them. Let me sleep... -->
+  <NeedRest.stages.exhausted.description>أنا {PAWN_gender ? مرهق : مرهقة} جداً لدرجة أنني بالكاد أستطيع الوقوف. جفوني عليها أوزان رصاص. دعني أنام...</NeedRest.stages.exhausted.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_NeedRoomSize. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: confined interior -->
+  <NeedRoomSize.stages.confined_interior.label>داخلية ضيقة</NeedRoomSize.stages.confined_interior.label>
+  <!-- EN: This space is so tiny. I feel like a rat in a cage. -->
+  <NeedRoomSize.stages.confined_interior.description>هذه المساحة صغيرة جداً. أشعر كفأر في قفص.</NeedRoomSize.stages.confined_interior.description>
+  <!-- EN: cramped interior -->
+  <NeedRoomSize.stages.cramped_interior.label>داخلية مكتظة</NeedRoomSize.stages.cramped_interior.label>
+  <!-- EN: This room is too small. I wish I had more space to move around and breathe. -->
+  <NeedRoomSize.stages.cramped_interior.description>هذه الغرفة صغيرة جداً. أتمنى لو كان لدي مساحة أكبر للتحرك والتنفس.</NeedRoomSize.stages.cramped_interior.description>
+  <!-- EN: spacious interior -->
+  <NeedRoomSize.stages.spacious_interior.label>داخلية واسعة</NeedRoomSize.stages.spacious_interior.label>
+  <!-- EN: This room is so expansive, I feel free. -->
+  <NeedRoomSize.stages.spacious_interior.description>هذه الغرفة واسعة جداً، أشعر بالحرية.</NeedRoomSize.stages.spacious_interior.description>
+  
+</LanguageData>

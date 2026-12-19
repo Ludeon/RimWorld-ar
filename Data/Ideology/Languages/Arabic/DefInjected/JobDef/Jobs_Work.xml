@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: changing dryad caste of TargetA. -->
+  <ChangeTreeMode.reportString>يغير طبقة درايد TargetA.</ChangeTreeMode.reportString>
+  
+  <!-- EN: creating cocoon. -->
+  <CreateAndEnterCocoon.reportString>يصنع شرنقة.</CreateAndEnterCocoon.reportString>
+  
+  <!-- EN: creating healing pod. -->
+  <CreateAndEnterHealingPod.reportString>يصنع كبسولة شفاء.</CreateAndEnterHealingPod.reportString>
+  
+  <!-- EN: merging into TargetB. -->
+  <MergeIntoGaumakerPod.reportString>يندمج في TargetB.</MergeIntoGaumakerPod.reportString>
+  
+  <!-- EN: converting TargetA. -->
+  <PrisonerConvert.reportString>يحاول تحويل TargetA.</PrisonerConvert.reportString>
+  
+  <!-- EN: enslaving TargetA. -->
+  <PrisonerEnslave.reportString>يستعبد TargetA.</PrisonerEnslave.reportString>
+  
+  <!-- EN: reducing will of TargetA. -->
+  <PrisonerReduceWill.reportString>يقلل إرادة TargetA.</PrisonerReduceWill.reportString>
+  
+  <!-- EN: pruning TargetA. -->
+  <PruneGauranlenTree.reportString>يقلّم TargetA.</PruneGauranlenTree.reportString>
+  
+  <!-- EN: returning to TargetA. -->
+  <ReturnToGauranlenTree.reportString>يعود إلى TargetA.</ReturnToGauranlenTree.reportString>
+  
+  <!-- EN: emancipating TargetA. -->
+  <SlaveEmancipation.reportString>يحرر TargetA.</SlaveEmancipation.reportString>
+  
+  <!-- EN: executing TargetA. -->
+  <SlaveExecution.reportString>يعدم TargetA.</SlaveExecution.reportString>
+  
+  <!-- EN: suppressing TargetA. -->
+  <SlaveSuppress.reportString>يقمع TargetA.</SlaveSuppress.reportString>
+  
+</LanguageData>

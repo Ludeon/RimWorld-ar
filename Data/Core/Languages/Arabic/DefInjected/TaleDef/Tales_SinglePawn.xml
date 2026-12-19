@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: raw humanlike meat eaten -->
+  <AteRawHumanlikeMeat.label>أكل لحم بشري نيء</AteRawHumanlikeMeat.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s eating of human meat</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] the meat of a fellow humanoid [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] meat from a humanlike arm [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] flesh of a humanoid [circumstance_group]</li>
+    <li>eat_gerund->eating</li>
+    <li>eat_gerund->ingesting</li>
+    <li>eat_gerund->chewing</li>
+    <li>eat_gerund->chowing down on</li>
+    <li>eat_gerund->consuming</li>
+    <li>eat_gerund->swallowing</li>
+    <li>eat_gerund->cannibalizing</li>
+    <li>circumstance_phrase->with a sense of purpose</li>
+    <li>circumstance_phrase->with no hint of shame</li>
+    <li>circumstance_phrase->with a look of shame</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->with gusto</li>
+    <li>circumstance_phrase->frantically, like [PAWN_possessive] life depended on it</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is covered with blood and fluid.</li>
+    <li>desc_sentence->[PAWN_nameDef] is licking [PAWN_possessive] fingers.</li>
+    <li>desc_sentence->[PAWN_nameDef] has blood and gore bits all down [PAWN_possessive] front.</li>
+    <li>desc_sentence->[PAWN_nameDef] is in the middle of a large pool of blood.</li>
+    <li>desc_sentence->[PAWN_nameDef] is eyeing someone else nearby with dark interest.</li>
+    <li>desc_sentence->The meat is glistening and appears very succulent.</li>
+    <li>desc_sentence->The meat is spilling all over [PAWN_nameDef]'s body.</li>
+  -->
+  <AteRawHumanlikeMeat.rulePack.rulesStrings>
+    <li>tale_noun->أكل [PAWN_nameDef] للحم البشري</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] لحم كائن بشري زميل [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] لحماً من ذراع بشري [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] لحم كائن بشري [circumstance_group]</li>
+    <li>eat_gerund(PAWN_gender==Female)->تأكل</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يأكل</li>
+    <li>eat_gerund(PAWN_gender==Female)->تبتلع</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يبتلع</li>
+    <li>eat_gerund(PAWN_gender==Female)->تمضغ</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يمضغ</li>
+    <li>eat_gerund(PAWN_gender==Female)->تلتهم</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يلتهم</li>
+    <li>eat_gerund(PAWN_gender==Female)->تستهلك</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يستهلك</li>
+    <li>eat_gerund(PAWN_gender==Female)->تبلع</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يبلع</li>
+    <li>eat_gerund(PAWN_gender==Female)->تأكل لحم بشري</li>
+    <li>eat_gerund(PAWN_gender!=Female)->يأكل لحم بشري</li>
+    <li>circumstance_phrase->بإحساس بالهدف</li>
+    <li>circumstance_phrase->بدون أي أثر للخجل</li>
+    <li>circumstance_phrase->بنظرة خزي</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
+    <li>circumstance_phrase->بحماس</li>
+    <li>circumstance_phrase->بشدة، وكأن حياتـ[PAWN_possessive] تعتمد على ذلك</li>
+    <li>desc_sentence->وجه [PAWN_nameDef] مغطى بالدم والسوائل.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يلعق : تلعق} أصابعـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] توجد قطع من الدم والأحشاء على مقدمتـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] في وسط بركة كبيرة من الدم.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} إلى شخص آخر قريب باهتمام مظلم.</li>
+    <li>desc_sentence->اللحم يلمع ويبدو شهياً جداً.</li>
+    <li>desc_sentence->اللحم ينسكب على كامل جسم [PAWN_nameDef].</li>
+ </AteRawHumanlikeMeat.rulePack.rulesStrings>
+  
+  <!-- EN: humanlike corpse butchered -->
+  <ButcheredHumanlikeCorpse.label>ذبح جثة بشرية</ButcheredHumanlikeCorpse.label>
+  
+  <!-- EN: art crafted -->
+  <CraftedArt.label>فن مصنوع</CraftedArt.label>
+  <!-- EN:
+    <li>tale_noun->the time [PAWN_nameDef] crafted [THING_indefinite]</li>
+    <li>image->[PAWN_nameFull] crafting [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] completing [PAWN_possessive] work on [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] working on [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] making [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>circumstance_phrase->with total concentration</li>
+    <li>circumstance_phrase->with a look of satisfaction on [PAWN_possessive] face</li>
+    <li>circumstance_phrase->at [PAWN_possessive] work bench</li>
+    <li>circumstance_phrase->with great intensity</li>
+    <li>desc_sentence->There are tools scattered all around.</li>
+    <li>desc_sentence->[PAWN_pronoun] is scratched and scarred from work injuries.</li>
+    <li>desc_sentence->[PAWN_pronoun] is covered in sweat.</li>
+    <li>desc_sentence->The work area is highly organized, with every tool in its proper place.</li>
+    <li>desc_sentence->[PAWN_pronoun] is rendered in an exaggerated way to appear more powerful.</li>
+    <li>desc_sentence->The size of [THING_definite] is exaggerated to emphasize its importance.</li>
+    <li>desc_sentence->[THING_definite] has an artistic glow added to it. It seems almost angelic.</li>
+    <li>desc_sentence->[PAWN_nameDef] is faded into the background to emphasize [PAWN_possessive] new creation.</li>
+    <li>desc_sentence->[Quantity_adjphrase] onlookers surround [PAWN_objective].</li>
+    <li>desc_sentence->A crowd cheers from the background.</li>
+    <li>quality_sentence->[THING_definite] looks to be of [THING_quality] quality</li>
+    <li>quality_sentence->[THING_definite] is of [THING_quality] quality</li>
+    <li>quality_sentence->[PAWN_nameDef]'s work is of [THING_quality] quality</li>
+    <li>title_sentence->[PAWN_nameDef]'s title for [THING_definite] is written underneath: [THING_title]</li>
+    <li>title_sentence->[THING_definite] is emblazoned with its title: [THING_title]</li>
+    <li>title_sentence->The title of [THING_definite], [THING_title], hangs in the background</li>
+  -->
+  <CraftedArt.rulePack.rulesStrings>
+    <li>tale_noun->الوقت الذي صنع فيه [PAWN_nameDef] [THING_indefinite]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصنع : تصنع} [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يكمل : تكمل} عملـ[PAWN_possessive] على [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} على [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصنع : تصنع} [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>circumstance_phrase->بتركيز كامل</li>
+    <li>circumstance_phrase->بنظرة رضا على وجهـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->على منضدة عملـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بشدة كبيرة</li>
+    <li>desc_sentence->هناك أدوات متناثرة في كل مكان.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? مخدوش : مخدوشة} {PAWN_gender ? ومجروح : ومجروحة} من إصابات العمل.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? مغطى : مغطاة} بالعرق.</li>
+    <li>desc_sentence->منطقة العمل منظمة للغاية، كل أداة في مكانها الصحيح.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يصور : تصور} بطريقة مبالغ فيها ليبدو أكثر قوة.</li>
+    <li>desc_sentence->حجم [THING_definite] مبالغ فيه لتأكيد أهميته.</li>
+    <li>desc_sentence->[THING_definite] يضاف إليه توهج فني. يبدو شبه ملائكي.</li>
+    <li>desc_sentence->يتم إخفاء [PAWN_nameDef] في الخلفية لتأكيد خلقـ[PAWN_possessive] الجديد.</li>
+    <li>desc_sentence->[Quantity_adjphrase] من المتفرجين يحيطون بـ[PAWN_objective].</li>
+    <li>desc_sentence->حشد يهتف من الخلفية.</li>
+    <li>quality_sentence->يبدو [THING_definite] بجودة [THING_quality]</li>
+    <li>quality_sentence->[THING_definite] من جودة [THING_quality]</li>
+    <li>quality_sentence->عمل [PAWN_nameDef] من جودة [THING_quality]</li>
+    <li>title_sentence->عنوان [PAWN_nameDef] لـ[THING_definite] مكتوب في الأسفل: [THING_title]</li>
+    <li>title_sentence->[THING_definite] مزين بعنوانه: [THING_title]</li>
+    <li>title_sentence->عنوان [THING_definite]، [THING_title]، معلق في الخلفية</li>
+ </CraftedArt.rulePack.rulesStrings>
+  
+  <!-- EN: drunk -->
+  <Drunk.label>ثمل</Drunk.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s extreme drunkenness</li>
+    <li>tale_noun->[PAWN_nameDef] getting extremely drunk</li>
+    <li>image->[PAWN_nameFull] staggering around drunk [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] tilting [PAWN_possessive] head back and guzzling liquor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] greedily collecting bottles of liquor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] drinking heavily [circumstance_group]</li>
+    <li>circumstance_phrase->oblivious to [PAWN_possessive] surroundings</li>
+    <li>circumstance_phrase->in a brooding stupor</li>
+    <li>circumstance_phrase->while questioning [PAWN_possessive] own existence</li>
+    <li>circumstance_phrase->with tears in [PAWN_possessive] eyes</li>
+    <li>circumstance_phrase->while chuckling madly</li>
+    <li>circumstance_phrase->while sobbing</li>
+    <li>circumstance_phrase->while looking pathetic</li>
+    <li>circumstance_phrase->while glaring angrily at people around [PAWN_objective]</li>
+    <li>circumstance_phrase->while leering at someone nearby</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->with a finger in [PAWN_possessive] mouth</li>
+    <li>circumstance_phrase->while holding back vomit</li>
+    <li>circumstance_phrase->without a care in the world</li>
+    <li>circumstance_phrase->with a lustful glint in [PAWN_possessive] eye</li>
+    <li>circumstance_phrase->while reviewing the ghosts of [PAWN_possessive] past</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_possessive] face itself seems to be swelling.</li>
+    <li>desc_sentence->[PAWN_pronoun] is nearly unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks happy and sad at the same time.</li>
+    <li>desc_sentence->[PAWN_pronoun] has stains down [PAWN_possessive] front.</li>
+    <li>desc_sentence->There is a trail of discarded beverage containers behind [PAWN_objective].</li>
+    <li>desc_sentence->There is a white substance on [PAWN_possessive] pants.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</li>
+    <li>desc_sentence->[PAWN_possessive] hair is totally mussed up.</li>
+  -->
+  <Drunk.rulePack.rulesStrings>
+    <li>tale_noun->سكر [PAWN_nameDef] الشديد</li>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يثمل : تثمل} بشدة</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يترنح : تترنح} سكراً [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يميل : تميل} رأسـ[PAWN_possessive] للخلف ويتجرع الخمر [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجمع : تجمع} زجاجات الخمر بجشع [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يشرب : تشرب} بكثرة [circumstance_group]</li>
+    <li>circumstance_phrase->{PAWN_gender ? غافل : غافلة} عن محيطـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->في ذهول متجهم</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يتساءل : تتساءل} عن وجود[PAWN_possessive]</li>
+    <li>circumstance_phrase->والدموع في عينـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يقهقه : تقهقه} بجنون</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? ينتحب : تنتحب}</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبدو : تبدو} مثيراً للشفقة</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يحدق : تحدق} بغضب في الناس حولـ[PAWN_objective]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? ينظر : تنظر} بشهوة إلى شخص قريب</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يحاول : تحاول} خلع ملابسه</li>
+    <li>circumstance_phrase->بإصبع في فمـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يمنع : تمنع} تقيأه</li>
+    <li>circumstance_phrase->بدون أي هم في العالم</li>
+    <li>circumstance_phrase->ببريق شهواني في عينـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يسترجع : تسترجع} أشباح ماضيـ[PAWN_possessive]</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] غير مدرك تماماً لما حولـ[PAWN_objective].</li>
+    <li>desc_sentence->وجهـ[PAWN_possessive] نفسه يبدو متورماً.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_pronoun] شبه فاقدة للوعي، لسانـ[PAWN_possessive] يتدلى، يسيل لعابها.</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_pronoun] شبه فاقد للوعي، لسانـ[PAWN_possessive] يتدلى، يسيل لعابه.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] {PAWN_gender ? سعيداً : سعيدة} وحزينا في نفس الوقت.</li>
+    <li>desc_sentence->{PAWN_gender ? يحمل : تحمل} [PAWN_pronoun] بقعاً على مقدمتـ[PAWN_possessive].</li>
+    <li>desc_sentence->هناك أثر لحاويات مشروبات ملقاة خلفـ[PAWN_objective].</li>
+    <li>desc_sentence->هناك مادة بيضاء على سروالـ[PAWN_possessive].</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] كمن فقد حذاءً.</li>
+    <li>desc_sentence->شعر[PAWN_possessive] منفوش تماماً.</li>
+ </Drunk.rulePack.rulesStrings>
+  
+  <!-- EN: research project finished -->
+  <FinishedResearchProject.label>أنهى مشروع بحثي</FinishedResearchProject.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] finishing research on [PROJECT_label]</li>
+    <li>image->[PAWN_nameFull] working on the [PROJECT_label] research project [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] studying the secrets of [PROJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] researching [PROJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with great intensity</li>
+    <li>circumstance_phrase->alone at [PAWN_possessive] bench</li>
+    <li>circumstance_phrase->while holding papers in [PAWN_possessive] hand</li>
+    <li>circumstance_phrase->with a look of gleeful fascination</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweating.</li>
+    <li>desc_sentence->The work appears to be exceptionally complex.</li>
+    <li>desc_sentence->[PAWN_nameDef] is completely surrounded by an array of tools and apparatuses.</li>
+    <li>desc_sentence->[PAWN_nameDef] is staring at [PAWN_possessive] discovery with a sense of wonder.</li>
+  -->
+  <FinishedResearchProject.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينهي : تنهي} البحث عن [PROJECT_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعمل : تعمل} على مشروع بحث [PROJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يدرس : تدرس} أسرار [PROJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبحث : تبحث} في [PROJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase->بشدة كبيرة</li>
+    <li>circumstance_phrase->{PAWN_gender ? وحيداً : وحيدة} على منضدتـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->{PAWN_gender ? ممسكاً : ممسكة} بأوراق في يد[PAWN_possessive]</li>
+    <li>circumstance_phrase->بنظرة افتتان مبتهج</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتصبب : تتصبب} عرقاً.</li>
+    <li>desc_sentence->يبدو العمل معقداً بشكل استثنائي.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? محاط : محاطة} بالكامل بمجموعة من الأدوات والأجهزة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يحدق : تحدق} في اكتشافـ[PAWN_possessive] بإحساس من العجب.</li>
+ </FinishedResearchProject.rulePack.rulesStrings>
+  
+  <!-- EN: landed in pod -->
+  <LandedInPod.label>هبط في كبسولة</LandedInPod.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s landing in a drop pod</li>
+    <li>image->[PAWN_nameFull] landing in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] touching down in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] striking earth in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] riding in a drop pod [circumstance_group]</li>
+    <li>circumstance_phrase->in front of a [TerrainFeature]</li>
+    <li>circumstance_phrase->with incredible force</li>
+    <li>circumstance_phrase->in a plume of dust and rocks</li>
+    <li>circumstance_phrase->with retro-rockets firing dramatically</li>
+    <li>circumstance_phrase->in a precision landing</li>
+    <li>desc_sentence->[PAWN_pronoun] is concentrating intently on the controls.</li>
+    <li>desc_sentence->[PAWN_pronoun] has [PAWN_possessive] eyes closed and looks afraid.</li>
+    <li>desc_sentence->[PAWN_pronoun] is unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] is smiling with grim joy.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have no idea what [PAWN_pronoun] is doing.</li>
+    <li>desc_sentence->[PAWN_pronoun] is strapped in with [PAWN_possessive] eyes closed, totally helpless.</li>
+    <li>desc_sentence->There is a flame trail licking off the back of the pod.</li>
+    <li>desc_sentence->A nearby [Animal] is looking up, startled.</li>
+    <li>desc_sentence->A [Animal] is fleeing the impact in fear.</li>
+    <li>desc_sentence->There is a [TerrainFeature] in the background.</li>
+    <li>desc_sentence->A [PersonJob] watches silently from afar.</li>
+  -->
+  <LandedInPod.rulePack.rulesStrings>
+    <li>tale_noun->هبوط [PAWN_nameDef] في كبسولة إنزال</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يهبط : تهبط} في كبسولة إنزال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يلامس : تلامس} الأرض في كبسولة إنزال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يضرب : تضرب} الأرض في كبسولة إنزال [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يركب : تركب} في كبسولة إنزال [circumstance_group]</li>
+    <li>circumstance_phrase->أمام [TerrainFeature]</li>
+    <li>circumstance_phrase->بقوة هائلة</li>
+    <li>circumstance_phrase->في عمود من الغبار والصخور</li>
+    <li>circumstance_phrase->مع إطلاق صواريخ كبح بشكل درامي</li>
+    <li>circumstance_phrase->في هبوط دقيق</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يركز : تركز} بشدة على أجهزة التحكم.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_pronoun] عيونـ[PAWN_possessive] مغلقة وتبدو خائفةً.</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_pronoun] عيونـ[PAWN_possessive] مغلقة ويبدو خائفاً.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? فاقد : فاقدة} للوعي، لسانـ[PAWN_possessive] يتدلى، يسيل لعابه.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يبتسم : تبتسم} بفرح متجهم.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] وكأنما لا يدري ما يفعله [PAWN_pronoun].</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? مربوط : مربوطة} المقعد وعيونـ[PAWN_possessive] مغلقة، عاجز تماماً.</li>
+    <li>desc_sentence->هناك أثر لهب يندفع من مؤخرة الكبسولة.</li>
+    <li>desc_sentence->[Animal] قريب ينظر للأعلى، مذعور.</li>
+    <li>desc_sentence->[Animal] يفر من الاصطدام خوفاً.</li>
+    <li>desc_sentence->يوجد [TerrainFeature] في الخلفية.</li>
+    <li>desc_sentence->[PersonJob] يراقب بصمت من بعيد.</li>
+ </LandedInPod.rulePack.rulesStrings>
+  
+  <!-- EN: berserk rage -->
+  <MentalStateBerserk.label>غضب هستيري</MentalStateBerserk.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] going berserk</li>
+    <li>image->[PAWN_nameFull] flying into a berserk rage [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] becoming madly, violently insane [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] stumbling forward with a psychotic look on [PAWN_possessive] face [circumstance_group]</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->seemingly without reason</li>
+    <li>circumstance_phrase->as others cower in fear</li>
+    <li>circumstance_phrase->as a friend flees</li>
+    <li>circumstance_phrase->because of the stress</li>
+    <li>circumstance_phrase->as a last step</li>
+    <li>desc_sentence->[PAWN_pronoun] is shaking with ungovernable rage.</li>
+    <li>desc_sentence->[PAWN_possessive] teeth are bared in a deadly snarl.</li>
+    <li>desc_sentence->[PAWN_possessive] eyes are dead pools of madness.</li>
+    <li>desc_sentence->Spittle is flying from [PAWN_possessive] mouth as [PAWN_possessive] screams with insane rage.</li>
+    <li>desc_sentence->[PAWN_pronoun] has lost part of [PAWN_possessive] clothing.</li>
+    <li>desc_sentence->[PAWN_pronoun] is grimacing in misery.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems smiling maniacally.</li>
+    <li>desc_sentence->[PAWN_pronoun] is depicted with the snarling face of a [Animal].</li>
+    <li>desc_sentence->[Animal]s symbolically surround [PAWN_possessive] head.</li>
+    <li>desc_sentence->[PAWN_pronoun] has a murderous glint in [PAWN_possessive] eye.</li>
+    <li>desc_sentence->[PAWN_possessive] entire body seems to be trembling with hatred.</li>
+    <li>desc_sentence->[PAWN_possessive] face is set in a look of twisted serenity.</li>
+    <li>desc_sentence->A single tear rolls down [PAWN_possessive] face.</li>
+  -->
+  <MentalStateBerserk.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصاب : تصاب} بهستيريا</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينفجر : تنفجر} في غضب هستيري [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصبح : تصبح} مجنوناً بعنف [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتعثر : تتعثر} للأمام بنظرة ذهانية على وجهـ[PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يحاول : تحاول} خلع ملابسه</li>
+    <li>circumstance_phrase->على ما يبدو بدون سبب</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يرتعد : ترتعد} الآخرون خوفاً</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يفر : تفر} صديق</li>
+    <li>circumstance_phrase->بسبب الضغط</li>
+    <li>circumstance_phrase->كخطوة أخيرة</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يرتجف : ترتجف} بغضب لا يمكن السيطرة عليه.</li>
+    <li>desc_sentence->أسنانـ[PAWN_possessive] مكشوفة في تكشيرة مميتة.</li>
+    <li>desc_sentence->عيونـ[PAWN_possessive] برك ميتة من الجنون.</li>
+    <li>desc_sentence->اللعاب يتطاير من فمـ[PAWN_possessive] بينما يعلو صراخـ[PAWN_possessive] بغضب مجنون.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_pronoun] فقدت جزءاً من ملابسـ[PAWN_possessive].</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_pronoun] فقد جزءاً من ملابسـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يكشر : تكشر} في بؤس.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] {PAWN_gender ? مبتسماً : مبتسمة} بهوس.</li>
+    <li>desc_sentence->{PAWN_gender ? يصور : تصور} [PAWN_pronoun] بوجه مكشر لـ[Animal].</li>
+    <li>desc_sentence->تحيط [Animal]s برأسـ[PAWN_possessive] بشكل رمزي.</li>
+    <li>desc_sentence->{PAWN_gender ? يحمل : تحمل} [PAWN_pronoun] بريقاً قاتلاً في عينـ[PAWN_possessive].</li>
+    <li>desc_sentence->جسمـ[PAWN_possessive] بأكمله يبدو مرتعشاً بالكراهية.</li>
+    <li>desc_sentence->وجهـ[PAWN_possessive] جامد في نظرة سكينة ملتوية.</li>
+    <li>desc_sentence->دمعة واحدة تتدحرج على وجهـ[PAWN_possessive].</li>
+ </MentalStateBerserk.rulePack.rulesStrings>
+  
+  <!-- EN: gave up -->
+  <MentalStateGaveUp.label>استسلم</MentalStateGaveUp.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] giving up in despair</li>
+    <li>image->[PAWN_nameFull] finally giving up under stress [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sobbing uncontrollably [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] stumbling around with a completely broken expression on [PAWN_possessive] face [circumstance_group]</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->seemingly without reason</li>
+    <li>circumstance_phrase->as others offer sympathy</li>
+    <li>circumstance_phrase->as a friend cries</li>
+    <li>circumstance_phrase->because of the stress</li>
+    <li>circumstance_phrase->as a last step</li>
+    <li>desc_sentence->[PAWN_pronoun] has tears streaming down [PAWN_possessive] face.</li>
+    <li>desc_sentence->[PAWN_pronoun] is laughing in the depths of [PAWN_possessive] depression.</li>
+    <li>desc_sentence->[PAWN_nameDef] is looking upward, as if to ask for help from above.</li>
+    <li>desc_sentence->[PAWN_pronoun] is tearing at [PAWN_possessive] own clothes.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] looks happy and sad at the same time.</li>
+    <li>desc_sentence->[PAWN_pronoun] has stains down [PAWN_possessive] front.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</li>
+    <li>desc_sentence->[PAWN_possessive] hair is totally mussed up.</li>
+  -->
+  <MentalStateGaveUp.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يستسلم : تستسلم} لليأس</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يستسلم : تستسلم} أخيراً تحت الضغط [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? ينتحب : تنتحب} دون سيطرة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتعثر : تتعثر} بتعبير محطم تماماً على وجهـ[PAWN_possessive] [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يحاول : تحاول} خلع ملابسه</li>
+    <li>circumstance_phrase->على ما يبدو بدون سبب</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يقدم : تقدم} الآخرون تعاطفهم</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبكي : تبكي} صديق</li>
+    <li>circumstance_phrase->بسبب الضغط</li>
+    <li>circumstance_phrase->كخطوة أخيرة</li>
+    <li>desc_sentence->{PAWN_gender ? يبكي : تبكي} [PAWN_pronoun] والدموع تتدفق على وجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يضحك : تضحك} في أعماق كآبتـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? ينظر : تنظر} للأعلى، كأنه يطلب المساعدة من السماء.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يمزق : تمزق} ملابسـ[PAWN_possessive].</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] غير مدرك تماماً لما حولـ[PAWN_objective].</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] {PAWN_gender ? سعيداً : سعيدة} وحزينا في نفس الوقت.</li>
+    <li>desc_sentence->{PAWN_gender ? يحمل : تحمل} [PAWN_pronoun] بقعاً على مقدمتـ[PAWN_possessive].</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] كمن فقد حذاءً.</li>
+    <li>desc_sentence->شعر[PAWN_possessive] منفوش تماماً.</li>
+ </MentalStateGaveUp.rulePack.rulesStrings>
+  
+  <!-- EN: read a book -->
+  <ReadBook.label>قرأ كتاباً</ReadBook.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] finishing [THING_title]</li>
+    <li>image->[PAWN_nameFull] closing [THING_title] for the last time, a satisfied smile gracing [PAWN_possessive] face [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] turning the pages of [THING_title], absorbing the knowledge within [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] placing [THING_title] back on the shelf, a sense of accomplishment radiating from [PAWN_objective] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sitting in quiet contemplation, reflecting on the profound truths within [THING_title] [circumstance_group]</li>
+    <li>circumstance_phrase->while relaxing in [PAWN_possessive] favorite reading nook</li>
+    <li>circumstance_phrase->with a cup of tea by [PAWN_possessive] side</li>
+    <li>circumstance_phrase->under the soft glow of a reading lamp</li>
+    <li>desc_sentence->[PAWN_nameDef] is surrounded by [PAWN_possessive] notes on [THING_title].</li>
+    <li>desc_sentence->[PAWN_nameDef]'s eyes sparkle with newfound wisdom.</li>
+    <li>desc_sentence->[PAWN_nameDef] is forever changed by the teachings of [THING_title].</li>
+    <li>desc_sentence->There is a sense that some secrets are yet to be uncovered.</li>
+  -->
+  <ReadBook.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? ينهي : تنهي} [THING_title]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يغلق : تغلق} [THING_title] للمرة الأخيرة، ابتسامة رضا تزين وجهـ[PAWN_possessive] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقلب : تقلب} صفحات [THING_title]، ممتصاً المعرفة بداخله [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يعيد : تعيد} [THING_title] إلى الرف، شعور بالإنجاز يشع منـ[PAWN_objective] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يجلس : تجلس} في تأمل هادئ، متأملاً الحقائق العميقة داخل [THING_title] [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يسترخي : تسترخي} في زاوية القراءة المفضلة لـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->مع كوب شاي بجانبـ[PAWN_possessive]</li>
+    <li>circumstance_phrase->تحت التوهج الناعم لمصباح القراءة</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? محاط : محاطة} بملاحظاتـ[PAWN_possessive] حول [THING_title].</li>
+    <li>desc_sentence->تتلألأ عيون [PAWN_nameDef] بحكمة مكتشفة حديثاً.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_nameDef] تغيرت للأبد بتعاليم [THING_title].</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_nameDef] تغير للأبد بتعاليم [THING_title].</li>
+    <li>desc_sentence->هناك إحساس بأن بعض الأسرار لم تكتشف بعد.</li>
+ </ReadBook.rulePack.rulesStrings>
+  
+  <!-- EN: struck mineable -->
+  <StruckMineable.label>صادف معدنا</StruckMineable.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] striking [THING_label]</li>
+    <li>image->[PAWN_nameFull] striking [THING_label] [circumstance_group]</li>
+    <li>circumstance_phrase->while mining</li>
+    <li>circumstance_phrase->while digging</li>
+    <li>circumstance_phrase->while tunnelling</li>
+    <li>circumstance_phrase->with a look of surprise</li>
+    <li>circumstance_phrase->with a satisfied expression</li>
+    <li>desc_sentence->[PAWN_nameDef] is wiping [PAWN_possessive] brow.</li>
+    <li>desc_sentence->[PAWN_nameDef] is jumping for joy.</li>
+    <li>desc_sentence->[PAWN_nameDef] is high-fiving a friend.</li>
+    <li>desc_sentence->[PAWN_nameDef] is screaming with happiness.</li>
+    <li>desc_sentence->[PAWN_nameDef] is laughing uncontrollably.</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
+  -->
+  <StruckMineable.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يصادف : تصادف} [THING_label]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يصادف : تصادف} [THING_label] [circumstance_group]</li>
+    <li>circumstance_phrase->أثناء التعدين</li>
+    <li>circumstance_phrase->أثناء الحفر</li>
+    <li>circumstance_phrase->أثناء حفر النفق</li>
+    <li>circumstance_phrase->بنظرة مفاجأة</li>
+    <li>circumstance_phrase->بتعبير رضا</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يمسح : تمسح} جبينـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يقفز : تقفز} فرحاً.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يصفع : تصفع} كف صديق.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يصرخ : تصرخ} بسعادة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يضحك : تضحك} دون سيطرة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? متعرق : متعرقة} {PAWN_gender ? ومتسخ : ومتسخة} من العمل.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? متعرق : متعرقة} {PAWN_gender ? ومتسخ : ومتسخة} من العمل.</li>
+ </StruckMineable.rulePack.rulesStrings>
+  
+  <!-- EN: vomited -->
+  <Vomited.label>تقيأ</Vomited.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s vomiting</li>
+    <li>image->[PAWN_nameFull] spewing vomit onto the ground [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] looking disgusted while covered with dried vomit [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] doubled over and retching onto the floor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] on [PAWN_possessive] knees, vomiting on the floor [circumstance_group]</li>
+    <li>circumstance_phrase->while looking pained</li>
+    <li>circumstance_phrase->with great shame</li>
+    <li>circumstance_phrase->as others look on</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_possessive] face itself seems to be swelling.</li>
+    <li>desc_sentence->[PAWN_pronoun] is nearly unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] is convulsing violently.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks ashamed.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be trying to laugh, despite the circumstances.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks almost deflated, as though totally emptied by the intense vomiting.</li>
+    <li>desc_sentence->[PAWN_pronoun] is surrounded by an artistically rendered halo of filth.</li>
+    <li>desc_sentence->A [Animal] is eating from the trail of vomit in the background.</li>
+  -->
+  <Vomited.rulePack.rulesStrings>
+    <li>tale_noun->تقيؤ [PAWN_nameDef]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يقذف : تقذف} قيئاً على الأرض [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يبدو : تبدو} {PAWN_gender ? مقرفاً : مقرفة} وهو مغطى بقيء جاف [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? منحن : منحنية} {PAWN_gender ? ومتقيأ : ومتقيئة} على الأرض [circumstance_group]</li>
+    <li>image(PAWN_gender==Female)->[PAWN_nameFull] على ركبتيـ[PAWN_possessive]، تتقيأ على الأرض [circumstance_group]</li>
+    <li>image(PAWN_gender!=Female)->[PAWN_nameFull] على ركبتيـ[PAWN_possessive]، يتقيأ على الأرض [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يبدو : تبدو} متألماً</li>
+    <li>circumstance_phrase->بخزي عظيم</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] غير مدرك تماماً لما حولـ[PAWN_objective].</li>
+    <li>desc_sentence->وجهـ[PAWN_possessive] نفسه يبدو متورماً.</li>
+    <li>desc_sentence(PAWN_gender==Female)->[PAWN_pronoun] شبه فاقدة للوعي، لسانـ[PAWN_possessive] يتدلى، يسيل لعابها.</li>
+    <li>desc_sentence(PAWN_gender!=Female)->[PAWN_pronoun] شبه فاقد للوعي، لسانـ[PAWN_possessive] يتدلى، يسيل لعابه.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يتشنج : تتشنج} بعنف.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] {PAWN_gender ? خجلاً : خجلة}.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] يحاول الضحك، رغم الظروف.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] شبه مفرغ، كأنه أفرغ تماماً بسبب التقيؤ الشديد.</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? محاط : محاطة} بهالة من القذارة مصورة فنياً.</li>
+    <li>desc_sentence->[Animal] يأكل من أثر القيء في الخلفية.</li>
+ </Vomited.rulePack.rulesStrings>
+  
+  <!-- EN: walked naked -->
+  <WalkedNaked.label>مشى عارياً</WalkedNaked.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] walking around naked</li>
+    <li>image->[PAWN_nameFull] [nude_action] while in a state of nature [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] in the nude [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action], naked, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] without any clothes on [circumstance_group]</li>
+    <li>nude_action->prancing</li>
+    <li>nude_action->frolicking</li>
+    <li>nude_action->gambolling</li>
+    <li>nude_action->walking</li>
+    <li>nude_action->strutting [PAWN_possessive] stuff</li>
+    <li>nude_action->sashaying</li>
+    <li>nude_action->tiptoeing</li>
+    <li>nude_action->promenading</li>
+    <li>nude_action->surveying the area</li>
+    <li>circumstance_phrase->with a sense of purpose</li>
+    <li>circumstance_phrase->with no hint of shame</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->for no apparent reason</li>
+    <li>circumstance_phrase->while confused animals look on</li>
+    <li>desc_sentence->[PAWN_nameDef] is visibly aroused.</li>
+    <li>desc_sentence->[PAWN_nameDef] is covered in unexplained moisture.</li>
+    <li>desc_sentence->[PAWN_nameDef] is breathing heavily for no obvious reason.</li>
+    <li>desc_sentence->[PAWN_nameDef] is fondling a shrub.</li>
+  -->
+  <WalkedNaked.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يتجول : تتجول} عارياً</li>
+    <li>image->[PAWN_nameFull] [nude_action] في حالة الطبيعة [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] {PAWN_gender ? عارياً : عارية} [circumstance_group]</li>
+    <li>image(PAWN_gender==Female)->[PAWN_nameFull] [nude_action]، عاريةً، [circumstance_group]</li>
+    <li>image(PAWN_gender!=Female)->[PAWN_nameFull] [nude_action]، عارياً، [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] بدون أي ملابس [circumstance_group]</li>
+    <li>nude_action->{PAWN_gender ? يتبختر : تتبختر}</li>
+    <li>nude_action->{PAWN_gender ? يمرح : تمرح}</li>
+    <li>nude_action->{PAWN_gender ? يثب : تثب}</li>
+    <li>nude_action->{PAWN_gender ? يمشي : تمشي}</li>
+    <li>nude_action->{PAWN_gender ? يتباهى : تتباهى} بمفاتنـ[PAWN_possessive]</li>
+    <li>nude_action->{PAWN_gender ? يختال : تختال}</li>
+    <li>nude_action->{PAWN_gender ? يمشي : تمشي} على أطراف أصابعه</li>
+    <li>nude_action->{PAWN_gender ? يتنزه : تتنزه}</li>
+    <li>nude_action->{PAWN_gender ? يتفحص : تتفحص} المنطقة</li>
+    <li>circumstance_phrase->بإحساس بالهدف</li>
+    <li>circumstance_phrase->بدون أي أثر للخجل</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
+    <li>circumstance_phrase->بدون سبب واضح</li>
+    <li>circumstance_phrase->بينما تراقب حيوانات مرتبكة</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? مثار : مثارة} بشكل واضح.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? مغطى : مغطاة} برطوبة غير مفسرة.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتنفس : تتنفس} بصعوبة دون سبب واضح.</li>
+    <li>desc_sentence->[PAWN_nameDef] {PAWN_gender ? يتحسس : تتحسس} شجيرة.</li>
+ </WalkedNaked.rulePack.rulesStrings>
+  
+  <!-- EN: on fire -->
+  <WasOnFire.label>مشتعل</WasOnFire.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] catching fire</li>
+    <li>image->[PAWN_nameFull] frantically beating out a fire attached to [PAWN_possessive] body [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] enveloped by flame [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] kneeling, hands over head, trying to extinguish flames on [PAWN_possessive] body [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] rolling on the floor while burning [circumstance_group]</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->while nearly naked</li>
+    <li>circumstance_phrase->with focused intent</li>
+    <li>desc_sentence->[PAWN_possessive] flesh is visibly charring.</li>
+    <li>desc_sentence->[PAWN_possessive] eyes are wide with panic.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be barely conscious; [PAWN_possessive] eyes are lifeless.</li>
+    <li>desc_sentence->[PAWN_possessive] mouth is open as [PAWN_pronoun] screams for help.</li>
+    <li>desc_sentence->The flames are about to envelope [PAWN_possessive] head.</li>
+    <li>desc_sentence->A symbolic halo of fire surrounds [PAWN_possessive] face.</li>
+    <li>desc_sentence->[PAWN_pronoun] is laughing maniacally.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be losing [PAWN_objective]self.</li>
+    <li>desc_sentence->A plume of smoke is rising off [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] is rendered artistically in a corpse-like way.</li>
+  -->
+  <WasOnFire.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] {PAWN_gender ? يشتعل : تشتعل}</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يطفئ : تطفئ} بسرعة ناراً ملتصقة بجسمـ[PAWN_possessive] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? مغلف : مغلفة} باللهب [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? راكع : راكعة}، يداه فوق رأسه، يحاول إطفاء النيران على جسمـ[PAWN_possessive] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] {PAWN_gender ? يتدحرج : تتدحرج} على الأرض بينما يحترق [circumstance_group]</li>
+    <li>circumstance_phrase->بينما {PAWN_gender ? يراقب : تراقب} الآخرون</li>
+    <li>circumstance_phrase->بينما هو شبه عار</li>
+    <li>circumstance_phrase->بإصرار مركز</li>
+    <li>desc_sentence->لحمـ[PAWN_possessive] متفحم بشكل واضح.</li>
+    <li>desc_sentence->عيونـ[PAWN_possessive] واسعة من الهلع.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] شبه واعي؛ عيونـ[PAWN_possessive] هامدة.</li>
+    <li>desc_sentence->فمـ[PAWN_possessive] مفتوح بينما {PAWN_gender ? يصرخ : تصرخ} [PAWN_pronoun] طلباً للمساعدة.</li>
+    <li>desc_sentence->النيران على وشك أن تغلف رأسـ[PAWN_possessive].</li>
+    <li>desc_sentence->هالة رمزية من النار تحيط بوجهـ[PAWN_possessive].</li>
+    <li>desc_sentence->[PAWN_pronoun] {PAWN_gender ? يضحك : تضحك} بشكل جنوني.</li>
+    <li>desc_sentence->{PAWN_gender ? يبدو : تبدو} [PAWN_pronoun] يفقد[PAWN_objective].</li>
+    <li>desc_sentence->عمود من الدخان يتصاعد منـ[PAWN_objective].</li>
+    <li>desc_sentence->{PAWN_gender ? يصور : تصور} [PAWN_pronoun] فنياً بطريقة تشبه الجثة.</li>
+ </WasOnFire.rulePack.rulesStrings>
+  
+</LanguageData>

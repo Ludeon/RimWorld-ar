@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Everywhere: Thought_Situational, ThoughtWorker_Hediff. Label: {PAWN}. Description: {PAWN} -->
+  
+  <!-- EN: psychite withdrawal -->
+  <PsychiteWithdrawal.stages.psychite_withdrawal.label>انسحاب السايكيت</PsychiteWithdrawal.stages.psychite_withdrawal.label>
+  <!-- EN: God I'm tired. Everything's so slow and boring. Especially me. -->
+  <PsychiteWithdrawal.stages.psychite_withdrawal.description>يا إلهي أنا {PAWN_gender ? متعب : متعبة}. كل شيء بطيء وممل. وخاصة أنا.</PsychiteWithdrawal.stages.psychite_withdrawal.description>
+  
+  <!-- EN: high on yayo -->
+  <YayoHigh.stages.high_on_yayo.label>{PAWN_gender ? منتشي : منتشية} باليايو</YayoHigh.stages.high_on_yayo.label>
+  <!-- EN: Feeling pumped! Let's do this! -->
+  <YayoHigh.stages.high_on_yayo.description>أشعر بالنشاط! هيا بنا!</YayoHigh.stages.high_on_yayo.description>
+  
+</LanguageData>

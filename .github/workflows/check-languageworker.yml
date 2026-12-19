@@ -1,0 +1,106 @@
+# Builds and tests the Arabic language worker, and checks the WordInfo tables it reads.
+#
+# Separate from build.yml on purpose: build.yml creates the release zip, this workflow only verifies the
+# worker. It runs when the worker, its tables or the build pipeline change, and on demand.
+
+name: Check Arabic Language Worker
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'LanguageWorker_Arabic/**'
+      - 'Scripts/process.ts'
+      - 'Scripts/build.ts'
+      - 'Scripts/check-wordinfo.ts'
+      - 'Scripts/test-process.ts'
+      - 'Data/Core/Languages/Arabic/LanguageInfo.xml'
+      - 'Data/*/Languages/Arabic/WordInfo/**'
+      - '.github/workflows/check-languageworker.yml'
+  pull_request:
+    paths:
+      - 'LanguageWorker_Arabic/**'
+      - 'Scripts/process.ts'
+      - 'Scripts/build.ts'
+      - 'Scripts/check-wordinfo.ts'
+      - 'Scripts/test-process.ts'
+      - 'Data/Core/Languages/Arabic/LanguageInfo.xml'
+      - 'Data/*/Languages/Arabic/WordInfo/**'
+      - '.github/workflows/check-languageworker.yml'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6.1.0
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Build language worker
+        working-directory: LanguageWorker_Arabic
+        run: dotnet build -c Release
+
+      - name: Run grammar tests
+        working-directory: LanguageWorker_Arabic/tests
+        run: dotnet run
+
+      - name: Check the DLLs are in both supported version folders
+        run: |
+          for v in 1.6 1.7; do
+            test -f "Mods/ArabicSupport/$v/Assemblies/ArabicLanguageWorker.dll" \
+              || { echo "Missing Mods/ArabicSupport/$v/Assemblies/ArabicLanguageWorker.dll"; exit 1; }
+          done
+          echo "ArabicLanguageWorker.dll present for 1.6 and 1.7"
+
+  pipeline-and-tables:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '26'
+
+      # "npm run build" below compiles the worker first (npm prebuild -> Scripts/build-worker.ts).
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6.1.0
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Test the build pipeline (WordInfo key/value order)
+        run: npm run test:process
+
+      - name: Validate WordInfo tables
+        run: npm run check:wordinfo
+
+      - name: Build the translation
+        run: npm run build
+
+      - name: Check the built language folder contains the worker and its tables
+        run: |
+          lang='dist/ArabicSupport/Mods/ArabicSupport/Languages/Arabic'
+          test -f "$lang/LanguageInfo.xml"
+          grep -q '<languageWorkerClass>LanguageWorker_Arabic</languageWorkerClass>' "$lang/LanguageInfo.xml"
+          for t in Plural Dual; do
+            test -f "$lang/WordInfo/$t.txt" || { echo "Missing $lang/WordInfo/$t.txt"; exit 1; }
+            # every table line must still be "key; value" after shaping
+            while IFS= read -r line; do
+              [ -z "$line" ] && continue
+              case "$line" in *';'*) ;; *) echo "Broken table line in $t.txt: $line"; exit 1;; esac
+            done < "$lang/WordInfo/$t.txt"
+          done
+          echo "Built language folder contains the worker declaration and valid tables"

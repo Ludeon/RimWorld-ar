@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: activating TargetA. -->
+  <ActivateMonolith.reportString>تفعيل TargetA.</ActivateMonolith.reportString>
+  
+  <!-- EN: low activity dormancy -->
+  <ActivityDormant.reportString>سبات نشاط منخفض</ActivityDormant.reportString>
+  
+  <!-- EN: building a {0} sculpture. -->
+  <BuildCubeSculpture.reportString>بناء منحوتة {0}.</BuildCubeSculpture.reportString>
+  
+  <!-- EN: carrying TargetB to TargetA. -->
+  <CarryToEntityHolder.reportString>حمل TargetB إلى TargetA.</CarryToEntityHolder.reportString>
+  
+  <!-- EN: carrying TargetB to TargetA. -->
+  <CarryToEntityHolderAlreadyHolding.reportString>حمل TargetB إلى TargetA.</CarryToEntityHolderAlreadyHolding.reportString>
+  
+  <!-- EN: attacking. -->
+  <ChimeraSwitchToAttackMode.reportString>يهاجم.</ChimeraSwitchToAttackMode.reportString>
+  
+  <!-- EN: Doing something. -->
+  <DevourerDigest.reportString>يفعل شيئاً.</DevourerDigest.reportString>
+  
+  <!-- EN: going dormant -->
+  <EntityGoPassive.reportString>يدخل في سبات</EntityGoPassive.reportString>
+  
+  <!-- EN: executing TargetA. -->
+  <ExecuteEntity.reportString>إعدام TargetA.</ExecuteEntity.reportString>
+  
+  <!-- EN: extracting bioferrite from TargetA. -->
+  <ExtractBioferrite.reportString>استخراج البايوفيرايت من TargetA.</ExtractBioferrite.reportString>
+  
+  <!-- EN: fleeing. -->
+  <FleeAndCowerShort.reportString>يهرب.</FleeAndCowerShort.reportString>
+  
+  <!-- EN: playing with golden cube. -->
+  <GoldenCubePlay.reportString>يلعب بالمكعب الذهبي.</GoldenCubePlay.reportString>
+  
+  <!-- EN: hate chanting. -->
+  <HateChanting.reportString>هتاف كراهية.</HateChanting.reportString>
+  
+  <!-- EN: investigating TargetA. -->
+  <InvestigateMonolith.reportString>تحقيق في TargetA.</InvestigateMonolith.reportString>
+  
+  <!-- EN: departing -->
+  <NociosphereDepart.reportString>يغادر</NociosphereDepart.reportString>
+  
+  <!-- EN: releasing TargetB -->
+  <ReleaseEntity.reportString>إطلاق TargetB</ReleaseEntity.reportString>
+  
+  <!-- EN: stalking TargetA. -->
+  <RevenantAttack.reportString>يتعقب TargetA.</RevenantAttack.reportString>
+  
+  <!-- EN: escaping -->
+  <RevenantEscape.reportString>يهرب</RevenantEscape.reportString>
+  
+  <!-- EN: hibernating -->
+  <RevenantSleep.reportString>في سبات شتوي</RevenantSleep.reportString>
+  
+  <!-- EN: wandering -->
+  <RevenantWander.reportString>يتجول</RevenantWander.reportString>
+  
+  <!-- EN: smashing TargetA. -->
+  <SmashThing.reportString>يحطم TargetA.</SmashThing.reportString>
+  
+  <!-- EN: taking bioferrite out of TargetA. -->
+  <TakeBioferriteOutOfHarvester.reportString>إخراج البايوفيرايت من TargetA.</TakeBioferriteOutOfHarvester.reportString>
+  
+  <!-- EN: talking to TargetA. -->
+  <TalkCreepJoiner.reportString>يتحدث إلى TargetA.</TalkCreepJoiner.reportString>
+  
+  <!-- EN: tending to TargetA. -->
+  <TendEntity.reportString>يعالج TargetA.</TendEntity.reportString>
+  
+  <!-- EN: transferring TargetC to another holding location. -->
+  <TransferBetweenEntityHolders.reportString>نقل TargetC إلى موقع احتجاز آخر.</TransferBetweenEntityHolders.reportString>
+  
+  <!-- EN: chasing TargetA. -->
+  <UnnaturalCorpseAttack.reportString>يطارد TargetA.</UnnaturalCorpseAttack.reportString>
+  
+  <!-- EN: chasing TargetA. -->
+  <UnnaturalCorpseSkip.reportString>يطارد TargetA.</UnnaturalCorpseSkip.reportString>
+  
+</LanguageData>

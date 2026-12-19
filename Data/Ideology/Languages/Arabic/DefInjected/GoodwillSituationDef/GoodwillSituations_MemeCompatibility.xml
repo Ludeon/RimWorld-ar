@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: animal personhood agreement -->
+  <AnimalPersonhood_AnimalPersonhood.label>اتفاق مكانة الحيوان</AnimalPersonhood_AnimalPersonhood.label>
+  
+  <!-- EN: cannibalism agreement -->
+  <Cannibal_Cannibal.label>اتفاق أكل لحوم البشر</Cannibal_Cannibal.label>
+  
+  <!-- EN: cannibal vs flesh purity -->
+  <Cannibal_FleshPurity.label>أكل لحوم البشر ضد نقاء الجسد</Cannibal_FleshPurity.label>
+  
+  <!-- EN: cannibal vs pain is virtue -->
+  <Cannibal_PainIsVirtue.label>أكل لحوم البشر ضد الألم فضيلة</Cannibal_PainIsVirtue.label>
+  
+  <!-- EN: collectivist agreement -->
+  <Collectivist_Collectivist.label>اتفاق الجماعية</Collectivist_Collectivist.label>
+  
+  <!-- EN: collectivist vs individualist -->
+  <Collectivist_Individualist.label>الجماعية ضد الفردية</Collectivist_Individualist.label>
+  
+  <!-- EN: female supremacy agreement -->
+  <FemaleSupremacy_FemaleSupremacy.label>اتفاق تفوق الإناث</FemaleSupremacy_FemaleSupremacy.label>
+  
+  <!-- EN: female supremacy vs individualist -->
+  <FemaleSupremacy_Individualist.label>تفوق الإناث ضد الفردية</FemaleSupremacy_Individualist.label>
+  
+  <!-- EN: female supremacy vs male supremacy -->
+  <FemaleSupremacy_MaleSupremacy.label>تفوق الإناث ضد تفوق الذكور</FemaleSupremacy_MaleSupremacy.label>
+  
+  <!-- EN: flesh purity agreement -->
+  <FleshPurity_FleshPurity.label>اتفاق نقاء الجسد</FleshPurity_FleshPurity.label>
+  
+  <!-- EN: flesh purity vs transhumanist -->
+  <FleshPurity_Transhumanist.label>نقاء الجسد ضد ما بعد إنساني</FleshPurity_Transhumanist.label>
+  
+  <!-- EN: guilty -->
+  <Guilty_All.label>الشعور بالذنب</Guilty_All.label>
+  
+  <!-- EN: high life vs flesh purity -->
+  <HighLife_FleshPurity.label>حياة النشوة ضد نقاء الجسد</HighLife_FleshPurity.label>
+  
+  <!-- EN: high life agreement -->
+  <HighLife_HighLife.label>اتفاق حياة النشوة</HighLife_HighLife.label>
+  
+  <!-- EN: human primacy vs animal personhood -->
+  <HumanPrimacy_AnimalPersonhood.label>السمو البشري ضد مكانة الحيوان</HumanPrimacy_AnimalPersonhood.label>
+  
+  <!-- EN: human primacy vs flesh purity -->
+  <HumanPrimacy_FleshPurity.label>السمو البشري ضد نقاء الجسد</HumanPrimacy_FleshPurity.label>
+  
+  <!-- EN: human primacy agreement -->
+  <HumanPrimacy_HumanPrimacy.label>اتفاق السمو البشري</HumanPrimacy_HumanPrimacy.label>
+  
+  <!-- EN: human primacy vs transhumanist -->
+  <HumanPrimacy_Transhumanist.label>السمو البشري ضد ما بعد إنساني</HumanPrimacy_Transhumanist.label>
+  
+  <!-- EN: individualist vs cannibal -->
+  <Individualist_Cannibal.label>الفردية ضد أكل لحوم البشر</Individualist_Cannibal.label>
+  
+  <!-- EN: individualist agreement -->
+  <Individualist_Individualist.label>اتفاق الفردية</Individualist_Individualist.label>
+  
+  <!-- EN: individualist vs proselytizer -->
+  <Individualist_Proselytizer.label>الفردية ضد التبشير</Individualist_Proselytizer.label>
+  
+  <!-- EN: loyalist -->
+  <Loyalist_All.label>الولاء</Loyalist_All.label>
+  
+  <!-- EN: male supremacy vs individualist -->
+  <MaleSupremacy_Individualist.label>تفوق الذكور ضد الفردية</MaleSupremacy_Individualist.label>
+  
+  <!-- EN: male supremacy agreement -->
+  <MaleSupremacy_MaleSupremacy.label>اتفاق تفوق الذكور</MaleSupremacy_MaleSupremacy.label>
+  
+  <!-- EN: nature primacy vs animal personhood -->
+  <NaturePrimacy_AnimalPersonhood.label>أولوية الطبيعة ضد مكانة الحيوان</NaturePrimacy_AnimalPersonhood.label>
+  
+  <!-- EN: nature primacy vs human primacy -->
+  <NaturePrimacy_HumanPrimacy.label>أولوية الطبيعة ضد السمو البشري</NaturePrimacy_HumanPrimacy.label>
+  
+  <!-- EN: nature primacy agreement -->
+  <NaturePrimacy_NaturePrimacy.label>اتفاق أولوية الطبيعة</NaturePrimacy_NaturePrimacy.label>
+  
+  <!-- EN: nature primacy vs transhumanist -->
+  <NaturePrimacy_Transhumanist.label>أولوية الطبيعة ضد ما بعد إنساني</NaturePrimacy_Transhumanist.label>
+  
+  <!-- EN: nudism agreement -->
+  <Nudism_Nudism.label>اتفاق العري</Nudism_Nudism.label>
+  
+  <!-- EN: pain is virtue agreement -->
+  <PainIsVirtue_PainIsVirtue.label>اتفاق الألم فضيلة</PainIsVirtue_PainIsVirtue.label>
+  
+  <!-- EN: raider -->
+  <Raider_All.label>الغزو</Raider_All.label>
+  
+  <!-- EN: rancher vs animal personhood -->
+  <Rancher_AnimalPersonhood.label>تربية المواشي ضد مكانة الحيوان</Rancher_AnimalPersonhood.label>
+  
+  <!-- EN: rancher vs nature primacy -->
+  <Rancher_NaturePrimacy.label>تربية المواشي ضد أولوية الطبيعة</Rancher_NaturePrimacy.label>
+  
+  <!-- EN: both follow {0_name} -->
+  <SameIdeo.label>كلاهما يتبع {0_name}</SameIdeo.label>
+  
+  <!-- EN: supremacist -->
+  <Supremacist_All.label>التفوق</Supremacist_All.label>
+  
+  <!-- EN: transhumanist agreement -->
+  <Transhumanist_Transhumanist.label>اتفاق ما بعد إنساني</Transhumanist_Transhumanist.label>
+  
+</LanguageData>

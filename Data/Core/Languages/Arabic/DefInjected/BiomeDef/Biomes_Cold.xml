@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: boreal forest -->
+  <BorealForest.label>غابة شمالية</BorealForest.label>
+  <!-- EN: Forests of coniferous trees. Despite the harsh winters, boreal forests sustain a diverse population of small and large animals, and have warm summers. -->
+  <BorealForest.description>غابات من الأشجار الصنوبرية. على الرغم من الشتاء القاسي، تؤوي الغابات الشمالية جمهرة متنوعة من الحيوانات الصغيرة والكبيرة، وتتمتع بصيف دافئ.</BorealForest.description>
+  
+  <!-- EN: cold bog -->
+  <ColdBog.label>مستنقع بارد</ColdBog.label>
+  <!-- EN: A wetland packed with trees and vines. Much of the marshy land here can't support heavy structures, moving around is slow due to choking vegetation. Disease is endemic in this dense, wet ecosystem. -->
+  <ColdBog.description>أرض مبللة مليئة بالأشجار والكروم. معظم الأرض المستنقعية هنا لا تتحمل الإنشاءات الثقيلة، والحركة بطيئة بسبب الغطاء النباتي الخانق. الأمراض متوطنة في هذا النظام البيئي الرطب الكثيف.</ColdBog.description>
+  
+  <!-- EN: ice sheet -->
+  <IceSheet.label>صفيحة جليدية</IceSheet.label>
+  <!-- EN: Sheets of ice which can be kilometers thick. There is no soil for plants to grow in. The only animals here are migrating to somewhere else - or badly lost. -->
+  <IceSheet.description>صفائح من الجليد قد يبلغ سمكها كيلومترات. لا توجد تربة لنمو النباتات. الحيوانات الوحيدة هنا إما مهاجرة إلى مكان آخر - أو تائهة تماماً.</IceSheet.description>
+  <!-- EN: Ice sheet is extremely inhospitable. There is no soil for plants and almost no animal life. Long-term survival is a challenge. -->
+  <IceSheet.settleWarning>الصفيحة الجليدية غير قابلة للسكن إطلاقاً. لا توجد تربة للنباتات وتنعدم الحياة الحيوانية تقريباً. البقاء طويل الأمد يشكل تحدياً.</IceSheet.settleWarning>
+  
+  <!-- EN: sea ice -->
+  <SeaIce.label>جليد بحري</SeaIce.label>
+  <!-- EN: Permanent ice sheets floating on water. There is no soil for plants to grow, no minerals to mine, and almost no animal life. -->
+  <SeaIce.description>صفائح جليدية دائمة تطفو على الماء. لا توجد تربة لنمو النباتات، ولا معادن للتنقيب، وتنعدم الحياة الحيوانية تقريباً.</SeaIce.description>
+  <!-- EN: Sea ice is extremely inhospitable. There is no soil for plants and almost no animal life. Long-term survival is a challenge. -->
+  <SeaIce.settleWarning>الجليد البحري غير قابل للسكن إطلاقاً. لا توجد تربة للنباتات وتنعدم الحياة الحيوانية تقريباً. البقاء طويل الأمد يشكل تحدياً.</SeaIce.settleWarning>
+  
+  <!-- EN: tundra -->
+  <Tundra.label>تندرا</Tundra.label>
+  <!-- EN: These mostly-frozen plains bear almost no trees and little vegetation. There are a few small animals interspersed with large herds of migratory grazers and their predators. -->
+  <Tundra.description>هذه السهول المتجمدة غالباً لا تحمل تقريباً أي أشجار ونباتات قليلة. تنتشر فيها بضع حيوانات صغيرة تتخللها قطعان كبيرة من الرعاة المهاجرة والحيوانات المفترسة لها.</Tundra.description>
+  
+</LanguageData>

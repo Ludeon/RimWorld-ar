@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_art_description->[physical_description_root] [context_sentence]</li>
+    <li>circumstance_group->[circumstance_phrase]</li>
+    <li>desc_sentence_group->[desc_sentence] [style_group]</li>
+    <li>context_sentence->This [depiction] refers to [tale_noun] on [DATE].</li>
+    <li>context_sentence->This [depiction] relates to [tale_noun] on [DATE].</li>
+    <li>context_sentence->This [depiction] tells the story of [tale_noun] on [DATE].</li>
+  -->
+  <ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+    <li>r_art_description->[context_sentence] [physical_description_root]</li>
+    <li>circumstance_group->[circumstance_phrase]</li>
+    <li>desc_sentence_group->[style_group] [desc_sentence]</li>
+    <li>context_sentence->هذا [depiction] يشير إلى [tale_noun] في [DATE].</li>
+    <li>context_sentence->هذا [depiction] يتعلق بـ[tale_noun] في [DATE].</li>
+    <li>context_sentence->هذا [depiction] يروي قصة [tale_noun] في [DATE].</li>
+ </ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_art_description->[physical_description_root]</li>
+    <li>desc_sentence_group->[style_group]</li>
+  -->
+  <ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+    <li>r_art_description->[physical_description_root]</li>
+    <li>desc_sentence_group->[style_group]</li>
+ </ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>style_group->[artextra_clause]. [style_clause].</li>
+    <li>style_group->[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group->[style_clause].</li>
+    <li>style_group->[artextra_clause].</li>
+    <li>style_group-></li>
+    <li>artconjunction(p=6)-></li>
+    <li>artconjunction->as an interesting contrast,</li>
+    <li>artconjunction->rounding out the work,</li>
+    <li>artconjunction->in addition to that,</li>
+    <li>artconjunction->strikingly,</li>
+    <li>artconjunction->provocatively,</li>
+    <li>artconjunction->unusually for this kind of work,</li>
+    <li>artconjunction->though few would expect it,</li>
+    <li>artconjunction->besides that,</li>
+    <li>artextra_clause->the image is bordered by [subimageplural]</li>
+    <li>artextra_clause->at the edge of the image are [subimageplural]</li>
+    <li>artextra_clause->there is [subimagesingle] [side_position]</li>
+    <li>artextra_clause->the subjects are in front of [subimageany]</li>
+    <li>artextra_clause->the lower part of the image is dominated by [subimageany]</li>
+    <li>artextra_clause->the scene takes place in the middle of a [Community]</li>
+    <li>artextra_clause->the scene takes place on the outskirts of a [Community]</li>
+    <li>artextra_clause->the scene takes place inside a [Community] built near a [TerrainFeature]</li>
+    <li>artextra_clause->a [Character] [idles] [side_position]</li>
+    <li>artextra_clause->a [pawn_adj] [Character] [idles] [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [Character]s appear [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [pawn_adj] [Character]s appear [side_position]</li>
+    <li>artextra_clause->a [Animal] [idles] [side_position]</li>
+    <li>artextra_clause->if you squint your eyes, the [composition] composition of the image reveals the outline of [subimageany]</li>
+    <li>artextra_clause->the [emotional_expression] head of a [pawn_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause->a [pawn_adj] [PersonJob] watches over all while [emotional_expression]</li>
+    <li>artextra_clause->the head of a [pawn_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause->the whole image is depicted by the careful arrangement of [subimageplural]</li>
+    <li>subimageany->[subimagesingle]</li>
+    <li>subimageany->[subimageplural]</li>
+    <li>subimagesingle(p=4)->a [Character]</li>
+    <li>subimagesingle->a [TerrainFeature]</li>
+    <li>subimagesingle->a [Community]</li>
+    <li>subimagesingle->a [TreeType] tree</li>
+    <li>subimagesingle->a [Vegetable]</li>
+    <li>subimagesingle->a [AnimalGroup] of [Animal]s</li>
+    <li>subimageplural(p=3)->[Quantity_adjphrase] [Character]s</li>
+    <li>subimageplural->[Quantity_adjphrase] [Vegetable]s</li>
+    <li>subimageplural->[Quantity_adjphrase] [Shape]s</li>
+    <li>pawn_adj->dead</li>
+    <li>pawn_adj->dying</li>
+    <li>pawn_adj->injured</li>
+    <li>pawn_adj->sleeping</li>
+    <li>pawn_adj->standing</li>
+    <li>pawn_adj->sitting</li>
+    <li>pawn_adj->crazy</li>
+    <li>pawn_adj->young</li>
+    <li>pawn_adj->old</li>
+    <li>pawn_adj->[Gore]-covered</li>
+    <li>pawn_adj->filthy</li>
+    <li>pawn_adj->[Apparel]-wearing</li>
+    <li>pawn_adj->[Weapon]-wielding</li>
+    <li>pawn_adj->[Vegetable]-eating</li>
+    <li>emotional_expression->smiling</li>
+    <li>emotional_expression->frowning</li>
+    <li>emotional_expression->scowling</li>
+    <li>emotional_expression->laughing</li>
+    <li>emotional_expression->staring</li>
+    <li>emotional_expression->crying</li>
+    <li>emotional_expression->screaming</li>
+    <li>emotional_expression->overjoyed</li>
+    <li>idles->sits</li>
+    <li>idles->stands</li>
+    <li>idles->waits</li>
+    <li>idles->smiles</li>
+    <li>idles->lies</li>
+    <li>idles->poses</li>
+    <li>idles->appears</li>
+    <li>idles->is shown</li>
+    <li>idles->fades in</li>
+    <li>idles->floats</li>
+    <li>side_position->off to one side</li>
+    <li>side_position->in the background</li>
+    <li>side_position->in the distance</li>
+    <li>side_position->in the lower part of the image</li>
+    <li>side_position->in the upper part of the image</li>
+    <li>side_position->to the left of the main scene</li>
+    <li>side_position->to the right of the main scene</li>
+    <li>side_position->near the edge of the image</li>
+    <li>side_position->near the main subject</li>
+    <li>side_position->far from the main subject</li>
+    <li>side_position->beneath the main subject</li>
+    <li>side_position->behind the focal point</li>
+    <li>style_clause(p=4)->the work [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause->[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+    <li>style_clause->the work is infused with the idea of [ConceptAny] and is done in a [artstyle_adj] style</li>
+    <li>style_clause->the work is executed in a [artstyle_adj] style</li>
+    <li>style_clause->the [artstyle_adj] style of the central scene clashes with the [artstyle_adj] depiction of the background</li>
+    <li>style_clause->the work has a [artstyle_adj] feeling and a [composition] structure</li>
+    <li>style_clause->the overall composition is [composition]</li>
+    <li>style_clause->the style is [artstyle_adj] with [artstyle_adj] elements</li>
+    <li>style_clause->the image somehow expresses both [ConceptAny] and [ConceptAny]</li>
+    <li>style_clause->the image contrasts [ConceptAny] with [ConceptAny]</li>
+    <li>style_clause->the [composition] structure of the image almost conflicts with its [artstyle_adj] style</li>
+    <li>style_clause->the work is shaded in hues of [Color] and [Color]</li>
+    <li>style_clause->almost every shape in the image seems to be [composition]</li>
+    <li>symbolizes->symbolizes</li>
+    <li>symbolizes->seems to symbolize</li>
+    <li>symbolizes->represents</li>
+    <li>symbolizes->seems to represent</li>
+    <li>symbolizes->seems to express</li>
+    <li>symbolizes->reminds the viewer of</li>
+    <li>symbolizes->conveys the emotions of</li>
+    <li>symbolizes->makes the viewer think of</li>
+    <li>symbolizes->represents the artist's</li>
+    <li>symbolizes->suggests the concept of</li>
+    <li>depicts->depicts</li>
+    <li>depicts->shows</li>
+    <li>depicts->portrays</li>
+    <li>depicts->resembles</li>
+    <li>depicts->illustrates</li>
+    <li>depicts->represents</li>
+    <li>depicts->is shaped like</li>
+    <li>depiction->depiction</li>
+    <li>depiction->image</li>
+    <li>depiction->portrayal</li>
+    <li>depiction->representation</li>
+    <li>depiction->illustration</li>
+    <li>depiction->artwork</li>
+    <li>composition->triangular</li>
+    <li>composition->rectangular</li>
+    <li>composition->square</li>
+    <li>composition->unbalanced</li>
+    <li>composition->well-balanced</li>
+    <li>composition->dynamic</li>
+    <li>composition->static</li>
+    <li>composition->vertical</li>
+    <li>composition->horizontal</li>
+    <li>composition->focused</li>
+    <li>artstyle_adj->unoriginal</li>
+    <li>artstyle_adj->simple</li>
+    <li>artstyle_adj->complex and realistic</li>
+    <li>artstyle_adj->surrealistic</li>
+    <li>artstyle_adj->classical</li>
+    <li>artstyle_adj->modern</li>
+    <li>artstyle_adj->symbolic</li>
+    <li>artstyle_adj->amateurish yet attractive</li>
+    <li>artstyle_adj->detail-oriented</li>
+    <li>artstyle_adj->blocky</li>
+    <li>artstyle_adj->cubist</li>
+    <li>artstyle_adj->impressionistic</li>
+    <li>artstyle_adj->expressionistic</li>
+    <li>artstyle_adj->photographic</li>
+    <li>artstyle_adj->baroque</li>
+    <li>artstyle_adj->dadaist</li>
+    <li>artstyle_adj->glitch-art</li>
+    <li>artstyle_adj->pixelated</li>
+    <li>artstyle_adj->fauvist</li>
+    <li>artstyle_adj->folksy</li>
+    <li>artstyle_adj->figurative</li>
+    <li>artstyle_adj->sinuous</li>
+    <li>artstyle_adj->geometric</li>
+    <li>artstyle_adj->abstract</li>
+    <li>artstyle_adj->hyper-realistic</li>
+    <li>artstyle_adj->pop art</li>
+    <li>artstyle_adj->minimalistic</li>
+    <li>artstyle_adj->neoclassical</li>
+    <li>artstyle_adj->cel-shaded</li>
+    <li>artstyle_adj->post-impressionistic</li>
+    <li>artstyle_adj->purist</li>
+    <li>artstyle_adj->rococo</li>
+    <li>artstyle_adj->romanesque</li>
+    <li>artstyle_adj->romantic</li>
+    <li>artstyle_adj->graffiti-like</li>
+    <li>artstyle_adj->erotic</li>
+    <li>artstyle_adj->sensual</li>
+    <li>artstyle_adj->heartfelt</li>
+  -->
+  <ArtDescriptionUtility_Global.rulePack.rulesStrings>
+    <li>style_group->[artextra_clause]. [style_clause].</li>
+    <li>style_group->[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group->[style_clause].</li>
+    <li>style_group->[artextra_clause].</li>
+    <li>style_group-></li>
+    <li>artconjunction(p=6)-></li>
+    <li>artconjunction->كتناقض مثير للاهتمام،</li>
+    <li>artconjunction->مكملاً للعمل،</li>
+    <li>artconjunction->بالإضافة إلى ذلك،</li>
+    <li>artconjunction->بشكل لافت،</li>
+    <li>artconjunction->بشكل استفزازي،</li>
+    <li>artconjunction->بشكل غير عادي لهذا النوع من الأعمال،</li>
+    <li>artconjunction->على الرغم من أن قلة تتوقع ذلك،</li>
+    <li>artconjunction->بجانب ذلك،</li>
+    <li>artextra_clause->الصورة محاطة بـ[subimageplural]</li>
+    <li>artextra_clause->على حافة الصورة توجد [subimageplural]</li>
+    <li>artextra_clause->يوجد [subimagesingle] [side_position]</li>
+    <li>artextra_clause->الموضوعات أمام [subimageany]</li>
+    <li>artextra_clause->الجزء السفلي من الصورة يسيطر عليه [subimageany]</li>
+    <li>artextra_clause->المشهد يحدث في وسط [Community]</li>
+    <li>artextra_clause->المشهد يحدث على مشارف [Community]</li>
+    <li>artextra_clause->المشهد يحدث داخل [Community] بالقرب من [TerrainFeature]</li>
+    <li>artextra_clause(p=0.571)->[side_position] [idlesMale] [CharacterMale]</li>
+    <li>artextra_clause(p=0.429)->[side_position] [idlesFem] [CharacterFem]</li>
+    <li>artextra_clause(p=0.571)->[side_position] [idlesMale] [pawn_adjMale] [CharacterMale]</li>
+    <li>artextra_clause(p=0.429)->[side_position] [idlesFem] [pawn_adjFem] [CharacterFem]</li>
+    <li>artextra_clause->يوجد [Quantity_of] [CharacterPlural] [side_position]</li>
+    <li>artextra_clause->يوجد [Quantity_of] [CharacterPlural] [side_position]</li>
+    <li>artextra_clause(p=0.677)->[side_position] [idlesMale] [AnimalMale]</li>
+    <li>artextra_clause(p=0.323)->[side_position] [idlesFem] [AnimalFem]</li>
+    <li>artextra_clause->إذا أغمضت عينيك، فإن التكوين [composition] للصورة يكشف عن مخطط [subimageany]</li>
+    <li>artextra_clause(p=0.5)->رأس [PersonJobMale] [pawn_adjMale]، وهو [emotional_expression]، يراقب الجميع</li>
+    <li>artextra_clause(p=0.5)->رأس [PersonJobFem] [pawn_adjFem]، وهو [emotional_expression]، يراقب الجميع</li>
+    <li>artextra_clause(p=0.5)->[PersonJobMale] [pawn_adjMale] يراقب الجميع بينما هو [emotional_expressionMale]</li>
+    <li>artextra_clause(p=0.5)->[PersonJobFem] [pawn_adjFem] تراقب الجميع بينما هي [emotional_expressionFem]</li>
+    <li>artextra_clause(p=0.5)->رأس [PersonJobMale] [pawn_adjMale] يراقب الجميع</li>
+    <li>artextra_clause(p=0.5)->رأس [PersonJobFem] [pawn_adjFem] يراقب الجميع</li>
+    <li>artextra_clause->الصورة بأكملها مرسومة بترتيب دقيق لـ[subimageplural]</li>
+    <li>subimageany->[subimagesingle]</li>
+    <li>subimageany->[subimageplural]</li>
+    <li>subimagesingle(p=4)->[Character]</li>
+    <li>subimagesingle->[TerrainFeature]</li>
+    <li>subimagesingle->[Community]</li>
+    <li>subimagesingle->شجرة [TreeType]</li>
+    <li>subimagesingle->[Vegetable]</li>
+    <li>subimagesingle->[AnimalGroup] من [AnimalPlural]</li>
+    <li>subimageplural(p=3)->[CharacterPlural] [Quantity_of]</li>
+    <li>subimageplural->[VegetablePlural] [Quantity_of]</li>
+    <li>subimageplural->[Shape] [Quantity_adjphrase]</li>
+    <li>pawn_adj->ميت</li>
+    <li>pawn_adj->يحتضر</li>
+    <li>pawn_adj->مصاب</li>
+    <li>pawn_adj->نائم</li>
+    <li>pawn_adj->واقف</li>
+    <li>pawn_adj->جالس</li>
+    <li>pawn_adj->مجنون</li>
+    <li>pawn_adj->شاب</li>
+    <li>pawn_adj->عجوز</li>
+    <li>pawn_adj->مغطى بـ[Gore]</li>
+    <li>pawn_adj->قذر</li>
+    <li>pawn_adj->يرتدي [Apparel]</li>
+    <li>pawn_adj->يحمل [Weapon]</li>
+    <li>pawn_adj->يأكل [Vegetable]</li>
+    <li>emotional_expression->يبتسم</li>
+    <li>emotional_expression->عابس</li>
+    <li>emotional_expression->متجهم</li>
+    <li>emotional_expression->يضحك</li>
+    <li>emotional_expression->يحدق</li>
+    <li>emotional_expression->يبكي</li>
+    <li>emotional_expression->يصرخ</li>
+    <li>emotional_expression->مبتهج للغاية</li>
+    <li>idles->يجلس</li>
+    <li>idles->يقف</li>
+    <li>idles->ينتظر</li>
+    <li>idles->يبتسم</li>
+    <li>idles->يستلقي</li>
+    <li>idles->يتخذ وضعية</li>
+    <li>idles->يظهر</li>
+    <li>idles->يُعرض</li>
+    <li>idles->يتلاشى</li>
+    <li>idles->يطفو</li>
+    <li>side_position->على أحد الجانبين</li>
+    <li>side_position->في الخلفية</li>
+    <li>side_position->في المسافة</li>
+    <li>side_position->في الجزء السفلي من الصورة</li>
+    <li>side_position->في الجزء العلوي من الصورة</li>
+    <li>side_position->إلى يسار المشهد الرئيسي</li>
+    <li>side_position->إلى يمين المشهد الرئيسي</li>
+    <li>side_position->بالقرب من حافة الصورة</li>
+    <li>side_position->بالقرب من الموضوع الرئيسي</li>
+    <li>side_position->بعيداً عن الموضوع الرئيسي</li>
+    <li>side_position->تحت الموضوع الرئيسي</li>
+    <li>side_position->خلف النقطة المحورية</li>
+    <li>style_clause(p=4)->العمل [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause->[ConceptAny] [symbolizes] [side_position] [subimagesingle]</li>
+    <li>style_clause->العمل مشبع بفكرة [ConceptAny] ومنفذ بأسلوب [artstyle_adj]</li>
+    <li>style_clause->العمل منفذ بأسلوب [artstyle_adj]</li>
+    <li>style_clause->أسلوب [artstyle_adj] للمشهد المركزي يتعارض مع تصوير [artstyle_adj] للخلفية</li>
+    <li>style_clause->العمل له طابع [artstyle_adj] وتكوين [composition]</li>
+    <li>style_clause->التكوين العام [composition]</li>
+    <li>style_clause->الأسلوب [artstyle_adj] مع عناصر [artstyle_adj]</li>
+    <li>style_clause->الصورة تعبر بطريقة ما عن كل من [ConceptAny] و[ConceptAny]</li>
+    <li>style_clause->الصورة تقابل بين [ConceptAny] و[ConceptAny]</li>
+    <li>style_clause->تكوين الصورة [composition] يكاد يتعارض مع أسلوبها [artstyle_adj]</li>
+    <li>style_clause->العمل مظلل بدرجات [Color] و[Color]</li>
+    <li>style_clause->يبدو أن كل شكل في الصورة تقريباً [composition]</li>
+    <li>symbolizes->يرمز إلى</li>
+    <li>symbolizes->يبدو أنه يرمز إلى</li>
+    <li>symbolizes->يمثل</li>
+    <li>symbolizes->يبدو أنه يمثل</li>
+    <li>symbolizes->يبدو أنه يعبر عن</li>
+    <li>symbolizes->يذكّر المشاهد بفكرة</li>
+    <li>symbolizes->ينقل مشاعر</li>
+    <li>symbolizes->يجعل المشاهد يفكر في</li>
+    <li>symbolizes->يمثل رؤية الفنان تجاه</li>
+    <li>symbolizes->يوحي بمفهوم</li>
+    <li>depicts->يصور</li>
+    <li>depicts->يعرض</li>
+    <li>depicts->يجسد</li>
+    <li>depicts->يشبه</li>
+    <li>depicts->يوضح</li>
+    <li>depicts->يمثل</li>
+    <li>depicts->على شكل</li>
+    <li>depiction->تصوير</li>
+    <li>depiction->مشهد</li>
+    <li>depiction->تجسيد</li>
+    <li>depiction->تمثيل</li>
+    <li>depiction->رسم توضيحي</li>
+    <li>depiction->عمل فني</li>
+    <li>composition->مثلثي</li>
+    <li>composition->مستطيل</li>
+    <li>composition->مربع</li>
+    <li>composition->غير متوازن</li>
+    <li>composition->متوازن جيداً</li>
+    <li>composition->ديناميكي</li>
+    <li>composition->ثابت</li>
+    <li>composition->عمودي</li>
+    <li>composition->أفقي</li>
+    <li>composition->مركّز</li>
+    <li>artstyle_adj->غير أصيل</li>
+    <li>artstyle_adj->بسيط</li>
+    <li>artstyle_adj->معقد وواقعي</li>
+    <li>artstyle_adj->سريالي</li>
+    <li>artstyle_adj->كلاسيكي</li>
+    <li>artstyle_adj->حديث</li>
+    <li>artstyle_adj->رمزي</li>
+    <li>artstyle_adj->هاوٍ لكن جذاب</li>
+    <li>artstyle_adj->دقيق التفاصيل</li>
+    <li>artstyle_adj->كتلي</li>
+    <li>artstyle_adj->تكعيبي</li>
+    <li>artstyle_adj->انطباعي</li>
+    <li>artstyle_adj->تعبيري</li>
+    <li>artstyle_adj->فوتوغرافي</li>
+    <li>artstyle_adj->باروكي</li>
+    <li>artstyle_adj->دادائي</li>
+    <li>artstyle_adj->فن الخلل</li>
+    <li>artstyle_adj->مبكسل</li>
+    <li>artstyle_adj->وحشي</li>
+    <li>artstyle_adj->شعبي</li>
+    <li>artstyle_adj->تصويري</li>
+    <li>artstyle_adj->متموج</li>
+    <li>artstyle_adj->هندسي</li>
+    <li>artstyle_adj->تجريدي</li>
+    <li>artstyle_adj->فائق الواقعية</li>
+    <li>artstyle_adj->فن البوب</li>
+    <li>artstyle_adj->تبسيطي</li>
+    <li>artstyle_adj->نيوكلاسيكي</li>
+    <li>artstyle_adj->مظلل بأسلوب السيل</li>
+    <li>artstyle_adj->ما بعد انطباعي</li>
+    <li>artstyle_adj->نقي</li>
+    <li>artstyle_adj->روكوكو</li>
+    <li>artstyle_adj->رومانسكي</li>
+    <li>artstyle_adj->رومانسي</li>
+    <li>artstyle_adj->شبيه بالغرافيتي</li>
+    <li>artstyle_adj->إيروتيكي</li>
+    <li>artstyle_adj->حسي</li>
+    <li>artstyle_adj->صادق</li>
+    <li>idlesMale->يجلس</li>
+    <li>idlesFem->تجلس</li>
+    <li>idlesMale->يقف</li>
+    <li>idlesFem->تقف</li>
+    <li>idlesMale->ينتظر</li>
+    <li>idlesFem->تنتظر</li>
+    <li>idlesMale->يبتسم</li>
+    <li>idlesFem->تبتسم</li>
+    <li>idlesMale->يستلقي</li>
+    <li>idlesFem->تستلقي</li>
+    <li>idlesMale->يتخذ وضعية</li>
+    <li>idlesFem->تتخذ وضعية</li>
+    <li>idlesMale->يظهر</li>
+    <li>idlesFem->تظهر</li>
+    <li>idlesMale->يُعرض</li>
+    <li>idlesFem->تُعرض</li>
+    <li>idlesMale->يتلاشى</li>
+    <li>idlesFem->تتلاشى</li>
+    <li>idlesMale->يطفو</li>
+    <li>idlesFem->تطفو</li>
+    <li>pawn_adjMale->ميت</li>
+    <li>pawn_adjFem->ميتة</li>
+    <li>pawn_adjMale->يحتضر</li>
+    <li>pawn_adjFem->تحتضر</li>
+    <li>pawn_adjMale->مصاب</li>
+    <li>pawn_adjFem->مصابة</li>
+    <li>pawn_adjMale->نائم</li>
+    <li>pawn_adjFem->نائمة</li>
+    <li>pawn_adjMale->واقف</li>
+    <li>pawn_adjFem->واقفة</li>
+    <li>pawn_adjMale->جالس</li>
+    <li>pawn_adjFem->جالسة</li>
+    <li>pawn_adjMale->مجنون</li>
+    <li>pawn_adjFem->مجنونة</li>
+    <li>pawn_adjMale->شاب</li>
+    <li>pawn_adjFem->شابة</li>
+    <li>pawn_adjMale->عجوز</li>
+    <li>pawn_adjFem->عجوز</li>
+    <li>pawn_adjMale->مغطى بـ[Gore]</li>
+    <li>pawn_adjFem->مغطاة بـ[Gore]</li>
+    <li>pawn_adjMale->قذر</li>
+    <li>pawn_adjFem->قذرة</li>
+    <li>pawn_adjMale->يرتدي [Apparel]</li>
+    <li>pawn_adjFem->ترتدي [Apparel]</li>
+    <li>pawn_adjMale->يحمل [Weapon]</li>
+    <li>pawn_adjFem->تحمل [Weapon]</li>
+    <li>pawn_adjMale->يأكل [Vegetable]</li>
+    <li>pawn_adjFem->تأكل [Vegetable]</li>
+    <li>emotional_expressionMale->يبتسم</li>
+    <li>emotional_expressionFem->تبتسم</li>
+    <li>emotional_expressionMale->عابس</li>
+    <li>emotional_expressionFem->عابسة</li>
+    <li>emotional_expressionMale->متجهم</li>
+    <li>emotional_expressionFem->متجهمة</li>
+    <li>emotional_expressionMale->يضحك</li>
+    <li>emotional_expressionFem->تضحك</li>
+    <li>emotional_expressionMale->يحدق</li>
+    <li>emotional_expressionFem->تحدق</li>
+    <li>emotional_expressionMale->يبكي</li>
+    <li>emotional_expressionFem->تبكي</li>
+    <li>emotional_expressionMale->يصرخ</li>
+    <li>emotional_expressionFem->تصرخ</li>
+    <li>emotional_expressionMale->مبتهج للغاية</li>
+    <li>emotional_expressionFem->مبتهجة للغاية</li>
+ </ArtDescriptionUtility_Global.rulePack.rulesStrings>
+  
+</LanguageData>

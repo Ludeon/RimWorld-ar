@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bluebird -->
+  <Bluebird.label>طائر أزرق</Bluebird.label>
+  <!-- EN: A small songbird with vibrant blue plumage. -->
+  <Bluebird.description>طائر مغرد صغير بريش أزرق زاهٍ.</Bluebird.description>
+  <!-- EN: claws -->
+  <Bluebird.tools.claws.label>مخالب</Bluebird.tools.claws.label>
+  <!-- EN: beak -->
+  <Bluebird.tools.beak.label>منقار</Bluebird.tools.beak.label>
+  <!-- EN: head -->
+  <Bluebird.tools.head.label>رأس</Bluebird.tools.head.label>
+  
+  <!-- EN: crow -->
+  <Crow.label>غراب</Crow.label>
+  <!-- EN: Intelligent black birds with complex social structures. With a little patience, crows can be trained to perform a number of fairly complex tasks. -->
+  <Crow.description>طيور سوداء ذكية ذات تنظيم اجتماعي معقد. بقليل من الصبر، يمكن تدريب الغربان على أداء عدد من المهام المعقدة نسبياً.</Crow.description>
+  <!-- EN: claws -->
+  <Crow.tools.claws.label>مخالب</Crow.tools.claws.label>
+  <!-- EN: beak -->
+  <Crow.tools.beak.label>منقار</Crow.tools.beak.label>
+  <!-- EN: head -->
+  <Crow.tools.head.label>رأس</Crow.tools.head.label>
+  
+  <!-- EN: flamingo -->
+  <Flamingo.label>فلامنغو</Flamingo.label>
+  <!-- EN: A wading bird known for their vibrant pink plumage. Their long legs are well adapted to shallow waters. -->
+  <Flamingo.description>طائر خواض معروف بريشه الوردي الزاهي. سيقانه الطويلة متكيفة جيداً مع المياه الضحلة.</Flamingo.description>
+  <!-- EN: claws -->
+  <Flamingo.tools.claws.label>مخالب</Flamingo.tools.claws.label>
+  <!-- EN: beak -->
+  <Flamingo.tools.beak.label>منقار</Flamingo.tools.beak.label>
+  <!-- EN: head -->
+  <Flamingo.tools.head.label>رأس</Flamingo.tools.head.label>
+  
+  <!-- EN: heron -->
+  <Heron.label>بلشون</Heron.label>
+  <!-- EN: Long-legged and long-necked birds. They tend to live in marshy habitats. -->
+  <Heron.description>طيور طويلة السيقان والأعناق. تميل للعيش في الموائل المستنقعية.</Heron.description>
+  <!-- EN: claws -->
+  <Heron.tools.claws.label>مخالب</Heron.tools.claws.label>
+  <!-- EN: beak -->
+  <Heron.tools.beak.label>منقار</Heron.tools.beak.label>
+  <!-- EN: head -->
+  <Heron.tools.head.label>رأس</Heron.tools.head.label>
+  
+  <!-- EN: macaw -->
+  <Macaw.label>مكاو</Macaw.label>
+  <!-- EN: A parrot known for its intelligence and its brilliant plumage. -->
+  <Macaw.description>ببغاء معروف بذكائه وريشه اللامع.</Macaw.description>
+  <!-- EN: claws -->
+  <Macaw.tools.claws.label>مخالب</Macaw.tools.claws.label>
+  <!-- EN: beak -->
+  <Macaw.tools.beak.label>منقار</Macaw.tools.beak.label>
+  <!-- EN: head -->
+  <Macaw.tools.head.label>رأس</Macaw.tools.head.label>
+  
+  <!-- EN: peafowl -->
+  <Peacock.label>طاووس</Peacock.label>
+  <!-- EN: Large birds with extravagant plumage. Male peacocks use their tail feathers in elaborate courtship displays. -->
+  <Peacock.description>طيور كبيرة بريش باذخ. يستخدم ذكور الطاووس ريش ذيلهم في عروض تودد متقنة.</Peacock.description>
+  <!-- EN: claws -->
+  <Peacock.tools.claws.label>مخالب</Peacock.tools.claws.label>
+  <!-- EN: beak -->
+  <Peacock.tools.beak.label>منقار</Peacock.tools.beak.label>
+  <!-- EN: head -->
+  <Peacock.tools.head.label>رأس</Peacock.tools.head.label>
+  
+  <!-- EN: penguin -->
+  <Penguin.label>بطريق</Penguin.label>
+  <!-- EN: A flightless bird adept at surviving in cold regions. Their black and white plumage and waddling gait make them unmistakable. They are deadly hunters in the water, but slow and vulnerable on land. -->
+  <Penguin.description>طائر لا يطير بارع في البقاء في المناطق الباردة. ريشه الأسود والأبيض ومشيته المتمايلة لا تخطئهما العين. وهو صياد قاتل في الماء، لكنه بطيء وضعيف على اليابسة.</Penguin.description>
+  <!-- EN: claws -->
+  <Penguin.tools.claws.label>مخالب</Penguin.tools.claws.label>
+  <!-- EN: beak -->
+  <Penguin.tools.beak.label>منقار</Penguin.tools.beak.label>
+  <!-- EN: head -->
+  <Penguin.tools.head.label>رأس</Penguin.tools.head.label>
+  
+  <!-- EN: quail -->
+  <Quail.label>سمان</Quail.label>
+  <!-- EN: Small plump ground-dwelling birds with a distinctive plume. -->
+  <Quail.description>طيور صغيرة ممتلئة تعيش على الأرض ولها عُرف ريش مميز.</Quail.description>
+  <!-- EN: claws -->
+  <Quail.tools.claws.label>مخالب</Quail.tools.claws.label>
+  <!-- EN: beak -->
+  <Quail.tools.beak.label>منقار</Quail.tools.beak.label>
+  <!-- EN: head -->
+  <Quail.tools.head.label>رأس</Quail.tools.head.label>
+  
+  <!-- EN: sparrow -->
+  <Sparrow.label>عصفور</Sparrow.label>
+  <!-- EN: Small birds that often travel in flocks. They can thrive in a variety of environments. -->
+  <Sparrow.description>طيور صغيرة تسافر غالباً في أسراب. يمكنها الازدهار في مجموعة متنوعة من البيئات.</Sparrow.description>
+  <!-- EN: claws -->
+  <Sparrow.tools.claws.label>مخالب</Sparrow.tools.claws.label>
+  <!-- EN: beak -->
+  <Sparrow.tools.beak.label>منقار</Sparrow.tools.beak.label>
+  <!-- EN: head -->
+  <Sparrow.tools.head.label>رأس</Sparrow.tools.head.label>
+  
+  <!-- EN: swan -->
+  <Swan.label>بجعة</Swan.label>
+  <!-- EN: Large graceful waterfowl known for their beauty, and their surprising ferocity. -->
+  <Swan.description>طيور مائية كبيرة ورشيقة معروفة بجمالها، وشراستها المفاجئة.</Swan.description>
+  <!-- EN: claws -->
+  <Swan.tools.claws.label>مخالب</Swan.tools.claws.label>
+  <!-- EN: beak -->
+  <Swan.tools.beak.label>منقار</Swan.tools.beak.label>
+  <!-- EN: head -->
+  <Swan.tools.head.label>رأس</Swan.tools.head.label>
+  
+  <!-- EN: vulture -->
+  <Vulture.label>نسر</Vulture.label>
+  <!-- EN: Scavengers with strong beaks and broad wings. Their strong stomach acid allows them to eat rotting corpses. -->
+  <Vulture.description>آكلة جيف بمناقير قوية وأجنحة عريضة. يتيح لها حمض معدتها القوي أكل الجثث المتعفنة.</Vulture.description>
+  <!-- EN: claws -->
+  <Vulture.tools.claws.label>مخالب</Vulture.tools.claws.label>
+  <!-- EN: beak -->
+  <Vulture.tools.beak.label>منقار</Vulture.tools.beak.label>
+  <!-- EN: head -->
+  <Vulture.tools.head.label>رأس</Vulture.tools.head.label>
+  
+</LanguageData>

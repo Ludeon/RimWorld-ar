@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] spent almost all of [PAWN_possessive] time indoors, away from other humans. To survive, [PAWN_pronoun] trained and sold messenger rats. -->
+  <CynapseCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? قضى : قضت} معظم وقتـ[PAWN_possessive] في الداخل، بعيداً عن البشر الآخرين. للبقاء، {PAWN_gender ? روض : روضت} [PAWN_pronoun] الجرذان الرسول وباعها.</CynapseCustomAdulthood.description>
+  <!-- EN: hermit -->
+  <CynapseCustomAdulthood.title>ناسك</CynapseCustomAdulthood.title>
+  <CynapseCustomAdulthood.titleFemale>ناسكة</CynapseCustomAdulthood.titleFemale>
+  <!-- EN: hermit -->
+  <CynapseCustomAdulthood.titleShort>ناسك</CynapseCustomAdulthood.titleShort>
+  <CynapseCustomAdulthood.titleShortFemale>ناسكة</CynapseCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] time disassembling and reassembling electronic devices in order to figure out how they function. [PAWN_nameDef] became so preoccupied with [PAWN_possessive] tinkering that [PAWN_pronoun] forgot to develop social relationships with other humans. -->
+  <CynapseCustomChildhood.description>{PAWN_gender ? أمضى : أمضت} [PAWN_nameDef] معظم وقتـ[PAWN_possessive] في تفكيك الأجهزة الإلكترونية وإعادة تركيبها لمعرفة كيفية عملها. {PAWN_gender ? وانهمك : وانهمكت} [PAWN_nameDef] في عبثـ[PAWN_possessive] حتى {PAWN_gender ? نسي : نسيت} [PAWN_pronoun] تطوير علاقات اجتماعية مع البشر الآخرين.</CynapseCustomChildhood.description>
+  <!-- EN: tinkerer -->
+  <CynapseCustomChildhood.title>مصلح</CynapseCustomChildhood.title>
+  <CynapseCustomChildhood.titleFemale>مصلحة</CynapseCustomChildhood.titleFemale>
+  <!-- EN: tinkerer -->
+  <CynapseCustomChildhood.titleShort>مصلح</CynapseCustomChildhood.titleShort>
+  <CynapseCustomChildhood.titleShortFemale>مصلحة</CynapseCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] spent all [PAWN_possessive] time running tabletop role-playing games as a way to connect socially with others. The game changed every year, and other players always loved [PAWN_possessive] worldbuilding and stories. -->
+  <FeyCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? قضى : قضت} كل وقتـ[PAWN_possessive] في إدارة ألعاب تقمص أدوار الطاولة كوسيلة للتواصل الاجتماعي مع الآخرين. تغيرت اللعبة كل سنة، وأحب اللاعبون الآخرون بناء عوالمـ[PAWN_possessive] {PAWN_gender ? وقصصه : وقصصها}.</FeyCustomAdulthood.description>
+  <!-- EN: game master -->
+  <FeyCustomAdulthood.title>مدير لعبة</FeyCustomAdulthood.title>
+  <FeyCustomAdulthood.titleFemale>مديرة لعبة</FeyCustomAdulthood.titleFemale>
+  <!-- EN: game master -->
+  <FeyCustomAdulthood.titleShort>مدير لعبة</FeyCustomAdulthood.titleShort>
+  <FeyCustomAdulthood.titleShortFemale>مديرة لعبة</FeyCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: Growing up sheltered in an urbworld archology, [PAWN_nameDef] distracted [PAWN_objective]self by playing wargames and painting miniatures. While [PAWN_pronoun] was never very good at the game itself, it helped to connect [PAWN_objective] with others. -->
+  <FeyCustomChildhood.description>بعد أن {PAWN_gender ? نشأ : نشأت} {PAWN_gender ? محمياً : محمية} في أركولوجيا عالم حضري، {PAWN_gender ? شغل : شغلت} [PAWN_nameDef] نفسـ[PAWN_objective] بلعب ألعاب الحرب ورسم المجسمات الصغيرة. بينما لم {PAWN_gender ? يكن : تكن} [PAWN_pronoun] جيداً جداً في اللعبة نفسها، إلا أنها ساعدت على ربطـ[PAWN_objective] بالآخرين.</FeyCustomChildhood.description>
+  <!-- EN: wargame fanatic -->
+  <FeyCustomChildhood.title>متعصب ألعاب الحرب</FeyCustomChildhood.title>
+  <FeyCustomChildhood.titleFemale>متعصبة ألعاب الحرب</FeyCustomChildhood.titleFemale>
+  <!-- EN: wargame fanatic -->
+  <FeyCustomChildhood.titleShort>متعصب ألعاب الحرب</FeyCustomChildhood.titleShort>
+  <FeyCustomChildhood.titleShortFemale>متعصبة ألعاب الحرب</FeyCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a hobbyist game developer who lived in an endless cycle of unfinished projects and lofty ideas. -->
+  <JoeCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} مطور ألعاب هاوٍ عاش في دورة لا نهائية من المشاريع غير المكتملة والأفكار السامية.</JoeCustomAdulthood.description>
+  <!-- EN: game developer -->
+  <JoeCustomAdulthood.title>مطور ألعاب</JoeCustomAdulthood.title>
+  <JoeCustomAdulthood.titleFemale>مطورة ألعاب</JoeCustomAdulthood.titleFemale>
+  <!-- EN: game dev -->
+  <JoeCustomAdulthood.titleShort>مطور ألعاب</JoeCustomAdulthood.titleShort>
+  <JoeCustomAdulthood.titleShortFemale>مطورة ألعاب</JoeCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was born into a family of musicians. When hard times came, [PAWN_pronoun] was forced to play the drum in a traveling band. -->
+  <JoeCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? ولد : ولدت} في عائلة من الموسيقيين. عندما جاءت الأوقات الصعبة، {PAWN_gender ? أُجبر : أُجبرت} [PAWN_pronoun] على العزف على الطبل في فرقة متنقلة.</JoeCustomChildhood.description>
+  <!-- EN: drummer -->
+  <JoeCustomChildhood.title>طبال</JoeCustomChildhood.title>
+  <JoeCustomChildhood.titleFemale>طبالة</JoeCustomChildhood.titleFemale>
+  <!-- EN: drummer -->
+  <JoeCustomChildhood.titleShort>طبال</JoeCustomChildhood.titleShort>
+  <JoeCustomChildhood.titleShortFemale>طبالة</JoeCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked on a peaceful glitterworld developing hyper-realistic war crime simulation software. -->
+  <LiamCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? عمل : عملت} على عالم لامع مسالم في تطوير برمجيات محاكاة جرائم الحرب فائقة الواقعية.</LiamCustomAdulthood.description>
+  <!-- EN: simulation developer -->
+  <LiamCustomAdulthood.title>مطور محاكاة</LiamCustomAdulthood.title>
+  <LiamCustomAdulthood.titleFemale>مطورة محاكاة</LiamCustomAdulthood.titleFemale>
+  <!-- EN: sim dev -->
+  <LiamCustomAdulthood.titleShort>مطور محاكاة</LiamCustomAdulthood.titleShort>
+  <LiamCustomAdulthood.titleShortFemale>مطورة محاكاة</LiamCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: Born and raised on a glitterworld, [PAWN_nameDef] was obsessed with simulation software. [PAWN_pronoun] spent far too much time plugged in. -->
+  <LiamCustomChildhood.description>ولد ونشأ على عالم لامع، {PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? مهووساً : مهووسة} ببرمجيات المحاكاة. {PAWN_gender ? أمضى : أمضت} [PAWN_pronoun] وقتاً طويلاً جداً {PAWN_gender ? وهو : وهي} {PAWN_gender ? متصل : متصلة}.</LiamCustomChildhood.description>
+  <!-- EN: sim addict -->
+  <LiamCustomChildhood.title>مدمن محاكاة</LiamCustomChildhood.title>
+  <LiamCustomChildhood.titleFemale>مدمنة محاكاة</LiamCustomChildhood.titleFemale>
+  <!-- EN: sim addict -->
+  <LiamCustomChildhood.titleShort>مدمن محاكاة</LiamCustomChildhood.titleShort>
+  <LiamCustomChildhood.titleShortFemale>مدمنة محاكاة</LiamCustomChildhood.titleShortFemale>
+  
+  <!-- EN: After being laid off by an interplanetary megacorp, [PAWN_nameDef] spent several years disillusioned and fighting alcohol addiction.\n\n[PAWN_pronoun] ended up busking aboard a space freighter, playing a beaten-up guitar and entertaining the crew with blues and folk songs from the distant past. -->
+  <MateCustomAdulthood.description>بعد أن سُرّح من شركة عملاقة عابرة للكواكب، {PAWN_gender ? أمضى : أمضت} [PAWN_nameDef] عدة سنوات {PAWN_gender ? محبطاً : محبطة} ويحارب إدمان الكحول.\n\n{PAWN_gender ? انتهى : انتهت} [PAWN_pronoun] {PAWN_gender ? عازفاً : عازفة} {PAWN_gender ? متجولاً : متجولة} على متن سفينة شحن فضائية، يعزف على غيتار متهالك ويسلّي الطاقم بأغاني البلوز والفولك من الماضي البعيد.</MateCustomAdulthood.description>
+  <!-- EN: busker -->
+  <MateCustomAdulthood.title>عازف شوارع</MateCustomAdulthood.title>
+  <MateCustomAdulthood.titleFemale>عازفة شوارع</MateCustomAdulthood.titleFemale>
+  <!-- EN: busker -->
+  <MateCustomAdulthood.titleShort>عازف شوارع</MateCustomAdulthood.titleShort>
+  <MateCustomAdulthood.titleShortFemale>عازفة شوارع</MateCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood dreaming of becoming a famous artist who could impress people with [PAWN_possessive] creations. -->
+  <MateCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? أمضى : أمضت} معظم طفولتـ[PAWN_possessive] يحلم بأن {PAWN_gender ? يصبح : تصبح} {PAWN_gender ? فناناً : فنانة} {PAWN_gender ? مشهوراً : مشهورة} {PAWN_gender ? يمكنه : يمكنها} إبهار الناس بإبداعاتـ[PAWN_possessive].</MateCustomChildhood.description>
+  <!-- EN: curious kid -->
+  <MateCustomChildhood.title>طفل فضولي</MateCustomChildhood.title>
+  <MateCustomChildhood.titleFemale>طفلة فضولية</MateCustomChildhood.titleFemale>
+  <!-- EN: curious kid -->
+  <MateCustomChildhood.titleShort>طفل فضولي</MateCustomChildhood.titleShort>
+  <MateCustomChildhood.titleShortFemale>طفلة فضولية</MateCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] carved living spaces and mined minerals from the sides of hills and mountains. [PAWN_pronoun] learned to feel at home picking through rock and shoring up cave walls. -->
+  <NathanCustomAdulthood.description>[PAWN_nameDef] نحت مساحات للعيش واستخرج المعادن من سفوح التلال والجبال. {PAWN_gender ? تعلم : تعلمت} [PAWN_pronoun] أن يشعر {PAWN_gender ? وكأنه : وكأنها} في {PAWN_gender ? منزله : منزلها} {PAWN_gender ? وهو : وهي} {PAWN_gender ? ينقب : تنقب} في الصخر ويدعم جدران الكهوف.</NathanCustomAdulthood.description>
+  <!-- EN: digger -->
+  <NathanCustomAdulthood.title>حفار</NathanCustomAdulthood.title>
+  <NathanCustomAdulthood.titleFemale>حفارة</NathanCustomAdulthood.titleFemale>
+  <!-- EN: digger -->
+  <NathanCustomAdulthood.titleShort>حفار</NathanCustomAdulthood.titleShort>
+  <NathanCustomAdulthood.titleShortFemale>حفارة</NathanCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a large and intricate cave complex that extended deep into a mountainside. [PAWN_pronoun] helped the adults maintain and improve the deep caves. -->
+  <NathanCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? نشأ : نشأت} في مجمع كهوف كبير ومعقد يمتد عميقاً داخل سفح جبل. {PAWN_gender ? ساعد : ساعدت} [PAWN_pronoun] الكبار في صيانة وتحسين الكهوف العميقة.</NathanCustomChildhood.description>
+  <!-- EN: cave child -->
+  <NathanCustomChildhood.title>طفل كهف</NathanCustomChildhood.title>
+  <NathanCustomChildhood.titleFemale>طفلة كهف</NathanCustomChildhood.titleFemale>
+  <!-- EN: cave child -->
+  <NathanCustomChildhood.titleShort>طفل كهف</NathanCustomChildhood.titleShort>
+  <NathanCustomChildhood.titleShortFemale>طفلة كهف</NathanCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] designed combat modifications for frontline soldiers.\n\nOne night, in a nightmare, [PAWN_nameDef] was confronted by all the men and women killed by [PAWN_possessive] work. [PAWN_pronoun] decided to travel to the rimworlds and use [PAWN_possessive] skills for good. -->
+  <OskarCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? صمم : صممت} تعديلات قتالية لجنود الخطوط الأمامية.\n\nذات ليلة، في كابوس، {PAWN_gender ? واجه : واجهت} [PAWN_nameDef] جميع الرجال والنساء الذين قتلهم عملـ[PAWN_possessive]. {PAWN_gender ? قرر : قررت} [PAWN_pronoun] السفر إلى العوالم الحافية واستخدام مهاراتـ[PAWN_possessive] للخير.</OskarCustomAdulthood.description>
+  <!-- EN: mod designer -->
+  <OskarCustomAdulthood.title>مصمم تعديلات</OskarCustomAdulthood.title>
+  <OskarCustomAdulthood.titleFemale>مصممة تعديلات</OskarCustomAdulthood.titleFemale>
+  <!-- EN: modder -->
+  <OskarCustomAdulthood.titleShort>معدّل</OskarCustomAdulthood.titleShort>
+  <OskarCustomAdulthood.titleShortFemale>معدِّلة</OskarCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was born on the dark edge of a tidally-locked urbworld. After an argument, [PAWN_possessive] father sold [PAWN_objective] to a local district lord as a slave artist.\n\nForced to create art or be punished, [PAWN_pronoun] withdrew and became unable to form relations with others. -->
+  <OskarCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? ولد : ولدت} على الحافة المظلمة لعالم حضري مقفل مدارياً. بعد جدال، باعـ[PAWN_objective] والد[PAWN_possessive] إلى سيد منطقة محلي كفنان عبدة.\n\n{PAWN_gender ? مجبوراً : مجبورة} على خلق الفن أو التعرض للعقاب، {PAWN_gender ? انعزل : انعزلت} [PAWN_pronoun] وأصبح غير قادر على تكوين علاقات مع الآخرين.</OskarCustomChildhood.description>
+  <!-- EN: art slave -->
+  <OskarCustomChildhood.title>عبد فن</OskarCustomChildhood.title>
+  <OskarCustomChildhood.titleFemale>عبدة فن</OskarCustomChildhood.titleFemale>
+  <!-- EN: artist -->
+  <OskarCustomChildhood.titleShort>فنان</OskarCustomChildhood.titleShort>
+  <OskarCustomChildhood.titleShortFemale>فنانة</OskarCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was an independent game developer.\n\nAfter an early success, [PAWN_possessive] career quickly degenerated into a circus of misguided ideas, deals gone wrong, and desperate, failed PR stunts. -->
+  <TynanCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} مطور ألعاب مستقل.\n\nبعد نجاح مبكر، تدهورت حياتـ[PAWN_possessive] المهنية بسرعة إلى سيرك من الأفكار المضللة، والصفقات الفاشلة، والحملات الدعائية اليائسة الفاشلة.</TynanCustomAdulthood.description>
+  <!-- EN: game developer -->
+  <TynanCustomAdulthood.title>مطور ألعاب</TynanCustomAdulthood.title>
+  <TynanCustomAdulthood.titleFemale>مطورة ألعاب</TynanCustomAdulthood.titleFemale>
+  <!-- EN: game dev -->
+  <TynanCustomAdulthood.titleShort>مطور ألعاب</TynanCustomAdulthood.titleShort>
+  <TynanCustomAdulthood.titleShortFemale>مطورة ألعاب</TynanCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] spent his childhood selling knockoff cigarettes to 15-year-olds. The cigarettes were often full of grass clippings. -->
+  <TynanCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? أمضى : أمضت} {PAWN_gender ? طفولته : طفولتها} في بيع سجائر مقلدة لمن هم في الخامسة عشرة. كانت السجائر غالباً مليئة بقصاصات العشب.</TynanCustomChildhood.description>
+  <!-- EN: punk -->
+  <TynanCustomChildhood.title>مشاغب</TynanCustomChildhood.title>
+  <TynanCustomChildhood.titleFemale>مشاغبة</TynanCustomChildhood.titleFemale>
+  <!-- EN: punk -->
+  <TynanCustomChildhood.titleShort>مشاغب</TynanCustomChildhood.titleShort>
+  <TynanCustomChildhood.titleShortFemale>مشاغبة</TynanCustomChildhood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] designed elaborate entertainment mazes for the glitterworld elite. Even now, [PAWN_pronoun] thinks of little else. -->
+  <WillCustomAdulthood.description>[PAWN_nameDef] {PAWN_gender ? صمم : صممت} متاهات ترفيهية معقدة لنخبة العالم اللامع. حتى الآن، لا {PAWN_gender ? يفكر : تفكر} [PAWN_pronoun] في شيء آخر تقريباً.</WillCustomAdulthood.description>
+  <!-- EN: labyrinth maker -->
+  <WillCustomAdulthood.title>صانع متاهات</WillCustomAdulthood.title>
+  <WillCustomAdulthood.titleFemale>صانعة متاهات</WillCustomAdulthood.titleFemale>
+  <!-- EN: labyrinth maker -->
+  <WillCustomAdulthood.titleShort>صانع متاهات</WillCustomAdulthood.titleShort>
+  <WillCustomAdulthood.titleShortFemale>صانعة متاهات</WillCustomAdulthood.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a research camp on a deadworld. [PAWN_possessive] parents were astrobiologists studying mysterious labyrinthine formations beneath the planet's crust. [PAWN_pronoun] spent most of his time wandering those tunnels, wondering what otherworldly entity could have created them. -->
+  <WillCustomChildhood.description>[PAWN_nameDef] {PAWN_gender ? نشأ : نشأت} في مخيم أبحاث على عالم ميت. كان والدا[PAWN_possessive] عالمي أحياء فلكية يدرسان التكوينات المتاهية الغامضة تحت قشرة الكوكب. {PAWN_gender ? أمضى : أمضت} [PAWN_pronoun] معظم {PAWN_gender ? وقته : وقتها} {PAWN_gender ? وهو : وهي} {PAWN_gender ? يتجول : تتجول} في تلك الأنفاق، {PAWN_gender ? متسائلاً : متسائلة} أي كيان من عالم آخر قد يكون خلقها.</WillCustomChildhood.description>
+  <!-- EN: maze child -->
+  <WillCustomChildhood.title>طفل المتاهات</WillCustomChildhood.title>
+  <WillCustomChildhood.titleFemale>طفلة المتاهات</WillCustomChildhood.titleFemale>
+  <!-- EN: maze child -->
+  <WillCustomChildhood.titleShort>طفل المتاهات</WillCustomChildhood.titleShort>
+  <WillCustomChildhood.titleShortFemale>طفلة المتاهات</WillCustomChildhood.titleShortFemale>
+  
+</LanguageData>

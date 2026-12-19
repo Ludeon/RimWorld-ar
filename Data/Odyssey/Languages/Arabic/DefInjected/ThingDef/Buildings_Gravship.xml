@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: small chemfuel tank -->
+  <ChemfuelTank.label>خزان وقود كيميائي صغير</ChemfuelTank.label>
+  <!-- EN: A chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
+  <ChemfuelTank.description>خزان لتخزين الوقود الكيميائي يمد دوافع سفينة الجاذبية بالوقود.</ChemfuelTank.description>
+  <!-- EN: Chemfuel -->
+  <ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>وقود كيميائي</ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Chemfuel -->
+  <ChemfuelTank.comps.CompRefuelable.fuelLabel>وقود كيميائي</ChemfuelTank.comps.CompRefuelable.fuelLabel>
+  
+  <!-- EN: fuel optimizer -->
+  <FuelOptimizer.label>محسن الوقود</FuelOptimizer.label>
+  <!-- EN: A gravtech unit that allows grav engine lift to coordinate more efficiently with traditional thrusters. It reduces the fuel needed for gravship flight.\n\nA gravship can support two fuel optimizers. -->
+  <FuelOptimizer.description>وحدة من تقنية الجاذبية تتيح لرفع محرك الجاذبية التنسيق بكفاءة أكبر مع الدوافع التقليدية. تقلل الوقود اللازم لتحليق سفينة الجاذبية.\n\nيمكن لسفينة الجاذبية دعم محسّنين اثنين للوقود.</FuelOptimizer.description>
+  
+  <!-- EN: grav anchor -->
+  <GravAnchor.label>مرساة الجاذبية</GravAnchor.label>
+  <!-- EN: Prevents the local map from being destroyed during a gravship launch.\n\nGrav anchors passively reduce unstable gravitation shear in a large area, which prevents the damaging effects of a gravship launch. It can't be constructed on the gravship itself because it would prevent flight entirely. -->
+  <GravAnchor.description>تمنع تدمير الخريطة المحلية أثناء إطلاق سفينة الجاذبية.\n\nتقلل مرساة الجاذبية بشكل سلبي من تشوهات الجاذبية غير المستقرة في منطقة واسعة، مما يمنع الآثار المدمرة لإطلاق سفينة الجاذبية. لا يمكن بناء المرساة على سفينة الجاذبية نفسها لأنها ستمنع الإطلاق بالكامل.</GravAnchor.description>
+  
+  <!-- EN: gravcore power cell -->
+  <GravcorePowerCell.label>خلية طاقة نواة الجاذبية</GravcorePowerCell.label>
+  <!-- EN: A power generator that passively draws a small amount of energy from gravitational waves passing through the gravship. -->
+  <GravcorePowerCell.description>مولد طاقة يستمد بشكل سلبي كمية صغيرة من الطاقة من موجات الجاذبية التي تمر عبر سفينة الجاذبية.</GravcorePowerCell.description>
+  
+  <!-- EN: grav engine -->
+  <GravEngine.label>محرك جاذبية</GravEngine.label>
+  <!-- EN: The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map. Without a grav anchor, launching a gravship will abandon your current map.\n\nGlitterworld engineers use gravships to launch orbital platforms and build skyrippers. They require massive and hyper-specialized facilities to produce, making them a rare sight outside of glitterworlds. -->
+  <GravEngine.description>قلب سفينة الجاذبية فائق التقنية. يولد محرك الجاذبية قوة الرفع بعكس تأثير الجاذبية وتكثيفه في مجال حوله. يستطيع هذا المحرك الرفع إلى الأعلى لكنه لا يولد دفعاً أمامياً. ولا يعمل بعيداً عن بئر جاذبية كبير كالكوكب، لذا فهو عديم الفائدة للسفر بين الكواكب.\n\nعند الإطلاق، سيُنقل كل ما على البنية التحتية المتصلة بمحرك الجاذبية إلى خريطة جديدة. وبدون مرساة جاذبية، سيؤدي إطلاق سفينة الجاذبية إلى التخلي عن خريطتك الحالية.\n\nيستخدم مهندسو العوالم اللامعة سفن الجاذبية لإطلاق المنصات المدارية وبناء ممزقات السماء. ويتطلب إنتاجها منشآت ضخمة وفائقة التخصص، مما يجعلها نادرة خارج العوالم اللامعة.</GravEngine.description>
+  
+  <!-- EN: grav field extender -->
+  <GravFieldExtender.label>موسّع مجال الجاذبية</GravFieldExtender.label>
+  <!-- EN: An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine.\n\nA gravship can support up to six grav field extenders. -->
+  <GravFieldExtender.description>جهاز فائق التقنية يُستخدم لزيادة حجم سفينة الجاذبية. يوسع المنطقة التي يمكن بناء البنية التحتية فيها، ويزيد كمية البنية التحتية التي تستطيع سفينة الجاذبية دعمها. يجب بناؤه بالقرب من محرك الجاذبية.\n\nيمكن لسفينة الجاذبية دعم ما يصل إلى ستة موسّعات لمجال الجاذبية.</GravFieldExtender.description>
+  
+  <!-- EN: gravship hull -->
+  <GravshipHull.label>هيكل سفينة الجاذبية</GravshipHull.label>
+  <!-- EN: A strong airtight wall that prevents oxygen leaks in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship. -->
+  <GravshipHull.description>جدار قوي محكم الإغلاق يمنع تسرب الأكسجين في فراغ الفضاء. يتصل الجدار مباشرة بالبنية التحتية الموجودة تحته، لذا لا يمكن بناؤه إلا على سفينة الجاذبية.</GravshipHull.description>
+  
+  <!-- EN: gravship shield generator -->
+  <GravshipShieldGenerator.label>مولد درع سفينة الجاذبية</GravshipShieldGenerator.label>
+  <!-- EN: A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out.\n\nIt must be charged before use. One gravship can support two gravship shield generators. -->
+  <GravshipShieldGenerator.description>جهاز درعي يمكنه حماية سفينة الجاذبية. يعدّل مجال الجاذبية لتكوين سطح طاردٍ للزخم قصير العمر يحجب المقذوفات. يتصدى للطلقات العادية وقذائف الهاون، ويظل بإمكان من بالداخل إطلاق النار إلى الخارج.\n\nيجب شحنه قبل الاستخدام. يمكن لسفينة الجاذبية دعم مولدي درع جاذبية اثنين.</GravshipShieldGenerator.description>
+  <!-- EN: activate -->
+  <GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>تفعيل</GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+  
+  <!-- EN: large chemfuel tank -->
+  <LargeChemfuelTank.label>خزان وقود كيميائي كبير</LargeChemfuelTank.label>
+  <!-- EN: A massive chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
+  <LargeChemfuelTank.description>خزان ضخم لتخزين الوقود الكيميائي يمد دوافع سفينة الجاذبية بالوقود.</LargeChemfuelTank.description>
+  <!-- EN: Chemfuel -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>وقود كيميائي</LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Chemfuel -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelLabel>وقود كيميائي</LargeChemfuelTank.comps.CompRefuelable.fuelLabel>
+  
+  <!-- EN: large thruster -->
+  <LargeThruster.label>دافع كبير</LargeThruster.label>
+  <!-- EN: An advanced chemfuel thruster with a heat-resistant vacstone liner. It greatly increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to six large thrusters. -->
+  <LargeThruster.description>دافع متقدم يعمل بالوقود الكيميائي مزود ببطانة من حجر الفراغ مقاومة للحرارة، ويزيد مدى سفينة الجاذبية بشكل كبير. تحتاج الدوافع إلى منطقة مكشوفة خالية من المباني الكبيرة والبنية التحتية لسفينة الجاذبية.\n\nيتطلب كتل حجر الفراغ التي يمكن الحصول عليها من الكويكبات المدارية.\n\nيمكن لسفينة الجاذبية دعم ما يصل إلى ستة دوافع كبيرة.</LargeThruster.description>
+  
+  <!-- EN: minified thing -->
+  <MinifiedGravEngine.label>شيء مصغر</MinifiedGravEngine.label>
+  
+  <!-- EN: pilot console -->
+  <PilotConsole.label>وحدة تحكم الطيار</PilotConsole.label>
+  <!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine. -->
+  <PilotConsole.description>واجهة تسمح بإطلاق وتوجيه سفينة الجاذبية. تستمد وحدة التحكم طاقتها مباشرة من محرك الجاذبية.</PilotConsole.description>
+  
+  <!-- EN: pilot subpersona core -->
+  <PilotSubpersonaCore.label>نواة شخصية فرعية للطيار</PilotSubpersonaCore.label>
+  <!-- EN: A low-grade subpersona specialized in gravship flight. It reduces the chance of an accident when flying a gravship, though it can't fully account for human error.\n\nA gravship can support up to two pilot subpersona cores. -->
+  <PilotSubpersonaCore.description>شخصية فرعية منخفضة المستوى متخصصة في قيادة سفن الجاذبية. تقلل احتمال وقوع حادث عند قيادة سفينة الجاذبية، لكنها لا تستطيع التعويض الكامل عن الخطأ البشري.\n\nيمكن لسفينة الجاذبية دعم نواتي شخصية فرعية للطيار على الأكثر.</PilotSubpersonaCore.description>
+  
+  <!-- EN: mechanoid ship chunk -->
+  <ShipChunk_Mech.label>كتلة سفينة ميكانويد</ShipChunk_Mech.label>
+  <!-- EN: A chunk of mechanoid spacecraft made of steel and gravlite panels. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.\n\nDeconstruct it to obtain valuable resources. -->
+  <ShipChunk_Mech.description>كتلة من سفينة فضائية للميكانويدات مصنوعة من الفولاذ وألواح الجاذبية الخفيفة. يبدو أنها انتُزعت إما بفعل قوى إعادة الدخول غير المنضبطة أو بنوع من الأسلحة.\n\nفككها للحصول على موارد قيّمة.</ShipChunk_Mech.description>
+  <!-- EN: Deconstruct for valuable resources. -->
+  <ShipChunk_Mech.comps.CompInspectString.inspectString>فككها للحصول على موارد قيّمة.</ShipChunk_Mech.comps.CompInspectString.inspectString>
+  
+  <!-- EN: signal jammer -->
+  <SignalJammer.label>مشوّش إشارات</SignalJammer.label>
+  <!-- EN: A signal emitter that disguises the electromagnetic signature of your gravship, allowing it to approach heavily-defended landing sites. -->
+  <SignalJammer.description>باعث إشارات يخفي البصمة الكهرومغناطيسية لسفينة الجاذبية، مما يتيح لها الاقتراب من مواقع الهبوط شديدة التحصين.</SignalJammer.description>
+  
+  <!-- EN: small thruster -->
+  <SmallThruster.label>دافع صغير</SmallThruster.label>
+  <!-- EN: A chemfuel thruster that increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nA gravship can support up to four small thrusters. -->
+  <SmallThruster.description>دافع يعمل بالوقود الكيميائي يزيد مدى سفينة الجاذبية. تحتاج الدوافع إلى منطقة مكشوفة خالية من المباني الكبيرة والبنية التحتية لسفينة الجاذبية.\n\nيمكن لسفينة الجاذبية دعم ما يصل إلى أربعة دوافع صغيرة.</SmallThruster.description>
+  
+</LanguageData>

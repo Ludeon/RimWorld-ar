@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: imperial laborer -->
+  <Empire_Common_Laborer.label>عامل إمبراطوري</Empire_Common_Laborer.label>
+  <Empire_Common_Laborer.labelMale>عامل إمبراطوري</Empire_Common_Laborer.labelMale>
+  <Empire_Common_Laborer.labelFemale>عاملة إمبراطورية</Empire_Common_Laborer.labelFemale>
+  <Empire_Common_Laborer.labelPlural>عمال إمبراطوريون</Empire_Common_Laborer.labelPlural>
+  <Empire_Common_Laborer.labelMalePlural>عمال إمبراطوريون</Empire_Common_Laborer.labelMalePlural>
+  <Empire_Common_Laborer.labelFemalePlural>عاملات إمبراطوريات</Empire_Common_Laborer.labelFemalePlural>
+  
+  <!-- EN: imperial citizen -->
+  <Empire_Common_Lodger.label>مواطن إمبراطوري</Empire_Common_Lodger.label>
+  <Empire_Common_Lodger.labelMale>مواطن إمبراطوري</Empire_Common_Lodger.labelMale>
+  <Empire_Common_Lodger.labelFemale>مواطنة إمبراطورية</Empire_Common_Lodger.labelFemale>
+  <Empire_Common_Lodger.labelPlural>مواطنون إمبراطوريون</Empire_Common_Lodger.labelPlural>
+  <Empire_Common_Lodger.labelMalePlural>مواطنون إمبراطوريون</Empire_Common_Lodger.labelMalePlural>
+  <Empire_Common_Lodger.labelFemalePlural>مواطنات إمبراطوريات</Empire_Common_Lodger.labelFemalePlural>
+  
+  <!-- EN: imperial trader -->
+  <Empire_Common_Trader.label>تاجر إمبراطوري</Empire_Common_Trader.label>
+  <Empire_Common_Trader.labelMale>تاجر إمبراطوري</Empire_Common_Trader.labelMale>
+  <Empire_Common_Trader.labelFemale>تاجرة إمبراطورية</Empire_Common_Trader.labelFemale>
+  <Empire_Common_Trader.labelPlural>تجار إمبراطوريون</Empire_Common_Trader.labelPlural>
+  <Empire_Common_Trader.labelMalePlural>تجار إمبراطوريون</Empire_Common_Trader.labelMalePlural>
+  <Empire_Common_Trader.labelFemalePlural>تاجرات إمبراطوريات</Empire_Common_Trader.labelFemalePlural>
+  
+  <!-- EN: cataphract -->
+  <Empire_Fighter_Cataphract.label>كاتافراكت</Empire_Fighter_Cataphract.label>
+  <Empire_Fighter_Cataphract.labelMale>كاتافراكت</Empire_Fighter_Cataphract.labelMale>
+  <Empire_Fighter_Cataphract.labelFemale>كاتافراكت</Empire_Fighter_Cataphract.labelFemale>
+  <Empire_Fighter_Cataphract.labelPlural>كاتافراكتيون</Empire_Fighter_Cataphract.labelPlural>
+  <Empire_Fighter_Cataphract.labelMalePlural>كاتافراكتيون</Empire_Fighter_Cataphract.labelMalePlural>
+  <Empire_Fighter_Cataphract.labelFemalePlural>كاتافراكتيون</Empire_Fighter_Cataphract.labelFemalePlural>
+  
+  <!-- EN: champion -->
+  <Empire_Fighter_Champion.label>بطل</Empire_Fighter_Champion.label>
+  <Empire_Fighter_Champion.labelMale>بطل</Empire_Fighter_Champion.labelMale>
+  <Empire_Fighter_Champion.labelFemale>بطلة</Empire_Fighter_Champion.labelFemale>
+  <Empire_Fighter_Champion.labelPlural>أبطال</Empire_Fighter_Champion.labelPlural>
+  <Empire_Fighter_Champion.labelMalePlural>أبطال</Empire_Fighter_Champion.labelMalePlural>
+  <Empire_Fighter_Champion.labelFemalePlural>بطلات</Empire_Fighter_Champion.labelFemalePlural>
+  
+  <!-- EN: imperial grenadier -->
+  <Empire_Fighter_Grenadier.label>جندي قنابل إمبراطوري</Empire_Fighter_Grenadier.label>
+  <Empire_Fighter_Grenadier.labelMale>جندي قنابل إمبراطوري</Empire_Fighter_Grenadier.labelMale>
+  <Empire_Fighter_Grenadier.labelFemale>جندية قنابل إمبراطورية</Empire_Fighter_Grenadier.labelFemale>
+  <Empire_Fighter_Grenadier.labelPlural>جنود قنابل إمبراطوريون</Empire_Fighter_Grenadier.labelPlural>
+  <Empire_Fighter_Grenadier.labelMalePlural>جنود قنابل إمبراطوريون</Empire_Fighter_Grenadier.labelMalePlural>
+  <Empire_Fighter_Grenadier.labelFemalePlural>جنديات قنابل إمبراطوريات</Empire_Fighter_Grenadier.labelFemalePlural>
+  
+  <!-- EN: janissary -->
+  <Empire_Fighter_Janissary.label>إنكشاري</Empire_Fighter_Janissary.label>
+  <Empire_Fighter_Janissary.labelMale>إنكشاري</Empire_Fighter_Janissary.labelMale>
+  <Empire_Fighter_Janissary.labelPlural>إنكشاريون</Empire_Fighter_Janissary.labelPlural>
+  <Empire_Fighter_Janissary.labelMalePlural>إنكشاريون</Empire_Fighter_Janissary.labelMalePlural>
+  
+  <!-- EN: stellic warden -->
+  <Empire_Fighter_StellicGuardMelee.label>حارس نجمي</Empire_Fighter_StellicGuardMelee.label>
+  <Empire_Fighter_StellicGuardMelee.labelMale>حارس نجمي</Empire_Fighter_StellicGuardMelee.labelMale>
+  <Empire_Fighter_StellicGuardMelee.labelFemale>حارسة نجمية</Empire_Fighter_StellicGuardMelee.labelFemale>
+  <Empire_Fighter_StellicGuardMelee.labelPlural>حراس نجميون</Empire_Fighter_StellicGuardMelee.labelPlural>
+  <Empire_Fighter_StellicGuardMelee.labelMalePlural>حراس نجميون</Empire_Fighter_StellicGuardMelee.labelMalePlural>
+  <Empire_Fighter_StellicGuardMelee.labelFemalePlural>حارسات نجميات</Empire_Fighter_StellicGuardMelee.labelFemalePlural>
+  
+  <!-- EN: stellic defender -->
+  <Empire_Fighter_StellicGuardRanged.label>مدافع نجمي</Empire_Fighter_StellicGuardRanged.label>
+  <Empire_Fighter_StellicGuardRanged.labelMale>مدافع نجمي</Empire_Fighter_StellicGuardRanged.labelMale>
+  <Empire_Fighter_StellicGuardRanged.labelFemale>مدافعة نجمية</Empire_Fighter_StellicGuardRanged.labelFemale>
+  <Empire_Fighter_StellicGuardRanged.labelPlural>مدافعون نجميون</Empire_Fighter_StellicGuardRanged.labelPlural>
+  <Empire_Fighter_StellicGuardRanged.labelMalePlural>مدافعون نجميون</Empire_Fighter_StellicGuardRanged.labelMalePlural>
+  <Empire_Fighter_StellicGuardRanged.labelFemalePlural>مدافعات نجميات</Empire_Fighter_StellicGuardRanged.labelFemalePlural>
+  
+  <!-- EN: trooper -->
+  <Empire_Fighter_Trooper.label>جندي</Empire_Fighter_Trooper.label>
+  <Empire_Fighter_Trooper.labelMale>جندي</Empire_Fighter_Trooper.labelMale>
+  <Empire_Fighter_Trooper.labelFemale>جندية</Empire_Fighter_Trooper.labelFemale>
+  <Empire_Fighter_Trooper.labelPlural>جنود</Empire_Fighter_Trooper.labelPlural>
+  <Empire_Fighter_Trooper.labelMalePlural>جنود</Empire_Fighter_Trooper.labelMalePlural>
+  <Empire_Fighter_Trooper.labelFemalePlural>جنديات</Empire_Fighter_Trooper.labelFemalePlural>
+  
+  <!-- EN: acolyte -->
+  <Empire_Royal_Acolyte.label>مرافق</Empire_Royal_Acolyte.label>
+  <Empire_Royal_Acolyte.labelMale>مرافق</Empire_Royal_Acolyte.labelMale>
+  <Empire_Royal_Acolyte.labelFemale>مرافقة</Empire_Royal_Acolyte.labelFemale>
+  <Empire_Royal_Acolyte.labelPlural>مرافقون</Empire_Royal_Acolyte.labelPlural>
+  <Empire_Royal_Acolyte.labelMalePlural>مرافقون</Empire_Royal_Acolyte.labelMalePlural>
+  <Empire_Royal_Acolyte.labelFemalePlural>مرافقات</Empire_Royal_Acolyte.labelFemalePlural>
+  
+  <!-- EN: baron -->
+  <Empire_Royal_Baron.label>بارون</Empire_Royal_Baron.label>
+  <Empire_Royal_Baron.labelMale>بارون</Empire_Royal_Baron.labelMale>
+  <!-- EN: baroness -->
+  <Empire_Royal_Baron.labelFemale>بارونة</Empire_Royal_Baron.labelFemale>
+  <Empire_Royal_Baron.labelPlural>بارونات</Empire_Royal_Baron.labelPlural>
+  <Empire_Royal_Baron.labelMalePlural>بارونات</Empire_Royal_Baron.labelMalePlural>
+  <Empire_Royal_Baron.labelFemalePlural>بارونات</Empire_Royal_Baron.labelFemalePlural>
+  
+  <!-- EN: bestower -->
+  <Empire_Royal_Bestower.label>مانح</Empire_Royal_Bestower.label>
+  <Empire_Royal_Bestower.labelMale>مانح</Empire_Royal_Bestower.labelMale>
+  <Empire_Royal_Bestower.labelFemale>مانحة</Empire_Royal_Bestower.labelFemale>
+  <Empire_Royal_Bestower.labelPlural>مانحون</Empire_Royal_Bestower.labelPlural>
+  <Empire_Royal_Bestower.labelMalePlural>مانحون</Empire_Royal_Bestower.labelMalePlural>
+  <Empire_Royal_Bestower.labelFemalePlural>مانحات</Empire_Royal_Bestower.labelFemalePlural>
+  
+  <!-- EN: consul -->
+  <Empire_Royal_Consul.label>قنصل</Empire_Royal_Consul.label>
+  <Empire_Royal_Consul.labelMale>قنصل</Empire_Royal_Consul.labelMale>
+  <Empire_Royal_Consul.labelFemale>قنصلة</Empire_Royal_Consul.labelFemale>
+  <Empire_Royal_Consul.labelPlural>قناصل</Empire_Royal_Consul.labelPlural>
+  <Empire_Royal_Consul.labelMalePlural>قناصل</Empire_Royal_Consul.labelMalePlural>
+  <Empire_Royal_Consul.labelFemalePlural>قنصلات</Empire_Royal_Consul.labelFemalePlural>
+  
+  <!-- EN: archon -->
+  <Empire_Royal_Count.label>أركون</Empire_Royal_Count.label>
+  <Empire_Royal_Count.labelMale>أركون</Empire_Royal_Count.labelMale>
+  <Empire_Royal_Count.labelFemale>أركونة</Empire_Royal_Count.labelFemale>
+  <Empire_Royal_Count.labelPlural>أركونات</Empire_Royal_Count.labelPlural>
+  <Empire_Royal_Count.labelMalePlural>أركونات</Empire_Royal_Count.labelMalePlural>
+  <Empire_Royal_Count.labelFemalePlural>أركونات</Empire_Royal_Count.labelFemalePlural>
+  
+  <!-- EN: dominus -->
+  <Empire_Royal_Duke.label>دومينوس</Empire_Royal_Duke.label>
+  <Empire_Royal_Duke.labelMale>دومينوس</Empire_Royal_Duke.labelMale>
+  <Empire_Royal_Duke.labelFemale>دومينوسة</Empire_Royal_Duke.labelFemale>
+  <Empire_Royal_Duke.labelPlural>دومينوسات</Empire_Royal_Duke.labelPlural>
+  <Empire_Royal_Duke.labelMalePlural>دومينوسات</Empire_Royal_Duke.labelMalePlural>
+  <Empire_Royal_Duke.labelFemalePlural>دومينوسات</Empire_Royal_Duke.labelFemalePlural>
+  
+  <!-- EN: knight -->
+  <Empire_Royal_Knight.label>فارس</Empire_Royal_Knight.label>
+  <Empire_Royal_Knight.labelMale>فارس</Empire_Royal_Knight.labelMale>
+  <!-- EN: dame -->
+  <Empire_Royal_Knight.labelFemale>فارسة</Empire_Royal_Knight.labelFemale>
+  <Empire_Royal_Knight.labelPlural>فرسان</Empire_Royal_Knight.labelPlural>
+  <Empire_Royal_Knight.labelMalePlural>فرسان</Empire_Royal_Knight.labelMalePlural>
+  <Empire_Royal_Knight.labelFemalePlural>فارسات</Empire_Royal_Knight.labelFemalePlural>
+  
+  <!-- EN: noble -->
+  <Empire_Royal_NobleWimp.label>نبيل</Empire_Royal_NobleWimp.label>
+  <Empire_Royal_NobleWimp.labelMale>نبيل</Empire_Royal_NobleWimp.labelMale>
+  <Empire_Royal_NobleWimp.labelFemale>نبيلة</Empire_Royal_NobleWimp.labelFemale>
+  <Empire_Royal_NobleWimp.labelPlural>نبلاء</Empire_Royal_NobleWimp.labelPlural>
+  <Empire_Royal_NobleWimp.labelMalePlural>نبلاء</Empire_Royal_NobleWimp.labelMalePlural>
+  <Empire_Royal_NobleWimp.labelFemalePlural>نبيلات</Empire_Royal_NobleWimp.labelFemalePlural>
+  
+  <!-- EN: praetor -->
+  <Empire_Royal_Praetor.label>بريتور</Empire_Royal_Praetor.label>
+  <Empire_Royal_Praetor.labelMale>بريتور</Empire_Royal_Praetor.labelMale>
+  <Empire_Royal_Praetor.labelFemale>بريتورة</Empire_Royal_Praetor.labelFemale>
+  <Empire_Royal_Praetor.labelPlural>بريتورات</Empire_Royal_Praetor.labelPlural>
+  <Empire_Royal_Praetor.labelMalePlural>بريتورات</Empire_Royal_Praetor.labelMalePlural>
+  <Empire_Royal_Praetor.labelFemalePlural>بريتورات</Empire_Royal_Praetor.labelFemalePlural>
+  
+  <!-- EN: stellarch -->
+  <Empire_Royal_Stellarch.label>ستيلارك</Empire_Royal_Stellarch.label>
+  <Empire_Royal_Stellarch.labelMale>ستيلارك</Empire_Royal_Stellarch.labelMale>
+  <Empire_Royal_Stellarch.labelFemale>ستيلاركة</Empire_Royal_Stellarch.labelFemale>
+  <Empire_Royal_Stellarch.labelPlural>ستيلاركات</Empire_Royal_Stellarch.labelPlural>
+  <Empire_Royal_Stellarch.labelMalePlural>ستيلاركات</Empire_Royal_Stellarch.labelMalePlural>
+  <Empire_Royal_Stellarch.labelFemalePlural>ستيلاركات</Empire_Royal_Stellarch.labelFemalePlural>
+  
+  <!-- EN: novice -->
+  <Empire_Royal_Yeoman.label>مبتدئ</Empire_Royal_Yeoman.label>
+  <Empire_Royal_Yeoman.labelMale>مبتدئ</Empire_Royal_Yeoman.labelMale>
+  <Empire_Royal_Yeoman.labelFemale>مبتدئة</Empire_Royal_Yeoman.labelFemale>
+  <Empire_Royal_Yeoman.labelPlural>مبتدئون</Empire_Royal_Yeoman.labelPlural>
+  <Empire_Royal_Yeoman.labelMalePlural>مبتدئون</Empire_Royal_Yeoman.labelMalePlural>
+  <Empire_Royal_Yeoman.labelFemalePlural>مبتدئات</Empire_Royal_Yeoman.labelFemalePlural>
+  
+  <!-- EN: slave -->
+  <Slave_Empire.label>عبد</Slave_Empire.label>
+  <Slave_Empire.labelFemale>عبدة</Slave_Empire.labelFemale>
+  <Slave_Empire.labelFemalePlural>عبدات</Slave_Empire.labelFemalePlural>
+  <Slave_Empire.labelMalePlural>عبيد</Slave_Empire.labelMalePlural>
+  <Slave_Empire.labelPlural>عبيد</Slave_Empire.labelPlural>
+  
+</LanguageData>

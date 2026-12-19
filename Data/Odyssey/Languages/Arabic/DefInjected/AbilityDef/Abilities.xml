@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: call drop pods -->
+  <CallDropPods.label>استدعاء كبسولات الإسقاط</CallDropPods.label>
+  <!-- EN: Summon drop pods that you can use to travel to another location. -->
+  <CallDropPods.description>استدعاء كبسولات إسقاط يمكن استخدامها للسفر إلى موقع آخر.</CallDropPods.description>
+  
+  <!-- EN: call mechanoids -->
+  <CallMechanoids.label>استدعاء الميكانويدات</CallMechanoids.label>
+  <!-- EN: Summon hostile mechanoids to a location using drop pods. They will attack all nearby humans - friend or foe. -->
+  <CallMechanoids.description>استدعاء ميكانويدات معادية إلى موقع ما باستخدام كبسولات الإسقاط. ستهاجم جميع البشر القريبين، سواء كانوا أصدقاء أم أعداء.</CallMechanoids.description>
+  
+  <!-- EN: deactivate mechanoid -->
+  <DeactivateMechanoid.label>تعطيل الميكانويد</DeactivateMechanoid.label>
+  <!-- EN: Permanently disable a hostile mechanoid. -->
+  <DeactivateMechanoid.description>تعطيل ميكانويد معادٍ بشكل دائم.</DeactivateMechanoid.description>
+  
+  <!-- EN: egg spew -->
+  <EggSpew.label>قذف البيض</EggSpew.label>
+  <!-- EN: Launch an egg sac and a spray of acidic sludge at the target area. The sludge will stick to targets and burn them. -->
+  <EggSpew.description>إطلاق كيس بيض ورذاذ من الحمأة الحمضية على المنطقة المستهدفة. تلتصق الحمأة بالأهداف وتحرقها.</EggSpew.description>
+  
+  <!-- EN: sludge spew -->
+  <SludgeSpew.label>قذف الحمأة</SludgeSpew.label>
+  <!-- EN: Spray an acidic sludge all over the target area. The sludge will stick to targets and burn them. -->
+  <SludgeSpew.description>رش حمأة حمضية على كامل المنطقة المستهدفة. تلتصق الحمأة بالأهداف وتحرقها.</SludgeSpew.description>
+  
+  <!-- EN: terror roar -->
+  <TerrorRoar.label>زئير الرعب</TerrorRoar.label>
+  <!-- EN: Release a terrifying roar which has a chance to send nearby hostile humans and animals fleeing in terror. -->
+  <TerrorRoar.description>إطلاق زئير مرعب قد يدفع البشر والحيوانات المعادية القريبة إلى الفرار مذعورين.</TerrorRoar.description>
+  
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>زئير الثرمبو</ThrumboRoar.label>
+  <!-- EN: Release a powerful roar which has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <ThrumboRoar.description>إطلاق زئير قوي قد يجعل البشر والحيوانات المعادية يرتعدون خوفاً، مما يقلل من سرعة حركتهم وقدرتهم على التحكم.</ThrumboRoar.description>
+  
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>بوق الحرب</WarTrumpet.label>
+  <!-- EN: Release a powerful roar which has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <WarTrumpet.description>إطلاق زئير قوي قد يجعل البشر والحيوانات المعادية يرتعدون خوفاً، مما يقلل من سرعة حركتهم وقدرتهم على التحكم.</WarTrumpet.description>
+  
+</LanguageData>

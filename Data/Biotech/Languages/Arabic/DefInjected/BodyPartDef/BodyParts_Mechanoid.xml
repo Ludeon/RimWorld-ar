@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bulb turret -->
+  <BulbTurret.label>برج بصلي</BulbTurret.label>
+  
+  <!-- EN: hypercapacitor -->
+  <DiabolusCapacitor.label>مكثف فائق</DiabolusCapacitor.label>
+  
+  <!-- EN: fifth body ring -->
+  <MechanicalDiabolusBodyFifthRing.label>حلقة الجسم الخامسة</MechanicalDiabolusBodyFifthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodyFifthRing.labelShort>حلقة الجسم</MechanicalDiabolusBodyFifthRing.labelShort>
+  
+  <!-- EN: first body ring -->
+  <MechanicalDiabolusBodyFirstRing.label>حلقة الجسم الأولى</MechanicalDiabolusBodyFirstRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodyFirstRing.labelShort>حلقة الجسم</MechanicalDiabolusBodyFirstRing.labelShort>
+  
+  <!-- EN: fourth body ring -->
+  <MechanicalDiabolusBodyFourthRing.label>حلقة الجسم الرابعة</MechanicalDiabolusBodyFourthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodyFourthRing.labelShort>حلقة الجسم</MechanicalDiabolusBodyFourthRing.labelShort>
+  
+  <!-- EN: second body ring -->
+  <MechanicalDiabolusBodySecondRing.label>حلقة الجسم الثانية</MechanicalDiabolusBodySecondRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodySecondRing.labelShort>حلقة الجسم</MechanicalDiabolusBodySecondRing.labelShort>
+  
+  <!-- EN: sixth body ring -->
+  <MechanicalDiabolusBodySixthRing.label>حلقة الجسم السادسة</MechanicalDiabolusBodySixthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodySixthRing.labelShort>حلقة الجسم</MechanicalDiabolusBodySixthRing.labelShort>
+  
+  <!-- EN: third body ring -->
+  <MechanicalDiabolusBodyThirdRing.label>حلقة الجسم الثالثة</MechanicalDiabolusBodyThirdRing.label>
+  <!-- EN: body ring -->
+  <MechanicalDiabolusBodyThirdRing.labelShort>حلقة الجسم</MechanicalDiabolusBodyThirdRing.labelShort>
+  
+  <!-- EN: fifth body ring -->
+  <MechanicalWarqueenBodyFifthRing.label>حلقة الجسم الخامسة</MechanicalWarqueenBodyFifthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalWarqueenBodyFifthRing.labelShort>حلقة الجسم</MechanicalWarqueenBodyFifthRing.labelShort>
+  
+  <!-- EN: first body ring -->
+  <MechanicalWarqueenBodyFirstRing.label>حلقة الجسم الأولى</MechanicalWarqueenBodyFirstRing.label>
+  <!-- EN: body ring -->
+  <MechanicalWarqueenBodyFirstRing.labelShort>حلقة الجسم</MechanicalWarqueenBodyFirstRing.labelShort>
+  
+  <!-- EN: fourth body ring -->
+  <MechanicalWarqueenBodyFourthRing.label>حلقة الجسم الرابعة</MechanicalWarqueenBodyFourthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalWarqueenBodyFourthRing.labelShort>حلقة الجسم</MechanicalWarqueenBodyFourthRing.labelShort>
+  
+  <!-- EN: second body ring -->
+  <MechanicalWarqueenBodySecondRing.label>حلقة الجسم الثانية</MechanicalWarqueenBodySecondRing.label>
+  <!-- EN: body ring -->
+  <MechanicalWarqueenBodySecondRing.labelShort>حلقة الجسم</MechanicalWarqueenBodySecondRing.labelShort>
+  
+  <!-- EN: third body ring -->
+  <MechanicalWarqueenBodyThirdRing.label>حلقة الجسم الثالثة</MechanicalWarqueenBodyThirdRing.label>
+  <!-- EN: body ring -->
+  <MechanicalWarqueenBodyThirdRing.labelShort>حلقة الجسم</MechanicalWarqueenBodyThirdRing.labelShort>
+  
+  <!-- EN: forming sack -->
+  <MechanicalWarqueenFormingPod.label>كيس التكوين</MechanicalWarqueenFormingPod.label>
+  
+  <!-- EN: power claw -->
+  <PowerClaw.label>مخلب الطاقة</PowerClaw.label>
+  
+  <!-- EN: small foot -->
+  <SmallMechanicalFoot.label>قدم صغيرة</SmallMechanicalFoot.label>
+  
+  <!-- EN: small leg -->
+  <SmallMechanicalLeg.label>ساق صغيرة</SmallMechanicalLeg.label>
+  
+</LanguageData>

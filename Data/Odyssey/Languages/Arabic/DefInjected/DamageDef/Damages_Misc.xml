@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: mining bomb -->
+  <MiningBomb.label>قنبلة تعدين</MiningBomb.label>
+  <!-- EN: {0} has died in an explosion. -->
+  <MiningBomb.deathMessage>{0_gender ? مات : ماتت} {0} في انفجار.</MiningBomb.deathMessage>
+  
+  <!-- EN: vacuum burn -->
+  <VacuumBurn.label>حرق الفراغ</VacuumBurn.label>
+  <!-- EN: {0} has died of vacuum burns. -->
+  <VacuumBurn.deathMessage>{0_gender ? مات : ماتت} {0} {0_gender ? متأثراً : متأثرةً} بحروق الفراغ.</VacuumBurn.deathMessage>
+  
+</LanguageData>

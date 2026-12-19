@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bass -->
+  <Fish_Bass.label>باس</Fish_Bass.label>
+  <!-- EN: A common freshwater fish known for its aggression and mild taste. -->
+  <Fish_Bass.description>سمكة مياه عذبة شائعة معروفة بعدوانيتها وطعمها الخفيف.</Fish_Bass.description>
+  
+  <!-- EN: bluefish -->
+  <Fish_Bluefish.label>سمك أزرق</Fish_Bluefish.label>
+  <!-- EN: A common fish recognizable by its forked tail. Bluefish are extensively farmed on some urbworlds. -->
+  <Fish_Bluefish.description>سمكة شائعة يمكن التعرف عليها من ذيلها المتشعب. يُستزرع السمك الأزرق على نطاق واسع في بعض العوالم الحضرية.</Fish_Bluefish.description>
+  
+  <!-- EN: catfish -->
+  <Fish_Catfish.label>قرموط</Fish_Catfish.label>
+  <!-- EN: A large freshwater fish with distinct whisker-like organs. Their large size means they provide more nutrition than most fish. -->
+  <Fish_Catfish.description>سمكة مياه عذبة كبيرة ذات أعضاء مميزة تشبه الشوارب. حجمها الكبير يعني أنها توفر تغذية أكثر من معظم الأسماك.</Fish_Catfish.description>
+  
+  <!-- EN: cod -->
+  <Fish_Cod.label>سمك القد</Fish_Cod.label>
+  <!-- EN: A cold water fish recognizable for its distinct whisker-like organ on the lower jaw. -->
+  <Fish_Cod.description>سمكة مياه باردة يمكن التعرف عليها من عضو مميز يشبه الشارب في فكها السفلي.</Fish_Cod.description>
+  
+  <!-- EN: dogfish -->
+  <Fish_Dogfish.label>كلب البحر</Fish_Dogfish.label>
+  <!-- EN: A small species of shark. Their large size means they provide more nutrition than most fish. However, some complain they have an unpleasant aftertaste. -->
+  <Fish_Dogfish.description>نوع صغير من أسماك القرش. كبر حجمه يعني أنه يوفر تغذية أكثر من معظم الأسماك، لكن يشكو بعضهم من أن له مذاقاً لاحقاً كريهاً.</Fish_Dogfish.description>
+  
+  <!-- EN: flounder -->
+  <Fish_Flounder.label>مفلطح</Fish_Flounder.label>
+  <!-- EN: Large flatfish that are commonly found in coastal water. They feed in muddy areas of the ocean floor. -->
+  <Fish_Flounder.description>أسماك مفلطحة كبيرة توجد عادة في المياه الساحلية. تتغذى في المناطق الموحلة من قاع المحيط.</Fish_Flounder.description>
+  
+  <!-- EN: frostfish -->
+  <Fish_Frostfish.label>سمكة جليدية</Fish_Frostfish.label>
+  <!-- EN: Large bioengineered fish created for long-distance shipping. They taste great even after being frozen solid for years. Their large size means they provide more nutrition than most fish. -->
+  <Fish_Frostfish.description>أسماك كبيرة مهندسة حيوياً أُنشئت للشحن لمسافات طويلة. طعمها رائع حتى بعد تجمدها لسنوات. حجمها الكبير يعني أنها توفر تغذية أكثر من معظم الأسماك.</Fish_Frostfish.description>
+  
+  <!-- EN: guppy -->
+  <Fish_Guppy.label>غوبي</Fish_Guppy.label>
+  <!-- EN: A small, colorful freshwater fish. While edible, guppies are rarely eaten due to their small size and low nutrition value. Instead, guppies are usually sold for their vibrant scales. -->
+  <Fish_Guppy.description>سمكة مياه عذبة صغيرة وملونة. على الرغم من أنها صالحة للأكل، نادراً ما تؤكل أسماك الغوبي بسبب حجمها الصغير وقيمتها الغذائية المنخفضة. بدلاً من ذلك، تباع عادةً لقشورها الزاهية.</Fish_Guppy.description>
+  
+  <!-- EN: marlin -->
+  <Fish_Marlin.label>مارلن</Fish_Marlin.label>
+  <!-- EN: Large oceanic fish with spear-like snouts usually found in temperate and tropical waters. Their large size means they provide more nutrition than most fish. -->
+  <Fish_Marlin.description>أسماك محيطية كبيرة ذات خطوم تشبه الرمح توجد عادةً في المياه المعتدلة والاستوائية. حجمها الكبير يعني أنها توفر تغذية أكثر من معظم الأسماك.</Fish_Marlin.description>
+  
+  <!-- EN: piranha -->
+  <Fish_Piranha.label>بيرانا</Fish_Piranha.label>
+  <!-- EN: A freshwater fish with sharp teeth and powerful jaws. While aggressive, they pose little actual danger to humans. They're commonly sought by trophy hunters, meaning they can fetch a fair price. -->
+  <Fish_Piranha.description>سمكة مياه عذبة ذات أسنان حادة وفكوك قوية. ورغم عدوانيتها، فإنها لا تشكل خطراً فعلياً يُذكر على البشر. يطاردها عادةً صيادو الغنائم التذكارية، لذا يمكن بيعها بسعر معقول.</Fish_Piranha.description>
+  
+  <!-- EN: salmon -->
+  <Fish_Salmon.label>سلمون</Fish_Salmon.label>
+  <!-- EN: A fish known for its rich pink flesh. Salmon spend portions of their life in both freshwater and saltwater. -->
+  <Fish_Salmon.description>سمكة معروفة بلحمها الوردي الغني. يقضي السلمون أجزاءً من حياته في كل من المياه العذبة والمالحة.</Fish_Salmon.description>
+  
+  <!-- EN: tilapia -->
+  <Fish_Tilapia.label>بلطي</Fish_Tilapia.label>
+  <!-- EN: Hardy freshwater fish, common in warm rivers and lakes. -->
+  <Fish_Tilapia.description>سمكة مياه عذبة قوية، شائعة في الأنهار والبحيرات الدافئة.</Fish_Tilapia.description>
+  
+  <!-- EN: toxfish -->
+  <Fish_Toxfish.label>سمكة سامة</Fish_Toxfish.label>
+  <!-- EN: A fish that has been mutated by polluted water. When eaten raw, it has a high chance of food poisoning. It can be safely used to cook a meal but provides little nutrition. -->
+  <Fish_Toxfish.description>سمكة تحورت بفعل المياه الملوثة. وعند أكلها نيئة يرتفع احتمال التسمم الغذائي. يمكن استخدامها بأمان في طهي وجبة لكنها توفر تغذية قليلة.</Fish_Toxfish.description>
+  
+  <!-- EN: tuna -->
+  <Fish_Tuna.label>تونة</Fish_Tuna.label>
+  <!-- EN: Large migratory fish that inhabit warm seas. Their large size means they provide more nutrition than most fish. -->
+  <Fish_Tuna.description>أسماك مهاجرة كبيرة تعيش في البحار الدافئة. حجمها الكبير يعني أنها توفر تغذية أكثر من معظم الأسماك.</Fish_Tuna.description>
+  
+</LanguageData>

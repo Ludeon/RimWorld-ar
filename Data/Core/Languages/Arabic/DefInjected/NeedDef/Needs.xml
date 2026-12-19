@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: beauty -->
+  <Beauty.label>جمال</Beauty.label>
+  <!-- EN: Beauty reflects how visually pleasing a person has found their surroundings recently. Beautiful things like art improve beauty when viewed, while ugly things like filth and rough stone surfaces reduce it. -->
+  <Beauty.description>يعكس الجمال مدى روعة المنظر الذي وجده الشخص في محيطه مؤخراً. الأشياء الجميلة مثل الأعمال الفنية تزيد الجمال عند مشاهدتها، بينما تقلله الأشياء القبيحة مثل القذارة والأسطح الحجرية الخشنة.</Beauty.description>
+  
+  <!-- EN: comfort -->
+  <Comfort.label>راحة</Comfort.label>
+  <!-- EN: Comfort is gained by sitting in or sleeping on comfortable furniture. It is acquired while laying in bed, sitting in a chair while working, or other times. -->
+  <Comfort.description>تُكتسب الراحة بالجلوس على أو النوم على أثاث مريح. تتحقق أثناء الاستلقاء على السرير، أو الجلوس على كرسي أثناء العمل، أو في أوقات أخرى.</Comfort.description>
+  
+  <!-- EN: chemical -->
+  <DrugDesire.label>كيميائي</DrugDesire.label>
+  <!-- EN: Chemical expresses the desire to ingest drugs. When above a certain level it will create good mood, but when below a certain level it will create increasingly bad mood. -->
+  <DrugDesire.description>يعبّر الكيميائي عن الرغبة في تناول العقاقير. عندما يكون أعلى من مستوى معين، يخلق مزاجاً جيداً، ولكن عندما يكون أدنى من مستوى معين، يخلق مزاجاً سيئاً متزايداً.</DrugDesire.description>
+  
+  <!-- EN: food -->
+  <Food.label>طعام</Food.label>
+  <!-- EN: Food is the amount of nutrition a creature has consumed recently. If it is at zero, a creature will become increasingly malnourished and eventually die. -->
+  <Food.description>الطعام هو مقدار التغذية التي استهلكها المخلوق مؤخراً. إذا كان صفراً، سيصبح المخلوق مصاباً بسوء تغذية متزايد ويموت في النهاية.</Food.description>
+  
+  <!-- EN: indoors -->
+  <Indoors.label>في الداخل</Indoors.label>
+  <!-- EN: Indoors expresses the need to feel safe within walls and under a roof. It improves when someone spends time inside. -->
+  <Indoors.description>يعبّر البقاء في الداخل عن الحاجة إلى الشعور بالأمان داخل الجدران وتحت سقف. يتحسن عندما يقضي الشخص وقتاً في الداخل.</Indoors.description>
+  
+  <!-- EN: recreation -->
+  <Joy.label>ترفيه</Joy.label>
+  <!-- EN: Recreation is the need to have fun. Repeating the same kind of activity makes it less fun, so variety is necessary. -->
+  <Joy.description>الترفيه هو الحاجة إلى المرح. تكرار نفس نوع النشاط يجعله أقل متعة، لذا التنويع ضروري.</Joy.description>
+  
+  <!-- EN: mood -->
+  <Mood.label>مزاج</Mood.label>
+  <!-- EN: Mood represents how happy or stressed someone is. If mood gets too low, the person may suffer a mental break. Depending on how low their mood is, someone who has a mental break may have a minor breaks like hiding in their room for a day, or a major break like going on a murder spree. -->
+  <Mood.description>يمثل المزاج مدى سعادة أو توتر الشخص. إذا انخفض المزاج كثيراً، قد يعاني الشخص من انهيار عقلي. اعتماداً على انخفاض المزاج، قد يكون الانهيار بسيطاً مثل الاختباء في الغرفة ليوم، أو كبيراً مثل الانطلاق في موجة قتل.</Mood.description>
+  
+  <!-- EN: outdoors -->
+  <Outdoors.label>في الخارج</Outdoors.label>
+  <!-- EN: Outdoors expresses the need not to be cooped up inside. It is harmed by long periods inside, especially underground. It improves when someone spends time under the sky, especially outdoors. It's not about the size of the rooms, but the need to be outside from time to time. Lack of outdoors time is a significant challenge for people who dwell in underground bases. -->
+  <Outdoors.description>يعبّر البقاء في الخارج عن الحاجة إلى عدم الانحباس في الداخل. يتضرر من الفترات الطويلة في الداخل، خاصة تحت الأرض. يتحسن عندما يقضي الشخص وقتاً تحت السماء، خاصة في الهواء الطلق. لا يتعلق بحجم الغرف، بل بالحاجة إلى الخروج من وقت لآخر. نقص الوقت في الخارج يشكل تحدياً كبيراً للأشخاص القاطنين في قواعد تحت الأرض.</Outdoors.description>
+  
+  <!-- EN: sleep -->
+  <Rest.label>نوم</Rest.label>
+  <!-- EN: Sleep is how much time a creature has spent sleeping recently. If it is at zero, a creature will eventually fall asleep on the spot. -->
+  <Rest.description>النوم هو مقدار الوقت الذي قضاه المخلوق نائماً مؤخراً. إذا كان صفراً، سينام المخلوق في النهاية في مكانه.</Rest.description>
+  
+  <!-- EN: room size -->
+  <RoomSize.label>حجم الغرفة</RoomSize.label>
+  
+</LanguageData>

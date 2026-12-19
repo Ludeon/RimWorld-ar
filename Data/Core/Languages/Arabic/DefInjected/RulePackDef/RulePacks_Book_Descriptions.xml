@@ -1,0 +1,2466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>desc->This [writingQualityAdjective] [bookType] [follows] a [PersonJob] as [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+    <li>desc->In this [writingQualityAdjective] [bookType], the [author] [tellsAStoryOf] [ANYPAWN_possessive] [storySource]. [writingQualitySentence]. [maybe_date]</li>
+    <li>follows->follows</li>
+    <li>follows->covers</li>
+    <li>follows->tells the story of</li>
+    <li>follows->is written from the point of view of</li>
+    <li>protagHe->he</li>
+    <li>protagHis->his</li>
+    <li>protagHim->him</li>
+    <li>storyStruggles->[struggles] against [opponent]</li>
+    <li>storyStruggles->[seeks] [seekObjective]</li>
+    <li>struggles->struggles</li>
+    <li>struggles->fights</li>
+    <li>struggles->strives</li>
+    <li>opponent->injustice</li>
+    <li>opponent->fear</li>
+    <li>opponent->a dangerous [Enemy]</li>
+    <li>opponent->a rival [PersonJob]</li>
+    <li>opponent->the meaninglessness of [ConceptPositive]</li>
+    <li>opponent->[protagHis] evil [PersonFamily]</li>
+    <li>opponent->[protagHis] community's social norms</li>
+    <li>seeks->seeks</li>
+    <li>seeks->searches the universe for</li>
+    <li>seeks->tries to find</li>
+    <li>seeks->looks inside [protagHim]self and across the world to find</li>
+    <li>seeks->desperately searches for</li>
+    <li>seeks->struggles to find</li>
+    <li>seeks->scours the land for</li>
+    <li>seeks->hunts down</li>
+    <li>seeks->deliberately pursues</li>
+    <li>seeks->expends every effort to find</li>
+    <li>seeks->doggedly pursues</li>
+    <li>seeks->leaves no stone unturned in search of</li>
+    <li>seeks->embarks on a quest for</li>
+    <li>seeks->rends [protagHis] flesh while seeking</li>
+    <li>seeks->strives to locate</li>
+    <li>seeks->diligently seeks out</li>
+    <li>seeks->wanders in search of</li>
+    <li>seeks->goes on a mission to find</li>
+    <li>seekObjective->a mysterious golden cube</li>
+    <li>seekObjective->a demon inside [protagHis] own head</li>
+    <li>seekObjective->the best-tasting [Vegetable] in the universe</li>
+    <li>seekObjective->a shiny new [Weapon]</li>
+    <li>seekObjective->[protagHis] lost pet [Animal]</li>
+    <li>seekObjective->parts to rebuild a destroyed [Mechanoid]</li>
+    <li>seekObjective->a [TerrainFeature] that [protagHe] saw in a dream</li>
+    <li>seekObjective->an old flame</li>
+    <li>seekObjective->romantic satisfaction</li>
+    <li>seekObjective->a new kidney to replace [protagHis] own diseased kidney</li>
+    <li>seekObjective->food in a vast wasteland</li>
+    <li>seekObjective->the warmth and safety of home</li>
+    <li>seekObjective->love in a world full of hate</li>
+    <li>seekObjective->a long-lost family recipe</li>
+    <li>seekObjective->a childhood toy left behind</li>
+    <li>seekObjective->a stolen family heirloom</li>
+    <li>seekObjective->a mentor's lost journal</li>
+    <li>seekObjective->a rare collectible from [protagHis] favorite series</li>
+    <li>seekObjective->the perfect spot for a picnic</li>
+    <li>seekObjective->a missing piece from a prized collection</li>
+    <li>seekObjective->an apology for a past mistake</li>
+    <li>seekObjective->closure from a past relationship</li>
+    <li>seekObjective->a lost treasure map from childhood</li>
+    <li>seekObjective->a meaningful memento from a deceased loved one</li>
+    <li>seekObjective->a recipe for a cure to an illness</li>
+    <li>seekObjective->a rare plant for a personal garden</li>
+    <li>seekObjective->a letter written but never sent</li>
+    <li>seekObjective->an elusive answer to a philosophical question</li>
+    <li>seekObjective->a quiet moment away from the chaos</li>
+    <li>seekObjective->an old friend in a new city</li>
+    <li>seekObjective->the thrill of a forgotten hobby</li>
+    <li>seekObjective->a single moment of pure happiness</li>
+    <li>tellsAStoryOf->tells a tale about</li>
+    <li>tellsAStoryOf->goes into detail about</li>
+    <li>tellsAStoryOf->explores a story about</li>
+    <li>tellsAStoryOf->tells a story about</li>
+    <li>tellsAStoryOf->spins a narrative about</li>
+    <li>tellsAStoryOf->paints a picture of</li>
+    <li>tellsAStoryOf->dives deep into</li>
+    <li>tellsAStoryOf->unravels the tale of</li>
+    <li>tellsAStoryOf->reveals the journey of</li>
+    <li>tellsAStoryOf->captures the essence of</li>
+    <li>tellsAStoryOf->sheds light on</li>
+    <li>tellsAStoryOf->weaves together</li>
+    <li>tellsAStoryOf->portrays the experience of</li>
+    <li>tellsAStoryOf->embarks on the narrative of</li>
+    <li>tellsAStoryOf->depicts the story of</li>
+    <li>tellsAStoryOf->touches upon the tale of</li>
+    <li>tellsAStoryOf->presents the story of</li>
+    <li>tellsAStoryOf->conveys the journey of</li>
+    <li>tellsAStoryOf->delves into the story of</li>
+    <li>tellsAStoryOf->illuminates the narrative of</li>
+    <li>tellsAStoryOf->captures the saga of</li>
+    <li>tellsAStoryOf->paints a vivid picture of</li>
+    <li>tellsAStoryOf->weaves the tapestry of</li>
+    <li>tellsAStoryOf->explores the chronicle of</li>
+    <li>author->author</li>
+    <li>author->[authorTitle] [ANYPAWN_nameIndef]</li>
+    <li>author(p=2)->unnamed [authorTitle]</li>
+    <li>authorTitle->author</li>
+    <li>authorTitle->scribe</li>
+    <li>authorTitle->writer</li>
+    <li>authorTitle->poet</li>
+    <li>authorTitle->storyteller</li>
+    <li>storySource->personal experiences</li>
+    <li>storySource->youth</li>
+    <li>storySource->childhood</li>
+    <li>storySource->nation</li>
+    <li>storySource->home planet</li>
+    <li>storySource->grandfather</li>
+    <li>storySource->grandmother</li>
+    <li>storySource->experiences in the war</li>
+    <li>storySource->deepest fears</li>
+    <li>storySource->dreams of traveling to the stars</li>
+    <li>storySource->love of fresh [Vegetable]s</li>
+    <li>storySource->time as a [PersonJob]</li>
+    <li>storySource->favorite [Weapon]</li>
+    <li>storySource->experience fighting against [Mechanoid]s</li>
+    <li>storySource->youth growing up in a [Community]</li>
+    <li>storySource->gigantic [BodyPart]</li>
+    <li>storySource->memories of a lost friend</li>
+    <li>storySource->passion for music</li>
+    <li>storySource->curiosity about ancient ruins</li>
+    <li>storySource->attachment to a family heirloom</li>
+    <li>storySource->fascination with a mysterious figure</li>
+    <li>storySource->efforts to preserve a dying language</li>
+    <li>storySource->dreams of inventing something groundbreaking</li>
+    <li>storySource->connection to a mythical creature</li>
+    <li>storySource->affection for a particular landscape</li>
+    <li>storySource->aspirations of becoming a renowned [PersonJob]</li>
+    <li>storySource->struggles with social anxiety</li>
+    <li>storySource->longing for adventure beyond the horizon</li>
+    <li>storySource->bond with a robotic companion</li>
+    <li>storySource->adventures as a pirate in the past</li>
+    <li>storySource->close ties to a secret society</li>
+    <li>storySource->time spent as a nomad</li>
+    <li>storySource->fascination with time travel</li>
+    <li>storySource->connection to a legendary artifact</li>
+    <li>writingQualityAdjective(quality==6)->remarkably well-written</li>
+    <li>writingQualityAdjective(quality==5)->smart and insightful</li>
+    <li>writingQualityAdjective(quality==4)->thoughtful and eloquent</li>
+    <li>writingQualityAdjective(quality==3)->well-written</li>
+    <li>writingQualityAdjective(quality==2)->mediocre</li>
+    <li>writingQualityAdjective(quality==1)->poorly-written</li>
+    <li>writingQualityAdjective(quality==0)->nearly-incoherent</li>
+    <li>writingQualitySentence(quality[greater_than]4)->It is [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->It is [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->It is [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->a heart-pounding tale of excitement</li>
+    <li>excellentDesc->a thoughtful exploration of the human spirit</li>
+    <li>excellentDesc->deeply insightful about the complexity of the world</li>
+    <li>excellentDesc->tightly-written and rich with emotion</li>
+    <li>excellentDesc->creative and original</li>
+    <li>excellentDesc->wildly original and remarkably well-crafted</li>
+    <li>excellentDesc->filled with relatable humor</li>
+    <li>excellentExtra->. Each story beat flows naturally into the next</li>
+    <li>excellentExtra->. It is a page-turner and very hard to put down</li>
+    <li>excellentExtra->. It blows the reader's mind at least three times</li>
+    <li>excellentExtra->. The plot twists are unpredictable but also feel inevitable</li>
+    <li>excellentExtra->. The characters feel like real people</li>
+    <li>decentDesc->a decent story</li>
+    <li>decentDesc->interesting and engaging</li>
+    <li>decentDesc->focused on one interesting idea</li>
+    <li>decentDesc->somewhat humorous from time to time</li>
+    <li>decentDesc->gripping during some parts</li>
+    <li>decentDesc->original and quirky</li>
+    <li>decentDesc->appealing to a certain type of reader</li>
+    <li>decentExtra-> but has some glaring plot holes</li>
+    <li>decentExtra-> but is often hard to follow</li>
+    <li>decentExtra-> but is riddled with continuity errors</li>
+    <li>decentExtra-> but lacks any deep emotions</li>
+    <li>decentExtra-> but the characters are trite and cartoonish</li>
+    <li>decentExtra-> but the author constantly uses words inappropriately in an attempt to sound smart</li>
+    <li>decentExtra-> but the world is unoriginal and dull</li>
+    <li>decentExtra-> but the writing is excessively flowery</li>
+    <li>decentExtra-> but many of the story beats are unnecessary and fail to move the plot forward</li>
+    <li>awfulDesc->very poorly written</li>
+    <li>awfulDesc->terribly written</li>
+    <li>awfulDesc->hard to read</li>
+    <li>awfulDesc->hard to follow</li>
+    <li>awfulDesc->lacking in artistic vision</li>
+    <li>awfulDesc->filled with plot holes and generic characters</li>
+    <li>awfulDesc->dominated by an author self-insert character</li>
+    <li>awfulDesc->bizarre yet unoriginal</li>
+    <li>awfulDesc->far, far too long</li>
+    <li>awfulExtra-> and the writing is borderline incoherent</li>
+    <li>awfulExtra-> and is extremely hard to follow</li>
+    <li>awfulExtra-> and fails to assemble a coherent plot</li>
+    <li>awfulExtra-> and lacks any sense of theme or meaning</li>
+    <li>awfulExtra-> and doesn't present any interesting ideas at all</li>
+    <li>awfulExtra-> and every character is boring</li>
+    <li>awfulExtra-> and there is no identifiable protagonist at any point</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->The book was published [date_form].</li>
+    <li>maybe_date->The text was first printed [date_form].</li>
+    <li>maybe_date->It's unclear exactly when the book was written.</li>
+    <li>date_form->recently</li>
+    <li>date_form->many centuries ago</li>
+    <li>date_form->on the [date]</li>
+    <li>date_form->in [date_season]</li>
+    <li>bookType(p=4)->novel</li>
+    <li>bookType(p=2)->novella</li>
+    <li>bookType->story</li>
+    <li>bookType->narrative</li>
+    <li>bookType->biography</li>
+    <li>bookType->epic poem</li>
+  -->
+  <Description_Novel.rulePack.rulesStrings>
+    <li>desc->هذه [bookType] [writingQualityAdjective] [follows] {ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]} بينما [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+    <li>desc->هذه [bookType] [writingQualityAdjective]، حيث [author] [tellsAStoryOf] [storySource]. [writingQualitySentence]. [maybe_date]</li>
+    <li>follows->تتبع</li>
+    <li>follows->تغطي</li>
+    <li>follows->تروي قصة</li>
+    <li>follows->مكتوبة من وجهة نظر</li>
+    <li>protagHe->{ANYPAWN_gender ? هو : هي}</li>
+    <li>protagHis->{ANYPAWN_gender ? ه : ها}</li>
+    <li>protagHim->{ANYPAWN_gender ? ه : ها}</li>
+    <li>storyStruggles->[struggles] ضد [opponent]</li>
+    <li>storyStruggles->[seekObjective] [seeks]</li>
+    <li>struggles->{ANYPAWN_gender ? يكافح : تكافح}</li>
+    <li>struggles->{ANYPAWN_gender ? يقاتل : تقاتل}</li>
+    <li>struggles->{ANYPAWN_gender ? يجاهد : تجاهد}</li>
+    <li>opponent->الظلم</li>
+    <li>opponent->الخوف</li>
+    <li>opponent->[Enemy] خطير</li>
+    <li>opponent->[PersonJob] منافس</li>
+    <li>opponent->عبث [ConceptPositive]</li>
+    <li>opponent->شرور [PersonFamily] البطل</li>
+    <li>opponent->أعراف مجتمع البطل</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} عن</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} في الكون عن</li>
+    <li>seeks->{ANYPAWN_gender ? يحاول : تحاول} العثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} داخل نفسـ[protagHim] وعبر العالم {ANYPAWN_gender ? ليجد : لتجد}</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} بيأس عن</li>
+    <li>seeks->{ANYPAWN_gender ? يكافح : تكافح} للعثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يجوب : تجوب} الأرض بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يطارد : تطارد}</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} وراء</li>
+    <li>seeks->{ANYPAWN_gender ? يبذل : تبذل} قصارى جهد[protagHis] للعثور على</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} بإصرار وراء</li>
+    <li>seeks->{ANYPAWN_gender ? يقلب : تقلب} كل حجر بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يشرع : تشرع} في رحلة بحث عن</li>
+    <li>seeks->{ANYPAWN_gender ? يمزق : تمزق} لحمـ[protagHis] {ANYPAWN_gender ? وهو يبحث : وهي تبحث} عن</li>
+    <li>seeks->{ANYPAWN_gender ? يسعى : تسعى} لتحديد موقع</li>
+    <li>seeks->{ANYPAWN_gender ? يبحث : تبحث} بجد عن</li>
+    <li>seeks->{ANYPAWN_gender ? يتجول : تتجول} بحثاً عن</li>
+    <li>seeks->{ANYPAWN_gender ? يذهب : تذهب} في مهمة للعثور على</li>
+    <li>seekObjective->مكعب ذهبي غامض</li>
+    <li>seekObjective->شيطان داخل رأسـ[protagHis]</li>
+    <li>seekObjective->ألذ [Vegetable] في الكون</li>
+    <li>seekObjective->[Weapon] جديد لامع</li>
+    <li>seekObjective->[Animal] أليف ضائع يخصـ[protagHim]</li>
+    <li>seekObjective->أجزاء لإعادة بناء [MechanoidPlural] مدمر</li>
+    <li>seekObjective->[TerrainFeature] {ANYPAWN_gender ? رآه : رأته} [protagHe] في المنام</li>
+    <li>seekObjective->حب قديم</li>
+    <li>seekObjective->إشباع عاطفي</li>
+    <li>seekObjective->كلية جديدة لتحل محل كليتـ[protagHis] المريضة</li>
+    <li>seekObjective->طعام في أرض قاحلة شاسعة</li>
+    <li>seekObjective->دفء المنزل وأمانه</li>
+    <li>seekObjective->حب في عالم مليء بالكراهية</li>
+    <li>seekObjective->وصفة عائلية مفقودة منذ زمن طويل</li>
+    <li>seekObjective->لعبة طفولة تركت خلفـ[protagHim]</li>
+    <li>seekObjective->إرث عائلي مسروق</li>
+    <li>seekObjective->مذكرات معلم مفقودة</li>
+    <li>seekObjective->قطعة نادرة من سلسلتـ[protagHis] المفضلة</li>
+    <li>seekObjective->المكان المثالي لنزهة</li>
+    <li>seekObjective->قطعة مفقودة من مجموعة ثمينة</li>
+    <li>seekObjective->اعتذار عن خطأ ماضٍ</li>
+    <li>seekObjective->غلق لعلاقة سابقة</li>
+    <li>seekObjective->خريطة كنز مفقودة من الطفولة</li>
+    <li>seekObjective->تذكار ذو معنى من شخص عزيز متوفى</li>
+    <li>seekObjective->وصفة لعلاج مرض</li>
+    <li>seekObjective->نبتة نادرة لحديقة شخصية</li>
+    <li>seekObjective->رسالة كتبت ولم ترسل</li>
+    <li>seekObjective->إجابة بعيدة المنال على سؤال فلسفي</li>
+    <li>seekObjective->لحظة هدوء بعيداً عن الفوضى</li>
+    <li>seekObjective->صديق قديم في مدينة جديدة</li>
+    <li>seekObjective->إثارة هواية منسية</li>
+    <li>seekObjective->لحظة واحدة من السعادة الخالصة</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يروي حكاية عن : تروي حكاية عن}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يخوض في التفاصيل حول : تخوض في التفاصيل حول}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يستكشف قصة عن : تستكشف قصة عن}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يروي قصة عن : تروي قصة عن}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? ينسج سرداً حول : تنسج سرداً حول}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يرسم صورة عن : ترسم صورة عن}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يغوص في أعماق : تغوص في أعماق}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يفك طلاسم حكاية : تفك طلاسم حكاية}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يكشف عن رحلة : تكشف عن رحلة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يجسد جوهر : تجسد جوهر}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يسلط الضوء على : تسلط الضوء على}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? ينسج خيوط : تنسج خيوط}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يصوّر تجربة : تصوّر تجربة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يشرع في سرد : تشرع في سرد}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يصور قصة : تصور قصة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يتطرق إلى حكاية : تتطرق إلى حكاية}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يقدم قصة : تقدم قصة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? ينقل رحلة : تنقل رحلة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يتعمق في قصة : تتعمق في قصة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يضيء سرد : تضيء سرد}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يلتقط ملحمة : تلتقط ملحمة}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يرسم صورة حية عن : ترسم صورة حية عن}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? ينسج نسيج : تنسج نسيج}</li>
+    <li>tellsAStoryOf->{ANYPAWN_gender ? يستكشف تأريخ : تستكشف تأريخ}</li>
+    <li>author->الـ[authorTitle]</li>
+    <li>author->الـ[authorTitle] [ANYPAWN_nameIndef]</li>
+    <li>author(p=2)->الـ[authorTitle] {ANYPAWN_gender ? المجهول : المجهولة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? مؤلف : مؤلفة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? ناسخ : ناسخة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? كاتب : كاتبة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? شاعر : شاعرة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? راوٍ : راوية}</li>
+    <li>storySource->تجاربـ[ANYPAWN_possessive] الشخصية</li>
+    <li>storySource->شبابـ[ANYPAWN_possessive]</li>
+    <li>storySource->طفولتـ[ANYPAWN_possessive]</li>
+    <li>storySource->أمتـ[ANYPAWN_possessive]</li>
+    <li>storySource->كوكبـ[ANYPAWN_possessive] الأم</li>
+    <li>storySource->جد[ANYPAWN_possessive]</li>
+    <li>storySource->جدتـ[ANYPAWN_possessive]</li>
+    <li>storySource->تجاربـ[ANYPAWN_possessive] في الحرب</li>
+    <li>storySource->أعمق مخاوفـ[ANYPAWN_possessive]</li>
+    <li>storySource->أحلامـ[ANYPAWN_possessive] بالسفر إلى النجوم</li>
+    <li>storySource->حبـ[ANYPAWN_possessive] لتناول [VegetablePlural] طازجاً</li>
+    <li>storySource->وقتـ[ANYPAWN_possessive] كـ{ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]}</li>
+    <li>storySource->[Weapon] المفضل لديـ[ANYPAWN_objective]</li>
+    <li>storySource->تجربتـ[ANYPAWN_possessive] في القتال ضد [MechanoidPlural]</li>
+    <li>storySource->شبابـ[ANYPAWN_possessive] الذي {ANYPAWN_gender ? قضاه : قضته} في [Community]</li>
+    <li>storySource->ضخامة [BodyPart] لديـ[ANYPAWN_objective]</li>
+    <li>storySource->ذكريات صديق مفقود</li>
+    <li>storySource->شغفـ[ANYPAWN_possessive] بالموسيقى</li>
+    <li>storySource->فضولـ[ANYPAWN_possessive] حول الآثار القديمة</li>
+    <li>storySource->تعلقـ[ANYPAWN_possessive] بإرث عائلي</li>
+    <li>storySource->انبهار[ANYPAWN_possessive] بشخصية غامضة</li>
+    <li>storySource->جهود[ANYPAWN_possessive] للحفاظ على لغة تحتضر</li>
+    <li>storySource->أحلامـ[ANYPAWN_possessive] باختراع شيء ثوري</li>
+    <li>storySource->ارتباطـ[ANYPAWN_possessive] بمخلوق أسطوري</li>
+    <li>storySource->عشقـ[ANYPAWN_possessive] لمنظر طبيعي معين</li>
+    <li>storySource->طموحـ[ANYPAWN_possessive] {ANYPAWN_gender ? ليصبح : لتصبح} {ANYPAWN_gender ? [PersonJobMale] : [PersonJobFem]} {ANYPAWN_gender ? مشهوراً : مشهورةً}</li>
+    <li>storySource->صراعـ[ANYPAWN_possessive] مع القلق الاجتماعي</li>
+    <li>storySource->شوقـ[ANYPAWN_possessive] للمغامرة خلف الأفق</li>
+    <li>storySource->رابطتـ[ANYPAWN_possessive] مع رفيق آلي</li>
+    <li>storySource->مغامراتـ[ANYPAWN_possessive] {ANYPAWN_gender ? كقرصان : كقرصانة} في الماضي</li>
+    <li>storySource->علاقاتـ[ANYPAWN_possessive] الوثيقة بمجتمع سري</li>
+    <li>storySource->وقتـ[ANYPAWN_possessive] {ANYPAWN_gender ? كبدوي : كبدوية}</li>
+    <li>storySource->انبهار[ANYPAWN_possessive] بالسفر عبر الزمن</li>
+    <li>storySource->ارتباطـ[ANYPAWN_possessive] بقطعة أثرية أسطورية</li>
+    <li>writingQualityAdjective(quality==6)->مكتوبة بشكل رائع</li>
+    <li>writingQualityAdjective(quality==5)->ذكية وعميقة</li>
+    <li>writingQualityAdjective(quality==4)->متأملة وبليغة</li>
+    <li>writingQualityAdjective(quality==3)->مكتوبة بشكل جيد</li>
+    <li>writingQualityAdjective(quality==2)->متوسطة</li>
+    <li>writingQualityAdjective(quality==1)->مكتوبة بشكل سيئ</li>
+    <li>writingQualityAdjective(quality==0)->شبه غير مترابطة</li>
+    <li>writingQualitySentence(quality[greater_than]4)->إنها [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->إنها [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->إنها [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->قصة مثيرة تلهب المشاعر</li>
+    <li>excellentDesc->استكشاف متأمل للروح البشرية</li>
+    <li>excellentDesc->عميقة الرؤية حول تعقيد العالم</li>
+    <li>excellentDesc->محكمة الكتابة وغنية بالمشاعر</li>
+    <li>excellentDesc->مبدعة وأصيلة</li>
+    <li>excellentDesc->أصيلة بشكل جامح ومصنوعة بمهارة فائقة</li>
+    <li>excellentDesc->مليئة بروح الدعابة القريبة من القلب</li>
+    <li>excellentExtra->. كل نبضة من القصة تتدفق بشكل طبيعي إلى التالية</li>
+    <li>excellentExtra->. إنه كتاب لا يمكن تركه بسهولة</li>
+    <li>excellentExtra->. يذهل القارئ ثلاث مرات على الأقل</li>
+    <li>excellentExtra->. تقلبات الحبكة غير متوقعة لكن تبدو حتمية</li>
+    <li>excellentExtra->. تبدو الشخصيات وكأنها أناس حقيقيون</li>
+    <li>decentDesc->قصة لا بأس بها</li>
+    <li>decentDesc->مشوقة وجذابة</li>
+    <li>decentDesc->مركزة على فكرة واحدة مثيرة للاهتمام</li>
+    <li>decentDesc->مضحكة نوعاً ما من وقت لآخر</li>
+    <li>decentDesc->مشوقة في بعض الأجزاء</li>
+    <li>decentDesc->أصيلة وغريبة</li>
+    <li>decentDesc->جذابة لنوع معين من القراء</li>
+    <li>decentExtra-> ولكن بها ثغرات حبكة واضحة</li>
+    <li>decentExtra-> ولكن يصعب متابعتها في كثير من الأحيان</li>
+    <li>decentExtra-> ولكنها مليئة بأخطاء الاستمرارية</li>
+    <li>decentExtra-> ولكنها تفتقر لأي عواطف عميقة</li>
+    <li>decentExtra-> ولكن الشخصيات مبتذلة وكارتونية</li>
+    <li>decentExtra-> ولكن {ANYPAWN_gender ? المؤلف يستخدم : المؤلفة تستخدم} الكلمات بشكل غير لائق في محاولة للظهور بمظهر الذكي</li>
+    <li>decentExtra-> ولكن العالم غير أصيل وممل</li>
+    <li>decentExtra-> ولكن الكتابة منمقة بشكل مفرط</li>
+    <li>decentExtra-> ولكن العديد من مقاطع القصة غير ضرورية ولا تقدم الحبكة</li>
+    <li>awfulDesc->سيئة الكتابة جداً</li>
+    <li>awfulDesc->كتابتها سيئة بشكل فظيع</li>
+    <li>awfulDesc->صعبة القراءة</li>
+    <li>awfulDesc->صعبة المتابعة</li>
+    <li>awfulDesc->تفتقر إلى الرؤية الفنية</li>
+    <li>awfulDesc->مليئة بثغرات الحبكة وشخصيات نمطية</li>
+    <li>awfulDesc(ANYPAWN_gender==Female)->تهيمن عليها شخصية تمثل المؤلفة نفسها</li>
+    <li>awfulDesc(ANYPAWN_gender!=Female)->تهيمن عليها شخصية تمثل المؤلف نفسه</li>
+    <li>awfulDesc->غريبة لكنها غير أصيلة</li>
+    <li>awfulDesc->طويلة جداً جداً</li>
+    <li>awfulExtra-> والكتابة شبه غير مترابطة</li>
+    <li>awfulExtra-> ومن الصعب جداً متابعتها</li>
+    <li>awfulExtra-> ولا تنجح في تجميع حبكة مترابطة</li>
+    <li>awfulExtra-> وتفتقر لأي إحساس بالموضوع أو المعنى</li>
+    <li>awfulExtra-> ولا تقدم أي أفكار مثيرة على الإطلاق</li>
+    <li>awfulExtra-> وكل شخصية مملة</li>
+    <li>awfulExtra-> ولا يوجد بطل محدد في أي مرحلة</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->نُشر هذا العمل [date_form].</li>
+    <li>maybe_date->طُبع النص لأول مرة [date_form].</li>
+    <li>maybe_date->من غير الواضح متى كُتب هذا العمل بالضبط.</li>
+    <li>date_form->مؤخراً</li>
+    <li>date_form->منذ قرون عديدة</li>
+    <li>date_form->في [date]</li>
+    <li>date_form->في [date_season]</li>
+    <li>bookType(p=4)->رواية</li>
+    <li>bookType(p=2)->رواية قصيرة</li>
+    <li>bookType->قصة</li>
+    <li>bookType->حكاية</li>
+    <li>bookType->سيرة ذاتية</li>
+    <li>bookType->قصيدة ملحمية</li>
+    <li>authorDef->الـ[authorTitle]</li>
+    <li>authorDef->الـ[authorTitle] [ANYPAWN_nameIndef]</li>
+    <li>authorDef(p=2)->الـ[authorTitle] {ANYPAWN_gender ? المجهول : المجهولة}</li>
+</Description_Novel.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>subject->[subject_primary]</li>
+    <li>desc(p=3)->[maybe_intro][schematic_desc].</li>
+    <li>desc->[maybe_intro][schematic_desc].\n\n[maybe_medium][author_story]. [linkage][subject_consequence].</li>
+    <li>desc(p=2)->[maybe_medium][author_story]. [linkage][subject_primary_story]. [maybe_outro]</li>
+    <li>maybe_intro(p=6)-></li>
+    <li>maybe_intro->[appearance]. </li>
+    <li>maybe_intro->[subject_intro]. </li>
+    <li>maybe_subject_intro(p=6)-></li>
+    <li>maybe_subject_intro->[subject_intro]. </li>
+    <li>maybe_medium(p=6)-></li>
+    <li>maybe_medium->[medium]. </li>
+    <li>maybe_outro(p=5)-></li>
+    <li>maybe_outro->[aftermath]. </li>
+    <li>maybe_outro->[dates]. </li>
+    <li>maybe_outro->[appearance]. </li>
+    <li>maybe_physical_adjective-></li>
+    <li>maybe_physical_adjective->[physical_adjective] </li>
+    <li>maybe_date(p=3)-></li>
+    <li>maybe_date->[dates]</li>
+    <li>subject_intro->the [schematic_synonym] [shows_synonym_verb]s a [state_adjective] [diagram_type] about [subject]</li>
+    <li>subject_intro->in this [schematic_synonym], the [author] [shows_synonym_verb]s [ANYPAWN_possessive] [theory_synonym_adj] of [subject]</li>
+    <li>subject_intro->this [physical_adjective] [schematic_synonym] [contain_verb]s [schematic_synonym]s focused on [subject]</li>
+    <li>subject_intro->the [author] has employed [notable_adjective] [image_types] to communicate [ANYPAWN_possessive] [theory_synonym_adj] of [subject]</li>
+    <li>subject_intro->[device_synonym]s associated with [subject_primary] are [shows_synonym_verb1]ed in this [maybe_physical_adjective][schematic_synonym]</li>
+    <li>subject_intro->the [schematic_synonym] [shows_synonym_verb]s a [state_adjective] [diagram_type] about [subject_primary] and [subject_secondary]</li>
+    <li>subject_intro->[device_synonym]s associated with [subject_primary] and [subject_secondary] are [shows_synonym_verb1]ed in this [maybe_physical_adjective][schematic_synonym]</li>
+    <li>schematic_desc->[schematic_desc_first][schematic_desc_second]</li>
+    <li>schematic_desc_first->the ancient technology described here for [subject_primary_gerund] is [negative_adjective] compared to present systems</li>
+    <li>schematic_desc_first->this is only a fragment of a full [schematic_synonym] for [subject_primary_gerund] </li>
+    <li>schematic_desc_first->this [schematic_synonym] is [negative_adjective] in several places</li>
+    <li>schematic_desc_first->the [schematic_synonym] for [subject_primary_gerund] is incomplete</li>
+    <li>schematic_desc_first->[subject_primary_gerund] with these [schematic_synonym]s is complicated by contradictory annotations</li>
+    <li>schematic_desc_first->the author's [negative_adjective] understanding of [subject_primary_gerund] is apparent throughout</li>
+    <li>schematic_desc_first->part of the [schematic_synonym] has been torn away</li>
+    <li>schematic_desc_first->fire and soot have marred the paper</li>
+    <li>schematic_desc_first->the [schematic_synonym] for [subject_primary_gerund] is too [negative_adjective]</li>
+    <li>schematic_desc_first->the limited [other_subject] for [subject_primary_gerund] compromised this [schematic_synonym]</li>
+    <li>schematic_desc_first->imprecise details about [subject_primary_gerund] make implementing this [schematic_synonym] difficult</li>
+    <li>schematic_desc_first->this [negative_adjective] [schematic_synonym] sometimes causes errors when [subject_primary_gerund]</li>
+    <li>schematic_desc_first->this [schematic_synonym] for [subject_primary_gerund] fails aesthetically</li>
+    <li>schematic_desc_first->a lack of imagination about [subject_primary_gerund] has limited this [schematic_synonym]</li>
+    <li>schematic_desc_first->this [schematic_container] provides many contradictory specifications for [subject_primary_gerund]</li>
+    <li>schematic_desc_first->disagreements over [other_subject] have left ambiguities in this [schematic_synonym] for [subject_primary_gerund]</li>
+    <li>schematic_desc_first->sloppy draftsmanship undermines the [author]'s meticulous plans for [subject_primary_gerund]</li>
+    <li>schematic_desc_first->worries about the [other_subject] for [subject_primary_gerund] limited this [schematic_synonym]</li>
+    <li>schematic_desc_first->this [schematic_synonym] for [subject_primary_gerund] has been copied repeatedly, obscuring its contents</li>
+    <li>schematic_desc_first->this [schematic_synonym] establishes no real connection between [subject_primary_gerund] and [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->[subject_primary_gerund] and [subject_secondary_gerund] are not easily paired</li>
+    <li>schematic_desc_first->this [schematic_container] has [schematic_synonym]s on both [subject_primary_gerund] and [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->this [schematic_container] has [schematic_synonym]s on both [subject_tertiary_gerund] and [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->this [schematic_container] has [schematic_synonym]s on both [subject_primary_gerund] and [subject_tertiary_gerund]</li>
+    <li>schematic_desc_first->this [schematic_container] has [schematic_synonym]s on  [subject_primary_gerund], [subject_secondary_gerund] and [subject_tertiary_gerund]</li>
+    <li>schematic_desc_second(quality[less_than]2)->. This is frustrating for those learning the subject</li>
+    <li>schematic_desc_second(quality[less_than]2)->, making it valueless for most purposes</li>
+    <li>schematic_desc_second(quality[less_than]2)->, undermining the lessons that it communicates</li>
+    <li>schematic_desc_second(quality[less_than]2)->. Only beginners will benefit from its lessons</li>
+    <li>schematic_desc_second(quality[less_than]2)->. A misleading schematic can be worse than having no schematic at all</li>
+    <li>schematic_desc_second(quality[less_than]2)->, rendering it of questionable utility</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, but the basics are present</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, but it still [contain_verb]s enough data to provide insights</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. However, this doesn't detract from its utility to experienced practitioners</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, though it still has some value to most students</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. Beginners will still benefit from its teachings</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. However, only experts will notice the flaws</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. Yet, the content is exceptional for the era</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, yet it conveys advanced concepts with ease</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, but it is still full of wisdom for all learners</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. Despite this, every student will benefit from reading it, no matter how experienced</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, but the issues are minor compared to the wealth of knowledge it contains</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. However, the lessons it teaches are timeless</li>
+    <li>medium->An in-built sensory system [tells_verb]s to listeners [schematic_origin]</li>
+    <li>medium->Rolled inside is a sheaf of personal papers, [tells_verb]ing [schematic_origin]</li>
+    <li>medium->A sticker [tells_verb]s limited information about [schematic_origin]</li>
+    <li>medium->An included informational pamphlet [tells_verb]s [schematic_origin]</li>
+    <li>medium->Loose leaves of parchment [tells_verb] [schematic_origin]</li>
+    <li>medium->A second sheet of paper [tells_verb]s [schematic_origin]</li>
+    <li>medium->Inscribed stone tablets [tells_verb] [schematic_origin]</li>
+    <li>medium->A plasteel [schematic_container] is inscribed with [schematic_origin]</li>
+    <li>medium->A scrawled note falls out, which [tells_verb]s [schematic_origin]</li>
+    <li>medium->The rear of the document [tells_verb]s more about [schematic_origin]</li>
+    <li>medium->A recording plays, [tells_verb]ing [schematic_origin]</li>
+    <li>medium->[schematic_origin] would be a matter of conjecture, if not for notes on the document</li>
+    <li>medium(p=4)->[schematic_origin] is known but included in the document's notes</li>
+    <li>medium->An attached diary tells [schematic_origin]</li>
+    <li>medium->An archaic mechanism [tells_verb]s [schematic_origin]</li>
+    <li>medium->A miniature mechanoid whirrs into life, telling [schematic_origin]</li>
+    <li>tells_verb->tell</li>
+    <li>tells_verb->relay</li>
+    <li>tells_verb->recount</li>
+    <li>tells_verb->report</li>
+    <li>schematic_origin->the [notable_adjective] story of the schematic's creation</li>
+    <li>schematic_origin->how the author came to create the schematic</li>
+    <li>schematic_origin->the [notable_adjective] life of the schematic's author</li>
+    <li>schematic_origin->a story about this schematic's creation</li>
+    <li>schematic_origin->the origin of this [notable_adjective] diagram</li>
+    <li>schematic_origin->a [notable_adjective] tale about the author's life</li>
+    <li>schematic_origin->a rumor about why this [notable_adjective] document ended up on the Rim and who wrote it</li>
+    <li>author_story->[author_storyname][author_intent]</li>
+    <li>author_story->[author_storyname][learning_story]</li>
+    <li>author_story->[author_storyname][calltoadventure]</li>
+    <li>author_storyname(p=3)->[ANYPAWN_nameFull]</li>
+    <li>author_storyname->the unnamed [authorTitle]</li>
+    <li>author_intent-> was hungry for knowledge about [subject] from a young age and questioned everyone in [ANYPAWN_possessive] hometown</li>
+    <li>author_intent-> dreamed of rejuvenating [subject], leading a scientific revolution on Kuhn[worldname]</li>
+    <li>author_intent-> made [subject] [ANYPAWN_possessive] life's work</li>
+    <li>author_intent-> shared [ANYPAWN_possessive] views on [subject] in a [physical_adjective] book, written [written_when]</li>
+    <li>author_intent-> knew of no calling finer than the study of [subject] and created this schematic [written_when]</li>
+    <li>author_intent-> happened across the secrets of [subject] in [ANYPAWN_possessive] mother's [physical_adjective] study</li>
+    <li>author_intent-> was severely ill as a child but used the time to study [subject]</li>
+    <li>author_intent-> wanted the world to know about [subject] and, [written_when], created this schematic</li>
+    <li>author_intent-> needed the galaxy to know about [subject]</li>
+    <li>author_intent-> was lured into a love of [subject] by a children's book series</li>
+    <li>author_intent-> never loved the study of [subject] but was obliged to do it</li>
+    <li>author_intent-> felt [subject] was [ANYPAWN_possessive] calling</li>
+    <li>learning_story-> traveled far and wide, seeking wisdom about [subject]</li>
+    <li>learning_story-> lived an identical day every day, working on [subject] in the cyclical cities of [midworld]</li>
+    <li>learning_story-> came up through a [subject]-focused slumschool on [urbworld]</li>
+    <li>learning_story-> graduated with honors in [subject] from the [worldname] Academy</li>
+    <li>learning_story-> taught [ANYPAWN_objective]self about [subject] on the feral world of [animalworld]</li>
+    <li>learning_story-> discovered a trove of lost schematics about [subject] in the ruins of [ruinworld]</li>
+    <li>learning_story-> traversed the blackened streets of [steamworld], chasing [subject] amidst the sootfall</li>
+    <li>learning_story-> somehow survived the toxin swamps of [toxicworld], where rumors spread of [subject] experts</li>
+    <li>learning_story-> scoured the melted suburbs of the glassed world of [glassworld], searching for knowledge of [subject]</li>
+    <li>learning_story-> orbited the transcendent sphere of [transcendentworld], learning of [subject] by intercepting comms traffic</li>
+    <li>learning_story-> went with the mules into the depths of [mineworld], listening to old miners tell stories of [subject] and learning its secrets</li>
+    <li>learning_story-> was an indentured [subject] expert on the coreworld of [coreworld]</li>
+    <li>learning_story-> owned the factories on the indworld of [indworld], indulging [ANYPAWN_possessive] love of [subject] whilst [ANYPAWN_possessive] workers slaved away</li>
+    <li>learning_story-> learned about [subject] incarcerated in Cellcity V on [prisonworld], forever protesting [ANYPAWN_possessive] innocence</li>
+    <li>learning_story-> pieced together this [subject] schematic in the hive-heaps of the trashworld [trashworld], collecting fragments discarded by idle glitterworld citizens</li>
+    <li>learning_story-> raised cloned apatovores on [dinoworld] and traded their meat for knowledge of [subject]</li>
+    <li>learning_story-> lived in the skyrippers of [urbworld], where knowledge of [subject] was common</li>
+    <li>learning_story-> was raised in the outer deadlands of [ruinworld], learning [subject] to survive</li>
+    <li>calltoadventure-> felt [ANYPAWN_possessive] life was stagnant. Then one day, [ANYPAWN_pronoun] found [subject]</li>
+    <li>calltoadventure-> was entrusted with starting a new colony, on [ANYPAWN_possessive] own, focused on [subject]</li>
+    <li>calltoadventure->'s older sibling passed away, leaving [ANYPAWN_objective] as the family [subject] specialist</li>
+    <li>calltoadventure-> learned of an abandoned Glitterworld colony that focused on [subject]</li>
+    <li>calltoadventure-> was on a solar cruiser when it was captured by [feudalworld] pirates. As a [subject] expert, they ransomed him for a high price</li>
+    <li>calltoadventure-> was blown off course to the deadworld of [deadworld], where [ANYPAWN_pronoun] learned about [subject]</li>
+    <li>calltoadventure-> discovered a data file about [subject] in a broken mechanoid and learned from it</li>
+    <li>calltoadventure-> followed a dirtmole down its burrow, where it taught [ANYPAWN_objective] about [subject]</li>
+    <li>calltoadventure-> was brought up by a [subject]-loving Yttakin clan on [iceworld]</li>
+    <li>calltoadventure-> was created by sanguophage cloners and found pleasure in [subject]</li>
+    <li>calltoadventure-> was raised on [warworld], escaping in a stolen cargo pod. The only reading for months was a [subject] manual</li>
+    <li>calltoadventure-> spent [ANYPAWN_possessive] lifetime travelling up through the layers of the shellworld [shellworld], chasing a malfunctioning [subject] mechanoid</li>
+    <li>calltoadventure-> escaped serfdom in the hamlets of [medievalworld] by stowing away on the starship of a trader who was an expert in [subject]</li>
+    <li>calltoadventure-> traveled to the rim and back, learning about [subject] on [rimworld]</li>
+    <li>calltoadventure-> sailed the seas of [oceanicworld], claiming to learn [subject] secrets from the living oceans themselves</li>
+    <li>calltoadventure-> was a zero-g scavenger across [worldname]'s asteroid belt, finding the secrets of [subject] on either [asteroid] A3 or [asteroid] 7DD</li>
+    <li>written_when-> the night before [ANYPAWN_possessive] execution</li>
+    <li>written_when-> in [ANYPAWN_possessive] early years</li>
+    <li>written_when-> during the Blue Period of [worldname]</li>
+    <li>written_when-> as part of [ANYPAWN_possessive] post-doctoral thesis</li>
+    <li>written_when-> in [ANYPAWN_possessive] wanderings across the rim</li>
+    <li>written_when-> in the ur-[worldname] clone facilities</li>
+    <li>written_when-> as the final part of the [notable_adjective] ka'[worldname] ritual</li>
+    <li>written_when-> idly, upon the back of a scrap of letter-scrip from [ANYPAWN_possessive] parents</li>
+    <li>written_when-> many years after they first conceived of it</li>
+    <li>written_when-> in [ANYPAWN_possessive] old age</li>
+    <li>written_when-> in the evenings, in time snatched from sleep</li>
+    <li>written_when-> when not caring for [ANYPAWN_possessive] children</li>
+    <li>written_when-> in a rush, on the way to the front</li>
+    <li>written_when-> at leisure, whilst sipping cooled drinks on [ANYPAWN_possessive] verandah</li>
+    <li>written_when-> at a young age, working alone while [ANYPAWN_possessive] peers played</li>
+    <li>subject_consequence(p=18)->[subject_primary_story]</li>
+    <li>subject_consequence->[digression]</li>
+    <li>digression->At one point, the story veers into a confusing discussion about [digression_subject]</li>
+    <li>digression->The schematic's narrative loses its way here, digressing into [digression_subject]</li>
+    <li>digression->the [author] has inserted a footnote here, about [digression_subject]</li>
+    <li>digression->It is unclear why the story turns to [digression_subject]</li>
+    <li>digression->It is a surprise that the schematic [contain_verb]s information about [digression_subject]</li>
+    <li>digression->The section on [digression_subject] is irrelevant</li>
+    <li>digression_subject->love and war</li>
+    <li>digression_subject->interminable, increasingly minor political distinctions</li>
+    <li>digression_subject->Glitterworld cuisine trends</li>
+    <li>digression_subject->the fashion markets of [animalworld] and [urbworld]</li>
+    <li>digression_subject->scurrilous gossip about the widespread use of love enhancers</li>
+    <li>digression_subject->the military dispositions of the [glitterworld] fleet a century earlier</li>
+    <li>digression_subject->the mysterious coreworld relationships with supermassive black holes</li>
+    <li>digression_subject->the deadworld of [deadworld] and rumors of its fate</li>
+    <li>digression_subject->the species variants on the dinosaur planet of [dinoworld]</li>
+    <li>digression_subject->[ANYPAWN_possessive] experience of feudalism on [feudalworld]</li>
+    <li>digression_subject->the lack of microbes in the fallen cities of [glassworld]</li>
+    <li>digression_subject->the short lives of the paupers of [indworld]</li>
+    <li>digression_subject->the adaptations of hi-ruin scavengers in the post [worldname]-war urbworlds</li>
+    <li>digression_subject->neutroamine barter in the rich skyrippers of [coreworld]</li>
+    <li>aftermath->The pages communicate nothing more of the [author]'s story</li>
+    <li>aftermath->A [note] in a different hand says that the [author] was last seen heading for [deathworld]</li>
+    <li>aftermath->Pages are torn out here</li>
+    <li>aftermath->The leaves are dotted with brown stains</li>
+    <li>aftermath->Despite [ANYPAWN_possessive] adventures, [ANYPAWN_pronoun] managed to create this schematic</li>
+    <li>aftermath->[ANYPAWN_pronoun] devoted [ANYPAWN_possessive] last years to this schematic</li>
+    <li>aftermath->Later, [ANYPAWN_pronoun] found peace in this work. [subject_chat]</li>
+    <li>aftermath->[ANYPAWN_possessive] story ends here, with a technical description of [ANYPAWN_possessive] work on [worldname]. [subject_chat]</li>
+    <li>subject_chat->the [author]'s work proves [ANYPAWN_objective] authoritative on [subject]</li>
+    <li>subject_chat->Few dispute the findings in this [subject] document</li>
+    <li>subject_chat->This document will be inspirational to anyone interested in [subject]</li>
+    <li>subject_chat->Though the diagrams are faded, the [author]'s lessons on [subject] are valuable</li>
+    <li>authorTitle->author</li>
+    <li>authorTitle->scribe</li>
+    <li>authorTitle->writer</li>
+    <li>linkage->this inspired [ANYPAWN_objective] and [ANYPAWN_pronoun] </li>
+    <li>linkage->this proved useful later when [ANYPAWN_pronoun] </li>
+    <li>linkage->using this knowledge, [ANYPAWN_pronoun] </li>
+    <li>linkage->[ANYPAWN_pronoun] found this useful when [ANYPAWN_pronoun] </li>
+    <li>linkage->that was why [ANYPAWN_pronoun] </li>
+    <li>linkage->on [worldname], [ANYPAWN_pronoun] used [ANYPAWN_possessive] insight and </li>
+    <li>linkage->to master it, [ANYPAWN_pronoun] traveled to [worldname] where [ANYPAWN_pronoun] </li>
+    <li>notable_adjective->famous</li>
+    <li>notable_adjective->obscure</li>
+    <li>notable_adjective->iconic</li>
+    <li>notable_adjective->classic</li>
+    <li>notable_adjective->common</li>
+    <li>notable_adjective->familiar</li>
+    <li>negative_adjective->rudimentary</li>
+    <li>negative_adjective->simplistic</li>
+    <li>negative_adjective->primitive</li>
+    <li>negative_adjective->mediocre</li>
+    <li>negative_adjective->inaccurate</li>
+    <li>negative_adjective->deficient</li>
+    <li>appearance(p=3)->[phys_desc]</li>
+    <li>appearance->[nonphys_desc]</li>
+    <li>phys_desc(quality[less_than]5,quality[greater_than]1)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]4)->[negative_physical_statement1]</li>
+    <li>phys_desc(quality[greater_than]3)->[positive_physical_statement1]</li>
+    <li>phys_desc(p=2)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]3)->this document [badsmells] of [stink]</li>
+    <li>phys_desc(quality[greater_than]4)->this document [smells] of [scent]</li>
+    <li>nonphys_desc->[otherwordly_nonphys_desc]</li>
+    <li>nonphys_desc->[technical_nonphys_desc]</li>
+    <li>nonphys_desc->[academic_nonphys_desc]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[negative_physical_statement1] but [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[positive_physical_statement1] but [negative_physical_statement2]</li>
+    <li>physical_yet_statement(quality[greater_than]4)->[positive_physical_statement1] and [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]2)->[negative_physical_statement1]. Also, [negative_physical_statement2]</li>
+    <li>negative_physical_statement->[negative_physical_statement1]</li>
+    <li>negative_physical_statement->[negative_physical_statement2]</li>
+    <li>negative_physical_statement1->jagged tears mar the calfskin cover</li>
+    <li>negative_physical_statement1->one of the [author]'s pupils signed the front leaf</li>
+    <li>negative_physical_statement1->a sour-tasting ichor coats it</li>
+    <li>negative_physical_statement2->the decayed cover sticks to the reader's hands</li>
+    <li>negative_physical_statement2->maggots have made their home beneath the foolscap and flies flutter out as the book is opened</li>
+    <li>negative_physical_statement2->the pages appear to be written on crumbling parchment</li>
+    <li>negative_physical_statement2->the pages are saturated with red ink</li>
+    <li>positive_physical_statement->[positive_physical_statement1]</li>
+    <li>positive_physical_statement->[positive_physical_statement2]</li>
+    <li>positive_physical_statement1->inside the pages are pristine</li>
+    <li>positive_physical_statement1->the pages are composed of a thin plasteel derivative</li>
+    <li>positive_physical_statement1->each page is made of a flexible, diamond-like structure</li>
+    <li>positive_physical_statement1->it is warm to the touch</li>
+    <li>positive_physical_statement2->it bears the kitemark of a respected coreworld publishing house - [coreworld] Schematics</li>
+    <li>positive_physical_statement2->the edges of the page are still un-cut</li>
+    <li>positive_physical_statement2->semi-precious plastics glisten on its surface</li>
+    <li>otherwordly_nonphys_desc->holding the [author]'s schematic, the room swims</li>
+    <li>otherwordly_nonphys_desc->just looking at the schematic hurts the reader's head</li>
+    <li>otherwordly_nonphys_desc->looking at the schematic, the runes seem to move in the corner of the reader's eye</li>
+    <li>otherwordly_nonphys_desc->whispers permeate the area around the [author]'s schematic</li>
+    <li>otherwordly_nonphys_desc->the [author]'s schematic bears the psychic imprint of something impossibly ancient</li>
+    <li>technical_nonphys_desc->the complexity of the schematic is beyond the average reader</li>
+    <li>technical_nonphys_desc->the notation is unusual, drawn from an extinct Impid dialect</li>
+    <li>technical_nonphys_desc->wires run through the pages of the schematic, though the device is nearly defunct</li>
+    <li>technical_nonphys_desc->the same mechanism is explained by the [author] in three different languages</li>
+    <li>academic_nonphys_desc->this schematic is dedicated to a genie tutor who inspired the [author]</li>
+    <li>academic_nonphys_desc->this document is marked with the crest of the institution which sponsored the [author]</li>
+    <li>badsmells->smells heavily</li>
+    <li>badsmells->has the stench</li>
+    <li>badsmells->smells weakly</li>
+    <li>badsmells->reeks</li>
+    <li>badsmells->stinks</li>
+    <li>stink->corpse slime</li>
+    <li>stink->brimstone and rotten eggs</li>
+    <li>stink->slow, ancient death</li>
+    <li>stink->something akin to Yttakin sweat</li>
+    <li>stink->Waster breath</li>
+    <li>stink->a Hussar locker room</li>
+    <li>smells->has a heady scent</li>
+    <li>smells->has an odor</li>
+    <li>smells->has a perfume</li>
+    <li>smells->has an aroma</li>
+    <li>scent->must, like the bottom of a grape barrel</li>
+    <li>scent->Highmate pheromones</li>
+    <li>scent->frankincense</li>
+    <li>scent->sandalwood</li>
+    <li>scent->sweet boomrat juice</li>
+    <li>scent->Glitterworld spice</li>
+    <li>scent->fresh Gauranlen seeds</li>
+    <li>conjunction->and </li>
+    <li>conjunction->but </li>
+    <li>conjunction->yet </li>
+    <li>conjunction->though </li>
+    <li>conjunction->besides </li>
+    <li>conjunction->. In addition,</li>
+    <li>author(p=4)->author</li>
+    <li>author(p=4)->writer</li>
+    <li>author->inventor</li>
+    <li>author->creator</li>
+    <li>author(p=2)->developer</li>
+    <li>author(p=4)->designer</li>
+    <li>author->engineer</li>
+    <li>author->artificer</li>
+    <li>author->boffin</li>
+    <li>author->specialist</li>
+    <li>author->technician</li>
+    <li>author->expert</li>
+    <li>author->craftsman</li>
+    <li>anAuthorDesc(p=2)->a</li>
+    <li>anAuthorDesc->a young</li>
+    <li>anAuthorDesc->an old</li>
+    <li>anAuthorDesc->a terrified</li>
+    <li>anAuthorDesc->a sorrowful</li>
+    <li>anAuthorDesc->an elderly</li>
+    <li>anAuthorDesc->a wise</li>
+    <li>anAuthorDesc->a headstrong</li>
+    <li>anAuthorDesc->a foolish</li>
+    <li>anAuthorDesc->an innocent</li>
+    <li>anAuthorDesc->a disturbed</li>
+    <li>anAuthorDesc->an eldritch</li>
+    <li>anAuthorDesc->an outrageous</li>
+    <li>anAuthorDesc->an archetypal</li>
+    <li>anAuthorDesc->a boring</li>
+    <li>anAuthorDesc->a crazed</li>
+    <li>anAuthorDesc->an immoral</li>
+    <li>anAuthorDesc->a moral</li>
+    <li>anAuthorDesc->an amoral</li>
+    <li>anAuthorDesc->a shadowy</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->Sorne</li>
+    <li>animalworld->Rhydell</li>
+    <li>animalworld->Zoutera</li>
+    <li>animalworld->Thylacine</li>
+    <li>animalworld->Jiai</li>
+    <li>animalworld->Steller's World</li>
+    <li>animalworld->Aukton</li>
+    <li>asteroid->Iwamura</li>
+    <li>asteroid->Atura</li>
+    <li>asteroid->Widdershins</li>
+    <li>asteroid->Ranomi</li>
+    <li>asteroid->Aesh 265</li>
+    <li>asteroid->Taxlos</li>
+    <li>asteroid->Aryn Sigma</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Lutuni</li>
+    <li>coreworld->Zeglar</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Cormora Prime</li>
+    <li>coreworld->Glossolia</li>
+    <li>coreworld->Barbaros</li>
+    <li>deadworld->Callos IX</li>
+    <li>deadworld->Haspia</li>
+    <li>deadworld->Gost IV</li>
+    <li>deadworld->Berimund</li>
+    <li>deadworld->Ardar</li>
+    <li>deadworld->Kremhild</li>
+    <li>deadworld->Melisandz</li>
+    <li>deathworld->Creticon</li>
+    <li>deathworld->Zartza</li>
+    <li>deathworld->Rayth</li>
+    <li>deathworld->Spectra</li>
+    <li>deathworld->JNovahex</li>
+    <li>deathworld->Carthago</li>
+    <li>deathworld->Grimcore</li>
+    <li>dinoworld->Oubanyen</li>
+    <li>dinoworld->Zoutera</li>
+    <li>dinoworld->Einio</li>
+    <li>dinoworld->Baryonyx</li>
+    <li>dinoworld->N'cilo</li>
+    <li>dinoworld->Venator</li>
+    <li>dinoworld->Brach</li>
+    <li>feudalworld->Aracena VI</li>
+    <li>feudalworld->Nuchadus</li>
+    <li>feudalworld->Filson</li>
+    <li>feudalworld->Fieth</li>
+    <li>feudalworld->Bloch Regis</li>
+    <li>feudalworld->Carlosphere</li>
+    <li>feudalworld->Magna Dijou</li>
+    <li>glassworld->Ceti V</li>
+    <li>glassworld->Thebes XIV</li>
+    <li>glassworld->Naga</li>
+    <li>glassworld->Merv</li>
+    <li>glassworld->Perse</li>
+    <li>glassworld->Shechem</li>
+    <li>glassworld->Yelhazor</li>
+    <li>glitterworld->Kalthas IV</li>
+    <li>glitterworld->Amen-Ti</li>
+    <li>glitterworld->Sophiamunda</li>
+    <li>glitterworld->Rogia</li>
+    <li>glitterworld->Utmaior</li>
+    <li>glitterworld->Caspian</li>
+    <li>glitterworld->Kenerella</li>
+    <li>iceworld->Yttak</li>
+    <li>iceworld->Dedchenko</li>
+    <li>iceworld->Baltoro</li>
+    <li>iceworld->Furtwale</li>
+    <li>iceworld->Jaqua</li>
+    <li>iceworld->Christensen</li>
+    <li>iceworld->Barnes</li>
+    <li>indworld->Irithir</li>
+    <li>indworld->New China</li>
+    <li>indworld->Hudders</li>
+    <li>indworld->Iver</li>
+    <li>indworld->Achesta</li>
+    <li>indworld->Oods</li>
+    <li>indworld->Iladelf</li>
+    <li>medievalworld->Chelis</li>
+    <li>medievalworld->Vinna</li>
+    <li>medievalworld->Cassone</li>
+    <li>medievalworld->Jork</li>
+    <li>medievalworld->Cochmar</li>
+    <li>medievalworld->Alin</li>
+    <li>medievalworld->Dubrognago</li>
+    <li>midworld->Khalderia</li>
+    <li>midworld->Elsin</li>
+    <li>midworld->Haihan</li>
+    <li>midworld->Seolure</li>
+    <li>midworld->Panga</li>
+    <li>midworld->New London CXI </li>
+    <li>midworld->San Delenda</li>
+    <li>mineworld->Xanides</li>
+    <li>mineworld->Bingham</li>
+    <li>mineworld->Saarhi</li>
+    <li>mineworld->Grasbeg</li>
+    <li>mineworld->Chuqui</li>
+    <li>mineworld->Olimpia</li>
+    <li>mineworld->Orme</li>
+    <li>oceanicworld->Wavia</li>
+    <li>oceanicworld->Wadka</li>
+    <li>oceanicworld->Gichen</li>
+    <li>oceanicworld->Port Yam</li>
+    <li>oceanicworld->Baia</li>
+    <li>oceanicworld->Thonis</li>
+    <li>oceanicworld->Moaui</li>
+    <li>prisonworld->Yttak</li>
+    <li>prisonworld->Aldgate</li>
+    <li>prisonworld->Borren</li>
+    <li>prisonworld->Hoalo</li>
+    <li>prisonworld->Casmina</li>
+    <li>prisonworld->Port Basil</li>
+    <li>prisonworld->Chateau D'Ouen</li>
+    <li>rimworld->Filson</li>
+    <li>rimworld->La Grand</li>
+    <li>rimworld->Dalles</li>
+    <li>rimworld->Twig Falls</li>
+    <li>rimworld->Old Boise</li>
+    <li>rimworld->Devil's Gate</li>
+    <li>rimworld->Laramiere</li>
+    <li>ruinworld->Earth</li>
+    <li>ruinworld->Ilwaba</li>
+    <li>ruinworld->Xennoa</li>
+    <li>ruinworld->Pichu</li>
+    <li>ruinworld->Perdida</li>
+    <li>ruinworld->Hisarlik</li>
+    <li>ruinworld->Helike</li>
+    <li>shellworld->Boccocarro</li>
+    <li>shellworld->Destria</li>
+    <li>shellworld->Trophic</li>
+    <li>shellworld->Matrio</li>
+    <li>shellworld->Samen</li>
+    <li>shellworld->Xinthia</li>
+    <li>shellworld->Ferbine</li>
+    <li>steamworld->Corliss</li>
+    <li>steamworld->Borassic</li>
+    <li>steamworld->Savery II</li>
+    <li>steamworld->Heron</li>
+    <li>steamworld->Malmesburi</li>
+    <li>steamworld->Architonnerre</li>
+    <li>steamworld->Escapement</li>
+    <li>toxicworld->Scylla</li>
+    <li>toxicworld->Mauro</li>
+    <li>toxicworld->Cerospor</li>
+    <li>toxicworld->Oxy VI</li>
+    <li>toxicworld->Sangwine</li>
+    <li>toxicworld->Soleno</li>
+    <li>toxicworld->Imbatus</li>
+    <li>transcendentworld->Xaroh</li>
+    <li>transcendentworld->Immanence VI</li>
+    <li>transcendentworld->Qabba</li>
+    <li>transcendentworld->Einsof</li>
+    <li>transcendentworld->Mitvo</li>
+    <li>transcendentworld->Samydi</li>
+    <li>transcendentworld->Samsarr</li>
+    <li>trashworld->Bagua 5</li>
+    <li>trashworld->Puobell</li>
+    <li>trashworld->Deni IX</li>
+    <li>trashworld->Garbsh</li>
+    <li>trashworld->Tra'age</li>
+    <li>trashworld->Reepsyk</li>
+    <li>trashworld->Mystras</li>
+    <li>urbworld->Euterpe</li>
+    <li>urbworld->Avenna</li>
+    <li>urbworld->Essalon</li>
+    <li>urbworld->Enike</li>
+    <li>urbworld->Adocia</li>
+    <li>urbworld->N'toch</li>
+    <li>urbworld->Barca</li>
+    <li>warworld->Kemia</li>
+    <li>warworld->Vanu</li>
+    <li>warworld->Samnium</li>
+    <li>warworld->Kyrus</li>
+    <li>warworld->Punica</li>
+    <li>warworld->Cimbria XII</li>
+    <li>warworld->Barkitos</li>
+    <li>schematic_container->manual</li>
+    <li>schematic_container->compendium</li>
+    <li>schematic_container->binder</li>
+    <li>schematic_container->folder</li>
+    <li>schematic_container->booklet</li>
+    <li>schematic_container->wrapping</li>
+    <li>schematic_container->holder</li>
+    <li>schematic_container->bundle</li>
+    <li>schematic_container->dossier</li>
+    <li>schematic_container->packet</li>
+    <li>schematic_container->case</li>
+    <li>schematic_container->container</li>
+    <li>physical_adjective->grubby</li>
+    <li>physical_adjective->tiny</li>
+    <li>physical_adjective->rough</li>
+    <li>physical_adjective->huge</li>
+    <li>physical_adjective->elegant</li>
+    <li>physical_adjective->simple</li>
+    <li>physical_adjective->new</li>
+    <li>physical_adjective->delicate</li>
+    <li>physical_adjective->ancient</li>
+    <li>physical_adjective->abandoned</li>
+    <li>physical_adjective->damaged</li>
+    <li>physical_adjective->worn</li>
+    <li>physical_adjective->warped</li>
+    <li>physical_adjective->archaic</li>
+    <li>physical_adjective->greasy</li>
+    <li>physical_adjective->warm</li>
+    <li>physical_adjective->lumpen</li>
+    <li>physical_adjective->wooden</li>
+    <li>physical_adjective->prickly</li>
+    <li>physical_adjective->singed</li>
+    <li>physical_adjective->smooth</li>
+    <li>physical_adjective->rustic</li>
+    <li>physical_adjective->functional</li>
+    <li>physical_adjective->obsolete</li>
+    <li>physical_adjective->puzzling</li>
+    <li>physical_adjective->precious</li>
+    <li>shows_synonym_verb->[shows_synonym_verb1]</li>
+    <li>shows_synonym_verb->[shows_synonym_verb2]</li>
+    <li>shows_synonym_verb1->depict</li>
+    <li>shows_synonym_verb1->portray</li>
+    <li>shows_synonym_verb1->present</li>
+    <li>shows_synonym_verb1->exhibit</li>
+    <li>shows_synonym_verb1->display</li>
+    <li>shows_synonym_verb2->show</li>
+    <li>shows_synonym_verb2->outline</li>
+    <li>shows_synonym_verb2->describe</li>
+    <li>contain_verb->contain</li>
+    <li>contain_verb->hold</li>
+    <li>contain_verb->bear</li>
+    <li>contain_verb->store</li>
+    <li>contain_verb->enclose</li>
+    <li>schematic_synonym->schematic</li>
+    <li>schematic_synonym->diagram</li>
+    <li>schematic_synonym->blueprint</li>
+    <li>schematic_synonym->design</li>
+    <li>schematic_synonym->prototype</li>
+    <li>schematic_synonym->product specification</li>
+    <li>schematic_synonym->instruction set</li>
+    <li>state_adjective->draft</li>
+    <li>state_adjective->finished</li>
+    <li>state_adjective->work-in-progress</li>
+    <li>state_adjective->complete</li>
+    <li>diagram_type->illustration</li>
+    <li>diagram_type->depiction</li>
+    <li>diagram_type->diagram</li>
+    <li>diagram_type->blueprint</li>
+    <li>diagram_type->infographic</li>
+    <li>diagram_type->schema</li>
+    <li>diagram_type->cutaway</li>
+    <li>diagram_type->graph</li>
+    <li>diagram_type->chart</li>
+    <li>theory_synonym_adj->theory</li>
+    <li>theory_synonym_adj->concept</li>
+    <li>theory_synonym_adj->notion</li>
+    <li>theory_synonym_adj->hypothesis</li>
+    <li>theory_synonym_adj->idea</li>
+    <li>device_synonym->mechanism</li>
+    <li>device_synonym->device</li>
+    <li>device_synonym->contrivance</li>
+    <li>device_synonym->invention</li>
+    <li>device_synonym->widget</li>
+    <li>device_synonym->creation</li>
+    <li>device_synonym->gadget</li>
+    <li>device_synonym->fixture</li>
+    <li>device_synonym->module</li>
+    <li>image_types->photographs</li>
+    <li>image_types->drawings</li>
+    <li>image_types->engravings</li>
+    <li>image_types->watercolors</li>
+    <li>image_types->blueprints</li>
+    <li>image_types->sketches</li>
+    <li>image_types->cartoons</li>
+    <li>other_subject->infrastructure</li>
+    <li>other_subject->personnel</li>
+    <li>other_subject->communication</li>
+    <li>other_subject->scope</li>
+    <li>other_subject->budget</li>
+    <li>other_subject->resources</li>
+    <li>dates->The schematic was published [date_form]</li>
+    <li>dates->The schematic was first printed [date_form]</li>
+    <li>dates->It's unclear exactly when the schematic was created</li>
+    <li>date_form->recently</li>
+    <li>date_form->many centuries ago</li>
+    <li>date_form->on the [date]</li>
+    <li>date_form->in [date_season]</li>
+  -->
+  <Description_Schematic.rulePack.rulesStrings>
+    <li>subject->[subject_primary]</li>
+    <li>desc(p=3)->[maybe_intro][schematic_desc].</li>
+    <li>desc->[maybe_intro][schematic_desc].\n\n[maybe_medium][author_story]. [linkage][subject_consequence].</li>
+    <li>desc(p=2)->[maybe_medium][author_story]. [linkage][subject_primary_story]. [maybe_outro]</li>
+    <li>maybe_intro(p=6)-></li>
+    <li>maybe_intro->[appearance]. </li>
+    <li>maybe_intro->[subject_intro]. </li>
+    <li>maybe_subject_intro(p=6)-></li>
+    <li>maybe_subject_intro->[subject_intro]. </li>
+    <li>maybe_medium(p=6)-></li>
+    <li>maybe_medium->[medium]. </li>
+    <li>maybe_outro(p=5)-></li>
+    <li>maybe_outro->[aftermath]. </li>
+    <li>maybe_outro->[dates]. </li>
+    <li>maybe_outro->[appearance]. </li>
+    <li>maybe_physical_adjective-></li>
+    <li>maybe_physical_adjective-> الـ[physical_adjective]</li>
+    <li>maybe_date(p=3)-></li>
+    <li>maybe_date->[dates]</li>
+    <li>subject_intro->الـ[schematic_synonym] [shows_synonym_verb] [diagram_type] [state_adjective] حول [subject]</li>
+    <li>subject_intro->في هذا الـ[schematic_synonym]، [shows_verb_author] [authorDef] [theory_synonym_adj] عن [subject]</li>
+    <li>subject_intro->هذا الـ[schematic_synonym] الـ[physical_adjective] [contain_verb] [schematic_synonym] آخر يركز على [subject]</li>
+    <li>subject_intro->{ANYPAWN_gender ? استخدم : استخدمت} [authorDef] [image_types] لإيصال [theory_synonym_adj] عن [subject]</li>
+    <li>subject_intro->[device_synonym] المرتبط بـ[subject_primary] [shows_synonym_pp] في هذا الـ[schematic_synonym][maybe_physical_adjective]</li>
+    <li>subject_intro->الـ[schematic_synonym] [shows_synonym_verb] [diagram_type] [state_adjective] حول [subject_primary] و[subject_secondary]</li>
+    <li>subject_intro->[device_synonym] المرتبط بـ[subject_primary] و[subject_secondary] [shows_synonym_pp] في هذا الـ[schematic_synonym][maybe_physical_adjective]</li>
+    <li>schematic_desc->[schematic_desc_first][schematic_desc_second]</li>
+    <li>schematic_desc_first->التقنية القديمة الموصوفة هنا لـ[subject_primary_gerund] [negative_adjective] مقارنة بالأنظمة الحالية</li>
+    <li>schematic_desc_first->هذه مجرد جزء من [schematic_synonym] كامل لـ[subject_primary_gerund]</li>
+    <li>schematic_desc_first->هذا الـ[schematic_synonym] [negative_adjective] في عدة مواضع</li>
+    <li>schematic_desc_first->الـ[schematic_synonym] لـ[subject_primary_gerund] غير مكتمل</li>
+    <li>schematic_desc_first->[subject_primary_gerund] مع هذا الـ[schematic_synonym] معقد بسبب تعليقات متناقضة</li>
+    <li>schematic_desc_first->فهم [authorDef] الـ[negative_adjective] لـ[subject_primary_gerund] واضح في كل مكان</li>
+    <li>schematic_desc_first->تمزق جزء من الـ[schematic_synonym]</li>
+    <li>schematic_desc_first->شوهت النار والسخام الورقة</li>
+    <li>schematic_desc_first->الـ[schematic_synonym] لـ[subject_primary_gerund] [negative_adjective] جداً</li>
+    <li>schematic_desc_first->[other_subject] المحدود لـ[subject_primary_gerund] أضر بهذا الـ[schematic_synonym]</li>
+    <li>schematic_desc_first->تفاصيل غير دقيقة عن [subject_primary_gerund] تجعل تطبيق هذا الـ[schematic_synonym] صعباً</li>
+    <li>schematic_desc_first->هذا الـ[schematic_synonym] الـ[negative_adjective] يسبب أخطاء أحياناً عند [subject_primary_gerund]</li>
+    <li>schematic_desc_first->هذا الـ[schematic_synonym] لـ[subject_primary_gerund] يفشل من الناحية الجمالية</li>
+    <li>schematic_desc_first->نقص الخيال حول [subject_primary_gerund] حد من هذا الـ[schematic_synonym]</li>
+    <li>schematic_desc_first->يقدم هذا الـ[schematic_container] مواصفات متناقضة كثيرة لـ[subject_primary_gerund]</li>
+    <li>schematic_desc_first->خلافات حول [other_subject] خلفت غموضاً في هذا الـ[schematic_synonym] لـ[subject_primary_gerund]</li>
+    <li>schematic_desc_first->رسم تقني مهمل يقوض خطط [authorDef] الدقيقة لـ[subject_primary_gerund]</li>
+    <li>schematic_desc_first->مخاوف بشأن [other_subject] لـ[subject_primary_gerund] حدت من هذا الـ[schematic_synonym]</li>
+    <li>schematic_desc_first->هذا الـ[schematic_synonym] لـ[subject_primary_gerund] نُسخ مراراً مما أخفى محتوياته</li>
+    <li>schematic_desc_first->هذا الـ[schematic_synonym] لا يؤسس رابطاً حقيقياً بين [subject_primary_gerund] و[subject_secondary_gerund]</li>
+    <li>schematic_desc_first->[subject_primary_gerund] و[subject_secondary_gerund] ليس من السهل جمعهما</li>
+    <li>schematic_desc_first->يحتوي هذا الـ[schematic_container] على [schematic_synonym] لكل من [subject_primary_gerund] و[subject_secondary_gerund]</li>
+    <li>schematic_desc_first->يحتوي هذا الـ[schematic_container] على [schematic_synonym] لكل من [subject_tertiary_gerund] و[subject_secondary_gerund]</li>
+    <li>schematic_desc_first->يحتوي هذا الـ[schematic_container] على [schematic_synonym] لكل من [subject_primary_gerund] و[subject_tertiary_gerund]</li>
+    <li>schematic_desc_first->يحتوي هذا الـ[schematic_container] على [schematic_synonym] لـ[subject_primary_gerund] و[subject_secondary_gerund] و[subject_tertiary_gerund]</li>
+    <li>schematic_desc_second(quality[less_than]2)->. هذا محبط لمن يتعلمون الموضوع</li>
+    <li>schematic_desc_second(quality[less_than]2)->، مما يجعله بلا قيمة لأغلب الأغراض</li>
+    <li>schematic_desc_second(quality[less_than]2)->، مقوضاً الدروس التي ينقلها</li>
+    <li>schematic_desc_second(quality[less_than]2)->. فقط المبتدئون سيستفيدون من دروسه</li>
+    <li>schematic_desc_second(quality[less_than]2)->. يمكن أن يكون المخطط المضلل أسوأ من عدم وجود مخطط على الإطلاق</li>
+    <li>schematic_desc_second(quality[less_than]2)->، مما يجعله ذا فائدة مشكوك فيها</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->، لكن الأساسيات موجودة</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->، لكنه لا يزال [contain_verb] بيانات كافية لإعطاء رؤى</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. ومع ذلك، هذا لا ينتقص من فائدته للممارسين المخضرمين</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->، رغم أنه لا يزال له بعض القيمة لأغلب الدارسين</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. سيظل المبتدئون يستفيدون من تعاليمه</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. لكن الخبراء فقط هم من سيلاحظون العيوب</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. ومع ذلك، المحتوى استثنائي بالنسبة للعصر</li>
+    <li>schematic_desc_second(quality[greater_than]4)->، ومع ذلك ينقل مفاهيم متقدمة بسهولة</li>
+    <li>schematic_desc_second(quality[greater_than]4)->، لكنه لا يزال مليئاً بالحكمة لكل المتعلمين</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. رغم هذا، سيستفيد كل دارس من قراءته، مهما كان خبيراً</li>
+    <li>schematic_desc_second(quality[greater_than]4)->، لكن المشاكل طفيفة مقارنة بثروة المعرفة التي يحتويها</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. ومع ذلك، الدروس التي يعلمها خالدة</li>
+    <li>medium->نظام حسي مدمج [tells_verb_m] للمستمعين [schematic_origin]</li>
+    <li>medium->ملفوف بالداخل حزمة أوراق شخصية، [tells_verb] [schematic_origin]</li>
+    <li>medium->ملصق [tells_verb_m] معلومات محدودة عن [schematic_origin]</li>
+    <li>medium->كتيب معلوماتي مرفق [tells_verb_m] [schematic_origin]</li>
+    <li>medium->أوراق رق منفصلة [tells_verb] [schematic_origin]</li>
+    <li>medium->ورقة ثانية [tells_verb] [schematic_origin]</li>
+    <li>medium->ألواح حجرية منقوشة [tells_verb] [schematic_origin]</li>
+    <li>medium->[schematic_container] بلاستيل منقوش عليه [schematic_origin]</li>
+    <li>medium->تسقط ملاحظة مكتوبة على عجل، [tells_verb] [schematic_origin]</li>
+    <li>medium->ظهر الوثيقة [tells_verb_m] المزيد عن [schematic_origin]</li>
+    <li>medium->يشتغل تسجيل، [tells_verb_m] [schematic_origin]</li>
+    <li>medium->كان يمكن أن يكون [schematic_origin] مجرد تخمين، لولا الملاحظات على الوثيقة</li>
+    <li>medium(p=4)->[schematic_origin] معروف لكنه مدرج في ملاحظات الوثيقة</li>
+    <li>medium->مذكرات مرفقة تروي [schematic_origin]</li>
+    <li>medium->آلية عتيقة [tells_verb] [schematic_origin]</li>
+    <li>medium->ميكانويد صغير يبدأ في الطنين، راوياً [schematic_origin]</li>
+    <li>tells_verb->تروي</li>
+    <li>tells_verb->تنقل</li>
+    <li>tells_verb->تقص</li>
+    <li>tells_verb->تبلغ</li>
+    <li>tells_verb_m->يروي</li>
+    <li>tells_verb_m->ينقل</li>
+    <li>tells_verb_m->يقص</li>
+    <li>tells_verb_m->يبلغ</li>
+    <li>shows_synonym_pp->مصوّر</li>
+    <li>shows_synonym_pp->مجسّد</li>
+    <li>shows_synonym_pp->معروض</li>
+    <li>shows_synonym_pp->مبرز</li>
+    <li>shows_synonym_pp->ظاهر</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يصوّر : تصوّر}</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يعرض : تعرض}</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يبرز : تبرز}</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يوضح : توضح}</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يصف : تصف}</li>
+    <li>shows_verb_author->{ANYPAWN_gender ? يوجز : توجز}</li>
+    <li>schematic_origin->القصة الـ[notable_adjective] لإنشاء المخطط</li>
+    <li>schematic_origin->كيف {ANYPAWN_gender ? توصل المؤلف : توصلت المؤلفة} لإنشاء المخطط</li>
+    <li>schematic_origin->حياة [authorDef] الـ[notable_adjective]</li>
+    <li>schematic_origin->قصة حول إنشاء هذا المخطط</li>
+    <li>schematic_origin->أصل هذا الرسم البياني الـ[notable_adjective]</li>
+    <li>schematic_origin->حكاية [notable_adjective] عن حياة [authorDef]</li>
+    <li>schematic_origin->شائعة حول لماذا انتهى المطاف بهذه الوثيقة الـ[notable_adjective] على الحافة ومن كتبها</li>
+    <li>author_story->[author_storyname][author_intent]</li>
+    <li>author_story->[author_storyname][learning_story]</li>
+    <li>author_story->[author_storyname][calltoadventure]</li>
+    <li>author_storyname(p=3)->[ANYPAWN_nameFull]</li>
+    <li>author_storyname->الـ[authorTitle] {ANYPAWN_gender ? المجهول : المجهولة}</li>
+    <li>author_intent-> {ANYPAWN_gender ? كان : كانت} {ANYPAWN_gender ? متعطشاً : متعطشةً} للمعرفة حول [subject] منذ سن مبكرة {ANYPAWN_gender ? وسأل : وسألت} الجميع في مسقط رأسـ[ANYPAWN_possessive]</li>
+    <li>author_intent-> {ANYPAWN_gender ? حلم : حلمت} بتجديد [subject]، {ANYPAWN_gender ? قائداً : قائدةً} ثورة علمية على [worldname]</li>
+    <li>author_intent-> {ANYPAWN_gender ? جعل : جعلت} [subject] عملـ[ANYPAWN_possessive] حياتـ[ANYPAWN_possessive]</li>
+    <li>author_intent-> {ANYPAWN_gender ? شارك : شاركت} آراء[ANYPAWN_possessive] حول [subject] في كتاب [physical_adjective]، كُتب [written_when]</li>
+    <li>author_intent-> {ANYPAWN_gender ? لم يعرف : لم تعرف} نداء أنبل من دراسة [subject] {ANYPAWN_gender ? وأنشأ : وأنشأت} هذا المخطط [written_when]</li>
+    <li>author_intent-> {ANYPAWN_gender ? عثر : عثرت} على أسرار [subject] في دراسة والدتـ[ANYPAWN_possessive] الـ[physical_adjective]</li>
+    <li>author_intent-> {ANYPAWN_gender ? كان : كانت} {ANYPAWN_gender ? مريضاً : مريضةً} جداً {ANYPAWN_gender ? وهو طفل : وهي طفلة} {ANYPAWN_gender ? لكنه : لكنها} {ANYPAWN_gender ? استغل : استغلت} الوقت في دراسة [subject]</li>
+    <li>author_intent-> {ANYPAWN_gender ? أراد : أرادت} للعالم أن يعرف عن [subject] و[written_when] {ANYPAWN_gender ? أنشأ : أنشأت} هذا المخطط</li>
+    <li>author_intent-> {ANYPAWN_gender ? احتاج : احتاجت} أن تعرف المجرة عن [subject]</li>
+    <li>author_intent-> تم {ANYPAWN_gender ? إغراؤه : إغراؤها} بحب [subject] من خلال سلسلة كتب أطفال</li>
+    <li>author_intent-> {ANYPAWN_gender ? لم يحب : لم تحب} أبداً دراسة [subject] {ANYPAWN_gender ? لكنه : لكنها} {ANYPAWN_gender ? كان : كانت} {ANYPAWN_gender ? مجبراً : مجبرةً} على فعلها</li>
+    <li>author_intent-> {ANYPAWN_gender ? شعر : شعرت} أن [subject] كانت نداء[ANYPAWN_possessive]</li>
+    <li>learning_story-> {ANYPAWN_gender ? سافر : سافرت} بعيداً وعلى نطاق واسع، {ANYPAWN_gender ? باحثاً : باحثةً} عن حكمة حول [subject]</li>
+    <li>learning_story-> {ANYPAWN_gender ? عاش : عاشت} يوماً متطابقاً كل يوم، {ANYPAWN_gender ? عاملاً : عاملةً} على [subject] في المدن الدورية لـ[midworld]</li>
+    <li>learning_story-> {ANYPAWN_gender ? ترعرع : ترعرعت} في مدرسة أحياء فقيرة مركزة على [subject] في [urbworld]</li>
+    <li>learning_story-> {ANYPAWN_gender ? تخرج : تخرجت} بامتياز في [subject] من أكاديمية [worldname]</li>
+    <li>learning_story-> {ANYPAWN_gender ? علّم : علّمت} نفسـ[ANYPAWN_possessive] عن [subject] على العالم الوحشي [animalworld]</li>
+    <li>learning_story-> {ANYPAWN_gender ? اكتشف : اكتشفت} كنزاً من المخططات المفقودة حول [subject] في أطلال [ruinworld]</li>
+    <li>learning_story-> {ANYPAWN_gender ? جاب : جابت} الشوارع المسودة لـ[steamworld]، {ANYPAWN_gender ? مطارداً : مطاردةً} [subject] وسط هطول السخام</li>
+    <li>learning_story-> {ANYPAWN_gender ? نجا : نجت} بطريقة ما من مستنقعات السموم لـ[toxicworld]، حيث انتشرت شائعات عن خبراء [subject]</li>
+    <li>learning_story-> {ANYPAWN_gender ? جاب : جابت} الضواحي الذائبة لعالم [glassworld] المزجج، {ANYPAWN_gender ? باحثاً : باحثةً} عن معرفة [subject]</li>
+    <li>learning_story-> {ANYPAWN_gender ? دار : دارت} حول الكرة المتسامية لـ[transcendentworld]، {ANYPAWN_gender ? متعلماً : متعلمةً} عن [subject] باعتراض حركة الاتصالات</li>
+    <li>learning_story-> {ANYPAWN_gender ? ذهب : ذهبت} مع البغال إلى أعماق [mineworld]، {ANYPAWN_gender ? منصتاً : منصتةً} لعمال المناجم القدامى وهم يروون قصصاً عن [subject] {ANYPAWN_gender ? ويتعلم : وتتعلم} أسراره</li>
+    <li>learning_story-> {ANYPAWN_gender ? كان : كانت} خبيراً متعاقداً في [subject] على عالم اللب [coreworld]</li>
+    <li>learning_story-> {ANYPAWN_gender ? امتلك : امتلكت} المصانع على العالم الصناعي [indworld]، {ANYPAWN_gender ? منغمساً : منغمسةً} في حبـ[ANYPAWN_possessive] لـ[subject] بينما عمالـ[ANYPAWN_possessive] يكدحون</li>
+    <li>learning_story-> {ANYPAWN_gender ? تعلم : تعلمت} عن [subject] {ANYPAWN_gender ? مسجونا : مسجونةً} في سجن الخلية الخامس على [prisonworld]، {ANYPAWN_gender ? محتجاً : محتجةً} إلى الأبد على براءتـ[ANYPAWN_possessive]</li>
+    <li>learning_story-> {ANYPAWN_gender ? جمع : جمعت} أجزاء هذا المخطط عن [subject] في أكوام خلايا عالم النفايات [trashworld]، {ANYPAWN_gender ? جامعاً : جامعةً} شظايا نبذها مواطنو العوالم اللامعة العاطلون</li>
+    <li>learning_story-> {ANYPAWN_gender ? ربى : ربت} أباتوفورات مستنسخة على [dinoworld] {ANYPAWN_gender ? وقايض : وقايضت} لحمها بمعرفة [subject]</li>
+    <li>learning_story-> {ANYPAWN_gender ? عاش : عاشت} في ممزقي السماء لـ[urbworld]، حيث كانت معرفة [subject] شائعة</li>
+    <li>learning_story-> {ANYPAWN_gender ? تربى : تربت} في الأراضي الميتة الخارجية لـ[ruinworld]، {ANYPAWN_gender ? متعلماً : متعلمةً} [subject] للبقاء</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? شعر : شعرت} أن حياتـ[ANYPAWN_possessive] راكدة. ثم ذات يوم، {ANYPAWN_gender ? وجد : وجدت} [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? أوكل إليه : أوكل إليها} تأسيس مستعمرة جديدة، بمفرد[ANYPAWN_possessive]، مركزة على [subject]</li>
+    <li>calltoadventure-> توفي شقيقـ[ANYPAWN_objective] الأكبر، {ANYPAWN_gender ? فصار أخصائي : فصارت أخصائية} [subject] في العائلة</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? علم : علمت} بمستعمرة عالم لامع مهجورة ركزت على [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? كان : كانت} على متن طراد شمسي عندما {ANYPAWN_gender ? اختطفه : اختطفها} قراصنة [feudalworld]. {ANYPAWN_gender ? كخبير : كخبيرة} [subject]، طالبوا بفدية عالية لإطلاق {ANYPAWN_gender ? سراحه : سراحها}</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? انحرف : انحرفت} عن مساره إلى عالم الموت [deadworld]، حيث {ANYPAWN_gender ? تعلم : تعلمت} عن [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? اكتشف : اكتشفت} ملف بيانات عن [subject] في ميكانويد محطم {ANYPAWN_gender ? وتعلم : وتعلمت} منه</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? تبع : تبعت} الخلد الترابي إلى جحره، حيث {ANYPAWN_gender ? علم : علمت} عن [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? تربى : تربت} على يد عشيرة يتاكين محبة لـ[subject] على [iceworld]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? خُلق : خُلقت} بواسطة مستنسخي سانغوفاج {ANYPAWN_gender ? ووجد : ووجدت} متعة في [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? تربى : تربت} على [warworld]، {ANYPAWN_gender ? هارباً : هاربةً} في كبسولة شحن مسروقة. كانت القراءة الوحيدة لأشهر هي دليل [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? قضى : قضت} حياتـ[ANYPAWN_possessive] {ANYPAWN_gender ? مسافراً : مسافرةً} صعوداً عبر طبقات العالم الصدفي [shellworld]، {ANYPAWN_gender ? مطارداً : مطاردةً} ميكانويد [subject] معطلاً</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? هرب : هربت} من العبودية في قرى [medievalworld] {ANYPAWN_gender ? مختبئاً : مختبئةً} على متن سفينة نجوم لتاجر كان خبيراً في [subject]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? سافر : سافرت} إلى الحافة وعاد، {ANYPAWN_gender ? متعلماً : متعلمةً} عن [subject] على [rimworld]</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? أبحر : أبحرت} في بحار [oceanicworld]، {ANYPAWN_gender ? مدعياً : مدعيةً} تعلم أسرار [subject] من المحيطات الحية نفسها</li>
+    <li>calltoadventure-> {ANYPAWN_gender ? كان : كانت} جامع خردة في انعدام الجاذبية عبر حزام الكويكبات لـ[worldname]، {ANYPAWN_gender ? لاقياً : لاقيةً} أسرار [subject] على إما [asteroid] A3 أو [asteroid] 7DD</li>
+    <li>written_when-> الليلة التي سبقت إعدامـ[ANYPAWN_possessive]</li>
+    <li>written_when-> في سنواتـ[ANYPAWN_possessive] المبكرة</li>
+    <li>written_when-> أثناء الفترة الزرقاء لـ[worldname]</li>
+    <li>written_when-> كجزء من أطروحتـ[ANYPAWN_possessive] لما بعد الدكتوراه</li>
+    <li>written_when-> في ترحالـ[ANYPAWN_possessive] عبر الحافة</li>
+    <li>written_when-> في مرافق الاستنساخ الأم لـ[worldname]</li>
+    <li>written_when-> كجزء أخير من طقوس كا'[worldname] الـ[notable_adjective]</li>
+    <li>written_when-> بتكاسل، على ظهر قصاصة من ورقة رسالة من والديـ[ANYPAWN_possessive]</li>
+    <li>written_when-> بعد سنوات عديدة من أن تصورها لأول مرة</li>
+    <li>written_when-> في شيخوختـ[ANYPAWN_possessive]</li>
+    <li>written_when-> في الأمسيات، في وقت مختلس من النوم</li>
+    <li>written_when-> عندما لا {ANYPAWN_gender ? يكون : تكون} في رعاية أطفالـ[ANYPAWN_possessive]</li>
+    <li>written_when-> على عجل، في الطريق إلى الجبهة</li>
+    <li>written_when-> براحة، بينما {ANYPAWN_gender ? يحتسي : تحتسي} مشروبات مثلجة على شرفتـ[ANYPAWN_possessive]</li>
+    <li>written_when-> في سن مبكرة، {ANYPAWN_gender ? عاملاً وحده : عاملةً وحدها} بينما أقرانـ[ANYPAWN_possessive] يلعبون</li>
+    <li>subject_consequence(p=18)->[subject_primary_story]</li>
+    <li>subject_consequence->[digression]</li>
+    <li>digression->في مرحلة ما، تنحرف القصة إلى نقاش مربك حول [digression_subject]</li>
+    <li>digression->سرد المخطط يفقد طريقه هنا، منحرفاً إلى [digression_subject]</li>
+    <li>digression->[authorDef] {ANYPAWN_gender ? أدرج : أدرجت} حاشية هنا، حول [digression_subject]</li>
+    <li>digression->من غير الواضح لماذا تتحول القصة إلى [digression_subject]</li>
+    <li>digression->إنها مفاجأة أن المخطط [contain_verb] معلومات عن [digression_subject]</li>
+    <li>digression->القسم المتعلق بـ[digression_subject] غير ذي صلة</li>
+    <li>digression_subject->الحب والحرب</li>
+    <li>digression_subject->تمييزات سياسية لا نهائية ومتزايدة التفاهة</li>
+    <li>digression_subject->اتجاهات المطبخ في العوالم اللامعة</li>
+    <li>digression_subject->أسواق الموضة في [animalworld] و[urbworld]</li>
+    <li>digression_subject->نميمة فاضحة حول الاستخدام الواسع لمحسنات الحب</li>
+    <li>digression_subject->التموضعات العسكرية لأسطول [glitterworld] قبل قرن</li>
+    <li>digression_subject->العلاقات الغامضة لعوالم اللب مع الثقوب السوداء فائقة الكتلة</li>
+    <li>digression_subject->عالم الموت [deadworld] والإشاعات حول مصيره</li>
+    <li>digression_subject->تنوعات الأنواع على كوكب الديناصورات [dinoworld]</li>
+    <li>digression_subject->تجربتـ[ANYPAWN_possessive] مع الإقطاع على [feudalworld]</li>
+    <li>digression_subject->غياب الميكروبات في مدن [glassworld] الساقطة</li>
+    <li>digression_subject->الأعمار القصيرة لفقراء [indworld]</li>
+    <li>digression_subject->تكيفات جامعي خردة الخرائب الفائقة في عوالم المدن ما بعد حرب [worldname]</li>
+    <li>digression_subject->مقايضة النيتروامين في ممزقي السماء الأغنياء لـ[coreworld]</li>
+    <li>aftermath->لا تنقل الصفحات شيئاً آخر عن قصة [authorDef]</li>
+    <li>aftermath->[note] بخط يد مختلف يقول إن [authorDef] شوهد آخر مرة متجها إلى [deathworld]</li>
+    <li>aftermath->صفحات ممزقة هنا</li>
+    <li>aftermath->الأوراق منقطة ببقع بنية</li>
+    <li>aftermath->رغم مغامراتـ[ANYPAWN_possessive]، {ANYPAWN_gender ? تمكن : تمكنت} من إنشاء هذا المخطط</li>
+    <li>aftermath->{ANYPAWN_gender ? كرس : كرست} سنواتـ[ANYPAWN_possessive] الأخيرة لهذا المخطط</li>
+    <li>aftermath->لاحقاً، {ANYPAWN_gender ? وجد : وجدت} سلاماً في هذا العمل. [subject_chat]</li>
+    <li>aftermath->تنتهي قصتـ[ANYPAWN_possessive] هنا، بوصف تقني لعملـ[ANYPAWN_possessive] على [worldname]. [subject_chat]</li>
+    <li>subject_chat->يثبت عمل [authorDef] أنـ[ANYPAWN_objective] {ANYPAWN_gender ? موثوق : موثوقة} في [subject]</li>
+    <li>subject_chat->قليلون يعترضون على النتائج في وثيقة [subject] هذه</li>
+    <li>subject_chat->ستكون هذه الوثيقة ملهمة لأي شخص مهتم بـ[subject]</li>
+    <li>subject_chat->رغم أن الرسوم البيانية باهتة، فإن دروس [authorDef] عن [subject] قيّمة</li>
+    <li>authorTitle->{ANYPAWN_gender ? مؤلف : مؤلفة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? ناسخ : ناسخة}</li>
+    <li>authorTitle->{ANYPAWN_gender ? كاتب : كاتبة}</li>
+    <li>linkage->هذا ألهمـ[ANYPAWN_objective] ومن ثم [ANYPAWN_pronoun]</li>
+    <li>linkage->أثبت هذا فائدته لاحقاً عندما [ANYPAWN_pronoun]</li>
+    <li>linkage->باستخدام هذه المعرفة، [ANYPAWN_pronoun]</li>
+    <li>linkage->{ANYPAWN_gender ? وجد : وجدت} هذا مفيداً عندما [ANYPAWN_pronoun]</li>
+    <li>linkage->لهذا السبب [ANYPAWN_pronoun]</li>
+    <li>linkage->على [worldname]، {ANYPAWN_gender ? استخدم : استخدمت} بصيرتـ[ANYPAWN_possessive] و</li>
+    <li>linkage->لإتقانه، {ANYPAWN_gender ? سافر : سافرت} إلى [worldname] حيث [ANYPAWN_pronoun]</li>
+    <li>notable_adjective->مشهور</li>
+    <li>notable_adjective->غامض</li>
+    <li>notable_adjective->أيقوني</li>
+    <li>notable_adjective->كلاسيكي</li>
+    <li>notable_adjective->شائع</li>
+    <li>notable_adjective->مألوف</li>
+    <li>negative_adjective->بدائي</li>
+    <li>negative_adjective->مبسط</li>
+    <li>negative_adjective->بدائي</li>
+    <li>negative_adjective->متواضع</li>
+    <li>negative_adjective->غير دقيق</li>
+    <li>negative_adjective->ناقص</li>
+    <li>appearance(p=3)->[phys_desc]</li>
+    <li>appearance->[nonphys_desc]</li>
+    <li>phys_desc(quality[less_than]5,quality[greater_than]1)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]4)->[negative_physical_statement1]</li>
+    <li>phys_desc(quality[greater_than]3)->[positive_physical_statement1]</li>
+    <li>phys_desc(p=2)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]3)->هذه الوثيقة [badsmells] برائحة [stink]</li>
+    <li>phys_desc(quality[greater_than]4)->هذه الوثيقة [smells] برائحة [scent]</li>
+    <li>nonphys_desc->[otherwordly_nonphys_desc]</li>
+    <li>nonphys_desc->[technical_nonphys_desc]</li>
+    <li>nonphys_desc->[academic_nonphys_desc]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[negative_physical_statement1] لكن [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[positive_physical_statement1] لكن [negative_physical_statement2]</li>
+    <li>physical_yet_statement(quality[greater_than]4)->[positive_physical_statement1] و[positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]2)->[negative_physical_statement1]. أيضاً، [negative_physical_statement2]</li>
+    <li>negative_physical_statement->[negative_physical_statement1]</li>
+    <li>negative_physical_statement->[negative_physical_statement2]</li>
+    <li>negative_physical_statement1->تمزقات خشنة تشوه غلاف جلد العجل</li>
+    <li>negative_physical_statement1->وقع أحد تلاميذ [authorDef] على الصفحة الأولى</li>
+    <li>negative_physical_statement1->تكسوها مادة صفراء مرة الطعم</li>
+    <li>negative_physical_statement2->الغلاف المتحلل يلتصق بيدي القارئ</li>
+    <li>negative_physical_statement2->دود جعل بيته تحت الورق، وذباب يرفرف للخارج حين يفتح الكتاب</li>
+    <li>negative_physical_statement2->تبدو الصفحات مكتوبة على رق متفتت</li>
+    <li>negative_physical_statement2->الصفحات مشبعة بحبر أحمر</li>
+    <li>positive_physical_statement->[positive_physical_statement1]</li>
+    <li>positive_physical_statement->[positive_physical_statement2]</li>
+    <li>positive_physical_statement1->الصفحات من الداخل نقية</li>
+    <li>positive_physical_statement1->الصفحات مصنوعة من مشتق بلاستيل رقيق</li>
+    <li>positive_physical_statement1->كل صفحة مصنوعة من هيكل مرن شبيه بالألماس</li>
+    <li>positive_physical_statement1->دافئة عند اللمس</li>
+    <li>positive_physical_statement2->تحمل علامة الجودة لدار نشر عوالم لب محترمة - مخططات [coreworld]</li>
+    <li>positive_physical_statement2->حواف الصفحات لا تزال غير مقطوعة</li>
+    <li>positive_physical_statement2->بلاستيكات شبه كريمة تلمع على سطحه</li>
+    <li>otherwordly_nonphys_desc->عند إمساك مخطط [authorDef]، تسبح الغرفة</li>
+    <li>otherwordly_nonphys_desc->مجرد النظر إلى المخطط يؤلم رأس القارئ</li>
+    <li>otherwordly_nonphys_desc->بالنظر إلى المخطط، تبدو الرونية وكأنها تتحرك في طرف عين القارئ</li>
+    <li>otherwordly_nonphys_desc->تهمس همسات تتخلل المنطقة حول مخطط [authorDef]</li>
+    <li>otherwordly_nonphys_desc->يحمل مخطط [authorDef] البصمة النفسية لشيء قديم بشكل مستحيل</li>
+    <li>technical_nonphys_desc->تعقيد المخطط يتجاوز القارئ العادي</li>
+    <li>technical_nonphys_desc->الترميز غير اعتيادي، مستمد من لهجة إمبيد منقرضة</li>
+    <li>technical_nonphys_desc->أسلاك تمر عبر صفحات المخطط، رغم أن الجهاز شبه معطل</li>
+    <li>technical_nonphys_desc->نفس الآلية مشروحة من قبل [authorDef] بثلاث لغات مختلفة</li>
+    <li>academic_nonphys_desc->هذا المخطط مهدى لمعلم جيني ألهم [authorDef]</li>
+    <li>academic_nonphys_desc->هذه الوثيقة موسومة بشعار المؤسسة التي رعت [authorDef]</li>
+    <li>badsmells->تفوح منه رائحة قوية</li>
+    <li>badsmells->له رائحة نتنة</li>
+    <li>badsmells->تفوح منه رائحة ضعيفة</li>
+    <li>badsmells->ينتن</li>
+    <li>badsmells->يعفن</li>
+    <li>stink->مخاط الجثث</li>
+    <li>stink->الكبريت والبيض الفاسد</li>
+    <li>stink->موت قديم بطيء</li>
+    <li>stink->شيء يشبه عرق اليتاكين</li>
+    <li>stink->نفس وايستر</li>
+    <li>stink->غرفة ملابس هوسار</li>
+    <li>smells->له رائحة نفاذة</li>
+    <li>smells->له رائحة</li>
+    <li>smells->له عطر</li>
+    <li>smells->له أريج</li>
+    <li>scent->مسك، مثل قاع برميل عنب</li>
+    <li>scent->فيرومونات هايميت</li>
+    <li>scent->لبان</li>
+    <li>scent->صندل</li>
+    <li>scent->عصير بومرات حلو</li>
+    <li>scent->توابل العوالم اللامعة</li>
+    <li>scent->بذور جورانلين طازجة</li>
+    <li>conjunction->و</li>
+    <li>conjunction->لكن</li>
+    <li>conjunction->ومع ذلك</li>
+    <li>conjunction->رغم أن</li>
+    <li>conjunction->بالإضافة إلى ذلك</li>
+    <li>conjunction->. إضافة إلى ذلك،</li>
+    <li>author(p=4)->{ANYPAWN_gender ? مؤلف : مؤلفة}</li>
+    <li>author(p=4)->{ANYPAWN_gender ? كاتب : كاتبة}</li>
+    <li>author->{ANYPAWN_gender ? مخترع : مخترعة}</li>
+    <li>author->{ANYPAWN_gender ? مبتكر : مبتكرة}</li>
+    <li>author(p=2)->{ANYPAWN_gender ? مطور : مطورة}</li>
+    <li>author(p=4)->{ANYPAWN_gender ? مصمم : مصممة}</li>
+    <li>author->{ANYPAWN_gender ? مهندس : مهندسة}</li>
+    <li>author->{ANYPAWN_gender ? صانع : صانعة}</li>
+    <li>author->{ANYPAWN_gender ? خبير : خبيرة}</li>
+    <li>author->{ANYPAWN_gender ? أخصائي : أخصائية}</li>
+    <li>author->{ANYPAWN_gender ? تقني : تقنية}</li>
+    <li>author->{ANYPAWN_gender ? خبير : خبيرة}</li>
+    <li>author->{ANYPAWN_gender ? حرفي : حرفية}</li>
+    <li>anAuthorDesc(p=2)-></li>
+    <li>anAuthorDesc->شاب</li>
+    <li>anAuthorDesc->عجوز</li>
+    <li>anAuthorDesc->مرعوب</li>
+    <li>anAuthorDesc->حزين</li>
+    <li>anAuthorDesc->مسن</li>
+    <li>anAuthorDesc->حكيم</li>
+    <li>anAuthorDesc->عنيد</li>
+    <li>anAuthorDesc->أحمق</li>
+    <li>anAuthorDesc->بريء</li>
+    <li>anAuthorDesc->مضطرب</li>
+    <li>anAuthorDesc->غريب</li>
+    <li>anAuthorDesc->شائن</li>
+    <li>anAuthorDesc->نموذجي</li>
+    <li>anAuthorDesc->ممل</li>
+    <li>anAuthorDesc->مجنون</li>
+    <li>anAuthorDesc->غير أخلاقي</li>
+    <li>anAuthorDesc->أخلاقي</li>
+    <li>anAuthorDesc->لاعلاقة له بالأخلاق</li>
+    <li>anAuthorDesc->غامض</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->سورن</li>
+    <li>animalworld->ريديل</li>
+    <li>animalworld->زوتيرا</li>
+    <li>animalworld->ثيلاسين</li>
+    <li>animalworld->جياي</li>
+    <li>animalworld->عالم ستيلر</li>
+    <li>animalworld->أوكتون</li>
+    <li>asteroid->إيوامورا</li>
+    <li>asteroid->أتورا</li>
+    <li>asteroid->ويدرشينز</li>
+    <li>asteroid->رانومي</li>
+    <li>asteroid->آش 265</li>
+    <li>asteroid->تاكسلوس</li>
+    <li>asteroid->أرين سيغما</li>
+    <li>coreworld->نوفاروما</li>
+    <li>coreworld->لوتوني</li>
+    <li>coreworld->زيغلار</li>
+    <li>coreworld->نوفاروما</li>
+    <li>coreworld->كورمورا برايم</li>
+    <li>coreworld->غلوسوليا</li>
+    <li>coreworld->باربروس</li>
+    <li>deadworld->كالوس التاسع</li>
+    <li>deadworld->هاسبيا</li>
+    <li>deadworld->غوست الرابع</li>
+    <li>deadworld->بيريموند</li>
+    <li>deadworld->أردار</li>
+    <li>deadworld->كريمهيلد</li>
+    <li>deadworld->ميليساندز</li>
+    <li>deathworld->كريتيكون</li>
+    <li>deathworld->زارتزا</li>
+    <li>deathworld->رايث</li>
+    <li>deathworld->سبيكترا</li>
+    <li>deathworld->جي نوفاهيكس</li>
+    <li>deathworld->قرطاجة</li>
+    <li>deathworld->غريمكور</li>
+    <li>dinoworld->أوبانيين</li>
+    <li>dinoworld->زوتيرا</li>
+    <li>dinoworld->إينيو</li>
+    <li>dinoworld->باريونيكس</li>
+    <li>dinoworld->إنسيلو</li>
+    <li>dinoworld->فيناتور</li>
+    <li>dinoworld->براك</li>
+    <li>feudalworld->أراسينا السادس</li>
+    <li>feudalworld->نوشادوس</li>
+    <li>feudalworld->فيلسون</li>
+    <li>feudalworld->فيث</li>
+    <li>feudalworld->بلوخ ريجيس</li>
+    <li>feudalworld->كارلوسفير</li>
+    <li>feudalworld->ماغنا ديجو</li>
+    <li>glassworld->سيتي الخامس</li>
+    <li>glassworld->طيبة الرابع عشر</li>
+    <li>glassworld->ناغا</li>
+    <li>glassworld->مرو</li>
+    <li>glassworld->بيرس</li>
+    <li>glassworld->شكيم</li>
+    <li>glassworld->يلهازور</li>
+    <li>glitterworld->كالثاس الرابع</li>
+    <li>glitterworld->آمون-تي</li>
+    <li>glitterworld->صوفيامندا</li>
+    <li>glitterworld->روجيا</li>
+    <li>glitterworld->أوتمايور</li>
+    <li>glitterworld->كاسبيان</li>
+    <li>glitterworld->كينيريلا</li>
+    <li>iceworld->ييتاك</li>
+    <li>iceworld->ديدتشينكو</li>
+    <li>iceworld->بالتورو</li>
+    <li>iceworld->فورتويل</li>
+    <li>iceworld->جاكوا</li>
+    <li>iceworld->كريستنسن</li>
+    <li>iceworld->بارنز</li>
+    <li>indworld->إيريثير</li>
+    <li>indworld->عالم الصين الجديدة</li>
+    <li>indworld->هادرز</li>
+    <li>indworld->آيفر</li>
+    <li>indworld->أتشيستا</li>
+    <li>indworld->أودز</li>
+    <li>indworld->إيلادلف</li>
+    <li>medievalworld->تشيليس</li>
+    <li>medievalworld->فينا</li>
+    <li>medievalworld->كاسوني</li>
+    <li>medievalworld->يورك</li>
+    <li>medievalworld->كوشمار</li>
+    <li>medievalworld->ألين</li>
+    <li>medievalworld->دوبروغناغو</li>
+    <li>midworld->خالديريا</li>
+    <li>midworld->إلسين</li>
+    <li>midworld->هايهان</li>
+    <li>midworld->سيولور</li>
+    <li>midworld->بانغا</li>
+    <li>midworld->لندن الجديدة 111</li>
+    <li>midworld->سان ديلندا</li>
+    <li>mineworld->زانيدس</li>
+    <li>mineworld->بينغهام</li>
+    <li>mineworld->سارهي</li>
+    <li>mineworld->غراسبيغ</li>
+    <li>mineworld->تشوكي</li>
+    <li>mineworld->أولمبيا</li>
+    <li>mineworld->أورم</li>
+    <li>oceanicworld->وافيا</li>
+    <li>oceanicworld->وادكا</li>
+    <li>oceanicworld->جيتشن</li>
+    <li>oceanicworld->بورت يام</li>
+    <li>oceanicworld->بايا</li>
+    <li>oceanicworld->ثونيس</li>
+    <li>oceanicworld->مواوي</li>
+    <li>prisonworld->ييتاك</li>
+    <li>prisonworld->أولدغيت</li>
+    <li>prisonworld->بورين</li>
+    <li>prisonworld->هوالو</li>
+    <li>prisonworld->كازمينا</li>
+    <li>prisonworld->بورت باسل</li>
+    <li>prisonworld->شاتو دوين</li>
+    <li>rimworld->فيلسون</li>
+    <li>rimworld->لا غراند</li>
+    <li>rimworld->دالز</li>
+    <li>rimworld->شلالات تويغ</li>
+    <li>rimworld->بويز القديمة</li>
+    <li>rimworld->بوابة الشيطان</li>
+    <li>rimworld->لارامييه</li>
+    <li>ruinworld->كوكب الأرض</li>
+    <li>ruinworld->إلوابا</li>
+    <li>ruinworld->زينوا</li>
+    <li>ruinworld->بيتشو</li>
+    <li>ruinworld->بيرديدا</li>
+    <li>ruinworld->هيسارليك</li>
+    <li>ruinworld->هيليكي</li>
+    <li>shellworld->بوكوكارو</li>
+    <li>shellworld->ديستريا</li>
+    <li>shellworld->تروفيك</li>
+    <li>shellworld->ماتريو</li>
+    <li>shellworld->سامن</li>
+    <li>shellworld->زينثيا</li>
+    <li>shellworld->فيربين</li>
+    <li>steamworld->كورليس</li>
+    <li>steamworld->بوراسيك</li>
+    <li>steamworld->سافري الثاني</li>
+    <li>steamworld->هيرون</li>
+    <li>steamworld->مالميسبوري</li>
+    <li>steamworld->أركيتونير</li>
+    <li>steamworld->إسكيبمنت</li>
+    <li>toxicworld->سكيلا</li>
+    <li>toxicworld->ماورو</li>
+    <li>toxicworld->سيروسبور</li>
+    <li>toxicworld->أوكسي السادس</li>
+    <li>toxicworld->سانغواين</li>
+    <li>toxicworld->سولينو</li>
+    <li>toxicworld->إمباتوس</li>
+    <li>transcendentworld->زاروه</li>
+    <li>transcendentworld->إيمانانس السادس</li>
+    <li>transcendentworld->قبّا</li>
+    <li>transcendentworld->أينسوف</li>
+    <li>transcendentworld->ميتفو</li>
+    <li>transcendentworld->ساميدي</li>
+    <li>transcendentworld->سامسار</li>
+    <li>trashworld->باغوا 5</li>
+    <li>trashworld->بوبيل</li>
+    <li>trashworld->ديني التاسع</li>
+    <li>trashworld->غاربش</li>
+    <li>trashworld->ترآج</li>
+    <li>trashworld->ريبسيك</li>
+    <li>trashworld->ميسترا</li>
+    <li>urbworld->يوتيربي</li>
+    <li>urbworld->أفينا</li>
+    <li>urbworld->إيسالون</li>
+    <li>urbworld->إنيكي</li>
+    <li>urbworld->أدوسيا</li>
+    <li>urbworld->إنتوتش</li>
+    <li>urbworld->باركا</li>
+    <li>warworld->كيميا</li>
+    <li>warworld->فانو</li>
+    <li>warworld->سامنيوم</li>
+    <li>warworld->كيروس</li>
+    <li>warworld->بونيكا</li>
+    <li>warworld->سيمبريا الثاني عشر</li>
+    <li>warworld->باركيتوس</li>
+    <li>schematic_container->دليل</li>
+    <li>schematic_container->كتاب مختارات</li>
+    <li>schematic_container->حافظ أوراق</li>
+    <li>schematic_container->مجلد</li>
+    <li>schematic_container->كتيب</li>
+    <li>schematic_container->غلاف</li>
+    <li>schematic_container->حامل</li>
+    <li>schematic_container->طرد</li>
+    <li>schematic_container->ملف</li>
+    <li>schematic_container->مغلف</li>
+    <li>schematic_container->ظرف</li>
+    <li>schematic_container->وعاء</li>
+    <li>physical_adjective->متسخ</li>
+    <li>physical_adjective->صغير جداً</li>
+    <li>physical_adjective->خشن</li>
+    <li>physical_adjective->ضخم</li>
+    <li>physical_adjective->أنيق</li>
+    <li>physical_adjective->بسيط</li>
+    <li>physical_adjective->جديد</li>
+    <li>physical_adjective->حساس</li>
+    <li>physical_adjective->قديم</li>
+    <li>physical_adjective->مهجور</li>
+    <li>physical_adjective->تالف</li>
+    <li>physical_adjective->بال</li>
+    <li>physical_adjective->مشوه</li>
+    <li>physical_adjective->عتيق</li>
+    <li>physical_adjective->دهني</li>
+    <li>physical_adjective->دافئ</li>
+    <li>physical_adjective->متكتل</li>
+    <li>physical_adjective->خشبي</li>
+    <li>physical_adjective->شائك</li>
+    <li>physical_adjective->محروق</li>
+    <li>physical_adjective->أملس</li>
+    <li>physical_adjective->ريفي</li>
+    <li>physical_adjective->وظيفي</li>
+    <li>physical_adjective->متقادم</li>
+    <li>physical_adjective->محير</li>
+    <li>physical_adjective->ثمين</li>
+    <li>shows_synonym_verb->[shows_synonym_verb1]</li>
+    <li>shows_synonym_verb->[shows_synonym_verb2]</li>
+    <li>shows_synonym_verb1->يصوّر</li>
+    <li>shows_synonym_verb1->يجسّد</li>
+    <li>shows_synonym_verb1->يعرض</li>
+    <li>shows_synonym_verb1->يبرز</li>
+    <li>shows_synonym_verb1->يظهر</li>
+    <li>shows_synonym_verb2->يُري</li>
+    <li>shows_synonym_verb2->يوجز</li>
+    <li>shows_synonym_verb2->يصف</li>
+    <li>contain_verb->يحتوي</li>
+    <li>contain_verb->يحمل</li>
+    <li>contain_verb->يحوي</li>
+    <li>contain_verb->يخزّن</li>
+    <li>contain_verb->يغلّف</li>
+    <li>schematic_synonym->مخطط</li>
+    <li>schematic_synonym->رسم</li>
+    <li>schematic_synonym->تصميم</li>
+    <li>schematic_synonym->نموذج</li>
+    <li>schematic_synonym->مستند</li>
+    <li>schematic_synonym->دليل</li>
+    <li>schematic_synonym->مخطوط</li>
+    <li>state_adjective->أولي</li>
+    <li>state_adjective->نهائي</li>
+    <li>state_adjective->قيد العمل</li>
+    <li>state_adjective->مكتمل</li>
+    <li>diagram_type->رسم توضيحي</li>
+    <li>diagram_type->تصوير</li>
+    <li>diagram_type->رسم تخطيطي</li>
+    <li>diagram_type->مخطط</li>
+    <li>diagram_type->رسم معلوماتي</li>
+    <li>diagram_type->مخطط هيكلي</li>
+    <li>diagram_type->رسم مقطعي</li>
+    <li>diagram_type->رسم بياني</li>
+    <li>diagram_type->جدول</li>
+    <li>theory_synonym_adj->نظرية</li>
+    <li>theory_synonym_adj->مفهوم</li>
+    <li>theory_synonym_adj->فكرة</li>
+    <li>theory_synonym_adj->فرضية</li>
+    <li>theory_synonym_adj->تصور</li>
+    <li>device_synonym->ميكانيزم</li>
+    <li>device_synonym->جهاز</li>
+    <li>device_synonym->مكوّن</li>
+    <li>device_synonym->اختراع</li>
+    <li>device_synonym->أداة صغيرة</li>
+    <li>device_synonym->ابتكار</li>
+    <li>device_synonym->جهاز مبتكر</li>
+    <li>device_synonym->مثبّت</li>
+    <li>device_synonym->نظام</li>
+    <li>image_types->صور فوتوغرافية</li>
+    <li>image_types->رسومات</li>
+    <li>image_types->نقوش</li>
+    <li>image_types->ألوان مائية</li>
+    <li>image_types->مخططات تقنية</li>
+    <li>image_types->رسومات تخطيطية</li>
+    <li>image_types->رسوم كارتونية</li>
+    <li>other_subject->البنية التحتية</li>
+    <li>other_subject->الأفراد</li>
+    <li>other_subject->الاتصالات</li>
+    <li>other_subject->النطاق</li>
+    <li>other_subject->الميزانية</li>
+    <li>other_subject->الموارد</li>
+    <li>dates->نُشر المخطط [date_form]</li>
+    <li>dates->طُبع المخطط لأول مرة [date_form]</li>
+    <li>dates->من غير الواضح بالضبط متى تم إنشاء المخطط</li>
+    <li>date_form->مؤخراً</li>
+    <li>date_form->منذ قرون عديدة</li>
+    <li>date_form->في [date]</li>
+    <li>date_form->في [date_season]</li>
+    <li>authorDef(p=4)->الـ{ANYPAWN_gender ? مؤلف : مؤلفة}</li>
+    <li>authorDef(p=4)->الـ{ANYPAWN_gender ? كاتب : كاتبة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? مخترع : مخترعة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? مبتكر : مبتكرة}</li>
+    <li>authorDef(p=2)->الـ{ANYPAWN_gender ? مطور : مطورة}</li>
+    <li>authorDef(p=4)->الـ{ANYPAWN_gender ? مصمم : مصممة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? مهندس : مهندسة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? صانع : صانعة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? خبير : خبيرة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? أخصائي : أخصائية}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? تقني : تقنية}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? خبير : خبيرة}</li>
+    <li>authorDef->الـ{ANYPAWN_gender ? حرفي : حرفية}</li>
+</Description_Schematic.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>subject->[subject_primary]</li>
+    <li>desc->[discussion].\n\n[anecdote]. [production].\n\n[quality_statement].</li>
+    <li>discussion->This [textbook] provides [useful_information] about [subject][detail]</li>
+    <li>discussion->This [textbook] establishes the author's authority on the subject of [subject][detail]</li>
+    <li>discussion->Those seeking [understanding_synonym] [subject] head to this [notable_adjective] [textbook][detail]</li>
+    <li>discussion->A standardized [textbook] on [subject][detail]</li>
+    <li>discussion->An early edition of the author's [textbook] on [subject][detail]</li>
+    <li>detail->. The [precis_synonym] focuses on the more skilled aspects of the subject</li>
+    <li>detail->. It is a succinct [precis_synonym] of a complex subject</li>
+    <li>detail->. The [precis_synonym] says that, when [ANYPAWN_label] wrote this, it was the cutting edge in the field</li>
+    <li>detail->. A quote on the [note_location] says, 'True [students] of [subject] cannot ignore [ANYPAWN_label]'s book'</li>
+    <li>students->students</li>
+    <li>students->lovers</li>
+    <li>students->practitioners</li>
+    <li>detail->. It takes you through the subject step-by-step</li>
+    <li>detail(quality[less_than]4)->, even though the author rushes through the subject</li>
+    <li>detail(quality[greater_than]3)->. It is a comprehensive treatment of the subject</li>
+    <li>detail->. The author claims in [ANYPAWN_possessive] [precis_synonym] that fraudulent copies of this book exist but that this is not one</li>
+    <li>detail(quality[less_than]4)->, though perhaps the attempt to communicate its ideas through an imagined dialogue was a mistake</li>
+    <li>detail->. The author's rhetoric in the [precis_synonym] does not distract from the core concepts</li>
+    <li>production->The [precis_synonym] says that this was printed by hand on [worldname]</li>
+    <li>production->The [precis_synonym] says that the University of [worldname] made this a set text</li>
+    <li>production->The [precis_synonym] says that, though these notes were made for [ANYPAWN_label]'s personal use, they have been widely shared</li>
+    <li>production->The useful parts of this [textbook] are hidden among the biographical details</li>
+    <li>production->A handwritten [note] on the [note_location] says that the [worldname] print-house shut down after the [worldname] Riots, so these later editions are rare</li>
+    <li>production->An inscribed [note] says that most copies of this [textbook] were lost during the [worldname] Incident</li>
+    <li>production->The [precis_synonym] makes clear that readers with knowledge of archotech information dissemination techniques tend to avoid this [textbook] series - but not why</li>
+    <li>production->From the [note_location], it is clear that the [subject] proselytes of [worldname] spent a fortune printing copies of this book, and then having it widely distributed</li>
+    <li>production->The [note_location] explains that the early copies of this book were handwritten by [ANYPAWN_label] [ANYPAWN_objective]self</li>
+    <li>production->The Duchess of [worldname] sponsored this [textbook], with the condition that it be freely available</li>
+    <li>production->A note says that a subscription of the booksellers of [coreworld] produced the first edition of this [textbook]</li>
+    <li>production->At the book's rear, the publisher advertises a larger series that tackles all subjects necessary for survival on the rim</li>
+    <li>production->The publishers perhaps could have been more forthright in their editorial duties, given the sloppy grammar</li>
+    <li>quality_statement->[exterior_quality] [page_quality]</li>
+    <li>anecdote->Given the large gap between [ANYPAWN_nameFull]'s birth year and the publication date of this book, it is unlikely that [ANYPAWN_pronoun] lived to see this published</li>
+    <li>anecdote->On the [note_location], someone has pasted an excoriating review of the book</li>
+    <li>anecdote->The [precis_synonym] indicates that this book passed through the public library system of [urbworld]</li>
+    <li>anecdote->According to the [note_location], [ANYPAWN_nameFull] was known for being a master of many subjects</li>
+    <li>anecdote->According to the [note_location], the people of [worldname] still talk of [ANYPAWN_nameFull] and reminisce about [ANYPAWN_possessive] love of [subject]</li>
+    <li>anecdote->According to the [note_location], a freak entanglement accident killed the author, [ANYPAWN_nameFull], shortly after publication</li>
+    <li>anecdote->According to the [precis_synonym], [ANYPAWN_nameFull] spent [ANYPAWN_possessive] days teaching in the academy on [coreworld]. This book is taken from [ANYPAWN_possessive] lectures</li>
+    <li>anecdote->According to the [precis_synonym], [ANYPAWN_nameFull]'s knowledge of [subject] was so renowned that people would stop [ANYPAWN_objective] in the street to question [ANYPAWN_objective] about it</li>
+    <li>anecdote->According to the [note_location], [ANYPAWN_nameFull] was impoverished and sold the rights to this series for very little</li>
+    <li>anecdote->According to the [note_location], [ANYPAWN_nameFull] was blind from birth, so never saw [ANYPAWN_possessive] book</li>
+    <li>anecdote->According to the [note_location], [ANYPAWN_nameFull]'s first draft of the textbook infamously featured fifty pages of digression. It was cut for the second edition</li>
+    <li>anecdote->According to the [note_location], [ANYPAWN_nameFull]'s reputation was so terrible that [ANYPAWN_pronoun] published this book under a pseudonym</li>
+    <li>anecdote->According to the [note_location], as a child, [ANYPAWN_nameFull] was so idle that [ANYPAWN_possessive] parents despaired. This textbook is a vindication of [ANYPAWN_possessive] skill</li>
+    <li>anecdote->According to the [precis_synonym], it was during [ANYPAWN_nameFull]'s fourth marriage that [ANYPAWN_pronoun] conceived of a textbook on [subject]. (This led to [ANYPAWN_possessive] fourth divorce)</li>
+    <li>textbook->primer</li>
+    <li>textbook->manual</li>
+    <li>textbook->textbook</li>
+    <li>textbook(p=6)->book</li>
+    <li>textbook->workbook</li>
+    <li>textbook->reference book</li>
+    <li>textbook->compendium</li>
+    <li>textbook->guidebook</li>
+    <li>textbook->booklet</li>
+    <li>textbook->syllabus</li>
+    <li>textbook->coursebook</li>
+    <li>textbook->reference book</li>
+    <li>textbook->school book</li>
+    <li>textbook->encyclopedia</li>
+    <li>textbook->handbook</li>
+    <li>textbook->tradebook</li>
+    <li>textbook->work</li>
+    <li>precis_synonym->précis</li>
+    <li>precis_synonym->frontispiece</li>
+    <li>precis_synonym->abstract</li>
+    <li>precis_synonym->synopsis</li>
+    <li>precis_synonym->outline</li>
+    <li>precis_synonym->digest</li>
+    <li>note_location->front cover</li>
+    <li>note_location->back cover</li>
+    <li>note_location->front flap</li>
+    <li>note_location->back flap</li>
+    <li>note_location->first page</li>
+    <li>note_location->last page</li>
+    <li>note_location->margins</li>
+    <li>note_location->title page</li>
+    <li>note_location->footnote</li>
+    <li>note_location->endnote</li>
+    <li>note_location->author's biography</li>
+    <li>note_location->shipping label</li>
+    <li>note->note</li>
+    <li>note->addendum</li>
+    <li>note->postscript</li>
+    <li>note->afterword</li>
+    <li>note->appendix</li>
+    <li>note->coda</li>
+    <li>note->footnote</li>
+    <li>note->endnote</li>
+    <li>useful_information->useful tidbits of information</li>
+    <li>useful_information->useful information</li>
+    <li>useful_information->interesting facts</li>
+    <li>useful_information->valuable insights</li>
+    <li>useful_information->practical insights</li>
+    <li>useful_information->helpful tips</li>
+    <li>useful_information->informative details</li>
+    <li>understanding_synonym->knowledge of</li>
+    <li>understanding_synonym->self-improvement in</li>
+    <li>understanding_synonym->an understanding of</li>
+    <li>understanding_synonym->scholarship in</li>
+    <li>understanding_synonym->erudition in</li>
+    <li>understanding_synonym->expertise in</li>
+    <li>understanding_synonym->a philosophy of</li>
+    <li>understanding_synonym->the ethics of</li>
+    <li>notable_adjective->famous</li>
+    <li>notable_adjective->obscure</li>
+    <li>notable_adjective->iconic</li>
+    <li>notable_adjective->classic</li>
+    <li>notable_adjective->common</li>
+    <li>notable_adjective->familiar</li>
+    <li>notable_adjective->timeless</li>
+    <li>notable_adjective->lopsided</li>
+    <li>notable_adjective->harmonious</li>
+    <li>notable_adjective->elegant</li>
+    <li>notable_adjective->simple</li>
+    <li>notable_adjective->functional</li>
+    <li>notable_adjective->urbworld</li>
+    <li>notable_adjective->Glitterworld</li>
+    <li>notable_adjective->primitive</li>
+    <li>notable_adjective->decorative</li>
+    <li>exterior_quality(quality[greater_than]4)->The exterior of this book is finely bound and</li>
+    <li>exterior_quality(quality[greater_than]4)->A masterpiece of the printer's art, this book shines and</li>
+    <li>exterior_quality(quality[greater_than]4)->Its leather cover is rough yet</li>
+    <li>exterior_quality(quality[greater_than]4)->Though the cover is very plain,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->This textbook has seen better days, but</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->Despite being a second-hand schoolbook,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->This book has had many owners, but</li>
+    <li>exterior_quality(quality[less_than]2)->The front of this book seems attractive but</li>
+    <li>exterior_quality(quality[less_than]2)->Someone has torn away the first third of the book and</li>
+    <li>exterior_quality(quality[less_than]2)->The cover is soaked in a strong-smelling liquid and</li>
+    <li>exterior_quality(quality[less_than]2)->At first sight nothing is wrong with the book, but</li>
+    <li>page_quality->the pages [page_condition]</li>
+    <li>page_condition(quality[greater_than]4)->[page_excellent]</li>
+    <li>page_condition(quality[less_than]5,quality[greater_than]1)->[page_decent]</li>
+    <li>page_condition(quality[less_than]2)->[page_awful]</li>
+    <li>page_excellent->are in amazing condition, as if never touched</li>
+    <li>page_excellent->are in great condition</li>
+    <li>page_excellent->are pristine</li>
+    <li>page_excellent->are bright and clean</li>
+    <li>page_excellent->are uniquely well-preserved</li>
+    <li>page_decent->are in a decent condition</li>
+    <li>page_decent->are legible, if crumpled</li>
+    <li>page_decent->are perfectly readable</li>
+    <li>page_decent->are decent, if slightly scored</li>
+    <li>page_awful->appear to be written on crumbling parchment</li>
+    <li>page_awful->are badly damaged</li>
+    <li>page_awful->are stained with a dark substance</li>
+    <li>page_awful->are illegible</li>
+    <li>page_awful->have been annotated in an unreadable hand</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->Sorne</li>
+    <li>animalworld->Rhydell</li>
+    <li>animalworld->Zoutera</li>
+    <li>animalworld->Thylacine</li>
+    <li>animalworld->Jiai</li>
+    <li>animalworld->Steller's World</li>
+    <li>animalworld->Aukton</li>
+    <li>asteroid->Iwamura</li>
+    <li>asteroid->Atura</li>
+    <li>asteroid->Widdershins</li>
+    <li>asteroid->Ranomi</li>
+    <li>asteroid->Aesh 265</li>
+    <li>asteroid->Taxlos</li>
+    <li>asteroid->Aryn Sigma</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Lutuni</li>
+    <li>coreworld->Zeglar</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Cormora Prime</li>
+    <li>coreworld->Glossolia</li>
+    <li>coreworld->Barbaros</li>
+    <li>deadworld->Callos IX</li>
+    <li>deadworld->Haspia</li>
+    <li>deadworld->Gost IV</li>
+    <li>deadworld->Berimund</li>
+    <li>deadworld->Ardar</li>
+    <li>deadworld->Kremhild</li>
+    <li>deadworld->Melisandz</li>
+    <li>deathworld->Creticon</li>
+    <li>deathworld->Zartza</li>
+    <li>deathworld->Rayth</li>
+    <li>deathworld->Spectra</li>
+    <li>deathworld->JNovahex</li>
+    <li>deathworld->Carthago</li>
+    <li>deathworld->Grimcore</li>
+    <li>dinoworld->Oubanyen</li>
+    <li>dinoworld->Zoutera</li>
+    <li>dinoworld->Einio</li>
+    <li>dinoworld->Baryonyx</li>
+    <li>dinoworld->N'cilo</li>
+    <li>dinoworld->Venator</li>
+    <li>dinoworld->Brach</li>
+    <li>feudalworld->Aracena VI</li>
+    <li>feudalworld->Nuchadus</li>
+    <li>feudalworld->Filson</li>
+    <li>feudalworld->Fieth</li>
+    <li>feudalworld->Bloch Regis</li>
+    <li>feudalworld->Carlosphere</li>
+    <li>feudalworld->Magna Dijou</li>
+    <li>glassworld->Ceti V</li>
+    <li>glassworld->Thebes XIV</li>
+    <li>glassworld->Naga</li>
+    <li>glassworld->Merv</li>
+    <li>glassworld->Perse</li>
+    <li>glassworld->Shechem</li>
+    <li>glassworld->Yelhazor</li>
+    <li>glitterworld->Kalthas IV</li>
+    <li>glitterworld->Amen-Ti</li>
+    <li>glitterworld->Sophiamunda </li>
+    <li>glitterworld->Rogia</li>
+    <li>glitterworld->Utmaior</li>
+    <li>glitterworld->Caspian</li>
+    <li>glitterworld->Kenerella</li>
+    <li>iceworld->Yttak</li>
+    <li>iceworld->Dedchenko</li>
+    <li>iceworld->Baltoro</li>
+    <li>iceworld->Furtwale</li>
+    <li>iceworld->Jaqua</li>
+    <li>iceworld->Christensen</li>
+    <li>iceworld->Barnes</li>
+    <li>indworld->Irithir</li>
+    <li>indworld->New China</li>
+    <li>indworld->Hudders</li>
+    <li>indworld->Iver</li>
+    <li>indworld->Achesta</li>
+    <li>indworld->Oods</li>
+    <li>indworld->Iladelf</li>
+    <li>medievalworld->Chelis</li>
+    <li>medievalworld->Vinna</li>
+    <li>medievalworld->Cassone</li>
+    <li>medievalworld->Jork</li>
+    <li>medievalworld->Cochmar</li>
+    <li>medievalworld->Alin</li>
+    <li>medievalworld->Dubrognago</li>
+    <li>midworld->Khalderia</li>
+    <li>midworld->Elsin</li>
+    <li>midworld->Haihan</li>
+    <li>midworld->Seolure</li>
+    <li>midworld->Panga</li>
+    <li>midworld->New London CXI </li>
+    <li>midworld->San Delenda</li>
+    <li>mineworld->Xanides</li>
+    <li>mineworld->Bingham</li>
+    <li>mineworld->Saarhi</li>
+    <li>mineworld->Grasbeg</li>
+    <li>mineworld->Chuqui</li>
+    <li>mineworld->Olimpia</li>
+    <li>mineworld->Orme</li>
+    <li>oceanicworld->Wavia</li>
+    <li>oceanicworld->Wadka</li>
+    <li>oceanicworld->Gichen</li>
+    <li>oceanicworld->Port Yam</li>
+    <li>oceanicworld->Baia</li>
+    <li>oceanicworld->Thonis</li>
+    <li>oceanicworld->Moaui</li>
+    <li>prisonworld->Yttak</li>
+    <li>prisonworld->Aldgate</li>
+    <li>prisonworld->Borren</li>
+    <li>prisonworld->Hoalo</li>
+    <li>prisonworld->Casmina</li>
+    <li>prisonworld->Port Basil</li>
+    <li>prisonworld->Chateau D'Ouen</li>
+    <li>rimworld->Filson</li>
+    <li>rimworld->La Grand</li>
+    <li>rimworld->Dalles</li>
+    <li>rimworld->Twig Falls</li>
+    <li>rimworld->Old Boise</li>
+    <li>rimworld->Devil's Gate</li>
+    <li>rimworld->Laramiere</li>
+    <li>ruinworld->Earth</li>
+    <li>ruinworld->Ilwaba</li>
+    <li>ruinworld->Xennoa</li>
+    <li>ruinworld->Pichu</li>
+    <li>ruinworld->Perdida</li>
+    <li>ruinworld->Hisarlik</li>
+    <li>ruinworld->Helike</li>
+    <li>shellworld->Boccocarro</li>
+    <li>shellworld->Destria</li>
+    <li>shellworld->Trophic</li>
+    <li>shellworld->Matrio</li>
+    <li>shellworld->Samen</li>
+    <li>shellworld->Xinthia</li>
+    <li>shellworld->Ferbine</li>
+    <li>steamworld->Corliss</li>
+    <li>steamworld->Borassic</li>
+    <li>steamworld->Savery II</li>
+    <li>steamworld->Heron</li>
+    <li>steamworld->Malmesburi</li>
+    <li>steamworld->Architonnerre</li>
+    <li>steamworld->Escapement</li>
+    <li>toxicworld->Scylla</li>
+    <li>toxicworld->Mauro</li>
+    <li>toxicworld->Cerospor</li>
+    <li>toxicworld->Oxy VI</li>
+    <li>toxicworld->Sangwine</li>
+    <li>toxicworld->Soleno</li>
+    <li>toxicworld->Imbatus</li>
+    <li>transcendentworld->Xaroh</li>
+    <li>transcendentworld->Immanence VI</li>
+    <li>transcendentworld->Qabba</li>
+    <li>transcendentworld->Einsof</li>
+    <li>transcendentworld->Mitvo</li>
+    <li>transcendentworld->Samydi</li>
+    <li>transcendentworld->Samsarr</li>
+    <li>trashworld->Bagua 5</li>
+    <li>trashworld->Puobell</li>
+    <li>trashworld->Deni IX</li>
+    <li>trashworld->Garbsh</li>
+    <li>trashworld->Tra'age</li>
+    <li>trashworld->Reepsyk</li>
+    <li>trashworld->Mystras</li>
+    <li>urbworld->Euterpe</li>
+    <li>urbworld->Avenna</li>
+    <li>urbworld->Essalon</li>
+    <li>urbworld->Enike</li>
+    <li>urbworld->Adocia</li>
+    <li>urbworld->N'toch</li>
+    <li>urbworld->Barca</li>
+    <li>warworld->Kemia</li>
+    <li>warworld->Vanu</li>
+    <li>warworld->Samnium</li>
+    <li>warworld->Kyrus</li>
+    <li>warworld->Punica</li>
+    <li>warworld->Cimbria XII</li>
+    <li>warworld->Barkitos</li>
+  -->
+  <Description_SkillBook.rulePack.rulesStrings>
+    <li>subject->[subject_primary]</li>
+    <li>desc->[discussion].\n\n[anecdote]. [production].\n\n[quality_statement].</li>
+    <li>discussion->يقدم هذا الـ[textbook] [useful_information] حول [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender==Female)->يُثبت هذا الـ[textbook] سلطة المؤلفة في موضوع [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender!=Female)->يُثبت هذا الـ[textbook] سلطة المؤلف في موضوع [subject][detail]</li>
+    <li>discussion->أولئك الذين يبحثون عن [understanding_synonym] [subject] يتجهون إلى هذا الـ[textbook] الـ[notable_adjective][detail]</li>
+    <li>discussion->[textbook] معياري عن [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender==Female)->طبعة مبكرة من [textbook] ألّفته المؤلفة عن [subject][detail]</li>
+    <li>discussion(ANYPAWN_gender!=Female)->طبعة مبكرة من [textbook] ألّفه المؤلف عن [subject][detail]</li>
+    <li>detail->. يركز الـ[precis_synonym] على الجوانب الأكثر مهارة في الموضوع</li>
+    <li>detail->. إنه [precis_synonym] مقتضب لموضوع معقد</li>
+    <li>detail(ANYPAWN_gender==Female)->. يقول الـ[precis_synonym] إنه عندما كتبت [ANYPAWN_label] هذا، كان أحدث ما توصل إليه المجال</li>
+    <li>detail(ANYPAWN_gender!=Female)->. يقول الـ[precis_synonym] إنه عندما كتب [ANYPAWN_label] هذا، كان أحدث ما توصل إليه المجال</li>
+    <li>detail->. اقتباس على [note_location] يقول: "لا يمكن لـ[students] [subject] تجاهل كتاب [ANYPAWN_label]"</li>
+    <li>students->طلاب</li>
+    <li>students->عشاق</li>
+    <li>students->ممارسون</li>
+    <li>detail->. يأخذك عبر الموضوع خطوة بخطوة</li>
+    <li>detail(quality[less_than]4,ANYPAWN_gender==Female)->، رغم أن المؤلفة تتسرع في الموضوع</li>
+    <li>detail(quality[less_than]4,ANYPAWN_gender!=Female)->، رغم أن المؤلف يتسرع في الموضوع</li>
+    <li>detail(quality[greater_than]3)->. إنها معالجة شاملة للموضوع</li>
+    <li>detail(ANYPAWN_gender==Female)->. تدعي المؤلفة فيـ[ANYPAWN_possessive] [precis_synonym] أن نسخاً مزورة من هذا الكتاب موجودة لكن هذا ليس واحداً منها</li>
+    <li>detail(ANYPAWN_gender!=Female)->. يدعي المؤلف فيـ[ANYPAWN_possessive] [precis_synonym] أن نسخاً مزورة من هذا الكتاب موجودة لكن هذا ليس واحداً منها</li>
+    <li>detail(quality[less_than]4)->، رغم أن محاولة إيصال أفكاره من خلال حوار متخيل ربما كانت خطأ</li>
+    <li>detail(ANYPAWN_gender==Female)->. لا تشتت بلاغة المؤلفة في الـ[precis_synonym] عن المفاهيم الأساسية</li>
+    <li>detail(ANYPAWN_gender!=Female)->. لا تشتت بلاغة المؤلف في الـ[precis_synonym] عن المفاهيم الأساسية</li>
+    <li>production->يذكر الـ[precis_synonym] أن هذا طبع يدوياً على [worldname]</li>
+    <li>production->يذكر الـ[precis_synonym] أن جامعة [worldname] جعلت هذا نصاً مقرراً</li>
+    <li>production->يذكر الـ[precis_synonym] أنه، رغم أن هذه الملاحظات كُتبت للاستخدام الشخصي لـ[ANYPAWN_label]، فقد تمت مشاركتها على نطاق واسع</li>
+    <li>production->الأجزاء المفيدة من هذا الـ[textbook] مخبأة بين التفاصيل السيرية</li>
+    <li>production->[note] مكتوب بخط اليد على [note_location] يقول إن دار الطباعة في [worldname] أغلقت بعد أعمال شغب [worldname]، لذا فإن هذه الطبعات اللاحقة نادرة</li>
+    <li>production->[note] منقوش يقول إن معظم نسخ هذا الـ[textbook] فُقدت خلال حادثة [worldname]</li>
+    <li>production->يوضح الـ[precis_synonym] أن القراء ذوي المعرفة بتقنيات نشر معلومات الأركوتيك يميلون إلى تجنب سلسلة الـ[textbook] هذه - لكن دون ذكر السبب</li>
+    <li>production->من ا[note_locationLam]، يتضح أن مبشري [subject] في [worldname] أنفقوا ثروة على طباعة نسخ من هذا الكتاب، ثم توزيعه على نطاق واسع</li>
+    <li>production->يشرح ا[note_locationLam] أن النسخ المبكرة من هذا الكتاب كانت مكتوبة بخط يد [ANYPAWN_label] نفسـ[ANYPAWN_objective]</li>
+    <li>production->دوقة [worldname] رعت هذا الـ[textbook]، بشرط أن يكون متاحاً مجاناً</li>
+    <li>production->ملاحظة تقول إن اشتراكاً من باعة الكتب في [coreworld] أنتج الطبعة الأولى من هذا الـ[textbook]</li>
+    <li>production->في آخر الكتاب، يعلن الناشر عن سلسلة أكبر تعالج جميع الموضوعات اللازمة للبقاء على الحافة</li>
+    <li>production->ربما كان بإمكان الناشرين أن يكونوا أكثر صراحة في واجباتهم التحريرية، نظراً للإهمال النحوي</li>
+    <li>quality_statement->[page_quality] [exterior_quality]</li>
+    <li>anecdote->نظراً للفجوة الكبيرة بين سنة ميلاد [ANYPAWN_nameFull] وتاريخ نشر هذا الكتاب، فمن غير المرجح أن {ANYPAWN_gender ? يكون : تكون} [ANYPAWN_pronoun] قد {ANYPAWN_gender ? عاش ليرى : عاشت لترى} هذا منشوراً</li>
+    <li>anecdote->على [note_location]، قام شخص ما بلصق مراجعة لاذعة للكتاب</li>
+    <li>anecdote->يشير الـ[precis_synonym] إلى أن هذا الكتاب مر عبر نظام المكتبات العامة في [urbworld]</li>
+    <li>anecdote->وفقاً [note_locationLam]، {ANYPAWN_gender ? كان : كانت} [ANYPAWN_nameFull] {ANYPAWN_gender ? معروفاً : معروفةً} {ANYPAWN_gender ? بكونه أستاذاً : بكونها أستاذة} في العديد من الموضوعات</li>
+    <li>anecdote->وفقاً [note_locationLam]، لا يزال أهل [worldname] يتحدثون عن [ANYPAWN_nameFull] ويستذكرون حبـ[ANYPAWN_possessive] لـ[subject]</li>
+    <li>anecdote->وفقاً [note_locationLam]، قتل حادث تشابك غريب {ANYPAWN_gender ? المؤلف : المؤلفة} [ANYPAWN_nameFull] بعد النشر بوقت قصير</li>
+    <li>anecdote->وفقاً لـ[precis_synonym]، {ANYPAWN_gender ? قضى : قضت} [ANYPAWN_nameFull] أيامـ[ANYPAWN_possessive] في التدريس في الأكاديمية على [coreworld]. هذا الكتاب مأخوذ من محاضراتـ[ANYPAWN_possessive]</li>
+    <li>anecdote->وفقاً لـ[precis_synonym]، كانت معرفة [ANYPAWN_nameFull] بـ[subject] مشهورة لدرجة أن الناس كانوا يوقفونـ[ANYPAWN_objective] في الشارع ليسألو[ANYPAWN_objective] عنها</li>
+    <li>anecdote->وفقاً [note_locationLam]، {ANYPAWN_gender ? كان : كانت} [ANYPAWN_nameFull] {ANYPAWN_gender ? معوزاً : معوزةً} {ANYPAWN_gender ? وباع : وباعت} حقوق هذه السلسلة بمبلغ زهيد</li>
+    <li>anecdote->وفقاً [note_locationLam]، {ANYPAWN_gender ? كان : كانت} [ANYPAWN_nameFull] {ANYPAWN_gender ? أعمى : عمياء} منذ الولادة، لذا {ANYPAWN_gender ? لم ير : لم تر} كتابـ[ANYPAWN_possessive] أبداً</li>
+    <li>anecdote->وفقاً [note_locationLam]، اشتهرت مسودة [ANYPAWN_nameFull] الأولى من الكتاب المدرسي باحتوائها على خمسين صفحة من الاستطراد. تم حذفها للطبعة الثانية</li>
+    <li>anecdote->وفقاً [note_locationLam]، كانت سمعة [ANYPAWN_nameFull] سيئة للغاية حتى {ANYPAWN_gender ? نشر : نشرت} هذا الكتاب تحت اسم مستعار</li>
+    <li>anecdote->وفقاً [note_locationLam]، عندما {ANYPAWN_gender ? كان طفلاً : كانت طفلة}، {ANYPAWN_gender ? كان : كانت} [ANYPAWN_nameFull] {ANYPAWN_gender ? كسولاً : كسولة} لدرجة أن والديـ[ANYPAWN_possessive] يئسوا. هذا الكتاب المدرسي هو إثبات لمهارتـ[ANYPAWN_possessive]</li>
+    <li>anecdote->وفقاً لـ[precis_synonym]، كان خلال زواج [ANYPAWN_nameFull] الرابع أن {ANYPAWN_gender ? تصور : تصورت} كتاباً مدرسياً عن [subject]. (أدى هذا إلى طلاقـ[ANYPAWN_possessive] الرابع)</li>
+    <li>textbook->كتاب تمهيدي</li>
+    <li>textbook->كتيب</li>
+    <li>textbook->كتاب مدرسي</li>
+    <li>textbook(p=6)->كتاب</li>
+    <li>textbook->دفتر تدريبات</li>
+    <li>textbook->كتاب مرجعي</li>
+    <li>textbook->ملخص شامل</li>
+    <li>textbook->دليل</li>
+    <li>textbook->كتيب</li>
+    <li>textbook->منهج</li>
+    <li>textbook->كتاب مقرر</li>
+    <li>textbook->كتاب مرجعي</li>
+    <li>textbook->كتاب مدرسي</li>
+    <li>textbook->مرجع موسوعي</li>
+    <li>textbook->دليل</li>
+    <li>textbook->كتاب تجاري</li>
+    <li>textbook->عمل</li>
+    <li>precis_synonym->ملخص</li>
+    <li>precis_synonym->تمهيد</li>
+    <li>precis_synonym->ملخص</li>
+    <li>precis_synonym->موجز</li>
+    <li>precis_synonym->مخطط</li>
+    <li>precis_synonym->مستخلص</li>
+    <li>note_location->الغلاف الأمامي</li>
+    <li>note_location->الغلاف الخلفي</li>
+    <li>note_location->الطية الأمامية</li>
+    <li>note_location->الطية الخلفية</li>
+    <li>note_location->الصفحة الأولى</li>
+    <li>note_location->الصفحة الأخيرة</li>
+    <li>note_location->الهوامش</li>
+    <li>note_location->صفحة العنوان</li>
+    <li>note_location->حاشية</li>
+    <li>note_location->تعليق ختامي</li>
+    <li>note_location(ANYPAWN_gender==Female)->سيرة المؤلفة</li>
+    <li>note_location(ANYPAWN_gender!=Female)->سيرة المؤلف</li>
+    <li>note_location->بطاقة شحن</li>
+    <li>note->ملاحظة</li>
+    <li>note->إضافة</li>
+    <li>note->حاشية</li>
+    <li>note->ختام</li>
+    <li>note->ملحق</li>
+    <li>note->ذيل</li>
+    <li>note->حاشية</li>
+    <li>note->تعليق ختامي</li>
+    <li>useful_information->معلومات مفيدة صغيرة</li>
+    <li>useful_information->معلومات مفيدة</li>
+    <li>useful_information->حقائق مثيرة</li>
+    <li>useful_information->رؤى قيمة</li>
+    <li>useful_information->رؤى عملية</li>
+    <li>useful_information->نصائح مفيدة</li>
+    <li>useful_information->تفاصيل إعلامية</li>
+    <li>understanding_synonym->معرفة بـ</li>
+    <li>understanding_synonym->تطوير الذات في</li>
+    <li>understanding_synonym->فهم لـ</li>
+    <li>understanding_synonym->علم بـ</li>
+    <li>understanding_synonym->سعة اطلاع في</li>
+    <li>understanding_synonym->خبرة في</li>
+    <li>understanding_synonym->فلسفة لـ</li>
+    <li>understanding_synonym->أخلاقيات</li>
+    <li>notable_adjective->شهير</li>
+    <li>notable_adjective->غامض</li>
+    <li>notable_adjective->أيقوني</li>
+    <li>notable_adjective->كلاسيكي</li>
+    <li>notable_adjective->شائع</li>
+    <li>notable_adjective->مألوف</li>
+    <li>notable_adjective->خالد</li>
+    <li>notable_adjective->مضطرب</li>
+    <li>notable_adjective->متناغم</li>
+    <li>notable_adjective->أنيق</li>
+    <li>notable_adjective->بسيط</li>
+    <li>notable_adjective->وظيفي</li>
+    <li>notable_adjective->حضري</li>
+    <li>notable_adjective->لامع</li>
+    <li>notable_adjective->بدائي</li>
+    <li>notable_adjective->تزييني</li>
+    <li>exterior_quality(quality[greater_than]4)->الغلاف الخارجي لهذا الكتاب مجلد بإتقان و</li>
+    <li>exterior_quality(quality[greater_than]4)->تحفة من فن الطباعة، هذا الكتاب يلمع و</li>
+    <li>exterior_quality(quality[greater_than]4)->غلافه الجلدي خشن لكنه</li>
+    <li>exterior_quality(quality[greater_than]4)->رغم أن الغلاف بسيط جداً،</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->هذا الكتاب المدرسي قد رأى أياماً أفضل، لكن</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->رغم كونه كتاباً مدرسياً مستعملاً،</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->هذا الكتاب كان له ملاك كثيرون، لكن</li>
+    <li>exterior_quality(quality[less_than]2)->مقدمة هذا الكتاب تبدو جذابة لكن</li>
+    <li>exterior_quality(quality[less_than]2)->قام أحدهم بتمزيق الثلث الأول من الكتاب و</li>
+    <li>exterior_quality(quality[less_than]2)->الغلاف منقوع في سائل ذي رائحة قوية و</li>
+    <li>exterior_quality(quality[less_than]2)->للوهلة الأولى لا شيء خطأ في الكتاب، لكن</li>
+    <li>page_quality->الصفحات [page_condition]</li>
+    <li>page_condition(quality[greater_than]4)->[page_excellent]</li>
+    <li>page_condition(quality[less_than]5,quality[greater_than]1)->[page_decent]</li>
+    <li>page_condition(quality[less_than]2)->[page_awful]</li>
+    <li>page_excellent->في حالة مذهلة، وكأنها لم تلمس أبداً</li>
+    <li>page_excellent->في حالة جيدة</li>
+    <li>page_excellent->نقية</li>
+    <li>page_excellent->لامعة ونظيفة</li>
+    <li>page_excellent->محفوظة بشكل فريد</li>
+    <li>page_decent->في حالة لا بأس بها</li>
+    <li>page_decent->مقروءة، وإن كانت مجعدة</li>
+    <li>page_decent->تقرأ بوضوح تام</li>
+    <li>page_decent->لا بأس بها، وإن كانت مخدوشة قليلاً</li>
+    <li>page_awful->تبدو مكتوبة على رق متفتت</li>
+    <li>page_awful->تالفة بشدة</li>
+    <li>page_awful->ملطخة بمادة داكنة</li>
+    <li>page_awful->غير مقروءة</li>
+    <li>page_awful->تم التعليق عليها بخط غير مقروء</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->سورن</li>
+    <li>animalworld->ريديل</li>
+    <li>animalworld->زوتيرا</li>
+    <li>animalworld->ثيلاسين</li>
+    <li>animalworld->جياي</li>
+    <li>animalworld->عالم ستيلر</li>
+    <li>animalworld->أوكتون</li>
+    <li>asteroid->إيوامورا</li>
+    <li>asteroid->أتورا</li>
+    <li>asteroid->ويدرشينز</li>
+    <li>asteroid->رانومي</li>
+    <li>asteroid->آش 265</li>
+    <li>asteroid->تاكسلوس</li>
+    <li>asteroid->أرين سيغما</li>
+    <li>coreworld->نوفاروما</li>
+    <li>coreworld->لوتوني</li>
+    <li>coreworld->زيغلار</li>
+    <li>coreworld->نوفاروما</li>
+    <li>coreworld->كورمورا برايم</li>
+    <li>coreworld->غلوسوليا</li>
+    <li>coreworld->باربروس</li>
+    <li>deadworld->كالوس التاسع</li>
+    <li>deadworld->هاسبيا</li>
+    <li>deadworld->غوست الرابع</li>
+    <li>deadworld->بيريموند</li>
+    <li>deadworld->أردار</li>
+    <li>deadworld->كريمهيلد</li>
+    <li>deadworld->ميليساندز</li>
+    <li>deathworld->كريتيكون</li>
+    <li>deathworld->زارتزا</li>
+    <li>deathworld->رايث</li>
+    <li>deathworld->سبيكترا</li>
+    <li>deathworld->جي نوفاهيكس</li>
+    <li>deathworld->قرطاجة</li>
+    <li>deathworld->غريمكور</li>
+    <li>dinoworld->أوبانيين</li>
+    <li>dinoworld->زوتيرا</li>
+    <li>dinoworld->إينيو</li>
+    <li>dinoworld->باريونيكس</li>
+    <li>dinoworld->إنسيلو</li>
+    <li>dinoworld->فيناتور</li>
+    <li>dinoworld->براك</li>
+    <li>feudalworld->أراسينا السادس</li>
+    <li>feudalworld->نوشادوس</li>
+    <li>feudalworld->فيلسون</li>
+    <li>feudalworld->فيث</li>
+    <li>feudalworld->بلوخ ريجيس</li>
+    <li>feudalworld->كارلوسفير</li>
+    <li>feudalworld->ماغنا ديجو</li>
+    <li>glassworld->سيتي الخامس</li>
+    <li>glassworld->طيبة الرابع عشر</li>
+    <li>glassworld->ناغا</li>
+    <li>glassworld->مرو</li>
+    <li>glassworld->بيرس</li>
+    <li>glassworld->شكيم</li>
+    <li>glassworld->يلهازور</li>
+    <li>glitterworld->كالثاس الرابع</li>
+    <li>glitterworld->آمون-تي</li>
+    <li>glitterworld->صوفيامندا</li>
+    <li>glitterworld->روجيا</li>
+    <li>glitterworld->أوتمايور</li>
+    <li>glitterworld->كاسبيان</li>
+    <li>glitterworld->كينيريلا</li>
+    <li>iceworld->ييتاك</li>
+    <li>iceworld->ديدتشينكو</li>
+    <li>iceworld->بالتورو</li>
+    <li>iceworld->فورتويل</li>
+    <li>iceworld->جاكوا</li>
+    <li>iceworld->كريستنسن</li>
+    <li>iceworld->بارنز</li>
+    <li>indworld->إيريثير</li>
+    <li>indworld->عالم الصين الجديدة</li>
+    <li>indworld->هادرز</li>
+    <li>indworld->آيفر</li>
+    <li>indworld->أتشيستا</li>
+    <li>indworld->أودز</li>
+    <li>indworld->إيلادلف</li>
+    <li>medievalworld->تشيليس</li>
+    <li>medievalworld->فينا</li>
+    <li>medievalworld->كاسوني</li>
+    <li>medievalworld->يورك</li>
+    <li>medievalworld->كوشمار</li>
+    <li>medievalworld->ألين</li>
+    <li>medievalworld->دوبروغناغو</li>
+    <li>midworld->خالديريا</li>
+    <li>midworld->إلسين</li>
+    <li>midworld->هايهان</li>
+    <li>midworld->سيولور</li>
+    <li>midworld->بانغا</li>
+    <li>midworld->لندن الجديدة 111</li>
+    <li>midworld->سان ديلندا</li>
+    <li>mineworld->زانيدس</li>
+    <li>mineworld->بينغهام</li>
+    <li>mineworld->سارهي</li>
+    <li>mineworld->غراسبيغ</li>
+    <li>mineworld->تشوكي</li>
+    <li>mineworld->أولمبيا</li>
+    <li>mineworld->أورم</li>
+    <li>oceanicworld->وافيا</li>
+    <li>oceanicworld->وادكا</li>
+    <li>oceanicworld->جيتشن</li>
+    <li>oceanicworld->بورت يام</li>
+    <li>oceanicworld->بايا</li>
+    <li>oceanicworld->ثونيس</li>
+    <li>oceanicworld->مواوي</li>
+    <li>prisonworld->ييتاك</li>
+    <li>prisonworld->أولدغيت</li>
+    <li>prisonworld->بورين</li>
+    <li>prisonworld->هوالو</li>
+    <li>prisonworld->كازمينا</li>
+    <li>prisonworld->بورت باسل</li>
+    <li>prisonworld->شاتو دوين</li>
+    <li>rimworld->فيلسون</li>
+    <li>rimworld->لا غراند</li>
+    <li>rimworld->دالز</li>
+    <li>rimworld->شلالات تويغ</li>
+    <li>rimworld->بويز القديمة</li>
+    <li>rimworld->بوابة الشيطان</li>
+    <li>rimworld->لارامييه</li>
+    <li>ruinworld->كوكب الأرض</li>
+    <li>ruinworld->إلوابا</li>
+    <li>ruinworld->زينوا</li>
+    <li>ruinworld->بيتشو</li>
+    <li>ruinworld->بيرديدا</li>
+    <li>ruinworld->هيسارليك</li>
+    <li>ruinworld->هيليكي</li>
+    <li>shellworld->بوكوكارو</li>
+    <li>shellworld->ديستريا</li>
+    <li>shellworld->تروفيك</li>
+    <li>shellworld->ماتريو</li>
+    <li>shellworld->سامن</li>
+    <li>shellworld->زينثيا</li>
+    <li>shellworld->فيربين</li>
+    <li>steamworld->كورليس</li>
+    <li>steamworld->بوراسيك</li>
+    <li>steamworld->سافري الثاني</li>
+    <li>steamworld->هيرون</li>
+    <li>steamworld->مالميسبوري</li>
+    <li>steamworld->أركيتونير</li>
+    <li>steamworld->إسكيبمنت</li>
+    <li>toxicworld->سكيلا</li>
+    <li>toxicworld->ماورو</li>
+    <li>toxicworld->سيروسبور</li>
+    <li>toxicworld->أوكسي السادس</li>
+    <li>toxicworld->سانغواين</li>
+    <li>toxicworld->سولينو</li>
+    <li>toxicworld->إمباتوس</li>
+    <li>transcendentworld->زاروه</li>
+    <li>transcendentworld->إيمانانس السادس</li>
+    <li>transcendentworld->قبّا</li>
+    <li>transcendentworld->أينسوف</li>
+    <li>transcendentworld->ميتفو</li>
+    <li>transcendentworld->ساميدي</li>
+    <li>transcendentworld->سامسار</li>
+    <li>trashworld->باغوا 5</li>
+    <li>trashworld->بوبيل</li>
+    <li>trashworld->ديني التاسع</li>
+    <li>trashworld->غاربش</li>
+    <li>trashworld->ترآج</li>
+    <li>trashworld->ريبسيك</li>
+    <li>trashworld->ميسترا</li>
+    <li>urbworld->يوتيربي</li>
+    <li>urbworld->أفينا</li>
+    <li>urbworld->إيسالون</li>
+    <li>urbworld->إنيكي</li>
+    <li>urbworld->أدوسيا</li>
+    <li>urbworld->إنتوتش</li>
+    <li>urbworld->باركا</li>
+    <li>warworld->كيميا</li>
+    <li>warworld->فانو</li>
+    <li>warworld->سامنيوم</li>
+    <li>warworld->كيروس</li>
+    <li>warworld->بونيكا</li>
+    <li>warworld->سيمبريا الثاني عشر</li>
+    <li>warworld->باركيتوس</li>
+    <li>note_locationDef->الغلاف الأمامي</li>
+    <li>note_locationDef->الغلاف الخلفي</li>
+    <li>note_locationDef->الطية الأمامية</li>
+    <li>note_locationDef->الطية الخلفية</li>
+    <li>note_locationDef->الصفحة الأولى</li>
+    <li>note_locationDef->الصفحة الأخيرة</li>
+    <li>note_locationDef->الهوامش</li>
+    <li>note_locationDef->الصفحة العنوان</li>
+    <li>note_locationDef->الحاشية</li>
+    <li>note_locationDef->التعليق ختامي</li>
+    <li>note_locationDef(ANYPAWN_gender==Female)->السيرة المؤلفة</li>
+    <li>note_locationDef(ANYPAWN_gender!=Female)->السيرة المؤلف</li>
+    <li>note_locationDef->البطاقة شحن</li>
+    <li>note_locationLam->للغلاف الأمامي</li>
+    <li>note_locationLam->للغلاف الخلفي</li>
+    <li>note_locationLam->للطية الأمامية</li>
+    <li>note_locationLam->للطية الخلفية</li>
+    <li>note_locationLam->للصفحة الأولى</li>
+    <li>note_locationLam->للصفحة الأخيرة</li>
+    <li>note_locationLam->للهوامش</li>
+    <li>note_locationLam->لصفحة العنوان</li>
+    <li>note_locationLam->لحاشية</li>
+    <li>note_locationLam->لتعليق ختامي</li>
+    <li>note_locationLam(ANYPAWN_gender==Female)->لسيرة المؤلفة</li>
+    <li>note_locationLam(ANYPAWN_gender!=Female)->لسيرة المؤلف</li>
+    <li>note_locationLam->لبطاقة شحن</li>
+ </Description_SkillBook.rulePack.rulesStrings>
+  
+</LanguageData>

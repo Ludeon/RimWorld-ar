@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: delicate -->
+  <Delicate.degreeDatas.delicate.label>رقيق</Delicate.degreeDatas.delicate.label>
+  <!-- EN: {PAWN_nameDef} has fragile skin and bones. {PAWN_pronoun} takes more damage than other people from the same blows. -->
+  <Delicate.degreeDatas.delicate.description>{PAWN_gender ? يتسم : تتسم} {PAWN_nameDef} بهشاشة الجلد والعظام، ولذلك {PAWN_pronoun} أشد تضرراً من سائر الناس بالضربات نفسها.</Delicate.degreeDatas.delicate.description>
+  <Delicate.degreeDatas.delicate.labelFemale>رقيقة</Delicate.degreeDatas.delicate.labelFemale>
+  
+  <!-- EN: recluse -->
+  <Recluse.degreeDatas.recluse.label>منعزل</Recluse.degreeDatas.recluse.label>
+  <!-- EN: The fewer people in {PAWN_nameDef}'s faction, the happier {PAWN_pronoun} is. Being alone is best of all. -->
+  <Recluse.degreeDatas.recluse.description>{PAWN_pronoun} أسعد حالاً كلما قلّ عدد الأشخاص في فصيل {PAWN_nameDef}. والوحدة هي الأفضل على الإطلاق.</Recluse.degreeDatas.recluse.description>
+  <Recluse.degreeDatas.recluse.labelFemale>منعزلة</Recluse.degreeDatas.recluse.labelFemale>
+  
+</LanguageData>

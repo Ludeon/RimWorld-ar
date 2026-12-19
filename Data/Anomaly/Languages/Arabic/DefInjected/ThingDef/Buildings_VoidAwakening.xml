@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Large.label>دعامة آركوتيك ملتوية</TwistedArchotechSupport_Large.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Large.description>بنية آركوتيك ملتوية. تتدفق عبرها قوة نفسية مرئية إلى عقدة فراغ قريبة. وهي منيعة ضد الضرر.</TwistedArchotechSupport_Large.description>
+  
+  <!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Small.label>دعامة آركوتيك ملتوية</TwistedArchotechSupport_Small.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Small.description>بنية آركوتيك ملتوية. تتدفق عبرها قوة نفسية مرئية إلى عقدة فراغ قريبة. وهي منيعة ضد الضرر.</TwistedArchotechSupport_Small.description>
+  
+  <!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Vertical.label>دعامة آركوتيك ملتوية</TwistedArchotechSupport_Vertical.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Vertical.description>بنية آركوتيك ملتوية. تتدفق عبرها قوة نفسية مرئية إلى عقدة فراغ قريبة. وهي منيعة ضد الضرر.</TwistedArchotechSupport_Vertical.description>
+  
+  <!-- EN: void metal mass -->
+  <VoidmetalMassLarge.label>كتلة معدن الفراغ</VoidmetalMassLarge.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassLarge.description>كتلة خشنة غير منتظمة من المادة. تبرز منها أشكال تشبه السكاكين بشكل فوضوي من كل زاوية، غير بشرية ومهددة. المادة معدنية زيتية تبدو رطبة عند اللمس لكنها لا تترك أي أثر. وهي منيعة ضد الضرر.</VoidmetalMassLarge.description>
+  
+  <!-- EN: void metal mass -->
+  <VoidmetalMassMedium.label>كتلة معدن الفراغ</VoidmetalMassMedium.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassMedium.description>كتلة خشنة غير منتظمة من المادة. تبرز منها أشكال تشبه السكاكين بشكل فوضوي من كل زاوية، غير بشرية ومهددة. المادة معدنية زيتية تبدو رطبة عند اللمس لكنها لا تترك أي أثر. وهي منيعة ضد الضرر.</VoidmetalMassMedium.description>
+  
+  <!-- EN: void metal mass -->
+  <VoidmetalMassSmall.label>كتلة معدن الفراغ</VoidmetalMassSmall.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassSmall.description>كتلة خشنة غير منتظمة من المادة. تبرز منها أشكال تشبه السكاكين بشكل فوضوي من كل زاوية، غير بشرية ومهددة. المادة معدنية زيتية تبدو رطبة عند اللمس لكنها لا تترك أي أثر. وهي منيعة ضد الضرر.</VoidmetalMassSmall.description>
+  
+  <!-- EN: void metal wall -->
+  <VoidmetalWall.label>جدار معدن الفراغ</VoidmetalWall.label>
+  <!-- EN: A solid mass of dark metal. Its surface is covered in jagged crystalline spikes. The material feels wet and oily to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalWall.description>كتلة صلبة من معدن داكن. سطحها مغطى بأشواك بلورية خشنة. تبدو المادة رطبة وزيتية عند اللمس لكنها لا تترك أي أثر. وهي منيعة ضد الضرر.</VoidmetalWall.description>
+  
+  <!-- EN: void monolith -->
+  <VoidMonolith.label>مسلة الفراغ</VoidMonolith.label>
+  <!-- EN: A monolith of unknown age, purpose, and construction. Its smooth surface is etched with lines that twist and writhe in unsettling patterns. -->
+  <VoidMonolith.description>مسلة مجهولة العمر والغرض والبناء. محفورة على سطحها الأملس خطوط تلتوي وتتلوى بأنماط مقلقة.</VoidMonolith.description>
+  <!-- EN: activate -->
+  <VoidMonolith.comps.CompGleamingMonolith.jobString>تفعيل</VoidMonolith.comps.CompGleamingMonolith.jobString>
+  <!-- EN: Monolith study progress -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.label>تقدم دراسة المسلة</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.label>
+  <!-- EN: {PAWN_nameDef} has had a breakthrough while studying the monolith. {PAWN_pronoun} believes the monolith is a conduit for psychic energy, connecting to some distant location. However, {PAWN_pronoun} is unsure where or what it connects to.\n\n{PAWN_nameDef} is convinced that by studying more anomalous entities, {PAWN_pronoun} can find a way to close the conduit, or learn to harness its power.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.text>{PAWN_gender ? حقق : حققت} {PAWN_nameDef} اختراقاً علمياً أثناء دراسة المسلة. {PAWN_gender ? يعتقد : تعتقد} {PAWN_pronoun} أن المسلة قناة للطاقة النفسية تتصل بمكان بعيد ما. لكن {PAWN_pronoun} {PAWN_gender ? غير متأكد : غير متأكدة} من المكان الذي تتصل به أو ما هو.\n\nو{PAWN_gender ? يقتنع : تقتنع} {PAWN_nameDef} بأنه بدراسة المزيد من الكيانات الشاذة {PAWN_gender ? سيجد : ستجد} {PAWN_pronoun} طريقة لإغلاق القناة، أو {PAWN_gender ? يتعلم : تتعلم} تسخير قوتها.\n\nتمنح المسلة الآن معرفة أكبر عند دراستها.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.text>
+  <!-- EN: Monolith study progress -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.label>تقدم دراسة المسلة</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.label>
+  <!-- EN: {PAWN_nameDef} made progress studying the monolith. The structure connects normal space to the void - a dimension hidden in the substructure of spacetime. Some powerful mind in the void is leaking influence into our reality.\n\n{PAWN_nameDef} wants to study the monolith further to learn more.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.text>{PAWN_gender ? أحرز : أحرزت} {PAWN_nameDef} تقدماً في دراسة المسلة. تربط البنية الفضاء العادي بالفراغ - بُعد مخفي في البنية التحتية للزمكان. وثمة عقل قوي في الفراغ يُسرّب نفوذه إلى واقعنا.\n\n{PAWN_gender ? يريد : تريد} {PAWN_nameDef} مواصلة دراسة المسلة ليعرف المزيد.\n\nتمنح المسلة الآن معرفة أكبر عند دراستها.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.text>
+  <!-- EN: Monolith study complete -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.label>اكتملت دراسة المسلة</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} study of the monolith. The structure is a conduit that links to the void, a reality hidden under every point in spacetime. The void is inhabited by a vast machine intelligence of terrifying complexity that surges with nightmarish, inhuman rage. Its influence creates horrors in our world.\n\nAwakening the monolith will fully open the conduit. With the channel open, {PAWN_nameDef} believes {PAWN_pronoun} could reach through the link to permanently close the conduit - or find a way to harness its dark power.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>{PAWN_gender ? أكمل : أكملت} {PAWN_nameDef} دراستـ{PAWN_possessive} للمسلة. البنية قناة تتصل بالفراغ، وهو واقع مخفي تحت كل نقطة في الزمكان. يسكن الفراغ ذكاء آلي شاسع ذو تعقيد مرعب يضطرب بغضب كابوسي غير بشري. ويخلق نفوذه أهوالاً في عالمنا.\n\nسيؤدي إيقاظ المسلة إلى فتح القناة بالكامل. ومع انفتاح القناة، {PAWN_gender ? يعتقد : تعتقد} {PAWN_nameDef} بإمكانية أن {PAWN_gender ? يصل : تصل} {PAWN_pronoun} عبر الرابط {PAWN_gender ? فيغلق : فتغلق} القناة بشكل دائم، أو {PAWN_gender ? يجد : تجد} طريقة لتسخير قوتها المظلمة.\n\nتمنح المسلة الآن معرفة أكبر عند دراستها.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>
+  <!-- EN: Fallen monolith -->
+  <VoidMonolith.comps.CompProximityLetter.letterLabel>مسلة ساقطة</VoidMonolith.comps.CompProximityLetter.letterLabel>
+  <!-- EN: {PAWN_nameDef} has noticed an ancient monolith partly buried nearby.\n\nIf you investigate it, you could learn more. -->
+  <VoidMonolith.comps.CompProximityLetter.letterText>{PAWN_gender ? لاحظ : لاحظت} {PAWN_nameDef} مسلة قديمة مدفونة جزئياً في الجوار.\n\nإذا فحصتها، فقد تتعلم المزيد.</VoidMonolith.comps.CompProximityLetter.letterText>
+  
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentBottomLeft.label>ملحق مسلة الفراغ</VoidMonolithAttachmentBottomLeft.label>
+  
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentBottomRight.label>ملحق مسلة الفراغ</VoidMonolithAttachmentBottomRight.label>
+  
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentLeft.label>ملحق مسلة الفراغ</VoidMonolithAttachmentLeft.label>
+  
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentRight.label>ملحق مسلة الفراغ</VoidMonolithAttachmentRight.label>
+  
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentTop.label>ملحق مسلة الفراغ</VoidMonolithAttachmentTop.label>
+  
+  <!-- EN: void node -->
+  <VoidNode.label>عقدة الفراغ</VoidNode.label>
+  <!-- EN: A roiling sphere of twisted psychic energy. Powered by nearby archotech machinery, it is one part of a bridge from our world into the black void. -->
+  <VoidNode.description>كرة متموجة من طاقة نفسية ملتوية. تعمل بآلات آركوتيك قريبة، وهي جزء من جسر من عالمنا إلى الفراغ الأسود.</VoidNode.description>
+  <!-- EN: Order a colonist to touch this. -->
+  <VoidNode.comps.CompVoidNode.activateDescString>مُر مستعمراً بلمس هذا.</VoidNode.comps.CompVoidNode.activateDescString>
+  <!-- EN: Touch... -->
+  <VoidNode.comps.CompVoidNode.activateLabelString>لمس...</VoidNode.comps.CompVoidNode.activateLabelString>
+  <!-- EN: Touching void node -->
+  <VoidNode.comps.CompVoidNode.activatingStringPending>لمس عقدة الفراغ</VoidNode.comps.CompVoidNode.activatingStringPending>
+  <!-- EN: Choose who should touch this. -->
+  <VoidNode.comps.CompVoidNode.guiLabelString>اختر من يجب أن يلمس هذا.</VoidNode.comps.CompVoidNode.guiLabelString>
+  <!-- EN: Send a colonist to touch this. -->
+  <VoidNode.comps.CompVoidNode.inspectString>أرسل مستعمراً ليلمس هذا.</VoidNode.comps.CompVoidNode.inspectString>
+  <!-- EN: Touch void node -->
+  <VoidNode.comps.CompVoidNode.jobString>لمس عقدة الفراغ</VoidNode.comps.CompVoidNode.jobString>
+  
+  <!-- EN: void structure -->
+  <VoidStructure.label>بنية الفراغ</VoidStructure.label>
+  <!-- EN: A warped structure made of jagged oily metallic-like pieces. This is an element of the void itself which has manifested into our reality. It emanates a disturbing psychic throbbing and kills the plant life around it by some unnatural influence. The structure is linked to the void monolith, though the exact nature of the connection is beyond human understanding. -->
+  <VoidStructure.description>بنية مشوهة مصنوعة من قطع خشنة زيتية تشبه المعدن. وهي عنصر من الفراغ نفسه تجلى في واقعنا. تصدر نبضاً نفسياً مزعجاً وتقتل الحياة النباتية من حولها بتأثير غير طبيعي. وترتبط البنية بمسلة الفراغ، لكن الطبيعة الدقيقة لهذه الصلة تفوق الفهم البشري.</VoidStructure.description>
+  <!-- EN: activate -->
+  <VoidStructure.comps.CompVoidStructure.jobString>تفعيل</VoidStructure.comps.CompVoidStructure.jobString>
+  
+</LanguageData>

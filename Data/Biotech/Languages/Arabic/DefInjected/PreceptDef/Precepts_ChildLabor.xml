@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: disapproved -->
+  <ChildLabor_Disapproved.label>مرفوض</ChildLabor_Disapproved.label>
+  <!-- EN: Childhood is sacred. We should let kids be kids. -->
+  <ChildLabor_Disapproved.description>الطفولة مقدسة. يجب أن نترك الأطفال يعيشون طفولتهم.</ChildLabor_Disapproved.description>
+  <!-- EN: Children assigned work -->
+  <ChildLabor_Disapproved.comps.0.description>أطفال مجدولون للعمل</ChildLabor_Disapproved.comps.0.description>
+  
+  <!-- EN: encouraged -->
+  <ChildLabor_Encouraged.label>مُشجَّع</ChildLabor_Encouraged.label>
+  <!-- EN: Children build character through work. It's important for everyone to contribute. -->
+  <ChildLabor_Encouraged.description>يبني الأطفال شخصيتهم من خلال العمل. من المهم أن يساهم الجميع.</ChildLabor_Encouraged.description>
+  <!-- EN: Children assigned recreation -->
+  <ChildLabor_Encouraged.comps.0.description>أطفال مجدولون للترفيه</ChildLabor_Encouraged.comps.0.description>
+  
+</LanguageData>

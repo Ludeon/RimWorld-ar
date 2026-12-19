@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cochlear implant -->
+  <CochlearImplant.label>زرعة قوقعة</CochlearImplant.label>
+  <!-- EN: An installed cochlear implant. An external microphone transmits a sound signal to electrodes wrapped around the inner ear's auditory sensing nerves. The electrodes stimulate the nerves according to the sound, creating a sensation of hearing. It's not as good as a natural ear, but it's a lot better than being deaf. -->
+  <CochlearImplant.description>زرعة قوقعة مزروعة. ينقل ميكروفون خارجي إشارة صوتية إلى أقطاب كهربائية ملفوفة حول أعصاب السمع في الأذن الداخلية. تنبه الأقطاب الأعصاب وفقاً للصوت، مما يخلق إحساساً بالسمع. إنها ليست بجودة الأذن الطبيعية، لكنها أفضل بكثير من الصمم.</CochlearImplant.description>
+  <!-- EN: a cochlear implant -->
+  <CochlearImplant.labelNoun>زرعة قوقعة</CochlearImplant.labelNoun>
+  
+  <!-- EN: joywire -->
+  <Joywire.label>سلك المتعة</Joywire.label>
+  <!-- EN: An installed joywire implant. While it dramatically improves a user's mood, the blanket of happiness makes it hard to concentrate on anything real. Joywires are illegal on many worlds, and are known for destroying whole cultures. -->
+  <Joywire.description>زرعة سلك متعة مزروعة. بينما تحسن مزاج المستخدم بشكل كبير، فإن غطاء السعادة يجعل من الصعب التركيز على أي شيء حقيقي. أسلاك المتعة غير قانونية في عوالم كثيرة، ومعروفة بتدمير ثقافات بأكملها.</Joywire.description>
+  <!-- EN: a joywire -->
+  <Joywire.labelNoun>سلك متعة</Joywire.labelNoun>
+  
+  <!-- EN: painstopper -->
+  <Painstopper.label>مانع الألم</Painstopper.label>
+  <!-- EN: An installed painstopper implant. While it does allow the user to accomplish more, it turns out pain has a purpose. When you don't feel it, you can get hurt really bad really easily. -->
+  <Painstopper.description>زرعة مانع ألم مزروعة. بينما تسمح للمستخدم بإنجاز المزيد، يتضح أن للألم غرض. عندما لا تشعر به، يمكن أن تتأذى بشدة بسهولة كبيرة.</Painstopper.description>
+  <!-- EN: a painstopper -->
+  <Painstopper.labelNoun>مانع ألم</Painstopper.labelNoun>
+  
+  <!-- EN: power claw -->
+  <PowerClaw.label>مخلب طاقة</PowerClaw.label>
+  <!-- EN: An installed power claw consisting of a mechanical hand with a hooked claw on each finger. It cuts deep, and it is strong enough to crush a skull like a hand crushes an egg. The claws can be retracted, making it as useful as a natural hand for non-combat tasks, however its overall ungainliness slows down movement slightly. -->
+  <PowerClaw.description>مخلب طاقة مزروع يتكون من يد ميكانيكية بمخلب معقوف في كل إصبع. يقطع بعمق، وهو قوي بما يكفي لسحق جمجمة كما تسحق اليد بيضة. يمكن سحب المخالب، مما يجعلها مفيدة كيد طبيعية للمهام غير القتالية، لكن ثقلها الإجمالي يبطئ الحركة قليلاً.</PowerClaw.description>
+  <!-- EN: claw -->
+  <PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>مخلب</PowerClaw.comps.HediffComp_VerbGiver.tools.claw.label>
+  <!-- EN: a power claw -->
+  <PowerClaw.labelNoun>مخلب طاقة</PowerClaw.labelNoun>
+  
+  <!-- EN: prosthetic arm -->
+  <SimpleProstheticArm.label>ذراع اصطناعية</SimpleProstheticArm.label>
+  <!-- EN: An installed prosthetic arm. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real arm. -->
+  <SimpleProstheticArm.description>ذراع اصطناعية مزروعة. بينما تفتقر إلى واجهة عصبية، فإن ترتيب مفاصلها الداخلي المعقد يسمح لها بتقليد الحركة الطبيعية بشكل مقنع تماماً. ومع ذلك، فهي أدنى من الذراع الحقيقية.</SimpleProstheticArm.description>
+  <!-- EN: fist -->
+  <SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>قبضة</SimpleProstheticArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <!-- EN: a prosthetic arm -->
+  <SimpleProstheticArm.labelNoun>ذراع اصطناعية</SimpleProstheticArm.labelNoun>
+  
+  <!-- EN: prosthetic heart -->
+  <SimpleProstheticHeart.label>قلب اصطناعي</SimpleProstheticHeart.label>
+  <!-- EN: An installed prosthetic heart. It contains an electric motor that pumps blood smoothly around the body. Users often report feeling tired, but it's better than the alternative. -->
+  <SimpleProstheticHeart.description>قلب اصطناعي مزروع. يحتوي على محرك كهربائي يضخ الدم بسلاسة حول الجسم. غالباً ما يبلغ المستخدمون عن شعورهم بالتعب، لكنه أفضل من البديل.</SimpleProstheticHeart.description>
+  <!-- EN: a prosthetic heart -->
+  <SimpleProstheticHeart.labelNoun>قلب اصطناعي</SimpleProstheticHeart.labelNoun>
+  
+  <!-- EN: prosthetic leg -->
+  <SimpleProstheticLeg.label>ساق اصطناعية</SimpleProstheticLeg.label>
+  <!-- EN: An installed prosthetic leg. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real leg. -->
+  <SimpleProstheticLeg.description>ساق اصطناعية مزروعة. بينما تفتقر إلى واجهة عصبية، فإن ترتيب مفاصلها الداخلي المعقد يسمح لها بتقليد الحركة الطبيعية بشكل مقنع تماماً. ومع ذلك، فهي أدنى من الساق الحقيقية.</SimpleProstheticLeg.description>
+  <!-- EN: a prosthetic leg -->
+  <SimpleProstheticLeg.labelNoun>ساق اصطناعية</SimpleProstheticLeg.labelNoun>
+  
+</LanguageData>

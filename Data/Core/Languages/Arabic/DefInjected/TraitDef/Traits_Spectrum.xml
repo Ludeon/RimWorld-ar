@@ -1,0 +1,202 @@
+<!-- Traits_Spectrum.xml translation -->
+<LanguageData>
+  
+  <!-- EN: beautiful -->
+  <Beauty.degreeDatas.beautiful.label>جميل</Beauty.degreeDatas.beautiful.label>
+  <!-- EN: beautiful -->
+  <Beauty.degreeDatas.beautiful.labelFemale>جميلة</Beauty.degreeDatas.beautiful.labelFemale>
+  <!-- EN: [PAWN_nameDef] is exceptionally beautiful, with an exotic-yet-familiar facial structure and an arresting gaze. People are attracted to [PAWN_objective] before [PAWN_pronoun] even opens [PAWN_possessive] mouth. -->
+  <Beauty.degreeDatas.beautiful.description>[PAWN_nameDef] {PAWN_gender ? جميل : جميلة} بشكل استثنائي، ببنية وجه غريبة لكن مألوفة ونظرة آسرة. ينجذب الناس لـ[PAWN_objective] حتى قبل أن {PAWN_gender ? يفتح : تفتح} [PAWN_pronoun] فمـ[PAWN_possessive].</Beauty.degreeDatas.beautiful.description>
+  <!-- EN: pretty -->
+  <Beauty.degreeDatas.pretty.label>وسيم</Beauty.degreeDatas.pretty.label>
+  <!-- EN: pretty -->
+  <Beauty.degreeDatas.pretty.labelFemale>وسيمة</Beauty.degreeDatas.pretty.labelFemale>
+  <!-- EN: [PAWN_nameDef] has a pretty face, which predisposes people to like [PAWN_objective]. -->
+  <Beauty.degreeDatas.pretty.description>وجه [PAWN_nameDef] وسيم، مما يجعل الآخرين يميلون إلى الإعجاب بـ[PAWN_objective].</Beauty.degreeDatas.pretty.description>
+  <!-- EN: ugly -->
+  <Beauty.degreeDatas.ugly.label>قبيح</Beauty.degreeDatas.ugly.label>
+  <!-- EN: ugly -->
+  <Beauty.degreeDatas.ugly.labelFemale>قبيحة</Beauty.degreeDatas.ugly.labelFemale>
+  <!-- EN: [PAWN_nameDef] is somewhat ugly. This subtly repels others during social interactions. -->
+  <Beauty.degreeDatas.ugly.description>[PAWN_nameDef] {PAWN_gender ? قبيح : قبيحة} بعض الشيء. وهذا ينفر الآخرين منـ[PAWN_objective] بشكل طفيف أثناء التفاعلات الاجتماعية.</Beauty.degreeDatas.ugly.description>
+  <!-- EN: staggeringly ugly -->
+  <Beauty.degreeDatas.staggeringly_ugly.label>قبيح لدرجة مذهلة</Beauty.degreeDatas.staggeringly_ugly.label>
+  <!-- EN: staggeringly ugly -->
+  <Beauty.degreeDatas.staggeringly_ugly.labelFemale>قبيحة لدرجة مذهلة</Beauty.degreeDatas.staggeringly_ugly.labelFemale>
+  <!-- EN: [PAWN_nameDef] is staggeringly ugly. [PAWN_possessive] face looks like a cross between a drawing by an untalented child, a malformed fetus in a jar of formaldehyde, and a piece of modern art. Others must exert conscious effort to look at [PAWN_objective] while conversing. -->
+  <Beauty.degreeDatas.staggeringly_ugly.description>[PAWN_nameDef] {PAWN_gender ? قبيح : قبيحة} لدرجة تبعث على الذهول. وجهـ[PAWN_possessive] يبدو كمزيج من رسمة طفل لا موهبة له، وجنين مشوه في جرة فورمالديهايد، وقطعة من الفن الحديث. على الآخرين بذل جهد واعٍ للنظر إليـ[PAWN_objective] أثناء الحديث.</Beauty.degreeDatas.staggeringly_ugly.description>
+  
+  <!-- EN: chemical fascination -->
+  <DrugDesire.degreeDatas.chemical_fascination.label>انبهار كيميائي</DrugDesire.degreeDatas.chemical_fascination.label>
+  <!-- EN: [PAWN_nameDef] is utterly fascinated with chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possibly drug binges. [PAWN_pronoun] will ignore directives to not use recreational drugs, and will consume more than a normal person. -->
+  <DrugDesire.degreeDatas.chemical_fascination.description>[PAWN_nameDef] {PAWN_gender ? مفتون : مفتونة} كلياً بالمصادر الكيميائية للمتعة. تعاطي العقاقير الترفيهية يمنحـ[PAWN_objective] مزاجاً جيداً، بينما يؤدي الامتناع عنها إلى إحباط متزايد مع الوقت وقد يؤدي إلى نوبات إدمان. {PAWN_gender ? سيتجاهل : ستتجاهل} [PAWN_pronoun] توجيهات منع العقاقير الترفيهية، {PAWN_gender ? وسيستهلك : وستستهلك} أكثر من الشخص الطبيعي.</DrugDesire.degreeDatas.chemical_fascination.description>
+  <!-- EN: chemical interest -->
+  <DrugDesire.degreeDatas.chemical_interest.label>اهتمام كيميائي</DrugDesire.degreeDatas.chemical_interest.label>
+  <!-- EN: [PAWN_nameDef] has an unusual interest in chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possible drug binges. [PAWN_pronoun] will ignore directives to not use recreational drugs, and will consume more than a normal person. -->
+  <DrugDesire.degreeDatas.chemical_interest.description>لدى [PAWN_nameDef] اهتمام غير عادي بالمصادر الكيميائية للمتعة. تعاطي العقاقير الترفيهية يمنحـ[PAWN_objective] مزاجاً جيداً، بينما يؤدي الامتناع عنها إلى إحباط متزايد مع الوقت وقد يؤدي إلى نوبات إدمان. {PAWN_gender ? سيتجاهل : ستتجاهل} [PAWN_pronoun] توجيهات منع العقاقير الترفيهية، {PAWN_gender ? وسيستهلك : وستستهلك} أكثر من الشخص الطبيعي.</DrugDesire.degreeDatas.chemical_interest.description>
+  <!-- EN: teetotaler -->
+  <DrugDesire.degreeDatas.teetotaler.label>ممتنع عن المسكرات</DrugDesire.degreeDatas.teetotaler.label>
+  <!-- EN: teetotaler -->
+  <DrugDesire.degreeDatas.teetotaler.labelFemale>ممتنعة عن المسكرات</DrugDesire.degreeDatas.teetotaler.labelFemale>
+  <!-- EN: [PAWN_nameDef] abhors the idea of gaining pleasure from chemicals. [PAWN_pronoun] strictly avoids alcohol and recreational drugs. -->
+  <DrugDesire.degreeDatas.teetotaler.description>{PAWN_gender ? يمقت : تمقت} [PAWN_nameDef] فكرة الاستمتاع عبر الكيماويات. {PAWN_gender ? يتجنب : تتجنب} [PAWN_pronoun] بصرامة الكحول والعقاقير الترفيهية.</DrugDesire.degreeDatas.teetotaler.description>
+  
+  <!-- EN: super-immune -->
+  <Immunity.degreeDatas.superimmune.label>فائق المناعة</Immunity.degreeDatas.superimmune.label>
+  <!-- EN: super-immune -->
+  <Immunity.degreeDatas.superimmune.labelFemale>فائقة المناعة</Immunity.degreeDatas.superimmune.labelFemale>
+  <!-- EN: [PAWN_nameDef] has a naturally powerful immune system. [PAWN_pronoun] will gain immunity much faster than a normal person would, and can survive illnesses that would kill others. -->
+  <Immunity.degreeDatas.superimmune.description>{PAWN_gender ? يمتلك : تمتلك} [PAWN_nameDef] جهازاً مناعياً قوياً بالفطرة. {PAWN_gender ? يكتسب : تكتسب} [PAWN_pronoun] المناعة أسرع بكثير من الشخص العادي، ويمكنـ[PAWN_objective] النجاة من أمراض قد تقتل الآخرين.</Immunity.degreeDatas.superimmune.description>
+  <!-- EN: sickly -->
+  <Immunity.degreeDatas.sickly.label>معتل الصحة</Immunity.degreeDatas.sickly.label>
+  <!-- EN: sickly -->
+  <Immunity.degreeDatas.sickly.labelFemale>معتلة الصحة</Immunity.degreeDatas.sickly.labelFemale>
+  <!-- EN: [PAWN_nameDef] has an awful immune system. [PAWN_pronoun] gets sick more often than usual, frequently with illnesses that nobody in the colony has been afflicted by. -->
+  <Immunity.degreeDatas.sickly.description>جهاز [PAWN_nameDef] المناعي رديء للغاية. {PAWN_gender ? يمرض : تمرض} [PAWN_pronoun] أكثر من المعتاد، وغالباً بأمراض لم يصب بها أحد في المستعمرة.</Immunity.degreeDatas.sickly.description>
+  
+  <!-- EN: industrious -->
+  <Industriousness.degreeDatas.industrious.label>مجتهد</Industriousness.degreeDatas.industrious.label>
+  <!-- EN: industrious -->
+  <Industriousness.degreeDatas.industrious.labelFemale>مجتهدة</Industriousness.degreeDatas.industrious.labelFemale>
+  <!-- EN: [PAWN_nameDef] has an easy time staying on-task and focused, and gets things done much faster than the average person. -->
+  <Industriousness.degreeDatas.industrious.description>يسهل على [PAWN_nameDef] التركيز والبقاء في صلب المهمة، {PAWN_gender ? وينجز : وتنجز} أعمالـ[PAWN_possessive] أسرع بكثير من الشخص العادي.</Industriousness.degreeDatas.industrious.description>
+  <!-- EN: hard worker -->
+  <Industriousness.degreeDatas.hard_worker.label>مجد</Industriousness.degreeDatas.hard_worker.label>
+  <!-- EN: hard worker -->
+  <Industriousness.degreeDatas.hard_worker.labelFemale>مجدة</Industriousness.degreeDatas.hard_worker.labelFemale>
+  <!-- EN: [PAWN_nameDef] is a natural hard worker and will finish tasks faster than most. -->
+  <Industriousness.degreeDatas.hard_worker.description>[PAWN_nameDef] {PAWN_gender ? عامل مجد : عاملة مجدة} بالفطرة {PAWN_gender ? وسينهي : وستنهي} المهام أسرع من معظم الناس.</Industriousness.degreeDatas.hard_worker.description>
+  <!-- EN: lazy -->
+  <Industriousness.degreeDatas.lazy.label>كسول</Industriousness.degreeDatas.lazy.label>
+  <!-- EN: lazy -->
+  <Industriousness.degreeDatas.lazy.labelFemale>كسولة</Industriousness.degreeDatas.lazy.labelFemale>
+  <!-- EN: [PAWN_nameDef] is a little bit lazy. -->
+  <Industriousness.degreeDatas.lazy.description>[PAWN_nameDef] {PAWN_gender ? كسول : كسولة} بعض الشيء.</Industriousness.degreeDatas.lazy.description>
+  <!-- EN: slothful -->
+  <Industriousness.degreeDatas.slothful.label>خامل</Industriousness.degreeDatas.slothful.label>
+  <!-- EN: slothful -->
+  <Industriousness.degreeDatas.slothful.labelFemale>خاملة</Industriousness.degreeDatas.slothful.labelFemale>
+  <!-- EN: [PAWN_nameDef] loves idleness and hates anything productive. [PAWN_pronoun] moves slowly and rarely stays focused on a task. -->
+  <Industriousness.degreeDatas.slothful.description>{PAWN_gender ? يعشق : تعشق} [PAWN_nameDef] الخمول {PAWN_gender ? ويكره : وتكره} كل ما هو منتج. {PAWN_gender ? يتحرك : تتحرك} [PAWN_pronoun] ببطء ونادراً ما {PAWN_gender ? يبقى مركزاً : تبقى مركزة} على مهمة.</Industriousness.degreeDatas.slothful.description>
+  
+  <!-- EN: sanguine -->
+  <NaturalMood.degreeDatas.sanguine.label>متفائل بالفطرة</NaturalMood.degreeDatas.sanguine.label>
+  <!-- EN: sanguine -->
+  <NaturalMood.degreeDatas.sanguine.labelFemale>متفائلة بالفطرة</NaturalMood.degreeDatas.sanguine.labelFemale>
+  <!-- EN: [PAWN_nameDef] is just naturally upbeat about [PAWN_possessive] situation, pretty much all the time, no matter what it is. -->
+  <NaturalMood.degreeDatas.sanguine.description>[PAWN_nameDef] {PAWN_gender ? مبتهج : مبتهجة} بالفطرة تجاه وضعـ[PAWN_possessive]، في كل الأوقات تقريباً، مهما كان.</NaturalMood.degreeDatas.sanguine.description>
+  <!-- EN: optimist -->
+  <NaturalMood.degreeDatas.optimist.label>متفائل</NaturalMood.degreeDatas.optimist.label>
+  <!-- EN: optimist -->
+  <NaturalMood.degreeDatas.optimist.labelFemale>متفائلة</NaturalMood.degreeDatas.optimist.labelFemale>
+  <!-- EN: [PAWN_nameDef] is naturally optimistic about life. It's hard to get [PAWN_objective] down. -->
+  <NaturalMood.degreeDatas.optimist.description>[PAWN_nameDef] {PAWN_gender ? متفائل : متفائلة} بالحياة بشكل طبيعي. من الصعب إحباطـ[PAWN_objective].</NaturalMood.degreeDatas.optimist.description>
+  <!-- EN: pessimist -->
+  <NaturalMood.degreeDatas.pessimist.label>متشائم</NaturalMood.degreeDatas.pessimist.label>
+  <!-- EN: pessimist -->
+  <NaturalMood.degreeDatas.pessimist.labelFemale>متشائمة</NaturalMood.degreeDatas.pessimist.labelFemale>
+  <!-- EN: [PAWN_nameDef] tends to look on the bad side of life. -->
+  <NaturalMood.degreeDatas.pessimist.description>{PAWN_gender ? يميل : تميل} [PAWN_nameDef] إلى النظر للجانب السيء من الحياة.</NaturalMood.degreeDatas.pessimist.description>
+  <!-- EN: depressive -->
+  <NaturalMood.degreeDatas.depressive.label>مكتئب</NaturalMood.degreeDatas.depressive.label>
+  <!-- EN: depressive -->
+  <NaturalMood.degreeDatas.depressive.labelFemale>مكتئبة</NaturalMood.degreeDatas.depressive.labelFemale>
+  <!-- EN: [PAWN_nameDef] is perenially unhappy. [PAWN_pronoun] has trouble sustaining a good mood even when everything is fine. -->
+  <NaturalMood.degreeDatas.depressive.description>[PAWN_nameDef] {PAWN_gender ? تعيس : تعيسة} على الدوام. {PAWN_gender ? يجد : تجد} [PAWN_pronoun] صعوبة في الحفاظ على مزاج جيد حتى عندما يكون كل شيء على ما يرام.</NaturalMood.degreeDatas.depressive.description>
+  
+  <!-- EN: iron-willed -->
+  <Nerves.degreeDatas.ironwilled.label>حديدي الإرادة</Nerves.degreeDatas.ironwilled.label>
+  <!-- EN: iron-willed -->
+  <Nerves.degreeDatas.ironwilled.labelFemale>حديدية الإرادة</Nerves.degreeDatas.ironwilled.labelFemale>
+  <!-- EN: [PAWN_nameDef]'s will is an iron shield. [PAWN_pronoun] keeps going through thick and thin, when others broke down long before. -->
+  <Nerves.degreeDatas.ironwilled.description>إرادة [PAWN_nameDef] درع حديدي. {PAWN_gender ? يستمر : تستمر} [PAWN_pronoun] في العسر واليسر، بينما ينهار الآخرون قبله بزمن طويل.</Nerves.degreeDatas.ironwilled.description>
+  <!-- EN: steadfast -->
+  <Nerves.degreeDatas.steadfast.label>ثابت</Nerves.degreeDatas.steadfast.label>
+  <!-- EN: steadfast -->
+  <Nerves.degreeDatas.steadfast.labelFemale>ثابتة</Nerves.degreeDatas.steadfast.labelFemale>
+  <!-- EN: [PAWN_nameDef] is mentally tough and won't break down under stresses that would crack most people. -->
+  <Nerves.degreeDatas.steadfast.description>[PAWN_nameDef] {PAWN_gender ? صلب : صلبة} عقلياً {PAWN_gender ? ولن ينهار : ولن تنهار} تحت ضغوط قد تحطم معظم الناس.</Nerves.degreeDatas.steadfast.description>
+  <!-- EN: nervous -->
+  <Nerves.degreeDatas.nervous.label>متوتر</Nerves.degreeDatas.nervous.label>
+  <!-- EN: nervous -->
+  <Nerves.degreeDatas.nervous.labelFemale>متوترة</Nerves.degreeDatas.nervous.labelFemale>
+  <!-- EN: [PAWN_nameDef] tends to crack under pressure. -->
+  <Nerves.degreeDatas.nervous.description>{PAWN_gender ? يميل : تميل} [PAWN_nameDef] إلى الانكسار تحت الضغط.</Nerves.degreeDatas.nervous.description>
+  <!-- EN: volatile -->
+  <Nerves.degreeDatas.volatile.label>متقلب</Nerves.degreeDatas.volatile.label>
+  <!-- EN: volatile -->
+  <Nerves.degreeDatas.volatile.labelFemale>متقلبة</Nerves.degreeDatas.volatile.labelFemale>
+  <!-- EN: [PAWN_nameDef] is on a hair-trigger all the time. [PAWN_pronoun] is the first to break in any tough situation. -->
+  <Nerves.degreeDatas.volatile.description>[PAWN_nameDef] في حالة انفجار دائم طوال الوقت. {PAWN_gender ? يكون : تكون} [PAWN_pronoun] {PAWN_gender ? أول من ينهار : أولى من تنهار} في أي موقف صعب.</Nerves.degreeDatas.volatile.description>
+  
+  <!-- EN: neurotic -->
+  <Neurotic.degreeDatas.neurotic.label>عصابي</Neurotic.degreeDatas.neurotic.label>
+  <!-- EN: neurotic -->
+  <Neurotic.degreeDatas.neurotic.labelFemale>عصابية</Neurotic.degreeDatas.neurotic.labelFemale>
+  <!-- EN: [PAWN_nameDef] likes to have things squared away. [PAWN_pronoun] will work harder than most to attain this state of affairs, but [PAWN_possessive] nerves can get the better of [PAWN_objective]. -->
+  <Neurotic.degreeDatas.neurotic.description>{PAWN_gender ? يفضل : تفضل} [PAWN_nameDef] أن تكون الأمور منظمة ومرتبة. {PAWN_gender ? سيعمل : ستعمل} [PAWN_pronoun] بجهد أكبر من معظم الناس لتحقيق ذلك، لكن أعصابـ[PAWN_possessive] قد تتمكن منـ[PAWN_objective].</Neurotic.degreeDatas.neurotic.description>
+  <!-- EN: very neurotic -->
+  <Neurotic.degreeDatas.very_neurotic.label>شديد العصابية</Neurotic.degreeDatas.very_neurotic.label>
+  <!-- EN: very neurotic -->
+  <Neurotic.degreeDatas.very_neurotic.labelFemale>شديدة العصابية</Neurotic.degreeDatas.very_neurotic.labelFemale>
+  <!-- EN: [PAWN_nameDef] feels constantly nervous about everything that has to get done. [PAWN_pronoun] will work extremely hard to attain this state of affairs, but [PAWN_possessive] nerves can easily get the better of [PAWN_objective]. -->
+  <Neurotic.degreeDatas.very_neurotic.description>{PAWN_gender ? يشعر : تشعر} [PAWN_nameDef] بتوتر دائم حيال كل ما ينبغي إنجازه. {PAWN_gender ? سيعمل : ستعمل} [PAWN_pronoun] بجهد استثنائي لتحقيق ذلك، لكن أعصابـ[PAWN_possessive] قادرة بسهولة على التغلب عليـ[PAWN_objective].</Neurotic.degreeDatas.very_neurotic.description>
+  
+  <!-- EN: psychically hypersensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>فائق الحساسية النفسية</PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>
+  <!-- EN: psychically hypersensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_hypersensitive.labelFemale>فائقة الحساسية النفسية</PsychicSensitivity.degreeDatas.psychically_hypersensitive.labelFemale>
+  <!-- EN: [PAWN_nameDef]'s mind is like a psychic tuning fork. [PAWN_pronoun] is extremely sensitive to psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>عقل [PAWN_nameDef] مثل شوكة رنانة نفسية. [PAWN_pronoun] {PAWN_gender ? حساس : حساسة} للغاية للظواهر النفسية.</PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>
+  <!-- EN: psychically sensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_sensitive.label>حساس نفسياً</PsychicSensitivity.degreeDatas.psychically_sensitive.label>
+  <!-- EN: psychically sensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_sensitive.labelFemale>حساسة نفسياً</PsychicSensitivity.degreeDatas.psychically_sensitive.labelFemale>
+  <!-- EN: [PAWN_nameDef]'s mind is unusually sensitive to psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_sensitive.description>عقل [PAWN_nameDef] حساس على نحو غير عادي للظواهر النفسية.</PsychicSensitivity.degreeDatas.psychically_sensitive.description>
+  <!-- EN: psychically dull -->
+  <PsychicSensitivity.degreeDatas.psychically_dull.label>متبلد نفسياً</PsychicSensitivity.degreeDatas.psychically_dull.label>
+  <!-- EN: psychically dull -->
+  <PsychicSensitivity.degreeDatas.psychically_dull.labelFemale>متبلدة نفسياً</PsychicSensitivity.degreeDatas.psychically_dull.labelFemale>
+  <!-- EN: [PAWN_nameDef]'s mind is psychically out of tune with others. [PAWN_pronoun] isn't as affected by psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_dull.description>عقل [PAWN_nameDef] غير متناغم نفسياً مع الآخرين. [PAWN_pronoun] {PAWN_gender ? ليس : ليست} عرضة للظواهر النفسية بنفس القدر.</PsychicSensitivity.degreeDatas.psychically_dull.description>
+  <!-- EN: psychically deaf -->
+  <PsychicSensitivity.degreeDatas.psychically_deaf.label>أصم نفسياً</PsychicSensitivity.degreeDatas.psychically_deaf.label>
+  <!-- EN: psychically deaf -->
+  <PsychicSensitivity.degreeDatas.psychically_deaf.labelFemale>صمّاء نفسياً</PsychicSensitivity.degreeDatas.psychically_deaf.labelFemale>
+  <!-- EN: [PAWN_nameDef]'s mind works on a psychic frequency different from everyone else. [PAWN_pronoun] just isn't affected by psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_deaf.description>عقل [PAWN_nameDef] يعمل بتردد نفسي مختلف عن أي شخص آخر. [PAWN_pronoun] ببساطة {PAWN_gender ? لا يتأثر : لا تتأثر} بالظواهر النفسية.</PsychicSensitivity.degreeDatas.psychically_deaf.description>
+  
+  <!-- EN: careful shooter -->
+  <ShootingAccuracy.degreeDatas.careful_shooter.label>رامٍ حذر</ShootingAccuracy.degreeDatas.careful_shooter.label>
+  <!-- EN: careful shooter -->
+  <ShootingAccuracy.degreeDatas.careful_shooter.labelFemale>رامية حذرة</ShootingAccuracy.degreeDatas.careful_shooter.labelFemale>
+  <!-- EN: [PAWN_nameDef] takes more time to aim when shooting. [PAWN_pronoun] shoots less often than others, but with more accuracy. -->
+  <ShootingAccuracy.degreeDatas.careful_shooter.description>{PAWN_gender ? يستغرق : تستغرق} [PAWN_nameDef] وقتاً أطول في التصويب عند إطلاق النار. {PAWN_gender ? يطلق : تطلق} [PAWN_pronoun] النار مرات أقل من الآخرين، لكن بدقة أكبر.</ShootingAccuracy.degreeDatas.careful_shooter.description>
+  <!-- EN: trigger-happy -->
+  <ShootingAccuracy.degreeDatas.triggerhappy.label>متحمس للزناد</ShootingAccuracy.degreeDatas.triggerhappy.label>
+  <!-- EN: trigger-happy -->
+  <ShootingAccuracy.degreeDatas.triggerhappy.labelFemale>متحمسة للزناد</ShootingAccuracy.degreeDatas.triggerhappy.labelFemale>
+  <!-- EN: Pew! Pew! Pew! [PAWN_nameDef] just likes pulling the trigger. [PAWN_pronoun] shoots faster than others, but less accurately. -->
+  <ShootingAccuracy.degreeDatas.triggerhappy.description>بيب! بيب! بيب! [PAWN_nameDef] {PAWN_gender ? يحب : تحب} فقط ضغط الزناد. {PAWN_gender ? يطلق : تطلق} [PAWN_pronoun] النار أسرع من الآخرين، لكن بدقة أقل.</ShootingAccuracy.degreeDatas.triggerhappy.description>
+  
+  <!-- EN: slowpoke -->
+  <SpeedOffset.degreeDatas.slowpoke.label>بطيء الحركة</SpeedOffset.degreeDatas.slowpoke.label>
+  <!-- EN: slowpoke -->
+  <SpeedOffset.degreeDatas.slowpoke.labelFemale>بطيئة الحركة</SpeedOffset.degreeDatas.slowpoke.labelFemale>
+  <!-- EN: [PAWN_nameDef] is always falling behind the group whenever [PAWN_pronoun] goes anywhere. -->
+  <SpeedOffset.degreeDatas.slowpoke.description>دائماً ما {PAWN_gender ? يتخلف : تتخلف} [PAWN_nameDef] عن المجموعة أينما {PAWN_gender ? يذهب : تذهب} [PAWN_pronoun].</SpeedOffset.degreeDatas.slowpoke.description>
+  <!-- EN: fast walker -->
+  <SpeedOffset.degreeDatas.fast_walker.label>سريع المشي</SpeedOffset.degreeDatas.fast_walker.label>
+  <!-- EN: fast walker -->
+  <SpeedOffset.degreeDatas.fast_walker.labelFemale>سريعة المشي</SpeedOffset.degreeDatas.fast_walker.labelFemale>
+  <!-- EN: [PAWN_nameDef] likes to be where [PAWN_pronoun]'s going. [PAWN_pronoun] walks quicker than most people. -->
+  <SpeedOffset.degreeDatas.fast_walker.description>{PAWN_gender ? يحب : تحب} [PAWN_nameDef] {PAWN_gender ? أن يكون : أن تكون} في المكان الذي {PAWN_gender ? يقصده : تقصده} [PAWN_pronoun]. {PAWN_gender ? يمشي : تمشي} [PAWN_pronoun] أسرع من معظم الناس.</SpeedOffset.degreeDatas.fast_walker.description>
+  <!-- EN: jogger -->
+  <SpeedOffset.degreeDatas.jogger.label>عَدّاء</SpeedOffset.degreeDatas.jogger.label>
+  <!-- EN: jogger -->
+  <SpeedOffset.degreeDatas.jogger.labelFemale>عَدّاءة</SpeedOffset.degreeDatas.jogger.labelFemale>
+  <!-- EN: [PAWN_nameDef] always moves with a sense of urgency - so much so that others often fail to keep up. -->
+  <SpeedOffset.degreeDatas.jogger.description>{PAWN_gender ? يتحرك : تتحرك} [PAWN_nameDef] دائماً بشعور من العجلة - لدرجة أن الآخرين يعجزون غالباً عن مجاراتـ[PAWN_objective].</SpeedOffset.degreeDatas.jogger.description>
+  
+</LanguageData>

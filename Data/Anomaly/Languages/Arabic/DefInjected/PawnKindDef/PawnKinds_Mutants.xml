@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ghoul -->
+  <Ghoul.label>غول</Ghoul.label>
+  <Ghoul.labelPlural>غيلان</Ghoul.labelPlural>
+  
+  <!-- EN: gorehulk -->
+  <ShamblerGorehulk.label>عملاق الأحشاء</ShamblerGorehulk.label>
+  <ShamblerGorehulk.labelPlural>عمالقة الأحشاء</ShamblerGorehulk.labelPlural>
+  
+  <!-- EN: shambler soldier -->
+  <ShamblerSoldier.label>جندي مترنح</ShamblerSoldier.label>
+  <ShamblerSoldier.labelPlural>جنود مترنحون</ShamblerSoldier.labelPlural>
+  
+  <!-- EN: shambler swarmer -->
+  <ShamblerSwarmer.label>مترنح السرب</ShamblerSwarmer.label>
+  <ShamblerSwarmer.labelPlural>مترنحو السرب</ShamblerSwarmer.labelPlural>
+  
+</LanguageData>

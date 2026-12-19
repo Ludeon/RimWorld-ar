@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: An abandoned orbital platform containing valuable resources. -->
+  <Opportunity_AbandonedPlatform.description>منصة مدارية مهجورة تحتوي على موارد قيمة.</Opportunity_AbandonedPlatform.description>
+  
+  <!-- EN: An orbital platform used to produce mechanoids, controlled by a distant mechhive. -->
+  <Opportunity_MechanoidPlatform.description>منصة مدارية تستخدم لإنتاج الميكانويدات، تتحكم بها خلية ميكانويدات بعيدة.</Opportunity_MechanoidPlatform.description>
+  
+  <!-- EN: The wreckage of an orbital platform containing valuable resources. These wrecks are commonly guarded by orbital pirates. -->
+  <Opportunity_OrbitalWreck.description>حطام منصة مدارية يحتوي على موارد قيّمة. وغالباً ما يحرس قراصنة مداريون مثل هذا الحطام.</Opportunity_OrbitalWreck.description>
+  
+  <!-- EN: survey site -->
+  <Opportunity_SurveySite.label>موقع استطلاع</Opportunity_SurveySite.label>
+  <!-- EN: The site of a remote surveying operation. -->
+  <Opportunity_SurveySite.description>موقع عملية استطلاع نائية.</Opportunity_SurveySite.description>
+  
+  <!-- EN: An unmanned satellite incapable of supporting life. Satellites serve a wide variety of purposes, from power collection to weapons platforms. -->
+  <OpportunitySite_Satellite.description>قمر صناعي غير مأهول وعاجز عن دعم الحياة. وتؤدي الأقمار الصناعية أغراضاً متنوعة، من جمع الطاقة إلى العمل كمنصات أسلحة.</OpportunitySite_Satellite.description>
+  
+</LanguageData>

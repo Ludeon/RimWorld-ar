@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: large mech gestator -->
+  <LargeMechGestator.label>حاضنة الميكانويدات الكبيرة</LargeMechGestator.label>
+  <!-- EN: A tank of mechanite-rich fluid with support tubes for feeding in materials and nutrients. Mechanitors can use it to produce new mechanoids or to resurrect dead mechanoids. This tier of mech gestator is capable of generating medium, heavy, and ultraheavy mechs.\n\nThe process uses harsh chemicals which are stored in toxic wastepacks. Haulers must remove the wastepacks from time to time. -->
+  <LargeMechGestator.description>خزان مملوء بسائل غني بالميكانيتات، مزوّد بأنابيب دعم لتغذيته بالمواد والمغذيات. يستطيع الميكانيتوريون استخدامه لإنتاج ميكانويدات جديدة أو لإحياء الميكانويدات الميتة. وهذا المستوى من حاضنة الميكانويدات قادر على توليد الميكانويدات المتوسطة والثقيلة والبالغة الثقل.\n\nتعتمد العملية على مواد كيميائية قاسية تُخزَّن في حزم النفايات السامة، ويجب على الناقلين إزالة هذه الحزم من وقت لآخر.</LargeMechGestator.description>
+  
+  <!-- EN: mech gestator -->
+  <MechGestator.label>حاضنة الميكانويدات</MechGestator.label>
+  <!-- EN: A tank of mechanite-rich fluid with support tubes for feeding in materials and nutrients. Mechanitors can use it to produce new mechanoids or to resurrect dead mechanoids. This basic type of mech gestator is only capable of generating light-weight mechs.\n\nThe process uses harsh chemicals which are stored in toxic wastepacks. Haulers must remove the wastepacks from time to time. -->
+  <MechGestator.description>خزان مملوء بسائل غني بالميكانيتات، مزوّد بأنابيب دعم لتغذيته بالمواد والمغذيات. يستطيع الميكانيتوريون استخدامه لإنتاج ميكانويدات جديدة أو لإحياء الميكانويدات الميتة. وهذا النوع الأساسي من حاضنة الميكانويدات قادر على توليد الميكانويدات الخفيفة وحدها.\n\nتعتمد العملية على مواد كيميائية قاسية تُخزَّن في حزم النفايات السامة، ويجب على الناقلين إزالة هذه الحزم من وقت لآخر.</MechGestator.description>
+  
+  <!-- EN: subcore encoder -->
+  <SubcoreEncoder.label>مشفر النواة الفرعية</SubcoreEncoder.label>
+  <!-- EN: A work station where a mechanitor can produce basic-tier subcores. Subcores are the brains of mechanoids, and one is required to produce any mechanoid. Basic subcores can only be used in simple basic-tier mechs.\n\nHigher tier subcores can be created by building a subcore softscanner or a subcore ripscanner. -->
+  <SubcoreEncoder.description>محطة عمل يستطيع الميكانيتور فيها إنتاج نوى فرعية من المستوى الأساسي. النوى الفرعية هي أدمغة الميكانويدات، ويلزم واحدة منها لإنتاج أي ميكانويد. ولا يمكن استخدام النوى الفرعية الأساسية إلا في الميكانويدات البسيطة من المستوى الأساسي.\n\nويمكن إنتاج نوى فرعية من مستويات أعلى ببناء ماسح النواة الفرعية الناعم أو ماسح النواة الفرعية الممزق.</SubcoreEncoder.description>
+  
+  <!-- EN: subcore ripscanner -->
+  <SubcoreRipscanner.label>ماسح النواة الفرعية الممزق</SubcoreRipscanner.label>
+  <!-- EN: A pod with thousands of tissue probe injectors and an ultra-high-power vaporizing brain scanner. Once a person is inserted, the device will insert the probes into their body through the skin while the ripscanner chews through the brain, reading the reflected radiation and destroying the brain in the process. Ripscanning the mind generates a neuro-psychic pattern that the scanner can analog-transfer to a new high-tier mechanoid subcore.\n\nSubcores are mechanoid brains and producing any mechanoid requires one. High-tier subcores produced by this ripscanner can only power high-tier mechanoids. -->
+  <SubcoreRipscanner.description>كبسولة تضم آلاف حاقنات مجسات الأنسجة وماسحاً دماغياً مبخِّراً فائق القدرة. وحالما يُدخَل شخص إليها، يغرس الجهاز المجسات في جسمه عبر الجلد بينما يلتهم الماسح الممزق دماغه، قارئاً الإشعاع المنعكس ومدمراً الدماغ أثناء ذلك. ويولّد مسح العقل بهذه الطريقة نمطاً عصبياً نفسياً يستطيع الماسح نقله نقلاً تماثلياً إلى نواة فرعية جديدة لميكانويد عالي المستوى.\n\nالنوى الفرعية هي أدمغة الميكانويدات، ويلزم واحدة منها لإنتاج أي ميكانويد. ولا تستطيع النوى الفرعية عالية المستوى التي ينتجها هذا الماسح الممزق إلا تشغيل الميكانويدات عالية المستوى.</SubcoreRipscanner.description>
+  
+  <!-- EN: subcore softscanner -->
+  <SubcoreSoftscanner.label>ماسح النواة الفرعية الناعم</SubcoreSoftscanner.label>
+  <!-- EN: A pod with thousands of tiny tissue probes and a high-energy brain scanner. Once a person is inserted, the system uses the probes and scanner to sense a neuro-psychic pattern that it can analog-transfer to a new standard-tier mechanoid subcore. The person will be left temporarily sick, but unharmed.\n\nSubcores are mechanoid brains and producing any mechanoid requires one. Standard-tier subcores produced by this softscanner can only power standard-tier mechanoids.\n\nHigher tier subcores can be created by building a subcore ripscanner. -->
+  <SubcoreSoftscanner.description>كبسولة تضم آلاف مجسات الأنسجة الدقيقة وماسحاً دماغياً عالي الطاقة. وحالما يُدخَل شخص إليها، يستخدم النظام المجسات والماسح لاستشعار نمط عصبي نفسي يستطيع نقله نقلاً تماثلياً إلى نواة فرعية جديدة لميكانويد من المستوى القياسي. ويبقى الشخص مريضاً بصورة مؤقتة، لكنه لا يتعرض لأذى.\n\nالنوى الفرعية هي أدمغة الميكانويدات، ويلزم واحدة منها لإنتاج أي ميكانويد. ولا تستطيع النوى الفرعية من المستوى القياسي التي ينتجها هذا الماسح الناعم إلا تشغيل الميكانويدات من المستوى القياسي.\n\nويمكن إنتاج نوى فرعية من مستوى أعلى ببناء ماسح النواة الفرعية الممزق.</SubcoreSoftscanner.description>
+  
+</LanguageData>

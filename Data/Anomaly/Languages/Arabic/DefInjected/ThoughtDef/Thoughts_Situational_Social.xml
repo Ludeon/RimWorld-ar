@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ghoul -->
+  <GhoulNegative.stages.ghoul.label>غول</GhoulNegative.stages.ghoul.label>
+  
+  <!-- EN: ghoul -->
+  <GhoulPositive.stages.ghoul.label>غول</GhoulPositive.stages.ghoul.label>
+  
+  <!-- EN: joyous -->
+  <Joyous.stages.joyous.label>{PAWN_gender ? مبتهج : مبتهجة}</Joyous.stages.joyous.label>
+  
+  <!-- EN: unsettling conversation -->
+  <SpokeToDisturbing.stages.unsettling_conversation.label>محادثة مزعجة</SpokeToDisturbing.stages.unsettling_conversation.label>
+  
+</LanguageData>

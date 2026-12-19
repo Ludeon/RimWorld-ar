@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
+  <RecipeRequiresMechanitor>تتطلب الوصفة {0} ميكانيتوراً لتنفيذها. وبما أنه لا يوجد ميكانيتور بين مستعمريك، فلن ينفذ أحد هذه الفاتورة.</RecipeRequiresMechanitor>
+
+  <!-- EN: genepacks -->
+  <GenepackPlural>حزم مورثات</GenepackPlural>
+  <!-- EN: Traits develop later during childhood -->
+  <TraitsDevelopLaterBaby>تتطور السمات لاحقاً خلال الطفولة</TraitsDevelopLaterBaby>
+  <!-- EN: Skills develop later during childhood -->
+  <SkillsDevelopLaterBaby>تتطور المهارات لاحقاً خلال الطفولة</SkillsDevelopLaterBaby>
+  <!-- EN: Genes -->
+  <TabGenes>المورثات</TabGenes>
+
+  <!-- EN: View genes -->
+  <ViewGenes>عرض المورثات</ViewGenes>
+  <!-- EN: Click to view {PAWN_nameDef}'s genes. -->
+  <ViewGenesDesc>انقر لعرض مورثات {PAWN_nameDef}.</ViewGenesDesc>
+
+  <!-- Feeding tab (human babies) -->
+  <!-- EN: Feeding -->
+  <TabFeeding>التغذية</TabFeeding>
+  <!-- EN: Auto feed settings -->
+  <AutofeedSectionHeader>إعدادات التغذية التلقائية</AutofeedSectionHeader>
+  <!-- EN: never -->
+  <AutofeedModeNever>أبداً</AutofeedModeNever>
+  <!-- EN: childcare -->
+  <AutofeedModeChildcare>رعاية الأطفال</AutofeedModeChildcare>
+  <!-- EN: urgent -->
+  <AutofeedModeUrgent>عاجل</AutofeedModeUrgent>
+  <!-- EN: Nobody can feed this baby. -->
+  <AutofeedNone>لا يستطيع أحد إطعام هذا الرضيع.</AutofeedNone>
+  <!-- EN: {FEEDER_nameDef} will not automatically feed {BABY_nameDef}. -->
+  <AutofeedModeTooltipNever>{FEEDER_nameDef} لن {FEEDER_gender ? يطعم : تطعم} {BABY_nameDef} تلقائياً.</AutofeedModeTooltipNever>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} as childcare work. -->
+  <AutofeedModeTooltipChildcare>{FEEDER_nameDef} {FEEDER_gender ? سيطعم : ستطعم} {BABY_nameDef} ضمن عمل رعاية الأطفال.</AutofeedModeTooltipChildcare>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} day or night, even if {FEEDER_nameDef} is not assigned to childcare or is incapable of childcare. -->
+  <AutofeedModeTooltipUrgent>{FEEDER_nameDef} {FEEDER_gender ? سيطعم : ستطعم} {BABY_nameDef} ليلاً أو نهاراً، حتى لو لم {FEEDER_gender ? يكن : تكن} {FEEDER_nameDef} {FEEDER_gender ? مكلفاً : مكلفة} برعاية الأطفال أو {FEEDER_gender ? كان : كانت} غير {FEEDER_gender ? قادر : قادرة} عليها.</AutofeedModeTooltipUrgent>
+  <!-- EN: Consumable foods -->
+  <BabyFoodConsumables>الأطعمة القابلة للتناول</BabyFoodConsumables>
+
+  <!-- Social tab (human babies) -->
+  <!-- EN: ideoligion exposure -->
+  <IdeoExposureSectionHeader>التعرض للعقائد</IdeoExposureSectionHeader>
+  <!-- EN: {BABY_labelShort} has not been exposed to any ideoligions yet. -->
+  <IdeoExposureNoExposure>{BABY_labelShort} لم يتعرض لأي عقيدة بعد.</IdeoExposureNoExposure>
+  <!-- EN: {BABY_pronoun} can be exposed to ideoligions by interacting with followers of an ideoligion. These interactions include being breastfed, carried, played with, and more. At the age of {CHILDAGE} {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to. -->
+  <IdeoExposureNoExposureDetail>يمكن أن {BABY_gender ? يتعرض : تتعرض} {BABY_pronoun} للعقائد من خلال التفاعل مع أتباع إحدى العقائد. تشمل هذه التفاعلات الرضاعة والحمل واللعب وغيرها. وعند بلوغ سن {CHILDAGE}، {BABY_gender ? سينضم : ستنضم} {BABY_labelShort} إلى إحدى العقائد التي {BABY_gender ? تعرض : تعرضت} لها {BABY_pronoun}.</IdeoExposureNoExposureDetail>
+  <!-- EN: {BABY_labelShort} is {PERCENT} likely to join the ideoligion {IDEO_name}. -->
+  <IdeoExposurePointsTooltipJoinLikelihood>من المحتمل بنسبة {PERCENT} أن ينضم {BABY_labelShort} إلى عقيدة {IDEO_name}.</IdeoExposurePointsTooltipJoinLikelihood>
+  <!-- EN: As {BABY_labelShort} interacts with followers of an ideoligion {BABY_pronoun} becomes more likely to join that ideoligion. {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to at the age of {CHILDAGE}. -->
+  <IdeoExposurePointsTooltipJoinDescription>كلما {BABY_gender ? تفاعل : تفاعلت} {BABY_labelShort} مع أتباع عقيدة ما، زاد احتمال انضمام {BABY_pronoun} إليها. وفي سن {CHILDAGE}، {BABY_gender ? سينضم : ستنضم} {BABY_labelShort} إلى إحدى العقائد التي {BABY_gender ? تعرض : تعرضت} لها {BABY_pronoun}.</IdeoExposurePointsTooltipJoinDescription>
+  <!-- EN: Ideoligion exposure is measured by exposure points. Interactions like being breastfed, carried, or played with will cause {BABY_labelShort} to gain exposure points for the ideoligions followed by those {BABY_pronoun} interacts with. -->
+  <IdeoExposurePointsTooltipExposureDescription>يُقاس التعرض للعقائد بنقاط التعرض. التفاعلات مثل الرضاعة والحمل واللعب ستجعل {BABY_labelShort} {BABY_gender ? يكتسب : تكتسب} نقاط تعرض للعقائد التي يتبعها الأشخاص الذين {BABY_gender ? يتفاعل : تتفاعل} معهم {BABY_pronoun}.</IdeoExposurePointsTooltipExposureDescription>
+  <!-- EN: {IDEO_name} exposure points -->
+  <IdeoExposurePointsTooltipIdeoExposure>نقاط التعرض لعقيدة {IDEO_name}</IdeoExposurePointsTooltipIdeoExposure>
+  <!-- EN: Total exposure points -->
+  <IdeoExposurePointsTooltipTotalExposure>إجمالي نقاط التعرض</IdeoExposurePointsTooltipTotalExposure>
+
+  <!-- Social tab (romance) -->
+  <!-- EN: Romance -->
+  <TryRomanceButtonLabel>مغازلة</TryRomanceButtonLabel>
+  <!-- EN: Nobody for {0_labelShort} to romance. -->
+  <TryRomanceNoOptsMessage>لا يوجد أحد يمكن لـ{0_labelShort} مغازلته.</TryRomanceNoOptsMessage>
+  <!-- EN: unreachable -->
+  <CantRomanceTargetUnreachable>لا يمكن الوصول إليه</CantRomanceTargetUnreachable>
+  <!-- EN: sleeping -->
+  <CantRomanceTargetSleeping>نائم</CantRomanceTargetSleeping>
+  <!-- EN: incapacitated -->
+  <CantRomanceTargetDowned>عاجز</CantRomanceTargetDowned>
+  <!-- EN: drafted -->
+  <CantRomanceTargetDrafted>مجند</CantRomanceTargetDrafted>
+  <!-- EN: mental break -->
+  <CantRomanceTargetMentalState>انهيار عقلي</CantRomanceTargetMentalState>
+  <!-- EN: incestuous -->
+  <CantRomanceTargetIncest>سفاح القربى</CantRomanceTargetIncest>
+  <!-- EN: low opinion -->
+  <CantRomanceTargetOpinion>رأي منخفض</CantRomanceTargetOpinion>
+  <!-- EN: incompatible orientation -->
+  <CantRomanceTargetSexuality>توجه غير متوافق</CantRomanceTargetSexuality>
+  <!-- EN: prisoner -->
+  <CantRomanceTargetPrisoner>سجين</CantRomanceTargetPrisoner>
+  <!-- EN: too young -->
+  <CantRomanceTargetYoung>صغير جداً</CantRomanceTargetYoung>
+  <!-- EN: zero chance -->
+  <CantRomanceTargetZeroChance>فرصة معدومة</CantRomanceTargetZeroChance>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a prisoner. -->
+  <CantRomanceInitiateMessagePrisoner>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} رهن الاعتقال.</CantRomanceInitiateMessagePrisoner>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a slave. -->
+  <CantRomanceInitiateMessageSlave>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} في العبودية.</CantRomanceInitiateMessageSlave>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} has the asexual trait. -->
+  <CantRomanceInitiateMessageAsexual>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} {0_gender ? يحمل : تحمل} سمة اللاجنسية.</CantRomanceInitiateMessageAsexual>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is incapacitated. -->
+  <CantRomanceInitiateMessageDowned>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} في حالة عجز.</CantRomanceInitiateMessageDowned>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is drafted. -->
+  <CantRomanceInitiateMessageDrafted>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} في وضع التجنيد.</CantRomanceInitiateMessageDrafted>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is in an unfit mental state. -->
+  <CantRomanceInitiateMessageMentalState>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} في حالة عقلية غير مناسبة.</CantRomanceInitiateMessageMentalState>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is unable to speak. -->
+  <CantRomanceInitiateMessageTalk>لا يمكن لـ{0_labelShort} محاولة المغازلة لأن {0_pronoun} لا {0_gender ? يستطيع : تستطيع} الكلام.</CantRomanceInitiateMessageTalk>
+  <!-- EN: {0_labelShort} tried romancing recently and must wait {1} until trying again. -->
+  <CantRomanceInitiateMessageCooldown>{0_labelShort} {0_gender ? حاول : حاولت} المغازلة مؤخراً، ويجب {0_gender ? عليه : عليها} الانتظار {1} قبل المحاولة مجدداً.</CantRomanceInitiateMessageCooldown>
+  <!-- EN: {0_labelShort}'s attempt to romance {1_labelShort} was unsuccessful. -->
+  <TryRomanceFailedMessage>محاولة {0_labelShort} لمغازلة {1_labelShort} لم تنجح.</TryRomanceFailedMessage>
+  <!-- EN: Having {INITIATOR_nameDef} romance {TARGET_nameDef} could sow resentment among existing partners, lead to breakups, and cause altercations. -->
+  <RomanceExistingRelationshipWarning>قد يؤدي قيام {INITIATOR_nameDef} بمغازلة {TARGET_nameDef} إلى إثارة الاستياء بين الشركاء الحاليين، وحدوث انفصالات، واندلاع مشاحنات.</RomanceExistingRelationshipWarning>
+  <!-- EN: Romance chance -->
+  <RomanceChance>فرصة المغازلة</RomanceChance>
+  <!-- EN: already {PAWN_nameDef}'s {RELATION} -->
+  <RomanceChanceExistingRelation>{RELATION} لـ{PAWN_nameDef} بالفعل</RomanceChanceExistingRelation>
+  <!-- EN: Cannot romance -->
+  <RomanceChanceCant>لا يمكن المغازلة</RomanceChanceCant>
+  <!-- EN: Relative age -->
+  <RomanceChanceAgeFactor>فرق العمر</RomanceChanceAgeFactor>
+  <!-- EN: Beauty -->
+  <RomanceChanceBeautyFactor>الجمال</RomanceChanceBeautyFactor>
+  <!-- EN: Opinion -->
+  <RomanceChanceOpinionFactor>الرأي</RomanceChanceOpinionFactor>
+  <!-- EN: Opinion of partner -->
+  <RomanceChancePartnerFactor>رأي الشريك</RomanceChancePartnerFactor>
+  <!-- EN: {0_labelShort} was unable to romance {1_labelShort} -->
+  <RomanceFailedUnexpected>لم {0_gender ? يتمكن : تتمكن} {0_labelShort} من مغازلة {1_labelShort}</RomanceFailedUnexpected>
+  <!-- EN: {0_nameDef} is already in a relationship. -->
+  <RomanceWarningMonogamous>{0_nameDef} في علاقة بالفعل.</RomanceWarningMonogamous>
+  <!-- EN: {0_nameDef} already has {1} partners. -->
+  <RomanceWarningPolygamous>لدى {0_nameDef} بالفعل {1} شركاء.</RomanceWarningPolygamous>
+
+  <!-- Guest tab (prisoners) -->
+  <!-- EN: Genes -->
+  <FactorForGenes>المورثات</FactorForGenes>
+  <!-- EN: Prison breaking is disabled by {GENE_label} gene. -->
+  <PrisonBreakingDisabledDueToGene>الهروب من السجن معطّل بسبب مورثة {GENE_label}.</PrisonBreakingDisabledDueToGene>
+
+</LanguageData>

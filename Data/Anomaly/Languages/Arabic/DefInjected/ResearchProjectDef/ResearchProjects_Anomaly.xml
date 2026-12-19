@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: advanced psychic rituals -->
+  <AdvancedPsychicRituals.label>طقوس نفسية متقدمة</AdvancedPsychicRituals.label>
+  <!-- EN: Perform advanced psychic rituals. -->
+  <AdvancedPsychicRituals.description>أداء طقوس نفسية متقدمة.</AdvancedPsychicRituals.description>
+  <!-- EN:
+    <li>subject->advanced psychic rituals</li>
+    <li>subject_story->was brought into a cult circle</li>
+    <li>subject_story->encountered an exiled cult master, who happily boasted about his secrets</li>
+    <li>subject_story->deepened [ANYPAWN_possessive] understanding of ritual sacrifice</li>
+    <li>subject_story->was appointed professor of psychic history at the University of Ix</li>
+    <li>subject_gerund->performing advanced psychic rituals</li>
+  -->
+  <AdvancedPsychicRituals.generalRules.rulesStrings>
+    <li>subject->طقوس نفسية متقدمة</li>
+    <li>subject_story->{ANYPAWN_gender ? أُدخل : أُدخلت} إلى حلقة طائفة</li>
+    <li>subject_story->{ANYPAWN_gender ? التقى : التقت} بزعيم طائفة منفي تباهى بأسراره بسعادة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمّق : عمّقت} فهمـ[ANYPAWN_possessive] للتضحية الطقسية</li>
+    <li>subject_story->{ANYPAWN_gender ? عُيّن أستاذاً : عُيّنت أستاذةً} للتاريخ النفسي في جامعة إكس</li>
+    <li>subject_gerund->أداء طقوس نفسية متقدمة</li>
+ </AdvancedPsychicRituals.generalRules.rulesStrings>
+  
+  <!-- EN: atmospheric heater -->
+  <AtmosphericHeater.label>مدفأة جوية</AtmosphericHeater.label>
+  <!-- EN: Build bioferrite-powered heaters that produce enough heat to warm an entire region. -->
+  <AtmosphericHeater.description>بناء مدافئ تعمل بالبايوفيرايت تنتج حرارة كافية لتدفئة منطقة بأكملها.</AtmosphericHeater.description>
+  <!-- EN:
+    <li>subject->bioferrite heating</li>
+    <li>subject_story->upgraded archaic geothermal plants</li>
+    <li>subject_story->studied the heat output of biometals</li>
+    <li>subject_story->researched the impossible capacity of archotech energy storage</li>
+    <li>subject_story->examined the hypocaust systems on densely occupied iceworlds</li>
+    <li>subject_gerund->heating with bioferrite</li>
+    <li>subject_gerund->constructing bioferrite-fueled heaters</li>
+  -->
+  <AtmosphericHeater.generalRules.rulesStrings>
+    <li>subject->التسخين بالبايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} محطات حرارية أرضية قديمة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحرارة الصادرة عن المعادن الحيوية</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في السعة المستحيلة لتخزين الطاقة بتقنية الآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? فحص : فحصت} أنظمة التدفئة الأرضية في العوالم الجليدية الكثيفة السكان</li>
+    <li>subject_gerund->التدفئة بالبايوفيرايت</li>
+    <li>subject_gerund->بناء مدافئ تعمل بوقود البايوفيرايت</li>
+ </AtmosphericHeater.generalRules.rulesStrings>
+  
+  <!-- EN: void provocation -->
+  <BasicPsychicRituals.label>استفزاز الفراغ</BasicPsychicRituals.label>
+  <!-- EN: Build a psychic ritual spot and perform psychic rituals. Use the void provocation ritual to discover new entities. -->
+  <BasicPsychicRituals.description>بناء مكان طقس نفسي وأداء طقوس نفسية. استخدم طقس استفزاز الفراغ لاكتشاف كيانات جديدة.</BasicPsychicRituals.description>
+  <!-- EN:
+    <li>subject->psychic rituals</li>
+    <li>subject_story->studied the rituals of Horax cultists</li>
+    <li>subject_story->reconstructed primitive altars</li>
+    <li>subject_story->established the basics of psychic communication</li>
+    <li>subject_story->watched a failed void provocation ritual on a deathworld</li>
+    <li>subject_story->communed with an archotech shard atop a desert pillar</li>
+    <li>subject_gerund->conducting psychic rituals</li>
+    <li>subject_gerund->establishing ritual spots</li>
+    <li>subject_gerund->provoking void entities</li>
+  -->
+  <BasicPsychicRituals.generalRules.rulesStrings>
+    <li>subject->طقوس نفسية</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} طقوس أتباع هوراكس</li>
+    <li>subject_story->{ANYPAWN_gender ? أعاد : أعادت} بناء مذابح بدائية</li>
+    <li>subject_story->{ANYPAWN_gender ? أرسى : أرست} أسس التواصل النفسي</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} طقس استفزاز الفراغ يفشل في عالم الموت</li>
+    <li>subject_story->{ANYPAWN_gender ? تناجى : تناجت} مع شظية آركوتيك فوق عمود صحراوي</li>
+    <li>subject_gerund->إقامة طقوس نفسية</li>
+    <li>subject_gerund->إنشاء أماكن للطقوس</li>
+    <li>subject_gerund->استفزاز كيانات الفراغ</li>
+ </BasicPsychicRituals.generalRules.rulesStrings>
+  
+  <!-- EN: bioferrite extraction -->
+  <BioferriteExtraction.label>استخراج البايوفيرايت</BioferriteExtraction.label>
+  <!-- EN: Extract bioferrite directly from captured entities. Use it to craft weapons and apparel at a crafting spot or bioferrite shaper. -->
+  <BioferriteExtraction.description>استخراج البايوفيرايت مباشرة من الكيانات المأسورة. استخدمه لصنع الأسلحة والملابس في مكان التصنيع أو مشكل البايوفيرايت.</BioferriteExtraction.description>
+  <!-- EN:
+    <li>subject->bioferrite extraction</li>
+    <li>subject_story->extracted an organic compound from a rapidly mutating flesh sample</li>
+    <li>subject_story->stripped and boiled the flesh of a harbinger tree</li>
+    <li>subject_story->investigated reports of an archotech phenomenon</li>
+    <li>subject_story->discovered a novel organic metal</li>
+    <li>subject_gerund->extracting bioferrite</li>
+  -->
+  <BioferriteExtraction.generalRules.rulesStrings>
+    <li>subject->استخراج البايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? استخلص : استخلصت} مركباً عضوياً من عينة لحم سريعة التحول</li>
+    <li>subject_story->{ANYPAWN_gender ? نزع : نزعت} لحم شجرة النذير {ANYPAWN_gender ? وسلقه : وسلقته}</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في تقارير عن ظاهرة آركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} معدناً عضوياً جديداً</li>
+    <li>subject_gerund->استخراج البايوفيرايت</li>
+ </BioferriteExtraction.generalRules.rulesStrings>
+  
+  <!-- EN: bioferrite generator -->
+  <BioferriteGenerator.label>مولد بايوفيرايت</BioferriteGenerator.label>
+  <!-- EN: Build power generators that burn bioferrite as a fuel. -->
+  <BioferriteGenerator.description>بناء مولدات طاقة تحرق البايوفيرايت كوقود.</BioferriteGenerator.description>
+  <!-- EN:
+    <li>subject->bioferrite power generation</li>
+    <li>subject_story->was trained in the use of innovative power sources</li>
+    <li>subject_story->explored the use of metal- and fiber-based fuels</li>
+    <li>subject_story->discovered a love of fire and things that burn</li>
+    <li>subject_story->worked as a technician, maintaining orbital energy systems</li>
+    <li>subject_story->rendered the wildlife of a system down for fuel</li>
+    <li>subject_gerund->constructing bioferrite-powered generators</li>
+    <li>subject_gerund->powering generators using bioferrite</li>
+  -->
+  <BioferriteGenerator.generalRules.rulesStrings>
+    <li>subject->توليد الطاقة بالبايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب : تدرّبت} على استخدام مصادر طاقة مبتكرة</li>
+    <li>subject_story->{ANYPAWN_gender ? استكشف : استكشفت} استخدام الوقود القائم على المعادن والألياف</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} شغفاً بالنار والأشياء التي تحترق</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل تقنياً يصون : عملت تقنيةً تصون} أنظمة الطاقة المدارية</li>
+    <li>subject_story->{ANYPAWN_gender ? صهر : صهرت} الحياة البرية في نظام كوكبي كاملاً للحصول على الوقود</li>
+    <li>subject_gerund->بناء مولدات تعمل بالبايوفيرايت</li>
+    <li>subject_gerund->تشغيل المولدات باستخدام البايوفيرايت</li>
+ </BioferriteGenerator.generalRules.rulesStrings>
+  
+  <!-- EN: bioferrite harvester -->
+  <BioferriteHarvesting.label>حاصدة البايوفيرايت</BioferriteHarvesting.label>
+  <!-- EN: Build bioferrite harvesters that automatically extract bioferrite from captured entities. Produces more bioferrite than manual extraction. -->
+  <BioferriteHarvesting.description>بناء حاصدات البايوفيرايت التي تستخرج البايوفيرايت تلقائياً من الكيانات المأسورة. تنتج بايوفيرايت أكثر من الاستخراج اليدوي.</BioferriteHarvesting.description>
+  <!-- EN:
+    <li>subject->bioferrite</li>
+    <li>subject_story->investigated an exotic metal-like fibrous substance</li>
+    <li>subject_story->vivisected a ghoulish corpse</li>
+    <li>subject_story->discovered a cache of organic metals</li>
+    <li>subject_story->observed strange metal-infested wildlife</li>
+    <li>subject_gerund->harvesting bioferrite</li>
+  -->
+  <BioferriteHarvesting.generalRules.rulesStrings>
+    <li>subject->البايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في مادة ليفية غريبة شبيهة بالمعدن</li>
+    <li>subject_story->{ANYPAWN_gender ? أجرى : أجرت} تشريحاً على جثة غولية</li>
+    <li>subject_story->{ANYPAWN_gender ? عثر : عثرت} على مخبأ من المعادن العضوية</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} حياة برية غريبة موبوءة بالمعدن</li>
+    <li>subject_gerund->حصاد البايوفيرايت</li>
+ </BioferriteHarvesting.generalRules.rulesStrings>
+  
+  <!-- EN: bioferrite weaponry -->
+  <BioferriteIgnition.label>أسلحة البايوفيرايت</BioferriteIgnition.label>
+  <!-- EN: Create advanced weapons that use bioferrite as a fuel source. -->
+  <BioferriteIgnition.description>صنع أسلحة متقدمة تستخدم البايوفيرايت كمصدر وقود.</BioferriteIgnition.description>
+  <!-- EN:
+    <li>subject->bioferrite combustion</li>
+    <li>subject->bioferrite weaponry</li>
+    <li>subject_story->worked for an extraction rig on an archotech asteroid</li>
+    <li>subject_story->researched the combustion points of exotic materials</li>
+    <li>subject_story->joined the research arm of a milword weapons corp</li>
+    <li>subject_story->cleared biomines in an archotech desert</li>
+    <li>subject_gerund->building bioferrite-based weapons</li>
+  -->
+  <BioferriteIgnition.generalRules.rulesStrings>
+    <li>subject->احتراق البايوفيرايت</li>
+    <li>subject->أسلحة البايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في منصة استخراج على كويكب آركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في نقاط احتراق المواد الغريبة</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى ذراع الأبحاث في شركة أسلحة بعالم عسكري</li>
+    <li>subject_story->{ANYPAWN_gender ? أزال : أزالت} ألغاماً حيوية في صحراء آركوتيك</li>
+    <li>subject_gerund->بناء أسلحة قائمة على البايوفيرايت</li>
+ </BioferriteIgnition.generalRules.rulesStrings>
+  
+  <!-- EN: bioferrite shaping -->
+  <BioferriteShaping.label>تشكيل البايوفيرايت</BioferriteShaping.label>
+  <!-- EN: Shape and re-form bioferrite into useful tools, weapons, flooring, and more. -->
+  <BioferriteShaping.description>تشكيل وإعادة تشكيل البايوفيرايت إلى أدوات مفيدة، أسلحة، أرضيات، والمزيد.</BioferriteShaping.description>
+  <!-- EN:
+    <li>subject->bioferrite shaping</li>
+    <li>subject_story->learned unique techniques for molding and sculpting</li>
+    <li>subject_story->trained in heat-shaping</li>
+    <li>subject_story->worked in an exotic materials foundry</li>
+    <li>subject_story->aided an archotech materials scientist </li>
+    <li>subject_story->studied the formation of archotech artefacts</li>
+    <li>subject_gerund->shaping bioferrite</li>
+  -->
+  <BioferriteShaping.generalRules.rulesStrings>
+    <li>subject->تشكيل البايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? تعلم : تعلمت} تقنيات فريدة للقولبة والنحت</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب : تدرّبت} على التشكيل بالحرارة</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مسبك للمواد الغريبة</li>
+    <li>subject_story->{ANYPAWN_gender ? ساعد : ساعدت} عالم مواد آركوتيك </li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تشكّل القطع الأثرية الآركوتيكية</li>
+    <li>subject_gerund->تشكيل البايوفيرايت</li>
+ </BioferriteShaping.generalRules.rulesStrings>
+  
+  <!-- EN: bliss lobotomy -->
+  <BlissLobotomy.label>استئصال الفص الجبهي للنعيم</BlissLobotomy.label>
+  <!-- EN: Perform a surgery that lobotomizes a person, making them happier while rendering them incapable of intellectual and skilled labor. -->
+  <BlissLobotomy.description>إجراء جراحة استئصال للفص الجبهي تجعل الشخص أكثر سعادة لكنها تجعله عاجزاً عن العمل الفكري والمهاري.</BlissLobotomy.description>
+  <!-- EN:
+    <li>subject->lobotomy</li>
+    <li>subject_story->was eventually lobotomized for thought-crimes against the state</li>
+    <li>subject_story->rehabilitated the few survivors of the Eldof experiment</li>
+    <li>subject_story->took an apprenticeship as a brain surgeon and barber</li>
+    <li>subject_gerund->performing lobotomies</li>
+    <li>subject_gerund->excising brain tissue</li>
+  -->
+  <BlissLobotomy.generalRules.rulesStrings>
+    <li>subject->استئصال الفص الجبهي</li>
+    <li>subject_story->{ANYPAWN_gender ? خضع : خضعت} في النهاية لاستئصال الفص الجبهي بسبب جرائم فكرية ضد الدولة</li>
+    <li>subject_story->{ANYPAWN_gender ? أعاد : أعادت} تأهيل القلة الناجية من تجربة إلدوف</li>
+    <li>subject_story->{ANYPAWN_gender ? تدرّب كجراح مخ وحلاق : تدرّبت كجراحة مخ وحلاقة}</li>
+    <li>subject_gerund->إجراء عمليات استئصال الفص الجبهي</li>
+    <li>subject_gerund->استئصال أنسجة الدماغ</li>
+ </BlissLobotomy.generalRules.rulesStrings>
+  
+  <!-- EN: blood rain -->
+  <BloodRain.label>مطر الدم</BloodRain.label>
+  <!-- EN: Perform a psychic ritual which causes blood-like psychofluid to fall from the sky. Anyone caught outside will soon be driven into a berserk rage. -->
+  <BloodRain.description>أداء طقس نفسي يتسبب في تساقط سائل نفسي شبيه بالدم من السماء. وكل من يعلق في الخارج سيُدفع قريباً إلى هياج عنيف.</BloodRain.description>
+  <!-- EN:
+    <li>subject->blood rain</li>
+    <li>subject_story->investigated ancient deist myths about organic precipitation</li>
+    <li>subject_story->studied the neural pathways of anger sufferers</li>
+    <li>subject_story->sampled psychofluid flows on the transcendent world of Ix</li>
+    <li>subject_story->was exposed to a psychofluid shower and filled with unmanageable rage</li>
+    <li>subject_gerund->causing it to rain blood</li>
+  -->
+  <BloodRain.generalRules.rulesStrings>
+    <li>subject->مطر الدم</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في أساطير ربوبية قديمة عن هطول المواد العضوية</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} المسارات العصبية للمصابين بالغضب</li>
+    <li>subject_story->{ANYPAWN_gender ? أخذ : أخذت} عينات من تدفقات السائل النفسي في عالم إكس المتسامي</li>
+    <li>subject_story->{ANYPAWN_gender ? تعرض : تعرضت} لوابل من السائل النفسي {ANYPAWN_gender ? وامتلأ : وامتلأت} بغضب لا يمكن السيطرة عليه</li>
+    <li>subject_gerund->التسبب في هطول مطر من الدم</li>
+ </BloodRain.generalRules.rulesStrings>
+  
+  <!-- EN: brainwipe -->
+  <Brainwipe.label>محو الدماغ</Brainwipe.label>
+  <!-- EN: Perform a psychic ritual which erases much of a person's episodic memories. Traumatic events will be forgotten. Resistant prisoners will become easier to recruit. Allows recruiting unwaveringly loyal prisoners. -->
+  <Brainwipe.description>أداء طقس نفسي يمحو الكثير من الذكريات العرضية لدى الشخص. ستُنسى الأحداث الصادمة. وسيصبح السجناء المقاومون أسهل تجنيداً. ويتيح تجنيد السجناء ذوي الولاء الراسخ.</Brainwipe.description>
+  <!-- EN:
+    <li>subject->mind erasure</li>
+    <li>subject_story->studied stories of episodic amnesia</li>
+    <li>subject_story->worked in a clinic with brain lesion survivors</li>
+    <li>subject_story->researched the neural pathways of amnesiacs</li>
+    <li>subject_story->managed a brainwashing facility after the Forgotten Wars</li>
+    <li>subject_gerund->wiping a subject's mind</li>
+    <li>subject_gerund->performing a ritual to erase a subject's mind</li>
+  -->
+  <Brainwipe.generalRules.rulesStrings>
+    <li>subject->محو العقل</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} قصصاً عن فقدان الذاكرة العرضي</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في عيادة مع الناجين من إصابات الدماغ</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في المسارات العصبية لفاقدي الذاكرة</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} منشأة لغسل الأدمغة بعد الحروب المنسية</li>
+    <li>subject_gerund->محو عقل شخص</li>
+    <li>subject_gerund->إقامة طقس لمحو عقل شخص</li>
+ </Brainwipe.generalRules.rulesStrings>
+  
+  <!-- EN: chronophagy -->
+  <Chronophagy.label>أكل الزمن</Chronophagy.label>
+  <!-- EN: Perform a psychic ritual that causes a target to age rapidly. The ritual invoker will become younger in the process. The target will suffer brain damage as a result, which may be lethal for elderly targets. -->
+  <Chronophagy.description>أداء طقس نفسي يتسبب في شيخوخة الهدف بسرعة، بينما يصبح مستدعي الطقس أصغر سناً. وسيعاني الهدف تلفاً في الدماغ نتيجة لذلك، وقد يكون مميتاً للأهداف المسنة.</Chronophagy.description>
+  <!-- EN:
+    <li>subject->chronophagy</li>
+    <li>subject_story->studied age-related degeneration</li>
+    <li>subject_story->destructively replicated healthy structures from one organism to another</li>
+    <li>subject_story->theorized about the various rituals that imbued archotech can enable</li>
+    <li>subject_story->observed wealthy longevity treatments in glitterworld clinics</li>
+    <li>subject_gerund->stealing youth</li>
+    <li>subject_gerund->invoking chronophagy</li>
+    <li>subject_gerund->performing a chronophagy ritual</li>
+  -->
+  <Chronophagy.generalRules.rulesStrings>
+    <li>subject->أكل الزمن</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} التنكس المرتبط بالعمر</li>
+    <li>subject_story->{ANYPAWN_gender ? نسخ : نسخت} تدميرياً بنى سليمة من كائن إلى آخر</li>
+    <li>subject_story->{ANYPAWN_gender ? نظّر : نظّرت} حول الطقوس المختلفة التي تتيحها الآركوتيك المشبعة</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} علاجات إطالة العمر للأثرياء في عيادات العالم اللامع</li>
+    <li>subject_gerund->سرقة الشباب</li>
+    <li>subject_gerund->استحضار أكل الزمن</li>
+    <li>subject_gerund->إقامة طقس أكل الزمن</li>
+ </Chronophagy.generalRules.rulesStrings>
+  
+  <!-- EN: deadlife dust -->
+  <DeadlifeDust.label>غبار الحياة الميتة</DeadlifeDust.label>
+  <!-- EN: Craft devices that produce clouds of microscopic archites. The archites can reanimate corpses to produce deadly shamblers that will only attack your enemies. -->
+  <DeadlifeDust.description>صنع أجهزة تنتج سحباً من الآركايتات المجهرية. يمكن للآركايتات إعادة إحياء الجثث لإنتاج مترنحين مميتين يهاجمون أعدائك فقط.</DeadlifeDust.description>
+  <!-- EN:
+    <li>subject->deadlife dust</li>
+    <li>subject_story->synthesized an aerosol-dispersal system for nanobots</li>
+    <li>subject_story->used atomic centrifuges to separate out different grades of archite</li>
+    <li>subject_story->watched a deadly shambler assault on an Urbworld vidclip</li>
+    <li>subject_story->developed an archite control device with autotuned IFF systems</li>
+    <li>subject_gerund->crafting deadlife dust</li>
+    <li>subject_gerund->distributing archites to create shamblers</li>
+  -->
+  <DeadlifeDust.generalRules.rulesStrings>
+    <li>subject->غبار الحياة الميتة</li>
+    <li>subject_story->{ANYPAWN_gender ? صنّع : صنّعت} نظام نشر هباء للروبوتات النانوية</li>
+    <li>subject_story->{ANYPAWN_gender ? استخدم : استخدمت} أجهزة طرد مركزي ذرية لفصل درجات مختلفة من الآركايت</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} هجوماً مميتاً لمترنحين في مقطع مصور من عالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} جهاز تحكم بالآركايت بأنظمة تمييز صديق/عدو ذاتية الضبط</li>
+    <li>subject_gerund->صنع غبار الحياة الميتة</li>
+    <li>subject_gerund->نشر الآركايتات لصنع المترنحين</li>
+ </DeadlifeDust.generalRules.rulesStrings>
+  
+  <!-- EN: death refusal -->
+  <DeathRefusal.label>رفض الموت</DeathRefusal.label>
+  <!-- EN: Perform a psychic ritual which grants death refusal to an individual, allowing them to self-resurrect once after dying. -->
+  <DeathRefusal.description>أداء طقس نفسي يمنح رفض الموت لفرد، مما يسمح له بإحياء نفسه مرة واحدة بعد الموت.</DeathRefusal.description>
+  <!-- EN:
+    <li>subject->death refusal invocation</li>
+    <li>subject_story->investigated tales of impossible survival</li>
+    <li>subject_story->observed the last moments of the many casualties of Last Battle VII</li>
+    <li>subject_story->participated in the attempted resurrection of the ur-prophet of Axhor</li>
+    <li>subject_story->gathered evidence of death refusal in the libraries of a coreworld</li>
+    <li>subject_gerund->fending off death</li>
+    <li>subject_gerund->performing a ritual to rebuke death</li>
+  -->
+  <DeathRefusal.generalRules.rulesStrings>
+    <li>subject->استحضار رفض الموت</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في حكايات النجاة المستحيلة</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} اللحظات الأخيرة لضحايا المعركة الأخيرة السابعة الكثيرين</li>
+    <li>subject_story->{ANYPAWN_gender ? شارك : شاركت} في محاولة إحياء النبي الأول لأكسهور</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} أدلة على رفض الموت في مكتبات عالم مركزي</li>
+    <li>subject_gerund->درء الموت</li>
+    <li>subject_gerund->إقامة طقس لتوبيخ الموت</li>
+ </DeathRefusal.generalRules.rulesStrings>
+  
+  <!-- EN: disruptor flares -->
+  <DisruptorFlares.label>مشاعل التشويش</DisruptorFlares.label>
+  <!-- EN: Build bioferrite-based flare packs that reveal invisible creatures and light up an area. -->
+  <DisruptorFlares.description>بناء حزم مشاعل قائمة على البايوفيرايت تكشف المخلوقات غير المرئية وتضيء منطقة.</DisruptorFlares.description>
+  <!-- EN:
+    <li>subject->bioferrite flares</li>
+    <li>subject->short-term lighting</li>
+    <li>subject_story->studied the non-visual electromagnetic spectrum</li>
+    <li>subject_story->disabled the visual centres of test subjects</li>
+    <li>subject_story->studied the bioluminescence techniques of nightworld fauna</li>
+    <li>subject_story->narrowed the electromagnetic spectrum of archite energy releases</li>
+    <li>subject_gerund->boosting visibility temporarily</li>
+    <li>subject_gerund->crafting bioferrite flares</li>
+  -->
+  <DisruptorFlares.generalRules.rulesStrings>
+    <li>subject->مشاعل البايوفيرايت</li>
+    <li>subject->الإضاءة قصيرة الأمد</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الطيف الكهرومغناطيسي غير المرئي</li>
+    <li>subject_story->{ANYPAWN_gender ? عطّل : عطّلت} مراكز الإبصار لدى أفراد التجربة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تقنيات التلألؤ الحيوي لدى حيوانات عالم ليلي</li>
+    <li>subject_story->{ANYPAWN_gender ? ضيّق : ضيّقت} الطيف الكهرومغناطيسي لانبعاثات طاقة الآركايت</li>
+    <li>subject_gerund->تعزيز الرؤية مؤقتاً</li>
+    <li>subject_gerund->صنع مشاعل البايوفيرايت</li>
+ </DisruptorFlares.generalRules.rulesStrings>
+  
+  <!-- EN: electroharvester -->
+  <Electroharvester.label>حاصدة كهربائية</Electroharvester.label>
+  <!-- EN: Build a generator that draws electricity from contained entities. This process aggravates entities, making them harder to contain. -->
+  <Electroharvester.description>بناء مولد يسحب الكهرباء من الكيانات المحتواة. هذه العملية تثير الكيانات، مما يجعل احتواءها أصعب.</Electroharvester.description>
+  <!-- EN:
+    <li>subject->entity-derived power generation</li>
+    <li>subject_story->researched ion pumps in cell membranes</li>
+    <li>subject_story->studied the life of the rare Terran electric eel</li>
+    <li>subject_story->provoked archites and studied their thermal output</li>
+    <li>subject_story->theorized about the energy potential of archotech</li>
+    <li>subject_gerund->harvesting from entities</li>
+    <li>subject_gerund->constructing electroharvesters</li>
+  -->
+  <Electroharvester.generalRules.rulesStrings>
+    <li>subject->توليد الطاقة المستمدة من الكيانات</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في مضخات الأيونات في أغشية الخلايا</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} حياة الأنقليس الكهربائي الأرضي النادر</li>
+    <li>subject_story->{ANYPAWN_gender ? استفز : استفزت} الآركايتات {ANYPAWN_gender ? ودرس : ودرست} خرجها الحراري</li>
+    <li>subject_story->{ANYPAWN_gender ? نظّر : نظّرت} حول الإمكانات الطاقية للآركوتيك</li>
+    <li>subject_gerund->الحصاد من الكيانات</li>
+    <li>subject_gerund->بناء حاصدات كهربائية</li>
+ </Electroharvester.generalRules.rulesStrings>
+  
+  <!-- EN: entity containment -->
+  <EntityContainment.label>احتواء الكيانات</EntityContainment.label>
+  <!-- EN: Build holding platforms and inhibitors to better contain entities. -->
+  <EntityContainment.description>بناء منصات احتجاز ومثبطات لاحتواء الكيانات بشكل أفضل.</EntityContainment.description>
+  <!-- EN:
+    <li>subject->entity containment</li>
+    <li>subject_story->worked in a prisonworld research facility</li>
+    <li>subject_story->was held captive on a prisonworld</li>
+    <li>subject_story->worked with a guerilla movement to breach holding facilities</li>
+    <li>subject_story->constructed meatpacking plants in the dinoworld chains</li>
+    <li>subject_gerund->containing entities</li>
+    <li>subject_gerund->construction entity containment facilities</li>
+  -->
+  <EntityContainment.generalRules.rulesStrings>
+    <li>subject->احتواء الكيانات</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في منشأة أبحاث على عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? أُسر : أُسرت} على عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} مع حركة حرب عصابات لاقتحام مرافق الاحتجاز</li>
+    <li>subject_story->{ANYPAWN_gender ? بنى : بنت} مصانع تعليب اللحوم في سلاسل عوالم الديناصورات</li>
+    <li>subject_gerund->احتواء الكيانات</li>
+    <li>subject_gerund->بناء منشآت احتواء الكيانات</li>
+ </EntityContainment.generalRules.rulesStrings>
+  
+  <!-- EN: frenzy inducer -->
+  <FrenzyInducer.label>محفز الهياج</FrenzyInducer.label>
+  <!-- EN: Build shard-powered structures that generate a frenetic psychic field to make anyone nearby move and work faster. However, the unstable emotional energy creates a tendency towards violence, irritating anyone nearby. -->
+  <FrenzyInducer.description>بناء مبانٍ تعمل بالشظايا وتولد حقلاً نفسياً محموماً يجعل كل من بالقرب منها يتحرك ويعمل بسرعة أكبر. لكن الطاقة العاطفية غير المستقرة تخلق ميلاً نحو العنف وتزعج كل من حولها.</FrenzyInducer.description>
+  <!-- EN:
+    <li>subject->archotech frenzy inducers</li>
+    <li>subject_story->worked as a motivational therapist</li>
+    <li>subject_story->beat the drums on a feralworld galley</li>
+    <li>subject_story->researched the effects of varied archofields on human consciousness</li>
+    <li>subject_story->managed a trance station in an urbworld underclub</li>
+    <li>subject_gerund->inducing frenzy</li>
+    <li>subject_gerund->constructing frenzy inducers from archotech</li>
+  -->
+  <FrenzyInducer.generalRules.rulesStrings>
+    <li>subject->محفزات الهياج الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل معالجاً تحفيزياً : عملت معالجةً تحفيزيةً}</li>
+    <li>subject_story->{ANYPAWN_gender ? قرع : قرعت} الطبول على سفينة تجديف في عالم متوحش</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} محطة موسيقى ترانس في نادٍ سري تحت الأرض في عالم حضري</li>
+    <li>subject_gerund->إحداث الهياج</li>
+    <li>subject_gerund->بناء محفزات الهياج من الآركوتيك</li>
+ </FrenzyInducer.generalRules.rulesStrings>
+  
+  <!-- EN: ghoul enhancements -->
+  <GhoulEnhancements.label>تحسينات الغول</GhoulEnhancements.label>
+  <!-- EN: Craft bioferrite prosthetics to make ghouls stronger. -->
+  <GhoulEnhancements.description>صنع أطراف اصطناعية من البايوفيرايت لجعل الغيلان أقوى.</GhoulEnhancements.description>
+  <!-- EN:
+    <li>subject->ghoul enhancements</li>
+    <li>subject_story->experimented with the dead and the twice-dead</li>
+    <li>subject_story->implanted increasingly strange items into ghouls</li>
+    <li>subject_story->researched more complex ghoul prosthesis</li>
+    <li>subject_gerund->enhancing a ghoul with bioferrite prosthetics</li>
+  -->
+  <GhoulEnhancements.generalRules.rulesStrings>
+    <li>subject->تحسينات الغول</li>
+    <li>subject_story->{ANYPAWN_gender ? أجرى : أجرت} تجارب على الموتى ومن ماتوا مرتين</li>
+    <li>subject_story->{ANYPAWN_gender ? زرع : زرعت} عناصر أكثر غرابة في الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في أطراف اصطناعية أكثر تعقيداً للغيلان</li>
+    <li>subject_gerund->تحسين غول بأطراف اصطناعية من البايوفيرايت</li>
+ </GhoulEnhancements.generalRules.rulesStrings>
+  
+  <!-- EN: ghoul infusion -->
+  <GhoulInfusion.label>حقن الغول</GhoulInfusion.label>
+  <!-- EN: Perform a surgery that infuses a living person with an archotech shard, transforming them into a terrifying ghoul. Ghouls are strong melee combatants but are incapable of doing work. Ghouls will go mad if they are not fed enough raw meat. -->
+  <GhoulInfusion.description>إجراء جراحة تحقن شظية آركوتيك في شخص حي وتحوله إلى غول مرعب. الغيلان مقاتلون أشداء في الاشتباك لكنهم عاجزون عن العمل. وسيصاب الغيلان بالجنون إن لم يُطعموا ما يكفي من اللحم النيء.</GhoulInfusion.description>
+  <!-- EN:
+    <li>subject->ghoul creation</li>
+    <li>subject_story->supplied condemned prisonworld inhabitants for urbworld conflicts</li>
+    <li>subject_story->militarized archite injections as part of an experimental program</li>
+    <li>subject_story->studied feral deadlife in the ruins of a deadworld</li>
+    <li>subject_gerund->infusing an archotech shard into a living person</li>
+    <li>subject_gerund->creating a ghoul</li>
+  -->
+  <GhoulInfusion.generalRules.rulesStrings>
+    <li>subject->صنع الغول</li>
+    <li>subject_story->{ANYPAWN_gender ? زوّد : زوّدت} صراعات العوالم الحضرية بسكان محكومين من عالم سجن</li>
+    <li>subject_story->{ANYPAWN_gender ? عسكر : عسكرت} حقن الآركايت ضمن برنامج تجريبي</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحياة الميتة المتوحشة في أطلال عالم ميت</li>
+    <li>subject_gerund->حقن شظية آركوتيك في شخص حي</li>
+    <li>subject_gerund->صنع غول</li>
+ </GhoulInfusion.generalRules.rulesStrings>
+  
+  <!-- EN: ghoul resurrection -->
+  <GhoulResurrection.label>إحياء الغول</GhoulResurrection.label>
+  <!-- EN: Synthesize a serum that can bring dead ghouls back to life. -->
+  <GhoulResurrection.description>تخليق مصل يمكنه إعادة الغيلان الميتة إلى الحياة.</GhoulResurrection.description>
+  <!-- EN:
+    <li>subject->ghoul resurrection</li>
+    <li>subject_story->developed a new method of resurrecting ghouls</li>
+    <li>subject_story->injected a variety of archotech compounds into corpses</li>
+    <li>subject_story->researched the effects of higher archotech concentrations on ghouls</li>
+    <li>subject_story->witnessed the repeated resurrection of a ghoul</li>
+    <li>subject_gerund->resurrecting a ghoul</li>
+    <li>subject_gerund->synthesizing a serum to resurrect ghouls</li>
+  -->
+  <GhoulResurrection.generalRules.rulesStrings>
+    <li>subject->إحياء الغول</li>
+    <li>subject_story->{ANYPAWN_gender ? طوّر : طوّرت} طريقة جديدة لإحياء الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? حقن : حقنت} الجثث بمركبات آركوتيك متنوعة</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثير تركيزات الآركوتيك الأعلى على الغيلان</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} إحياء غول مراراً</li>
+    <li>subject_gerund->إحياء غول</li>
+    <li>subject_gerund->تخليق مصل لإحياء الغيلان</li>
+ </GhoulResurrection.generalRules.rulesStrings>
+  
+  <!-- EN: insanity weaponry -->
+  <InsanityWeaponry.label>أسلحة الجنون</InsanityWeaponry.label>
+  <!-- EN: Restructure archotech shards into limited-use weapons that shock, manipulate, and destroy enemies using archotechnology. -->
+  <InsanityWeaponry.description>إعادة هيكلة شظايا آركوتيك إلى أسلحة محدودة الاستخدام تصعق الأعداء وتتلاعب بهم وتدمرهم باستخدام التكنولوجيا الآركوتيكية.</InsanityWeaponry.description>
+  <!-- EN:
+    <li>subject->archotech insanity weaponry</li>
+    <li>subject_story->explored psychological warfare for [ANYPAWN_possessive] dissertation</li>
+    <li>subject_story->watched an Imperial battalion rout and learned the value of fear</li>
+    <li>subject_story->worked in an asylum of archotech victims</li>
+    <li>subject_story->vivisected archite-infested wildlife to understand the effects on the mammalian brain</li>
+    <li>subject_gerund->restructuring archotech into insanity-inducing weaponry</li>
+  -->
+  <InsanityWeaponry.generalRules.rulesStrings>
+    <li>subject->أسلحة الجنون الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? استكشف : استكشفت} الحرب النفسية لأطروحتـ[ANYPAWN_possessive]</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} كتيبة إمبراطورية تنهزم {ANYPAWN_gender ? وتعلم : وتعلمت} قيمة الخوف</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مصحة لضحايا الآركوتيك</li>
+    <li>subject_story->{ANYPAWN_gender ? شرّح : شرّحت} حيوانات برية موبوءة بالآركايت وهي حية لفهم التأثيرات على دماغ الثدييات</li>
+    <li>subject_gerund->إعادة هيكلة الآركوتيك إلى أسلحة تسبب الجنون</li>
+ </InsanityWeaponry.generalRules.rulesStrings>
+  
+  <!-- EN: juggernaut serum -->
+  <JuggernautSerum.label>مصل الجبار</JuggernautSerum.label>
+  <!-- EN: Synthesize a serum which temporarily increases the user's strength and speed, and allows them to recover from injuries faster. However, it reduces their mood. -->
+  <JuggernautSerum.description>تخليق مصل يزيد مؤقتاً من قوة وسرعة المستخدم، ويسمح له بالتعافي من الإصابات أسرع. لكنه يقلل من مزاجه.</JuggernautSerum.description>
+  <!-- EN:
+    <li>subject->juggernaut serum</li>
+    <li>subject_story->was banned from the coreworld leagues after [ANYPAWN_pronoun] was caught doping a team with Juggernaut Serum</li>
+    <li>subject_story->gave soldiers Juggernaut Serum when their ammo ran out</li>
+    <li>subject_story->researched serum use among indentured building sectors</li>
+    <li>subject_story->fell into a barrel of juggernaut serum</li>
+    <li>subject_gerund->synthesizing juggernaut serums</li>
+  -->
+  <JuggernautSerum.generalRules.rulesStrings>
+    <li>subject->مصل الجبار</li>
+    <li>subject_story->{ANYPAWN_gender ? مُنع : مُنعت} من دوريات العالم المركزي بعد أن {ANYPAWN_gender ? ضُبط : ضُبطت} [ANYPAWN_pronoun] {ANYPAWN_gender ? وهو يعطي : وهي تعطي} فريقاً مصل الجبار كمنشّط</li>
+    <li>subject_story->{ANYPAWN_gender ? أعطى : أعطت} الجنود مصل الجبار عندما نفدت ذخيرتهم</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في استخدام المصل بين قطاعات البناء الخاضعة لعقود العبودية</li>
+    <li>subject_story->{ANYPAWN_gender ? سقط : سقطت} في برميل من مصل الجبار</li>
+    <li>subject_gerund->تخليق مصل الجبار</li>
+ </JuggernautSerum.generalRules.rulesStrings>
+  
+  <!-- EN: metalblood serum -->
+  <MetalbloodSerum.label>مصل الدم المعدني</MetalbloodSerum.label>
+  <!-- EN: Synthesize metalblood serums that make the user more resistant to damage. -->
+  <MetalbloodSerum.description>تخليق أمصال الدم المعدني التي تجعل المستخدم أكثر مقاومة للضرر.</MetalbloodSerum.description>
+  <!-- EN:
+    <li>subject->metalblood serums</li>
+    <li>subject_story->researched reactive liquids for use in milworld armor</li>
+    <li>subject_story->was an early pioneer of blood-replacement technologies</li>
+    <li>subject_story->discovered a metalblood dispenser on a desolate deadworld</li>
+    <li>subject_story->deployed flamethrowers against a metalblood-using militia</li>
+    <li>subject_gerund->synthesizing metalblood serums</li>
+  -->
+  <MetalbloodSerum.generalRules.rulesStrings>
+    <li>subject->مصل الدم المعدني</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في السوائل التفاعلية لاستخدامها في دروع العوالم العسكرية</li>
+    <li>subject_story->{ANYPAWN_gender ? كان رائداً مبكراً : كانت رائدةً مبكرةً} في تقنيات استبدال الدم</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} موزع دم معدني على عالم ميت مقفر</li>
+    <li>subject_story->{ANYPAWN_gender ? نشر : نشرت} قاذفات اللهب ضد ميليشيا تستخدم الدم المعدني</li>
+    <li>subject_gerund->تخليق مصل الدم المعدني</li>
+ </MetalbloodSerum.generalRules.rulesStrings>
+  
+  <!-- EN: mind-numb serum -->
+  <MindNumbSerum.label>مصل تخدير العقل</MindNumbSerum.label>
+  <!-- EN: Synthesize a serum that stabilizes a person's mood, preventing mental breaks. -->
+  <MindNumbSerum.description>تخليق مصل يثبّت مزاج الشخص ويمنع الانهيارات العقلية.</MindNumbSerum.description>
+  <!-- EN:
+    <li>subject->mind-numb serum</li>
+    <li>subject_story->sabotaged an emotional performance by secretly numbing the lead singer</li>
+    <li>subject_story->filtered low-dose mind-numb serum into an asylum water supply</li>
+    <li>subject_story->distributed mind-numb serum to junior soldiers before and after battle</li>
+    <li>subject_story->investigated the use of archotech to numb pain</li>
+    <li>subject_gerund->synthesizing mind-numb serums</li>
+  -->
+  <MindNumbSerum.generalRules.rulesStrings>
+    <li>subject->مصل تخدير العقل</li>
+    <li>subject_story->{ANYPAWN_gender ? خرّب : خرّبت} عرضاً عاطفياً بتخدير المغني الرئيسي سراً</li>
+    <li>subject_story->{ANYPAWN_gender ? ضخ : ضخّت} جرعة منخفضة من مصل تخدير العقل في إمدادات مياه مصحة</li>
+    <li>subject_story->{ANYPAWN_gender ? وزّع : وزّعت} مصل تخدير العقل على صغار الجنود قبل المعركة وبعدها</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في استخدام الآركوتيك لتخدير الألم</li>
+    <li>subject_gerund->تخليق مصل تخدير العقل</li>
+ </MindNumbSerum.generalRules.rulesStrings>
+  
+  <!-- EN: mutation weaponry -->
+  <MutationWeaponry.label>أسلحة الطفرة</MutationWeaponry.label>
+  <!-- EN: Restructure archotech shards into limited-use weapons that twist living targets into terrifying creatures. -->
+  <MutationWeaponry.description>إعادة هيكلة شظايا آركوتيك إلى أسلحة محدودة الاستخدام تلوي الأهداف الحية وتحولها إلى مخلوقات مرعبة.</MutationWeaponry.description>
+  <!-- EN:
+    <li>subject->mutation induction</li>
+    <li>subject->archotech mutation weaponry</li>
+    <li>subject_story->dreamed of new life, infused with archites</li>
+    <li>subject_story->witnessed archotech warping plant life</li>
+    <li>subject_story->experimented with new weapons</li>
+    <li>subject_story->studied new life on transcendent worlds</li>
+    <li>subject_story->grew archite-based life in the laboratory</li>
+    <li>subject_gerund->inducing mutations</li>
+    <li>subject_gerund->restructuring archotech into mutation-inducing weaponry</li>
+  -->
+  <MutationWeaponry.generalRules.rulesStrings>
+    <li>subject->استحداث الطفرات</li>
+    <li>subject->أسلحة الطفرة الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بحياة جديدة مشبعة بالآركايت</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} الآركوتيك وهي تشوّه الحياة النباتية</li>
+    <li>subject_story->{ANYPAWN_gender ? جرّب : جرّبت} أسلحة جديدة</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحياة الجديدة على العوالم المتسامية</li>
+    <li>subject_story->{ANYPAWN_gender ? نمّى : نمّت} حياة قائمة على الآركايت في المختبر</li>
+    <li>subject_gerund->إحداث الطفرات</li>
+    <li>subject_gerund->إعادة هيكلة الآركوتيك إلى أسلحة تسبب الطفرات</li>
+ </MutationWeaponry.generalRules.rulesStrings>
+  
+  <!-- EN: neurosis pulse -->
+  <NeurosisPulse.label>نبضة عصاب</NeurosisPulse.label>
+  <!-- EN: Perform a psychic ritual that makes everyone in the region work faster but become more irritable. -->
+  <NeurosisPulse.description>أداء طقس نفسي يجعل الجميع في المنطقة يعملون بسرعة أكبر لكنهم يصبحون أكثر انفعالاً.</NeurosisPulse.description>
+  <!-- EN:
+    <li>subject->neurosis pulse</li>
+    <li>subject->work imperative</li>
+    <li>subject_story->joined a workers' cult on an urbworld</li>
+    <li>subject_story->felt the psychic pressure of a ritual during work</li>
+    <li>subject_story->studied the neural-pathways of the neurotic</li>
+    <li>subject_story->investigated the crossover between management tropes and cult rituals</li>
+    <li>subject_gerund->inducing neuroses psychically</li>
+    <li>subject_gerund->performing a ritual to raise worker productivity</li>
+  -->
+  <NeurosisPulse.generalRules.rulesStrings>
+    <li>subject->نبضة العصاب</li>
+    <li>subject->حتمية العمل</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى طائفة عمال في عالم حضري</li>
+    <li>subject_story->{ANYPAWN_gender ? شعر : شعرت} بالضغط النفسي لطقس أثناء العمل</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} المسارات العصبية للعصابيين</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في التقاطع بين أنماط الإدارة وطقوس الطوائف</li>
+    <li>subject_gerund->إحداث العصاب نفسياً</li>
+    <li>subject_gerund->إقامة طقس لرفع إنتاجية العمال</li>
+ </NeurosisPulse.generalRules.rulesStrings>
+  
+  <!-- EN: philophagy -->
+  <Philophagy.label>أكل المهارة</Philophagy.label>
+  <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
+  <Philophagy.description>أداء طقس نفسي يستنزف الخبرة من ضحية ويعطيها للمستدعي. ستضعف العملية عقل الهدف، مما يضعف مهاراته ويسبب تلفاً في الدماغ.</Philophagy.description>
+  <!-- EN:
+    <li>subject->philophagy</li>
+    <li>subject->skill transfer</li>
+    <li>subject_story->followed a trail of victims left by a philophage</li>
+    <li>subject_story->researched neural replication processes in a glitterworld's labs</li>
+    <li>subject_story->investigated the damaged minds of cult victims</li>
+    <li>subject_story->found [ANYPAWN_possessive] skills weakened after a psychic assault</li>
+    <li>subject_gerund->transferring a subject's learning</li>
+    <li>subject_gerund->performing a ritual to steal a victim's skills</li>
+  -->
+  <Philophagy.generalRules.rulesStrings>
+    <li>subject->أكل المهارة</li>
+    <li>subject->نقل المهارة</li>
+    <li>subject_story->{ANYPAWN_gender ? تتبع : تتبعت} أثر ضحايا خلّفهم آكل مهارات</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في عمليات النسخ العصبي في مختبرات العالم اللامع</li>
+    <li>subject_story->{ANYPAWN_gender ? حقق : حققت} في العقول المتضررة لضحايا الطوائف</li>
+    <li>subject_story->{ANYPAWN_gender ? وجد : وجدت} مهاراتـ[ANYPAWN_possessive] ضعيفة بعد هجوم نفسي</li>
+    <li>subject_gerund->نقل ما تعلمه شخص</li>
+    <li>subject_gerund->إقامة طقس لسرقة مهارات ضحية</li>
+ </Philophagy.generalRules.rulesStrings>
+  
+  <!-- EN: pleasure pulse -->
+  <PleasurePulse.label>نبضة متعة</PleasurePulse.label>
+  <!-- EN: Perform a psychic ritual that makes everyone in the region happier but reduces their desire to work. -->
+  <PleasurePulse.description>أداء طقس نفسي يجعل الجميع في المنطقة أكثر سعادة لكنه يقلل رغبتهم في العمل.</PleasurePulse.description>
+  <!-- EN:
+    <li>subject->pleasure invocation</li>
+    <li>subject_story->read an ancient Earth story that boasted of a miracle food called soma</li>
+    <li>subject_story->researched the myth of the Lotus Eaters</li>
+    <li>subject_story->worked with social philosophers to create a utilitarian ritual</li>
+    <li>subject_story->joined a rare archotech cult dedicated to leisure and pleasure</li>
+    <li>subject_gerund->inducing pleasure psychically</li>
+    <li>subject_gerund->performing a psychic ritual to induce pleasure</li>
+  -->
+  <PleasurePulse.generalRules.rulesStrings>
+    <li>subject->استحضار المتعة</li>
+    <li>subject_story->{ANYPAWN_gender ? قرأ : قرأت} قصة أرضية قديمة تتباهى بطعام معجزة يسمى سوما</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في أسطورة آكلي اللوتس</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} مع فلاسفة اجتماعيين لابتكار طقس نفعي</li>
+    <li>subject_story->{ANYPAWN_gender ? انضم : انضمت} إلى طائفة آركوتيك نادرة مكرسة للترف والمتعة</li>
+    <li>subject_gerund->إحداث المتعة نفسياً</li>
+    <li>subject_gerund->إقامة طقس نفسي لإحداث المتعة</li>
+ </PleasurePulse.generalRules.rulesStrings>
+  
+  <!-- EN: proximity detector -->
+  <ProximityDetector.label>كاشف القرب</ProximityDetector.label>
+  <!-- EN: Build a device that can detect invisible creatures. -->
+  <ProximityDetector.description>بناء جهاز يمكنه كشف المخلوقات غير المرئية.</ProximityDetector.description>
+  <!-- EN:
+    <li>subject->proximity detectors</li>
+    <li>subject->motion sensors</li>
+    <li>subject_story->watched ancient entertainment reels and was inspired</li>
+    <li>subject_story->prototyped simple psi-hardened devices</li>
+    <li>subject_story->maintained the early warning systems of a deathworld outpost</li>
+    <li>subject_story->studied multiband scanners for cross-system pattern detection</li>
+    <li>subject_gerund->revealing the unseen</li>
+    <li>subject_gerund->detecting invisible creatures</li>
+  -->
+  <ProximityDetector.generalRules.rulesStrings>
+    <li>subject->كواشف القرب</li>
+    <li>subject->مستشعرات الحركة</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} أشرطة ترفيه قديمة {ANYPAWN_gender ? واستلهم : واستلهمت} منها</li>
+    <li>subject_story->{ANYPAWN_gender ? صمم : صممت} نماذج أولية لأجهزة بسيطة محصنة ضد القدرات النفسية</li>
+    <li>subject_story->{ANYPAWN_gender ? صان : صانت} أنظمة الإنذار المبكر في موقع متقدم على عالم موت</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الماسحات متعددة النطاقات لكشف الأنماط عبر الأنظمة</li>
+    <li>subject_gerund->كشف غير المرئي</li>
+    <li>subject_gerund->كشف المخلوقات الخفية</li>
+ </ProximityDetector.generalRules.rulesStrings>
+  
+  <!-- EN: psychophagy -->
+  <Psychophagy.label>أكل النفس</Psychophagy.label>
+  <!-- EN: Perform a psychic ritual which deadens a target's psychic sensitivity and temporarily boosts the ritual invoker's psychic sensitivity. The target will suffer brain damage as a side-effect. -->
+  <Psychophagy.description>أداء طقس نفسي يبلد الحساسية النفسية للهدف ويعزز مؤقتاً الحساسية النفسية لمستدعي الطقس. سيعاني الهدف من تلف في الدماغ كأثر جانبي.</Psychophagy.description>
+  <!-- EN:
+    <li>subject->psychophagy</li>
+    <li>subject_story->studied managed desensitization to psychic effects</li>
+    <li>subject_story->managed archite transfer from deceased subjects</li>
+    <li>subject_story->collated rumours of psychic transference rituals</li>
+    <li>subject_story->witnessed a Horax cult sap the power of an Imperial noble</li>
+    <li>subject_gerund->stealing psychic abilities</li>
+    <li>subject_gerund->performing a psychophagy ritual</li>
+  -->
+  <Psychophagy.generalRules.rulesStrings>
+    <li>subject->أكل النفس</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} إزالة الحساسية المُدارة للتأثيرات النفسية</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} نقل الآركايت من أشخاص متوفين</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} إشاعات عن طقوس النقل النفسي</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} طائفة هوراكس تستنزف قوة نبيل إمبراطوري</li>
+    <li>subject_gerund->سرقة القدرات النفسية</li>
+    <li>subject_gerund->إقامة طقس أكل النفس</li>
+ </Psychophagy.generalRules.rulesStrings>
+  
+  <!-- EN: revenant invisibility -->
+  <RevenantInvisibility.label>خفاء العائد من الموت</RevenantInvisibility.label>
+  <!-- EN: Modify a revenant spine so that it can be implanted in a human, allowing them to become temporarily invisible. -->
+  <RevenantInvisibility.description>تعديل عمود فقري لعائد من الموت بحيث يمكن زرعه في إنسان، مما يسمح له بأن يصبح غير مرئي مؤقتاً.</RevenantInvisibility.description>
+  <!-- EN:
+    <li>subject->invisibility</li>
+    <li>subject_story->implanted a monster's spine into a human, without considering the consequences</li>
+    <li>subject_story->wrote a novel about the vanishing morality of an invisible person</li>
+    <li>subject_story->discovered a strange metallic spine in a deadstar system</li>
+    <li>subject_story->dreamed of an army of invisible warriors</li>
+    <li>subject_gerund->adapting a revenant spine</li>
+    <li>subject_gerund->implanting a revenant spine into a human</li>
+  -->
+  <RevenantInvisibility.generalRules.rulesStrings>
+    <li>subject->الخفاء</li>
+    <li>subject_story->{ANYPAWN_gender ? زرع : زرعت} عموداً فقرياً لوحش في إنسان دون التفكير في العواقب</li>
+    <li>subject_story->{ANYPAWN_gender ? كتب : كتبت} رواية عن الأخلاق المتلاشية لشخص خفي</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} عموداً فقرياً معدنياً غريباً في نظام نجم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بجيش من المحاربين الخفيين</li>
+    <li>subject_gerund->تكييف عمود فقري للعائد من الموت</li>
+    <li>subject_gerund->زرع عمود فقري للعائد من الموت في إنسان</li>
+ </RevenantInvisibility.generalRules.rulesStrings>
+  
+  <!-- EN: serum synthesis -->
+  <SerumSynthesis.label>تخليق المصل</SerumSynthesis.label>
+  <!-- EN: Build a serum lab to synthesize high-tech serums. Serums harness archotechnological power to bestow a temporary effect on the user. -->
+  <SerumSynthesis.description>بناء مختبر أمصال لتخليق أمصال عالية التقنية. تسخّر الأمصال قوة التكنولوجيا الآركوتيكية لمنح المستخدم تأثيراً مؤقتاً.</SerumSynthesis.description>
+  <!-- EN:
+    <li>subject->serum synthesis</li>
+    <li>subject_story->was injected with archites to understand their effects</li>
+    <li>subject_story->discovered a pool of oily black fluid in a deadworld temple</li>
+    <li>subject_story->survived a dangerous fall thanks to a serum</li>
+    <li>subject_story->managed a serum-testing programme for a coreworld brigade</li>
+    <li>subject_gerund->synthesizing serums</li>
+  -->
+  <SerumSynthesis.generalRules.rulesStrings>
+    <li>subject->تخليق المصل</li>
+    <li>subject_story->{ANYPAWN_gender ? حُقن : حُقنت} بالآركايت لفهم تأثيراتها</li>
+    <li>subject_story->{ANYPAWN_gender ? اكتشف : اكتشفت} بركة من سائل أسود زيتي في معبد على عالم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? نجا : نجت} من سقوط خطير بفضل مصل</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} برنامج اختبار مصل للواء من عالم مركزي</li>
+    <li>subject_gerund->تخليق الأمصال</li>
+ </SerumSynthesis.generalRules.rulesStrings>
+  
+  <!-- EN: skip abduction -->
+  <SkipAbductionPlayer.label>اختطاف آني</SkipAbductionPlayer.label>
+  <!-- EN: Perform a psychic ritual that abducts a random hostile person from anywhere in the world, putting them in a short-term coma for capture. -->
+  <SkipAbductionPlayer.description>أداء طقس نفسي يختطف شخصاً معادياً عشوائياً من أي مكان في العالم، واضعاً إياه في غيبوبة قصيرة الأمد للأسر.</SkipAbductionPlayer.description>
+  <!-- EN:
+    <li>subject->psychic abduction</li>
+    <li>subject->skip abduction</li>
+    <li>subject_story->witnessed an abduction attempt on an Imperial noble</li>
+    <li>subject_story->was ransomed by dirtmole scavengers</li>
+    <li>subject_story->observed a failed translocation ritual performed by a cult leader</li>
+    <li>subject_story->researched transpatial transfer mediated by archotech</li>
+    <li>subject_gerund->abducting enemies through psychic ritual</li>
+    <li>subject_gerund->performing a ritual of skip abduction</li>
+  -->
+  <SkipAbductionPlayer.generalRules.rulesStrings>
+    <li>subject->الاختطاف النفسي</li>
+    <li>subject->الاختطاف الآني</li>
+    <li>subject_story->{ANYPAWN_gender ? شهد : شهدت} محاولة اختطاف لنبيل إمبراطوري</li>
+    <li>subject_story->{ANYPAWN_gender ? افتُدي : افتُديت} من قبل جامعي خردة الخلد الترابي</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} طقس نقل مكاني فاشلاً أجراه زعيم طائفة</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في النقل عبر المكان الذي تتوسطه الآركوتيك</li>
+    <li>subject_gerund->اختطاف الأعداء عبر طقس نفسي</li>
+    <li>subject_gerund->إقامة طقس الاختطاف الآني</li>
+ </SkipAbductionPlayer.generalRules.rulesStrings>
+  
+  <!-- EN: sleep suppressor -->
+  <SleepSuppressor.label>مثبط النوم</SleepSuppressor.label>
+  <!-- EN: Build shard-powered structures that stimulate those nearby to prevent fatigue. The device will irritate anyone nearby. -->
+  <SleepSuppressor.description>بناء مبانٍ تعمل بالشظايا تحفز من حولها لمنع التعب. وسيزعج الجهاز أي شخص قريب.</SleepSuppressor.description>
+  <!-- EN:
+    <li>subject->sleep suppression</li>
+    <li>subject_story->studied sleep deprivation in factory workers</li>
+    <li>subject_story->researched stimulant use among Imperial troopers</li>
+    <li>subject_story->researched the effects of varied archofields on human consciousness</li>
+    <li>subject_story->worked in a glitterworld eversleep lab, where the wealthy dreamed their lives away</li>
+    <li>subject_story->managed the reveille at a prisonworld work camp</li>
+    <li>subject_gerund->constructing sleep suppressors from archotech</li>
+    <li>subject_gerund->suppressing sleep with archotech</li>
+  -->
+  <SleepSuppressor.generalRules.rulesStrings>
+    <li>subject->تثبيط النوم</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} الحرمان من النوم لدى عمال المصانع</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في استخدام المنشطات بين الجنود الإمبراطوريين</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في تأثيرات حقول الآركوتيك المتنوعة على الوعي البشري</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل : عملت} في مختبر نوم أبدي في العالم اللامع، حيث يحلم الأثرياء بحياتهم حتى تضيع</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} نداء الاستيقاظ في مخيم عمل على عالم سجن</li>
+    <li>subject_gerund->بناء مثبطات نوم من الآركوتيك</li>
+    <li>subject_gerund->تثبيط النوم بالآركوتيك</li>
+ </SleepSuppressor.generalRules.rulesStrings>
+  
+  <!-- EN: draw animals -->
+  <SummonAnimals.label>اجتذاب الحيوانات</SummonAnimals.label>
+  <!-- EN: Perform a psychic ritual which will draw a herd of animals. -->
+  <SummonAnimals.description>أداء طقس نفسي سيجتذب قطيعاً من الحيوانات.</SummonAnimals.description>
+  <!-- EN:
+    <li>subject->stampede invocation</li>
+    <li>subject_story->worked as a shepherd amidst the mountains of a primitive world</li>
+    <li>subject_story->learned to commune with the beasts of the fields</li>
+    <li>subject_story->experimented with the effects of archite on different animal breeds</li>
+    <li>subject_story->watched a nature cult commune with their herds</li>
+    <li>subject_gerund->summoning animal herds</li>
+  -->
+  <SummonAnimals.generalRules.rulesStrings>
+    <li>subject->استحضار التدافع</li>
+    <li>subject_story->{ANYPAWN_gender ? عمل راعياً : عملت راعيةً} بين جبال عالم بدائي</li>
+    <li>subject_story->{ANYPAWN_gender ? تعلم : تعلمت} التناجي مع وحوش الحقول</li>
+    <li>subject_story->{ANYPAWN_gender ? جرّب : جرّبت} تأثيرات الآركايت على سلالات حيوانية مختلفة</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} طائفة طبيعة تتناجى مع قطعانها</li>
+    <li>subject_gerund->استدعاء قطعان الحيوانات</li>
+ </SummonAnimals.generalRules.rulesStrings>
+  
+  <!-- EN: summon fleshbeasts -->
+  <SummonFleshbeastsPlayer.label>استدعاء وحوش اللحم</SummonFleshbeastsPlayer.label>
+  <!-- EN: Perform a psychic ritual which provokes fleshbeasts to emerge from the ground near enemies, attacking anyone nearby. -->
+  <SummonFleshbeastsPlayer.description>أداء طقس نفسي يستفز وحوش اللحم لتنبثق من الأرض قرب الأعداء وتهاجم كل من بالقرب منها.</SummonFleshbeastsPlayer.description>
+  <!-- EN:
+    <li>subject->fleshbeast summoning</li>
+    <li>subject_story->read ancient tomes about the origins of life</li>
+    <li>subject_story->experienced firsthand spontaneous generation in the boomrats of Sahe</li>
+    <li>subject_story->watched an ancient movie about fleshmelding and was inspired</li>
+    <li>subject_story->studied consciousness transfer and separation in organic merging</li>
+    <li>subject_story->observed a dirtmole community that had encountered horrifying beasts underground</li>
+    <li>subject_gerund->summoning fleshbeasts</li>
+    <li>subject_gerund->performing a ritual to summon fleshbeasts</li>
+  -->
+  <SummonFleshbeastsPlayer.generalRules.rulesStrings>
+    <li>subject->استدعاء وحوش اللحم</li>
+    <li>subject_story->{ANYPAWN_gender ? قرأ : قرأت} أسفاراً قديمة عن أصول الحياة</li>
+    <li>subject_story->{ANYPAWN_gender ? عاش بنفسه : عاشت بنفسها} التولد التلقائي لدى الجرذان المتفجرة في سيهي</li>
+    <li>subject_story->{ANYPAWN_gender ? شاهد : شاهدت} فيلماً قديماً عن اندماج اللحم {ANYPAWN_gender ? واستلهم : واستلهمت} منه</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} نقل الوعي وانفصاله في الاندماج العضوي</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} مجتمعاً من الخلد الترابي واجه وحوشاً مرعبة تحت الأرض</li>
+    <li>subject_gerund->استدعاء وحوش اللحم</li>
+    <li>subject_gerund->إقامة طقس لاستدعاء وحوش اللحم</li>
+ </SummonFleshbeastsPlayer.generalRules.rulesStrings>
+  
+  <!-- EN: provoke pit gate -->
+  <SummonPitGate.label>استفزاز بوابة الحفرة</SummonPitGate.label>
+  <!-- EN: Perform a psychic ritual which causes underground fleshbeasts to open up a massive hole in the ground. The hole leads down to a fleshbeast-infested cavern which can be explored for resources. -->
+  <SummonPitGate.description>أداء طقس نفسي يتسبب في قيام وحوش اللحم تحت الأرض بفتح حفرة هائلة في الأرض. تؤدي الحفرة إلى كهف موبوء بوحوش اللحم يمكن استكشافه للحصول على الموارد.</SummonPitGate.description>
+  <!-- EN:
+    <li>subject->pit gate invocation</li>
+    <li>subject_story->researched fleshmeld infestations</li>
+    <li>subject_story->gathered tales of gestalt organisms</li>
+    <li>subject_story->managed the tome library of a deadworld cult-school</li>
+    <li>subject_story->officiated in a ritual of subsidence</li>
+    <li>subject_gerund->performing a ritual to create a pit gate</li>
+    <li>subject_gerund->summoning a pit gate</li>
+  -->
+  <SummonPitGate.generalRules.rulesStrings>
+    <li>subject->استحضار بوابة الحفرة</li>
+    <li>subject_story->{ANYPAWN_gender ? بحث : بحثت} في غزوات اندماج اللحم</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} حكايات عن كائنات جشطلتية</li>
+    <li>subject_story->{ANYPAWN_gender ? أدار : أدارت} مكتبة الأسفار في مدرسة طائفة على عالم ميت</li>
+    <li>subject_story->{ANYPAWN_gender ? ترأس : ترأست} طقس الهبوط</li>
+    <li>subject_gerund->إقامة طقس لإنشاء بوابة حفرة</li>
+    <li>subject_gerund->استدعاء بوابة حفرة</li>
+ </SummonPitGate.generalRules.rulesStrings>
+  
+  <!-- EN: draw shamblers -->
+  <SummonShamblers.label>اجتذاب المترنحين</SummonShamblers.label>
+  <!-- EN: Perform a psychic ritual which will draw a horde of animated corpses. While hostile, the corpses won't attack your colony directly. They can be captured for study. -->
+  <SummonShamblers.description>أداء طقس نفسي سيجتذب حشداً من الجثث المتحركة. بينما تكون معادية، لن تهاجم الجثث مستعمرتك مباشرة. يمكن أسرها للدراسة.</SummonShamblers.description>
+  <!-- EN:
+    <li>subject->shambler summoning rituals</li>
+    <li>subject_story->studied the necrocults of the deadworlds, from the safety of a university library</li>
+    <li>subject_story->collected stories of shambler attacks</li>
+    <li>subject_story->studied archite thread formation in deceased organisms</li>
+    <li>subject_story->saw all sorts of strange things as a deathworld curator</li>
+    <li>subject_gerund->summoning shamblers</li>
+    <li>subject_gerund->calling shamblers through ritual</li>
+  -->
+  <SummonShamblers.generalRules.rulesStrings>
+    <li>subject->طقوس استدعاء المترنحين</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} طوائف الموت في العوالم الميتة من أمان مكتبة جامعية</li>
+    <li>subject_story->{ANYPAWN_gender ? جمع : جمعت} قصصاً عن هجمات المترنحين</li>
+    <li>subject_story->{ANYPAWN_gender ? درس : درست} تشكّل خيوط الآركايت في الكائنات الميتة</li>
+    <li>subject_story->{ANYPAWN_gender ? رأى : رأت} أشياء غريبة من كل نوع {ANYPAWN_gender ? بصفته أمين : بصفتها أمينة} متحف في عالم موت</li>
+    <li>subject_gerund->استدعاء المترنحين</li>
+    <li>subject_gerund->استدعاء المترنحين عبر الطقوس</li>
+ </SummonShamblers.generalRules.rulesStrings>
+  
+  <!-- EN: void sculptures -->
+  <VoidSculptures.label>منحوتات الفراغ</VoidSculptures.label>
+  <!-- EN: Craft special void sculptures from bioferrite to enhance the quality of psychic rituals. -->
+  <VoidSculptures.description>صنع منحوتات فراغ خاصة من البايوفيرايت لتعزيز جودة الطقوس النفسية.</VoidSculptures.description>
+  <!-- EN:
+    <li>subject->void sculptures</li>
+    <li>subject->bioferrite sculpture</li>
+    <li>subject_story->computer-modelled archotech possibility spaces</li>
+    <li>subject_story->was employed by a sibyl to sculpt her dreams</li>
+    <li>subject_story->wanted to bring sculptures to life</li>
+    <li>subject_story->dreamed of an endless ocean, shaped by human hands</li>
+    <li>subject_story->observed Imperial psychics at work</li>
+    <li>subject_gerund->sculpting with bioferrite</li>
+    <li>subject_gerund->crafting bioferrite ritual sculptures</li>
+  -->
+  <VoidSculptures.generalRules.rulesStrings>
+    <li>subject->منحوتات الفراغ</li>
+    <li>subject->نحت البايوفيرايت</li>
+    <li>subject_story->{ANYPAWN_gender ? نمذج : نمذجت} بالحاسوب فضاءات الاحتمالات الآركوتيكية</li>
+    <li>subject_story->{ANYPAWN_gender ? عُيّن : عُيّنت} لدى عرافة لنحت أحلامها</li>
+    <li>subject_story->{ANYPAWN_gender ? أراد : أرادت} بث الحياة في المنحوتات</li>
+    <li>subject_story->{ANYPAWN_gender ? حلم : حلمت} بمحيط لا نهاية له صاغته أيدٍ بشرية</li>
+    <li>subject_story->{ANYPAWN_gender ? راقب : راقبت} مستخدمي القدرات النفسية الإمبراطوريين أثناء عملهم</li>
+    <li>subject_gerund->النحت بالبايوفيرايت</li>
+    <li>subject_gerund->صنع منحوتات طقسية من البايوفيرايت</li>
+ </VoidSculptures.generalRules.rulesStrings>
+  
+</LanguageData>

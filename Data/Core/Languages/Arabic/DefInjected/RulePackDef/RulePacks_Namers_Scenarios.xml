@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>story->Words/Nouns/Stories</li>
+  -->
+  <NamerScenario.rulePack.rulesFiles>
+    <li>story->Words/Nouns/Stories</li>
+    <li>storyMale->Words/Nouns/Stories_Male</li>
+    <li>storyFem->Words/Nouns/Stories_Fem</li>
+    <li>storyPlural->Words/Nouns/Stories_Plural</li>
+ </NamerScenario.rulePack.rulesFiles>
+  <!-- EN:
+    <li>r_name->[story] [Trans] the [Weapon]</li>
+    <li>r_name->[story] [Trans] the [Animal]</li>
+    <li>r_name->[story] [Trans] the [TerrainFeature]</li>
+    <li>r_name->[story] [Trans] [PersonJob]s</li>
+    <li>r_name->[story] [Trans] [ConceptAny]</li>
+    <li>r_name->[ConceptAny] [story]</li>
+    <li>r_name->[story] [Trans] a [Community]</li>
+    <li>r_name->a [AdjectiveAny] [story]</li>
+    <li>r_name->[story] [Trans] the [Game]</li>
+    <li>r_name->[story] in [Color] and [Color]</li>
+    <li>r_name->[Color] [story]</li>
+    <li>r_name->[story] [RomanNumeral]</li>
+  -->
+  <NamerScenario.rulePack.rulesStrings>
+    <li>r_name->[story] [Trans] الـ[Weapon]</li>
+    <li>r_name->[story] [Trans] الـ[Animal]</li>
+    <li>r_name->[story] [Trans] الـ[TerrainFeature]</li>
+    <li>r_name->[PersonJob] [Trans] [story]</li>
+    <li>r_name->[ConceptAny] [Trans] [story]</li>
+    <li>r_name->[ConceptAny] [story]</li>
+    <li>r_name->[Community] [Trans] [story]</li>
+    <li>r_name(p=0.462)->[AdjectiveAnyMale] [storyMale]</li>
+    <li>r_name(p=0.538)->[AdjectiveAnyFem] [storyFem]</li>
+    <li>r_name->[story] [Trans] الـ[Game]</li>
+    <li>r_name->[story] في [Color] و[Color]</li>
+    <li>r_name(p=0.462)->[ColorMale] [storyMale]</li>
+    <li>r_name(p=0.538)->[ColorFem] [storyFem]</li>
+    <li>r_name->[story] [RomanNumeral]</li>
+ </NamerScenario.rulePack.rulesStrings>
+  
+</LanguageData>

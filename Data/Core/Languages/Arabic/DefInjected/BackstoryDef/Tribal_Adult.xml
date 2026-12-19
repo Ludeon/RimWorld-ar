@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] fought for [PAWN_possessive] tribe. [PAWN_pronoun] and specialized in the use of bows, pila, and other ranged weapons. -->
+  <Archer25.description>[PAWN_nameDef] {PAWN_gender ? قاتل : قاتلت} من أجل قبيلتـ[PAWN_possessive]. {PAWN_gender ? وتخصص : وتخصصت} [PAWN_pronoun] في استخدام الأقواس والحراب والأسلحة بعيدة المدى الأخرى.</Archer25.description>
+  <!-- EN: archer -->
+  <Archer25.title>رامي سهام</Archer25.title>
+  <Archer25.titleFemale>رامية سهام</Archer25.titleFemale>
+  <!-- EN: archer -->
+  <Archer25.titleShort>رامي سهام</Archer25.titleShort>
+  <Archer25.titleShortFemale>رامية سهام</Archer25.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s tribe banished [PAWN_objective] following a bloody dispute. [PAWN_pronoun] survived in the wilds alone for a long time. -->
+  <Banished68.description>قبيلة [PAWN_nameDef] طردتـ[PAWN_objective] بعد نزاع دموي. {PAWN_gender ? نجا : نجت} [PAWN_pronoun] في البراري {PAWN_gender ? وحيداً : وحيدة} لفترة طويلة.</Banished68.description>
+  <!-- EN: banished -->
+  <Banished68.title>منفي</Banished68.title>
+  <Banished68.titleFemale>منفية</Banished68.titleFemale>
+  <!-- EN: banished -->
+  <Banished68.titleShort>منفي</Banished68.titleShort>
+  <Banished68.titleShortFemale>منفية</Banished68.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] wielded ikwa, axes, clubs, and other close-ranged weapons in battles for [PAWN_possessive] tribe. -->
+  <Brave88.description>[PAWN_nameDef] {PAWN_gender ? استخدم : استخدمت} الإيكوا والفؤوس والهراوات وأسلحة الاشتباك الأخرى في معارك قبيلتـ[PAWN_possessive].</Brave88.description>
+  <!-- EN: brave -->
+  <Brave88.title>شجاع</Brave88.title>
+  <Brave88.titleFemale>شجاعة</Brave88.titleFemale>
+  <!-- EN: brave -->
+  <Brave88.titleShort>شجاع</Brave88.titleShort>
+  <Brave88.titleShortFemale>شجاعة</Brave88.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s main job in the hunting party was the butchering of animals. [PAWN_pronoun] became a master with the knife, able to extract every bit of value from a carcass in a short time. -->
+  <Butcher40.description>كانت وظيفة [PAWN_nameDef] الرئيسية في مجموعة الصيد هي جزارة الحيوانات. {PAWN_gender ? أصبح : أصبحت} [PAWN_pronoun] {PAWN_gender ? بارعاً : بارعة} بالسكين، {PAWN_gender ? قادراً : قادرة} على استخراج كل شيء ذي قيمة من الذبيحة في وقت قصير.</Butcher40.description>
+  <!-- EN: butcher -->
+  <Butcher40.title>جزار</Butcher40.title>
+  <Butcher40.titleFemale>جزارة</Butcher40.titleFemale>
+  <!-- EN: butcher -->
+  <Butcher40.titleShort>جزار</Butcher40.titleShort>
+  <Butcher40.titleShortFemale>جزارة</Butcher40.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] carved artworks for [PAWN_possessive] tribe from wood, stone, and occasionally, more exotic materials. The work was sometimes sold, and sometimes kept to beautify settlements and provide a focus for rituals. -->
+  <Carver1.description>[PAWN_nameDef] {PAWN_gender ? نحت : نحتت} أعمالاً فنية لقبيلتـ[PAWN_possessive] من الخشب والحجر وأحياناً مواد أكثر غرابة. كان العمل يُباع أحياناً، ويُحتفظ به أحياناً أخرى لتجميل المستوطنات وتوفير محور للطقوس.</Carver1.description>
+  <!-- EN: carver -->
+  <Carver1.title>نحات</Carver1.title>
+  <Carver1.titleFemale>نحاتة</Carver1.titleFemale>
+  <!-- EN: carver -->
+  <Carver1.titleShort>نحات</Carver1.titleShort>
+  <Carver1.titleShortFemale>نحاتة</Carver1.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] specialized in cave complex excavation and construction. -->
+  <CaveBuilder81.description>[PAWN_nameDef] {PAWN_gender ? تخصص : تخصصت} في حفر وبناء مجمعات الكهوف.</CaveBuilder81.description>
+  <!-- EN: cave builder -->
+  <CaveBuilder81.title>باني كهوف</CaveBuilder81.title>
+  <CaveBuilder81.titleFemale>بانية كهوف</CaveBuilder81.titleFemale>
+  <!-- EN: cave builder -->
+  <CaveBuilder81.titleShort>باني كهوف</CaveBuilder81.titleShort>
+  <CaveBuilder81.titleShortFemale>بانية كهوف</CaveBuilder81.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] labored in mines and caves, digging out spaces for storing items and hiding from threats. [PAWN_possessive] work provided hiding spots for [PAWN_possessive] friends on many occasions. -->
+  <Digger31.description>[PAWN_nameDef] {PAWN_gender ? عمل : عملت} في المناجم والكهوف، {PAWN_gender ? حافراً : حافرة} مساحات لتخزين العناصر والاختباء من التهديدات. وفر عملـ[PAWN_possessive] أماكن للاختباء لأصدقاء[PAWN_possessive] في مناسبات عديدة.</Digger31.description>
+  <!-- EN: digger -->
+  <Digger31.title>حفار</Digger31.title>
+  <Digger31.titleFemale>حفارة</Digger31.titleFemale>
+  <!-- EN: digger -->
+  <Digger31.titleShort>حفار</Digger31.titleShort>
+  <Digger31.titleShortFemale>حفارة</Digger31.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] carved living spaces and mined minerals from the sides of hills and mountains. [PAWN_pronoun] learned to feel at home picking through rock and shoring up cave walls. -->
+  <Digger66.description>[PAWN_nameDef] نحت مساحات للعيش واستخرج المعادن من سفوح التلال والجبال. {PAWN_gender ? تعلم : تعلمت} [PAWN_pronoun] أن يشعر {PAWN_gender ? وكأنه : وكأنها} في {PAWN_gender ? منزله : منزلها} {PAWN_gender ? وهو : وهي} {PAWN_gender ? ينقب : تنقب} في الصخر ويدعم جدران الكهوف.</Digger66.description>
+  <!-- EN: digger -->
+  <Digger66.title>حفار</Digger66.title>
+  <Digger66.titleFemale>حفارة</Digger66.titleFemale>
+  <!-- EN: digger -->
+  <Digger66.titleShort>حفار</Digger66.titleShort>
+  <Digger66.titleShortFemale>حفارة</Digger66.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked at dig sites, extracting valuable items and materials from ancient compacted ruins. [PAWN_pronoun] learned how to spot valuables in the ground and use a variety of excavating tools. -->
+  <Excavator55.description>[PAWN_nameDef] {PAWN_gender ? عمل : عملت} في مواقع الحفر، {PAWN_gender ? مستخرجاً : مستخرجة} عناصر ومواد قيمة من الأطلال القديمة المندمجة. {PAWN_gender ? تعلم : تعلمت} [PAWN_pronoun] كيف يكتشف القيم في الأرض ويستخدم مجموعة متنوعة من أدوات الحفر.</Excavator55.description>
+  <!-- EN: excavator -->
+  <Excavator55.title>حفار</Excavator55.title>
+  <Excavator55.titleFemale>حفارة</Excavator55.titleFemale>
+  <!-- EN: excavator -->
+  <Excavator55.titleShort>حفار</Excavator55.titleShort>
+  <Excavator55.titleShortFemale>حفارة</Excavator55.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was responsible for erecting structures for [PAWN_possessive] fellow tribespeople to live in. This included both temporary structures for nomadic travel, and permanent settlements. Gathering building materials from local plant life was part of the job. -->
+  <Framer37.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} {PAWN_gender ? مسؤولاً : مسؤولة} عن إقامة الهياكل ليعيش فيها رجال قبيلتـ[PAWN_possessive]. شمل ذلك هياكل مؤقتة للترحال، ومستوطنات دائمة. كان جمع مواد البناء من الحياة النباتية المحلية جزءاً من العمل.</Framer37.description>
+  <!-- EN: framer -->
+  <Framer37.title>بنّاء</Framer37.title>
+  <Framer37.titleFemale>بنّاءة</Framer37.titleFemale>
+  <!-- EN: framer -->
+  <Framer37.titleShort>بنّاء</Framer37.titleShort>
+  <Framer37.titleShortFemale>بنّاءة</Framer37.titleShortFemale>
+  
+  <!-- EN: Using [PAWN_possessive] knowledge of plants, roots, and berries, [PAWN_nameDef] could find food in even the most barren landscapes. [PAWN_pronoun] stayed away from animals. -->
+  <Gatherer70.description>باستخدام معرفتـ[PAWN_possessive] بالنباتات والجذور والتوت، {PAWN_gender ? استطاع : استطاعت} [PAWN_nameDef] إيجاد الطعام حتى في أكثر المناطق جدباً. {PAWN_gender ? ابتعد : ابتعدت} [PAWN_pronoun] عن الحيوانات.</Gatherer70.description>
+  <!-- EN: gatherer -->
+  <Gatherer70.title>جامع</Gatherer70.title>
+  <Gatherer70.titleFemale>جامعة</Gatherer70.titleFemale>
+  <!-- EN: gatherer -->
+  <Gatherer70.titleShort>جامع</Gatherer70.titleShort>
+  <Gatherer70.titleShortFemale>جامعة</Gatherer70.titleShortFemale>
+  
+  <!-- EN: After [PAWN_possessive] tribe's elder healer was killed in a raid, [PAWN_nameDef] took on the role. [PAWN_pronoun] spent [PAWN_possessive] days scrounging up herbs and mineral compounds from the nearby area to use in surprisingly effective remedies. -->
+  <Healer46.description>بعد أن قُتل المعالج الأكبر لقبيلتـ[PAWN_possessive] في غارة، {PAWN_gender ? تولى : تولت} [PAWN_nameDef] الدور. {PAWN_gender ? قضى : قضت} [PAWN_pronoun] أيامـ[PAWN_possessive] يجمع الأعشاب والمركبات المعدنية من المنطقة القريبة لاستخدامها في علاجات فعالة بشكل مدهش.</Healer46.description>
+  <!-- EN: healer -->
+  <Healer46.title>معالج</Healer46.title>
+  <Healer46.titleFemale>معالجة</Healer46.titleFemale>
+  <!-- EN: healer -->
+  <Healer46.titleShort>معالج</Healer46.titleShort>
+  <Healer46.titleShortFemale>معالجة</Healer46.titleShortFemale>
+  
+  <!-- EN: While the others were out hunting and foraging, [PAWN_nameDef] would stay at home to cook and take care of the young and sick. -->
+  <HearthTender66.description>بينما كان الآخرون يخرجون للصيد والجمع، {PAWN_gender ? بقي : بقيت} [PAWN_nameDef] في المنزل ليطبخ ويعتني بالصغار والمرضى.</HearthTender66.description>
+  <!-- EN: hearth tender -->
+  <HearthTender66.title>راعية الموقد</HearthTender66.title>
+  <HearthTender66.titleFemale>راعية الموقد</HearthTender66.titleFemale>
+  <!-- EN: tender -->
+  <HearthTender66.titleShort>راعية</HearthTender66.titleShort>
+  <HearthTender66.titleShortFemale>راعية</HearthTender66.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] herded a variety of animals to help feed and clothe [PAWN_possessive] tribe while on the move. [PAWN_nameDef] learned how to calm and direct the beasts, and how to hunt [PAWN_possessive] own meals on the trail. -->
+  <Herder33.description>[PAWN_nameDef] {PAWN_gender ? رعى : رعت} مجموعة متنوعة من الحيوانات للمساعدة في إطعام وكساء قبيلتـ[PAWN_possessive] أثناء الترحال. {PAWN_gender ? تعلم : تعلمت} [PAWN_nameDef] كيف يهدئ الوحوش ويوجهها، وكيف يصطاد وجباتـ[PAWN_possessive] الخاصة على الطريق.</Herder33.description>
+  <!-- EN: herder -->
+  <Herder33.title>راعي ماشية</Herder33.title>
+  <Herder33.titleFemale>راعية ماشية</Herder33.titleFemale>
+  <!-- EN: herder -->
+  <Herder33.titleShort>راعي ماشية</Herder33.titleShort>
+  <Herder33.titleShortFemale>راعية ماشية</Herder33.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] tracked, trapped and killed animals for their meat and leather.\n\n[PAWN_nameDef] used both ranged and melee weapons. Sometimes, [PAWN_pronoun] hunted alongside animals. -->
+  <Hunter74.description>[PAWN_nameDef] تعقب الحيوانات وفخخها وقتلها للحصول على لحمها وجلدها.\n\n{PAWN_gender ? استخدم : استخدمت} [PAWN_nameDef] أسلحة المدى والاشتباك. أحياناً، {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? يصطاد : تصطاد} برفقة حيوانات.</Hunter74.description>
+  <!-- EN: hunter -->
+  <Hunter74.title>صياد</Hunter74.title>
+  <Hunter74.titleFemale>صيادة</Hunter74.titleFemale>
+  <!-- EN: hunter -->
+  <Hunter74.titleShort>صياد</Hunter74.titleShort>
+  <Hunter74.titleShortFemale>صيادة</Hunter74.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] chopped trees and hauled their lumber back to the tribe. [PAWN_pronoun] wielded [PAWN_possessive] axe with the finesse of an artist and the force of a charging muffalo. -->
+  <Logger16.description>[PAWN_nameDef] {PAWN_gender ? قطع : قطعت} الأشجار {PAWN_gender ? ونقل : ونقلت} أخشابها إلى القبيلة. {PAWN_gender ? استخدم : استخدمت} [PAWN_pronoun] فأسـ[PAWN_possessive] بمهارة فنان وقوة موفالو هائج.</Logger16.description>
+  <!-- EN: logger -->
+  <Logger16.title>حطاب</Logger16.title>
+  <Logger16.titleFemale>حطابة</Logger16.titleFemale>
+  <!-- EN: logger -->
+  <Logger16.titleShort>حطاب</Logger16.titleShort>
+  <Logger16.titleShortFemale>حطابة</Logger16.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] never much liked the tribal council or the yearly festivals. [PAWN_pronoun] preferred the open plain and the whistle of wind through the rocks.\n\n[PAWN_pronoun] visited [PAWN_possessive] tribe from time to time, but mostly took care of [PAWN_objective]self using [PAWN_possessive] own survival skills. -->
+  <Loner61.description>[PAWN_nameDef] لم {PAWN_gender ? يعجبه : تعجبه} قط مجلس القبيلة أو المهرجانات السنوية. {PAWN_gender ? فضل : فضلت} [PAWN_pronoun] السهل المفتوح وصفير الرياح بين الصخور.\n\n{PAWN_gender ? زار : زارت} [PAWN_pronoun] قبيلتـ[PAWN_possessive] من وقت لآخر، {PAWN_gender ? لكنه : لكنها} {PAWN_gender ? اعتنى : اعتنت} بنفسـ[PAWN_objective] غالباً باستخدام مهاراتـ[PAWN_possessive] الخاصة بالبقاء.</Loner61.description>
+  <!-- EN: loner -->
+  <Loner61.title>انعزالي</Loner61.title>
+  <Loner61.titleFemale>انعزالية</Loner61.titleFemale>
+  <!-- EN: loner -->
+  <Loner61.titleShort>انعزالي</Loner61.titleShort>
+  <Loner61.titleShortFemale>انعزالية</Loner61.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was one of a long line of lore keepers in [PAWN_possessive] tribe. Every night around the fire, [PAWN_pronoun] would pass on ancient knowledge and helpful wisdom through stories. -->
+  <LoreKeeper51.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} {PAWN_gender ? واحداً : واحدة} من سلالة طويلة من حفظة التراث في قبيلتـ[PAWN_possessive]. كل ليلة حول النار، {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? ينقل : تنقل} المعرفة القديمة والحكمة النافعة من خلال القصص.</LoreKeeper51.description>
+  <!-- EN: lore keeper -->
+  <LoreKeeper51.title>حافظ تراث</LoreKeeper51.title>
+  <LoreKeeper51.titleFemale>حافظة تراث</LoreKeeper51.titleFemale>
+  <!-- EN: keeper -->
+  <LoreKeeper51.titleShort>حافظ</LoreKeeper51.titleShort>
+  <LoreKeeper51.titleShortFemale>حافظة</LoreKeeper51.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] often feigned sickness in order to avoid [PAWN_possessive] responsibilities. While resting in the sick hut, [PAWN_pronoun] told stories to the children. -->
+  <Malingerer28.description>غالباً ما {PAWN_gender ? تظاهر : تظاهرت} [PAWN_nameDef] بالمرض ليتجنب مسؤولياتـ[PAWN_possessive]. بينما كان يستريح في كوخ المرضى، {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? يقص : تقص} القصص على الأطفال.</Malingerer28.description>
+  <!-- EN: malingerer -->
+  <Malingerer28.title>متمارض</Malingerer28.title>
+  <Malingerer28.titleFemale>متمارضة</Malingerer28.titleFemale>
+  <!-- EN: malingerer -->
+  <Malingerer28.titleShort>متمارض</Malingerer28.titleShort>
+  <Malingerer28.titleShortFemale>متمارضة</Malingerer28.titleShortFemale>
+  
+  <!-- EN: Because of [PAWN_possessive] quiet wisdom and great strength, [PAWN_nameDef] became the spiritual guide for [PAWN_possessive] tribe. [PAWN_pronoun] had a special connection with the great spirit of the muffalo. -->
+  <MuffaloShaman95.description>بسبب حكمتـ[PAWN_possessive] الهادئة {PAWN_gender ? وقوته : وقوتها} العظيمة، {PAWN_gender ? أصبح : أصبحت} [PAWN_nameDef] المرشد الروحي لقبيلتـ[PAWN_possessive]. {PAWN_gender ? كان : كانت} [PAWN_pronoun] على اتصال خاص بالروح العظيمة للموفالو.</MuffaloShaman95.description>
+  <!-- EN: muffalo shaman -->
+  <MuffaloShaman95.title>شامان موفالو</MuffaloShaman95.title>
+  <MuffaloShaman95.titleFemale>شامانة موفالو</MuffaloShaman95.titleFemale>
+  <!-- EN: shaman -->
+  <MuffaloShaman95.titleShort>شامان</MuffaloShaman95.titleShort>
+  <MuffaloShaman95.titleShortFemale>شامانة</MuffaloShaman95.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] helped [PAWN_possessive] tribe build huge wooden structures by cutting trees into sturdy planks. [PAWN_nameDef] developed a fine understanding of how wood grows and splits. -->
+  <PlankCutter72.description>[PAWN_nameDef] {PAWN_gender ? ساعد : ساعدت} قبيلتـ[PAWN_possessive] في بناء هياكل خشبية ضخمة بتقطيع الأشجار إلى ألواح متينة. {PAWN_gender ? طور : طورت} [PAWN_nameDef] فهماً دقيقاً لكيفية نمو الخشب وتشققه.</PlankCutter72.description>
+  <!-- EN: plank cutter -->
+  <PlankCutter72.title>قاطع ألواح</PlankCutter72.title>
+  <PlankCutter72.titleFemale>قاطعة ألواح</PlankCutter72.titleFemale>
+  <!-- EN: plank cutter -->
+  <PlankCutter72.titleShort>قاطع ألواح</PlankCutter72.titleShort>
+  <PlankCutter72.titleShortFemale>قاطعة ألواح</PlankCutter72.titleShortFemale>
+  
+  <!-- EN: Since [PAWN_possessive] tribe made contact with local outlanders, [PAWN_nameDef] contracted [PAWN_possessive] services out as a guide. Frequent contact with ancient technology made [PAWN_objective] comfortable with the lost machines. -->
+  <Scout59.description>منذ أن اتصلت قبيلتـ[PAWN_possessive] بالغرباء المحليين، {PAWN_gender ? تعاقد : تعاقدت} [PAWN_nameDef] على خدماتـ[PAWN_possessive] كدليل. جعل الاحتكاك المتكرر بالتقنية القديمتـ[PAWN_objective] {PAWN_gender ? مرتاحاً : مرتاحة} مع الآلات المفقودة.</Scout59.description>
+  <!-- EN: scout -->
+  <Scout59.title>كشاف</Scout59.title>
+  <Scout59.titleFemale>كشافة</Scout59.titleFemale>
+  <!-- EN: scout -->
+  <Scout59.titleShort>كشاف</Scout59.titleShort>
+  <Scout59.titleShortFemale>كشافة</Scout59.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] prepared meals from the plants and animals brought in by gatherers, farmers, and hunters of [PAWN_possessive] tribe. [PAWN_pronoun] had to make sure it was calorie-efficient, long-lasting, and healthy. [PAWN_pronoun] often processed and sometime gathered plants [PAWN_objective]self. -->
+  <StewKeeper95.description>{PAWN_gender ? أعدّ : أعدّت} [PAWN_nameDef] وجبات من النباتات والحيوانات التي جلبها الجامعون والمزارعون والصيادون من قبيلتـ[PAWN_possessive]. وكان لزاماً أن {PAWN_gender ? يتأكد : تتأكد} [PAWN_pronoun] من أنها فعالة من حيث السعرات الحرارية وطويلة الأمد وصحية. غالباً ما {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? يعالج : تعالج} النباتات ويجمعها أحياناً بنفسـ[PAWN_objective].</StewKeeper95.description>
+  <!-- EN: stew keeper -->
+  <StewKeeper95.title>حافظ الحساء</StewKeeper95.title>
+  <StewKeeper95.titleFemale>حافظة الحساء</StewKeeper95.titleFemale>
+  <!-- EN: stewkeeper -->
+  <StewKeeper95.titleShort>حافظ الحساء</StewKeeper95.titleShort>
+  <StewKeeper95.titleShortFemale>حافظة الحساء</StewKeeper95.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s role in [PAWN_possessive] tribe was to connect with the natural world around - especially the world of animals. In addition to fulfilling a spiritual role, [PAWN_pronoun] also tamed wild beasts and cared for them as they served the tribe. -->
+  <Tamer79.description>كان دور [PAWN_nameDef] في قبيلتـ[PAWN_possessive] التواصل مع العالم الطبيعي المحيط - خاصة عالم الحيوانات. بالإضافة إلى أداء دور روحي، {PAWN_gender ? روض : روضت} [PAWN_pronoun] أيضاً الوحوش البرية {PAWN_gender ? واعتنى : واعتنت} بها وهي تخدم القبيلة.</Tamer79.description>
+  <!-- EN: tamer -->
+  <Tamer79.title>مروض</Tamer79.title>
+  <Tamer79.titleFemale>مروضة</Tamer79.titleFemale>
+  <!-- EN: tamer -->
+  <Tamer79.titleShort>مروض</Tamer79.titleShort>
+  <Tamer79.titleShortFemale>مروضة</Tamer79.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] built houses among, and sometimes suspended in, the trees for [PAWN_possessive] people to use while traveling or foraging. [PAWN_nameDef] learned how to best find and use wild plants, and how to fight off wild animals. -->
+  <TreehouseBuilder86.description>[PAWN_nameDef] {PAWN_gender ? بنى : بنت} بيوتاً بين الأشجار، وأحياناً معلقة فيها، ليستخدمها أفراد قبيلتـ[PAWN_possessive] أثناء السفر أو جمع الطعام. {PAWN_gender ? تعلم : تعلمت} [PAWN_nameDef] كيف يجد أفضل النباتات البرية ويستخدمها، وكيف يصد الحيوانات البرية.</TreehouseBuilder86.description>
+  <!-- EN: treehouse builder -->
+  <TreehouseBuilder86.title>باني بيوت الأشجار</TreehouseBuilder86.title>
+  <TreehouseBuilder86.titleFemale>بانية بيوت الأشجار</TreehouseBuilder86.titleFemale>
+  <!-- EN: treehouse builder -->
+  <TreehouseBuilder86.titleShort>باني بيوت الأشجار</TreehouseBuilder86.titleShort>
+  <TreehouseBuilder86.titleShortFemale>بانية بيوت الأشجار</TreehouseBuilder86.titleShortFemale>
+  
+  <!-- EN: Following the death of a close friend by animal attack, [PAWN_nameDef] hunted the beast responsible. [PAWN_pronoun] tracked it to a nearby village, only to find one of the villagers wearing its pelt. -->
+  <VengefulHunter32.description>بعد وفاة صديق مقرب لهجوم حيوان، {PAWN_gender ? اصطاد : اصطادت} [PAWN_nameDef] الوحش المسؤول. {PAWN_gender ? تعقبه : تعقبته} [PAWN_pronoun] إلى قرية مجاورة، ليجد أحد القرويين يرتدي جلده.</VengefulHunter32.description>
+  <!-- EN: vengeful hunter -->
+  <VengefulHunter32.title>صياد منتقم</VengefulHunter32.title>
+  <VengefulHunter32.titleFemale>صيادة منتقمة</VengefulHunter32.titleFemale>
+  <!-- EN: vengeful -->
+  <VengefulHunter32.titleShort>منتقم</VengefulHunter32.titleShort>
+  <VengefulHunter32.titleShortFemale>منتقمة</VengefulHunter32.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a fearsome warrior, proficient with many weapons. [PAWN_pronoun] participated in many battles. -->
+  <Warrior94.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} {PAWN_gender ? محارباً : محاربة} {PAWN_gender ? مخيفاً : مخيفة}، {PAWN_gender ? بارعاً : بارعة} في العديد من الأسلحة. {PAWN_gender ? شارك : شاركت} [PAWN_pronoun] في معارك عديدة.</Warrior94.description>
+  <!-- EN: warrior -->
+  <Warrior94.title>محارب</Warrior94.title>
+  <Warrior94.titleFemale>محاربة</Warrior94.titleFemale>
+  <!-- EN: warrior -->
+  <Warrior94.titleShort>محارب</Warrior94.titleShort>
+  <Warrior94.titleShortFemale>محاربة</Warrior94.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was an expert at working wool, plant fibers and natural dyes into beautiful clothing for [PAWN_possessive] kin. [PAWN_possessive] handicrafts were traded frequently with other settlements. -->
+  <Weaver63.description>[PAWN_nameDef] {PAWN_gender ? كان : كانت} {PAWN_gender ? خبيراً : خبيرة} في تحويل الصوف والألياف النباتية والأصباغ الطبيعية إلى ملابس جميلة لأقاربـ[PAWN_possessive]. كانت مصنوعاتـ[PAWN_possessive] اليدوية تُتاجر بشكل متكرر مع المستوطنات الأخرى.</Weaver63.description>
+  <!-- EN: weaver -->
+  <Weaver63.title>نساج</Weaver63.title>
+  <Weaver63.titleFemale>نساجة</Weaver63.titleFemale>
+  <!-- EN: weaver -->
+  <Weaver63.titleShort>نساج</Weaver63.titleShort>
+  <Weaver63.titleShortFemale>نساجة</Weaver63.titleShortFemale>
+  
+</LanguageData>

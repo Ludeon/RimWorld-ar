@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Create/review world -->
+  <!-- EN: Landmarks -->
+  <PlanetLandmarkDensity>المعالم</PlanetLandmarkDensity>
+  <!-- EN: Sparse -->
+  <PlanetLandmarkDensity_Low>قليل</PlanetLandmarkDensity_Low>
+  <!-- EN: Normal -->
+  <PlanetLandmarkDensity_Normal>عادي</PlanetLandmarkDensity_Normal>
+  <!-- EN: Crowded -->
+  <PlanetLandmarkDensity_High>مزدحم</PlanetLandmarkDensity_High>
+  
+  <!-- EN: Preparing for takeoff -->
+  <GeneratingGravship>الاستعداد للإقلاع</GeneratingGravship>
+  <!-- EN: Preparing for landing -->
+  <PreparingForLanding>الاستعداد للهبوط</PreparingForLanding>
+
+  <!-- EN: Subject -->
+  <Subject>الموضوع</Subject>
+
+  <!-- EN: Fishing yield -->
+  <Difficulty_FishingYieldFactor_Label>إنتاجية صيد السمك</Difficulty_FishingYieldFactor_Label>
+  <!-- EN: Adjust how many fish are caught when fishing. -->
+  <Difficulty_FishingYieldFactor_Info>ضبط عدد الأسماك التي تُصطاد أثناء صيد السمك.</Difficulty_FishingYieldFactor_Info>
+
+  <!-- EN: Disabling {0} will make it impossible to complete major Odyssey quests. -->
+  <OdysseyFactionDisabledContentWarning>سيؤدي تعطيل {0} إلى استحالة إكمال مهام الرحلة الرئيسية.</OdysseyFactionDisabledContentWarning>
+
+</LanguageData>

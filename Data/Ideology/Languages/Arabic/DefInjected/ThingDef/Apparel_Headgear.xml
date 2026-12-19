@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: authority cap -->
+  <Apparel_AuthorityCap.label>قبعة السلطة</Apparel_AuthorityCap.label>
+  <!-- EN: A hat with a stiff brim and peaked top. It's not particularly protective, but it creates a sense of authority and makes the wearer more effective in suppressing slaves. -->
+  <Apparel_AuthorityCap.description>قبعة بحافة صلبة وقمة مدببة. ليست واقية بشكل خاص، لكنها تخلق إحساساً بالسلطة وتجعل مرتديها أكثر فعالية في قمع العبيد.</Apparel_AuthorityCap.description>
+  
+  <!-- EN: broadwrap -->
+  <Apparel_Broadwrap.label>لفافة عريضة</Apparel_Broadwrap.label>
+  <!-- EN: Wrapped fabric sheets that loosely cover the wearer's head and shoulders. -->
+  <Apparel_Broadwrap.description>أغطية قماش ملفوفة تغطي رأس وكتفي مرتديها بشكل فضفاض.</Apparel_Broadwrap.description>
+  
+  <!-- EN: slave collar -->
+  <Apparel_Collar.label>طوق عبد</Apparel_Collar.label>
+  <!-- EN: An uncomfortable collar made for slaves. It reminds the wearer of their slave status and psychologically suppresses them, reducing the chance of a slave rebellion. -->
+  <Apparel_Collar.description>طوق غير مريح مصنوع للعبيد. يذكر مرتديه بوضع العبودية ويقمعه نفسياً، مما يقلل من فرصة تمرد العبيد.</Apparel_Collar.description>
+  
+  <!-- EN: flophat -->
+  <Apparel_Flophat.label>قبعة جوربية</Apparel_Flophat.label>
+  <!-- EN: A large, thick cap, similar to a tuque. It has extra fabric along the back. -->
+  <Apparel_Flophat.description>قبعة كبيرة وسميكة، تشبه الطاقية. بها نسيج إضافي على طول الظهر.</Apparel_Flophat.description>
+  
+  <!-- EN: headwrap -->
+  <Apparel_Headwrap.label>عصابة رأس</Apparel_Headwrap.label>
+  <!-- EN: A wrapped piece of fabric which covers the wearer's hair. -->
+  <Apparel_Headwrap.description>قطعة قماش ملفوفة تغطي شعر مرتديها.</Apparel_Headwrap.description>
+  
+  <!-- EN: shadecone -->
+  <Apparel_Shadecone.label>قبعة مخروطية الظل</Apparel_Shadecone.label>
+  <!-- EN: A conical woven hat. Good for keeping cool during long hours in the sun. -->
+  <Apparel_Shadecone.description>قبعة مخروطية منسوجة. جيدة للحفاظ على البرودة خلال ساعات طويلة تحت الشمس.</Apparel_Shadecone.description>
+  
+  <!-- EN: slicecap -->
+  <Apparel_Slicecap.label>قبعة شريحة</Apparel_Slicecap.label>
+  <!-- EN: A hard cap that partly covers the wearer's scalp. -->
+  <Apparel_Slicecap.description>قبعة صلبة تغطي جزءاً من فروة رأس مرتديها.</Apparel_Slicecap.description>
+  
+  <!-- EN: tailcap -->
+  <Apparel_Tailcap.label>قبعة بذيل</Apparel_Tailcap.label>
+  <!-- EN: A thick cap made from animal skin with a stylish bushy tail. Great for keeping warm in winter. -->
+  <Apparel_Tailcap.description>قبعة سميكة مصنوعة من جلد الحيوان بذيل كثيف وأنيق. رائعة للتدفئة في الشتاء.</Apparel_Tailcap.description>
+  
+  <!-- EN: visage mask -->
+  <Apparel_VisageMask.label>قناع وجه</Apparel_VisageMask.label>
+  <!-- EN: A hard facial mask that resembles a stylized face. -->
+  <Apparel_VisageMask.description>قناع وجه صلب يشبه وجهاً منمقاً.</Apparel_VisageMask.description>
+  
+</LanguageData>

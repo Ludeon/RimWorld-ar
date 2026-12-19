@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Tests for the pure part of the worker (ArabicGrammar.cs). No RimWorld assembly and no NuGet package is
+    needed, so this runs anywhere: `dotnet run` inside LanguageWorker_Arabic/tests.
+    The Verse adapter (LanguageWorker_Arabic) is intentionally thin - every decision it makes lives in
+    ArabicGrammar and is covered here.
+  -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>9.0</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>ArabicLanguageWorker.Tests</AssemblyName>
+    <RootNamespace>ArabicLanguageWorker.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../ArabicGrammar.cs" Link="ArabicGrammar.cs" />
+  </ItemGroup>
+
+</Project>

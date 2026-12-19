@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: totemic boards -->
+  <Boards_Totemic.label>ألواح طوطمية</Boards_Totemic.label>
+  <!-- EN: Fine wood boards decorated in a totemic style. -->
+  <Boards_Totemic.description>ألواح خشبية فاخرة مزينة بنمط طوطمي.</Boards_Totemic.description>
+  
+  <!-- EN: diamond mindbend carpet -->
+  <Carpet_MindbendA.label>سجادة مخدرة ماسية</Carpet_MindbendA.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendA.description>سجادة فاخرة مزينة بنمط مشوه للعقل يرتبط غالباً بتعاطي العقاقير.</Carpet_MindbendA.description>
+  
+  <!-- EN: purple mindbend carpet -->
+  <Carpet_MindbendB.label>سجادة مخدرة أرجوانية</Carpet_MindbendB.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendB.description>سجادة فاخرة مزينة بنمط مشوه للعقل يرتبط غالباً بتعاطي العقاقير.</Carpet_MindbendB.description>
+  
+  <!-- EN: green mindbend carpet -->
+  <Carpet_MindbendC.label>سجادة مخدرة خضراء</Carpet_MindbendC.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendC.description>سجادة فاخرة مزينة بنمط مشوه للعقل يرتبط غالباً بتعاطي العقاقير.</Carpet_MindbendC.description>
+  
+  <!-- EN: blue mindbend carpet -->
+  <Carpet_MindbendD.label>سجادة مخدرة زرقاء</Carpet_MindbendD.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendD.description>سجادة فاخرة مزينة بنمط مشوه للعقل يرتبط غالباً بتعاطي العقاقير.</Carpet_MindbendD.description>
+  
+  <!-- EN: yellow mindbend carpet -->
+  <Carpet_MindbendE.label>سجادة مخدرة صفراء</Carpet_MindbendE.label>
+  <!-- EN: Fine carpet decorated in a mind-bending style often associated with drug use. -->
+  <Carpet_MindbendE.description>سجادة فاخرة مزينة بنمط مشوه للعقل يرتبط غالباً بتعاطي العقاقير.</Carpet_MindbendE.description>
+  
+  <!-- EN: spikecore plates -->
+  <Plates_Spikecore.label>ألواح سبايك كور</Plates_Spikecore.label>
+  <!-- EN: Fine steel plates decorated in an aggressive spikecore style. -->
+  <Plates_Spikecore.description>ألواح فولاذية فاخرة مزينة بنمط سبايك كور عدائي.</Plates_Spikecore.description>
+  
+  <!-- EN: morbid granite tile -->
+  <Tile_MorbidGranite.label>بلاط غرانيت مرضي</Tile_MorbidGranite.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidGranite.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidGranite.description>
+  
+  <!-- EN: morbid limestone tile -->
+  <Tile_MorbidLimestone.label>بلاط حجر جيري مرضي</Tile_MorbidLimestone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidLimestone.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidLimestone.description>
+  
+  <!-- EN: morbid marble tile -->
+  <Tile_MorbidMarble.label>بلاط رخام مرضي</Tile_MorbidMarble.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidMarble.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidMarble.description>
+  
+  <!-- EN: morbid sandstone tile -->
+  <Tile_MorbidSandstone.label>بلاط حجر رملي مرضي</Tile_MorbidSandstone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidSandstone.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidSandstone.description>
+  
+  <!-- EN: morbid slate tile -->
+  <Tile_MorbidSlate.label>بلاط أردواز مرضي</Tile_MorbidSlate.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidSlate.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidSlate.description>
+  
+  <!-- EN: morbid vacstone tile -->
+  <Tile_MorbidVacstone.label>بلاط حجر الفراغ مرضي</Tile_MorbidVacstone.label>
+  <!-- EN: Fine stone tiles in a morbid style. -->
+  <Tile_MorbidVacstone.description>بلاط حجري فاخر بنمط مرضي.</Tile_MorbidVacstone.description>
+  
+  <!-- EN: granite spikecore tile -->
+  <Tile_SpikecoreGranite.label>بلاط غرانيت سبايك كور</Tile_SpikecoreGranite.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreGranite.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreGranite.description>
+  
+  <!-- EN: limestone spikecore tile -->
+  <Tile_SpikecoreLimestone.label>بلاط حجر جيري سبايك كور</Tile_SpikecoreLimestone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreLimestone.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreLimestone.description>
+  
+  <!-- EN: marble spikecore tile -->
+  <Tile_SpikecoreMarble.label>بلاط رخام سبايك كور</Tile_SpikecoreMarble.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreMarble.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreMarble.description>
+  
+  <!-- EN: sandstone spikecore tile -->
+  <Tile_SpikecoreSandstone.label>بلاط حجر رملي سبايك كور</Tile_SpikecoreSandstone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreSandstone.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreSandstone.description>
+  
+  <!-- EN: slate spikecore tile -->
+  <Tile_SpikecoreSlate.label>بلاط أردواز سبايك كور</Tile_SpikecoreSlate.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreSlate.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreSlate.description>
+  
+  <!-- EN: vacstone spikecore tile -->
+  <Tile_SpikecoreVacstone.label>بلاط حجر الفراغ سبايك كور</Tile_SpikecoreVacstone.label>
+  <!-- EN: Fine stone tiles in a spikecore style. -->
+  <Tile_SpikecoreVacstone.description>بلاط حجري فاخر بنمط سبايك كور.</Tile_SpikecoreVacstone.description>
+  
+  <!-- EN: totemic granite tile -->
+  <Tile_TotemicGranite.label>بلاط غرانيت طوطمي</Tile_TotemicGranite.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicGranite.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicGranite.description>
+  
+  <!-- EN: totemic limestone tile -->
+  <Tile_TotemicLimestone.label>بلاط حجر جيري طوطمي</Tile_TotemicLimestone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicLimestone.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicLimestone.description>
+  
+  <!-- EN: totemic marble tile -->
+  <Tile_TotemicMarble.label>بلاط رخام طوطمي</Tile_TotemicMarble.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicMarble.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicMarble.description>
+  
+  <!-- EN: totemic sandstone tile -->
+  <Tile_TotemicSandstone.label>بلاط حجر رملي طوطمي</Tile_TotemicSandstone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicSandstone.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicSandstone.description>
+  
+  <!-- EN: totemic slate tile -->
+  <Tile_TotemicSlate.label>بلاط أردواز طوطمي</Tile_TotemicSlate.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicSlate.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicSlate.description>
+  
+  <!-- EN: totemic vacstone tile -->
+  <Tile_TotemicVacstone.label>بلاط حجر الفراغ طوطمي</Tile_TotemicVacstone.label>
+  <!-- EN: Fine stone tiles in a totemic style. -->
+  <Tile_TotemicVacstone.description>بلاط حجري فاخر بنمط طوطمي.</Tile_TotemicVacstone.description>
+  
+  <!-- EN: hex tile -->
+  <Tile_Transhumanist.label>بلاط سداسي</Tile_Transhumanist.label>
+  <!-- EN: Fine steel plates with a hexagonal pattern for that ultra-technological look. -->
+  <Tile_Transhumanist.description>ألواح فولاذية فاخرة بنمط سداسي لإضفاء مظهر فائق التقنية.</Tile_Transhumanist.description>
+  
+</LanguageData>

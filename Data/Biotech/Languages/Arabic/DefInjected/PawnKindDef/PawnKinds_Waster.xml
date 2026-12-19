@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: waster grenadier -->
+  <Grenadier_Tox.label>رامي قنابل وايستر</Grenadier_Tox.label>
+  <Grenadier_Tox.labelFemale>رامية قنابل وايستر</Grenadier_Tox.labelFemale>
+  <Grenadier_Tox.labelFemalePlural>راميات قنابل وايستر</Grenadier_Tox.labelFemalePlural>
+  <Grenadier_Tox.labelMalePlural>رماة قنابل وايستر</Grenadier_Tox.labelMalePlural>
+  <Grenadier_Tox.labelPlural>رماة قنابل وايستر</Grenadier_Tox.labelPlural>
+  
+  <!-- EN: elite waster -->
+  <Mercenary_EliteTox.label>وايستر نخبة</Mercenary_EliteTox.label>
+  <Mercenary_EliteTox.labelFemale>وايستر نخبة</Mercenary_EliteTox.labelFemale>
+  <Mercenary_EliteTox.labelFemalePlural>وايستر نخبة</Mercenary_EliteTox.labelFemalePlural>
+  <Mercenary_EliteTox.labelMalePlural>وايستر نخبة</Mercenary_EliteTox.labelMalePlural>
+  <!-- EN: elite mercenaries -->
+  <Mercenary_EliteTox.labelPlural>مرتزقة نخبة</Mercenary_EliteTox.labelPlural>
+  
+  <!-- EN: waster gunner -->
+  <Mercenary_GunnerTox.label>قناص وايستر</Mercenary_GunnerTox.label>
+  <Mercenary_GunnerTox.labelFemale>قناصة وايستر</Mercenary_GunnerTox.labelFemale>
+  <Mercenary_GunnerTox.labelFemalePlural>قناصات وايستر</Mercenary_GunnerTox.labelFemalePlural>
+  <Mercenary_GunnerTox.labelMalePlural>قناصو وايستر</Mercenary_GunnerTox.labelMalePlural>
+  <Mercenary_GunnerTox.labelPlural>قناصون وايستر</Mercenary_GunnerTox.labelPlural>
+  
+  <!-- EN: heavy waster -->
+  <Mercenary_HeavyTox.label>وايستر ثقيل</Mercenary_HeavyTox.label>
+  <Mercenary_HeavyTox.labelFemale>وايستر ثقيلة</Mercenary_HeavyTox.labelFemale>
+  <Mercenary_HeavyTox.labelFemalePlural>وايستر ثقيلات</Mercenary_HeavyTox.labelFemalePlural>
+  <Mercenary_HeavyTox.labelMalePlural>وايستر ثقال</Mercenary_HeavyTox.labelMalePlural>
+  <Mercenary_HeavyTox.labelPlural>وايستر ثقلاء</Mercenary_HeavyTox.labelPlural>
+  
+  <!-- EN: waster slasher -->
+  <Mercenary_SlasherTox.label>سفاح وايستر</Mercenary_SlasherTox.label>
+  <Mercenary_SlasherTox.labelFemale>سفاحة وايستر</Mercenary_SlasherTox.labelFemale>
+  <Mercenary_SlasherTox.labelFemalePlural>سفاحات وايستر</Mercenary_SlasherTox.labelFemalePlural>
+  <Mercenary_SlasherTox.labelMalePlural>سفاحو وايستر</Mercenary_SlasherTox.labelMalePlural>
+  <Mercenary_SlasherTox.labelPlural>سفاحون وايستر</Mercenary_SlasherTox.labelPlural>
+  
+  <!-- EN: waster boss -->
+  <PirateBossTox.label>زعيم وايستر</PirateBossTox.label>
+  <PirateBossTox.labelFemale>زعيمة وايستر</PirateBossTox.labelFemale>
+  <PirateBossTox.labelFemalePlural>زعيمات وايستر</PirateBossTox.labelFemalePlural>
+  <PirateBossTox.labelMalePlural>زعماء وايستر</PirateBossTox.labelMalePlural>
+  <!-- EN: waster bosses -->
+  <PirateBossTox.labelPlural>زعماء وايستر</PirateBossTox.labelPlural>
+  
+</LanguageData>
