@@ -7,7 +7,7 @@
 #   - "Run workflow" by hand builds the same zips; they are only published when "publish" is ticked,
 #     otherwise the zips are just kept as downloadable test artifacts of the run.
 
-name: Build ArabicSupport
+name: Build Translation
 
 on:
   schedule:
@@ -50,7 +50,7 @@ jobs:
 
       # The packs of the repo root (Core/ + DLCs) -> Mods/ArabicSupport/Languages/Arabic, plus About.xml and the Arabic Languages/ folders of every mod in Mods/
       # The packs of the repo root (Core/ + DLCs) -> dist/Data/<pack>/Languages/Arabic, the game's layout, reshaped + bidi-js (zipped as Data.zip below)
-      - name: Build ArabicSupport
+      - name: Build Translation
         run: npm run build
 
       - name: Create ArabicSupport.zip
