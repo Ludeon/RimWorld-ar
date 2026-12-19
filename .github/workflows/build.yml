@@ -179,15 +179,15 @@ jobs:
           <code>C:\GOG Games\RimWorld\</code>
           </div>
 
+          </div>
+
           ---
 
-          ### 📦 ملف الترجمة الرسمية (<bdi dir="ltr">Data.zip</bdi>)
+          ### 📦 Official translation file (`Data.zip`)
 
-          يحتوي <bdi dir="ltr">Data.zip</bdi> على ملفات الترجمة العربية للعبة الأساسية وجميع الإضافات، وبنفس بنية مجلد <bdi dir="ltr">Data</bdi> في اللعبة، مثل <bdi dir="ltr">Data/Core/Languages/Arabic</bdi>، وبنفس معالجة وصل الحروف وترتيب الاتجاه (<bdi dir="ltr">bidi</bdi>) المطبّقة في <bdi dir="ltr">ArabicSupport.zip</bdi>.
+          `Data.zip` contains the Arabic translation files for the base game and all DLCs, using the same structure as the game's `Data` folder, e.g. `Data/Core/Languages/Arabic`. It has the same Arabic letter-joining (reshaping) and bidi processing as `ArabicSupport.zip`.
 
-          عند فك ضغطه داخل مجلد اللعبة الرئيسي تُدمج الملفات مباشرة مع مجلد <bdi dir="ltr">Data</bdi> الخاص باللعبة، وهو مخصص لتضمين الترجمة الرسمية مع اللعبة. للاستخدام العادي داخل اللعبة استخدم <bdi dir="ltr">ArabicSupport.zip</bdi>.
-
-          </div>
+          When extracted into the main game folder, the files merge directly into the game's own `Data` folder. It is meant for bundling the official translation with the game. For normal in-game use, use `ArabicSupport.zip`.
           NOTES
           sed -i "s/__DATE__/${{ steps.date.outputs.DATE }}/" release-notes.md
           gh release create latest-release \
