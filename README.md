@@ -11,13 +11,13 @@
   <img src="https://img.shields.io/badge/Language-Arabic-orange?style=flat-square" alt="Arabic">
   <img src="https://img.shields.io/badge/Game-RimWorld-blue?style=flat-square" alt="RimWorld">
   <img src="https://img.shields.io/badge/DLCs-All-green?style=flat-square" alt="All DLCs">
-  <img src="https://img.shields.io/github/downloads/MushussuBabylon/RimWorld-ar/total?style=flat-square&label=Total%20Downloads&color=brightgreen" alt="Total Downloads">
+  <img src="https://img.shields.io/github/downloads/Ludeon/RimWorld-ar/total?style=flat-square&label=Total%20Downloads&color=brightgreen" alt="Total Downloads">
 </p>
 
 <a id="arabic"></a>
 
 **مود دعم اللغة العربية:** [مستودع GitHub](https://github.com/MushussuBabylon/ArabicSupport)  
-**تنزيل التعريب:** [تنزيل أحدث إصدار](https://github.com/MushussuBabylon/RimWorld-ar/releases/tag/latest-release)
+**تنزيل التعريب:** [تنزيل أحدث إصدار](https://github.com/Ludeon/RimWorld-ar/releases/tag/latest-release)
 
 تعريب شامل للعبة **RimWorld**، يشمل اللعبة الأساسية وجميع الإضافات الرسمية.
 
@@ -51,7 +51,7 @@
 
 ## طريقة التثبيت
 
-1. حمّل [أحدث إصدار](https://github.com/MushussuBabylon/RimWorld-ar/releases/tag/latest-release).
+1. حمّل [أحدث إصدار](https://github.com/Ludeon/RimWorld-ar/releases/tag/latest-release).
 2. فك ضغط `ArabicSupport.zip` مباشرة داخل مجلد اللعبة الرئيسي `RimWorld`.
 3. فعّل مود `ArabicSupport` من قائمة المودات داخل اللعبة (يتطلب مود `Harmony`). ويمكنك أيضاً تفعيل `Arabic Auto Translation` لترجمة المودات الأخرى.
 4. اختر اللغة العربية من قائمة اختيار اللغة داخل اللعبة.
@@ -119,7 +119,7 @@ A comprehensive Arabic translation for **RimWorld**, covering the base game and 
 `ArabicSupport` combines the translation with Arabic language support, including connected letters, custom fonts, text formatting, and line wrapping.
 
 **ArabicSupport Mod:** [GitHub Repository](https://github.com/MushussuBabylon/ArabicSupport)  
-**Download Translation:** [Download Latest Release](https://github.com/MushussuBabylon/RimWorld-ar/releases/tag/latest-release)
+**Download Translation:** [Download Latest Release](https://github.com/Ludeon/RimWorld-ar/releases/tag/latest-release)
 
 ---
 
@@ -147,7 +147,7 @@ A comprehensive Arabic translation for **RimWorld**, covering the base game and 
 
 ## Installation
 
-1. Download the [latest release](https://github.com/MushussuBabylon/RimWorld-ar/releases/tag/latest-release).
+1. Download the [latest release](https://github.com/Ludeon/RimWorld-ar/releases/tag/latest-release).
 2. Extract `ArabicSupport.zip` directly into your main `RimWorld` game directory.
 3. Enable `ArabicSupport` from the in-game Mods menu (requires `Harmony`). You can also enable `Arabic Auto Translation` to translate other mods.
 4. Select Arabic from the in-game language selection menu.
