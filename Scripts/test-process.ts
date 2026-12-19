@@ -27,11 +27,11 @@ function equals(name: string, expected: string, actual: string): void {
 
 // --- isWordInfoFile ---------------------------------------------------------------------------------------
 
-check('detects WordInfo tables', isWordInfoFile('Data/Core/Languages/Arabic/WordInfo/Plural.txt'));
+check('detects WordInfo tables', isWordInfoFile('Core/WordInfo/Plural.txt'));
 check('detects nested WordInfo tables', isWordInfoFile('Mods/X/Languages/Arabic/WordInfo/Gender/Male.txt'));
-check('detects Windows paths', isWordInfoFile('Data\\Core\\Languages\\Arabic\\WordInfo\\Dual.txt'));
-check('ignores other txt files', !isWordInfoFile('Data/Core/Languages/Arabic/Strings/Words/Terrain.txt'));
-check('ignores xml files', !isWordInfoFile('Data/Core/Languages/Arabic/WordInfo/Plural.xml'));
+check('detects Windows paths', isWordInfoFile('Core\\WordInfo\\Dual.txt'));
+check('ignores other txt files', !isWordInfoFile('Core/Strings/Words/Terrain.txt'));
+check('ignores xml files', !isWordInfoFile('Core/WordInfo/Plural.xml'));
 
 // --- field-by-field processing ---------------------------------------------------------------------------
 

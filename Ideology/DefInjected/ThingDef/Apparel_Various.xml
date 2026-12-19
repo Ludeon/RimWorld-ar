@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: blindfold -->
+  <Apparel_Blindfold.label>عصابة عينين</Apparel_Blindfold.label>
+  <!-- EN: A long strip of cloth that is wrapped over the eyes to block vision. -->
+  <Apparel_Blindfold.description>شريط طويل من القماش يُلف على العينين لحجب الرؤية.</Apparel_Blindfold.description>
+  
+  <!-- EN: slave body strap -->
+  <Apparel_BodyStrap.label>حزام جسم عبد</Apparel_BodyStrap.label>
+  <!-- EN: An uncomfortable arrangement of straps around the torso made for slaves. It reminds the wearer of their slave status and psychologically suppresses them, reducing the chance of a slave rebellion. -->
+  <Apparel_BodyStrap.description>ترتيب غير مريح من الأحزمة حول الجذع مصنوع للعبيد. يذكر مرتديه بوضع العبودية ويقمعه نفسياً، مما يقلل من فرصة تمرد العبيد.</Apparel_BodyStrap.description>
+  
+  <!-- EN: burka -->
+  <Apparel_Burka.label>برقع</Apparel_Burka.label>
+  <!-- EN: A large garment that conceals the wearer's entire head and body. -->
+  <Apparel_Burka.description>ثوب كبير يخفي رأس وجسم مرتديه بالكامل.</Apparel_Burka.description>
+  
+  <!-- EN: torture crown -->
+  <Apparel_TortureCrown.label>تاج تعذيب</Apparel_TortureCrown.label>
+  <!-- EN: A crown-like headpiece with stubby inward-facing spikes that poke the head. It is used to induce pain in the wearer. -->
+  <Apparel_TortureCrown.description>قطعة رأس تشبه التاج بمسامير قصيرة متجهة للداخل تنخز الرأس. تُستخدم لإحداث الألم في مرتديها.</Apparel_TortureCrown.description>
+  
+</LanguageData>

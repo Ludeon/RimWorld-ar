@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Situational, ThoughtWorker_Aurora. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: beautiful aurora -->
+  <Aurora.stages.beautiful_aurora.label>شفق قطبي جميل</Aurora.stages.beautiful_aurora.label>
+  <!-- EN: The view is amazing. -->
+  <Aurora.stages.beautiful_aurora.description>المنظر مذهل.</Aurora.stages.beautiful_aurora.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_ColonistLeftUnburied. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: colonist left unburied -->
+  <ColonistLeftUnburied.stages.colonist_left_unburied.label>مستعمر ترك دون دفن</ColonistLeftUnburied.stages.colonist_left_unburied.label>
+  <!-- EN: One of us died and we're just leaving them lying in the open. Nobody should be left like that. People deserve a decent burial. -->
+  <ColonistLeftUnburied.stages.colonist_left_unburied.description>مات أحدنا ونحن فقط نتركه ملقى في العراء. لا ينبغي ترك أحد هكذا. الناس يستحقون دفناً لائقاً.</ColonistLeftUnburied.stages.colonist_left_unburied.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_PassionateWork. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: minor passion for my work -->
+  <DoingPassionateWork.stages.minor_passion_for_my_work.label>شغف طفيف لعملي</DoingPassionateWork.stages.minor_passion_for_my_work.label>
+  <!-- EN: I enjoy my work. -->
+  <DoingPassionateWork.stages.minor_passion_for_my_work.description>أنا أستمتع بعملي.</DoingPassionateWork.stages.minor_passion_for_my_work.description>
+  <!-- EN: burning passion for my work -->
+  <DoingPassionateWork.stages.burning_passion_for_my_work.label>شغف ملتهب لعملي</DoingPassionateWork.stages.burning_passion_for_my_work.label>
+  <!-- EN: I love my work. I could do this all day, every day. -->
+  <DoingPassionateWork.stages.burning_passion_for_my_work.description>أحب عملي. يمكنني القيام بهذا طوال اليوم، كل يوم.</DoingPassionateWork.stages.burning_passion_for_my_work.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Hediff. Label: {PAWN}. Description: {PAWN}-->
+  <!-- EN: joywire -->
+  <Joywire.stages.joywire.label>سلك الفرح</Joywire.stages.joywire.label>
+  <!-- EN: It feels amazing. -->
+  <Joywire.stages.joywire.description>أشعر بشعور مذهل.</Joywire.stages.joywire.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_MissingTongue. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: missing tongue -->
+  <MissingTongue.stages.missing_tongue.label>فقدان اللسان</MissingTongue.stages.missing_tongue.label>
+  <!-- EN: I am missing my tongue. It is so frustrating not being able to speak! -->
+  <MissingTongue.stages.missing_tongue.description>أنا أفقد لساني. كم هو محبط ألا أستطيع الكلام!</MissingTongue.stages.missing_tongue.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_PsychologicallyNude. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: naked -->
+  <Naked.stages.naked.label>{PAWN_gender ? عارٍ : عارية}</Naked.stages.naked.label>
+  <!-- EN: I'm naked. This is humiliating. -->
+  <Naked.stages.naked.description>أنا {PAWN_gender ? عارٍ : عارية}. هذا مذل.</Naked.stages.naked.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Pain. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: minor pain -->
+  <Pain.stages.minor_pain.label>ألم طفيف</Pain.stages.minor_pain.label>
+  <!-- EN: Ow... That hurts. -->
+  <Pain.stages.minor_pain.description>آه... هذا مؤلم.</Pain.stages.minor_pain.description>
+  <!-- EN: serious pain -->
+  <Pain.stages.serious_pain.label>ألم خطير</Pain.stages.serious_pain.label>
+  <!-- EN: Ughhh... When will it end? -->
+  <Pain.stages.serious_pain.description>أخ... متى سينتهي؟</Pain.stages.serious_pain.description>
+  <!-- EN: intense pain -->
+  <Pain.stages.intense_pain.label>ألم شديد</Pain.stages.intense_pain.label>
+  <!-- EN: Make it stop... make it stop... make it stop... -->
+  <Pain.stages.intense_pain.description>اجعلوه يتوقف... اجعلوه يتوقف... اجعلوه يتوقف...</Pain.stages.intense_pain.description>
+  <!-- EN: mind-shattering pain -->
+  <Pain.stages.mindshattering_pain.label>ألم مدمّر للعقل</Pain.stages.mindshattering_pain.label>
+  <!-- EN: AAAAAHHH! -->
+  <Pain.stages.mindshattering_pain.description>آآآآه!</Pain.stages.mindshattering_pain.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_PsychicDrone. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: psychic soothe -->
+  <PsychicDrone.stages.psychic_soothe.label>تهدئة نفسية</PsychicDrone.stages.psychic_soothe.label>
+  <!-- EN: It's like a calming voice at the back of my mind, soothing me, settling my nerves. -->
+  <PsychicDrone.stages.psychic_soothe.description>إنه مثل صوت مهدئ في مؤخرة عقلي، يهدئني، يسكن أعصابي.</PsychicDrone.stages.psychic_soothe.description>
+  <!-- EN: low psychic drone -->
+  <PsychicDrone.stages.low_psychic_drone.label>طنين نفسي منخفض</PsychicDrone.stages.low_psychic_drone.label>
+  <!-- EN: It's like a scratching at the back of my mind. A voice, whispering. I can only make out a few words, and I don't like them. -->
+  <PsychicDrone.stages.low_psychic_drone.description>إنه مثل خدش في مؤخرة عقلي. صوت، يهمس. بالكاد أستطيع تمييز بضع كلمات، ولا أحبها.</PsychicDrone.stages.low_psychic_drone.description>
+  <!-- EN: moderate psychic drone -->
+  <PsychicDrone.stages.moderate_psychic_drone.label>طنين نفسي متوسط</PsychicDrone.stages.moderate_psychic_drone.label>
+  <!-- EN: I feel like someone is always just out of sight, speaking to me. The voice changes but the message doesn't. I'm supposed to hurt people. Make it go away! -->
+  <PsychicDrone.stages.moderate_psychic_drone.description>أشعر بأن هناك شخصاً دائماً بعيداً عن الأنظار، يتحدث إلي. الصوت يتغير لكن الرسالة لا. من المفترض أن أؤذي الناس. اجعلوه يختفي!</PsychicDrone.stages.moderate_psychic_drone.description>
+  <!-- EN: high psychic drone -->
+  <PsychicDrone.stages.high_psychic_drone.label>طنين نفسي عالٍ</PsychicDrone.stages.high_psychic_drone.label>
+  <!-- EN: The voice is unbearably loud. It's hard to concentrate. I find myself talking back to it, yelling at it. But it just keeps shouting! -->
+  <PsychicDrone.stages.high_psychic_drone.description>الصوت عالٍ بشكل لا يطاق. من الصعب التركيز. أجد نفسي أرد عليه، أصرخ عليه. لكنه فقط يستمر بالصراخ!</PsychicDrone.stages.high_psychic_drone.description>
+  <!-- EN: extreme psychic drone -->
+  <PsychicDrone.stages.extreme_psychic_drone.label>طنين نفسي شديد</PsychicDrone.stages.extreme_psychic_drone.label>
+  <!-- EN: My heart pounds and I'm sweating. All I can think of is hurting and suffering and all these enemies around me. They're my nightmare, my nightmare, my nightmare... -->
+  <PsychicDrone.stages.extreme_psychic_drone.description>قلبي يخفق وأنا أتعرق. كل ما أفكر فيه هو الأذى والمعاناة وكل هؤلاء الأعداء حولي. إنهم كابوسي، كابوسي، كابوسي...</PsychicDrone.stages.extreme_psychic_drone.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_PsychicEmanatorSoothe. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: psychic emanator soothe -->
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>تهدئة باعث نفسي</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>
+  <!-- EN: The psychic emanator makes me feel strange, but also very relaxed. -->
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>الباعث النفسي يجعلني أشعر بالغرابة، لكن أيضاً {PAWN_gender ? مسترخٍ : مسترخية} جداً.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
+  
+  <!-- EN: rot stink -->
+  <RotStink.stages.rot_stink.label>رائحة العفن</RotStink.stages.rot_stink.label>
+  <!-- EN: A rotten stink invades my nostrils and sticks to my skin. It makes me sick. -->
+  <RotStink.stages.rot_stink.description>رائحة العفن تغزو أنفي وتلتصق ببشرتي. تجعلني {PAWN_gender ? مريضاً : مريضةً}.</RotStink.stages.rot_stink.description>
+  <!-- EN: awful rot stink -->
+  <RotStink.stages.awful_rot_stink.label>رائحة عفن مروعة</RotStink.stages.awful_rot_stink.label>
+  <!-- EN: The stench of rot is so thick I almost feel like I'm swimming in it. I can hardly breathe in this filth! -->
+  <RotStink.stages.awful_rot_stink.description>رائحة العفن كثيفة لدرجة أنني أشعر وكأنني أسبح فيها. بالكاد أستطيع التنفس في هذه القذارة!</RotStink.stages.awful_rot_stink.description>
+  
+  <!-- EN: rot stink lingering -->
+  <RotStinkLingering.stages.rot_stink_lingering.label>رائحة العفن باقية</RotStinkLingering.stages.rot_stink_lingering.label>
+  <!-- EN: That rot stink was horrible - and it feels like it's still stuck to me. -->
+  <RotStinkLingering.stages.rot_stink_lingering.description>كانت رائحة العفن تلك مروعة - وما زلت أشعر بأنها عالقة بي.</RotStinkLingering.stages.rot_stink_lingering.description>
+  
+  <!-- Thought_SharedBed, ThoughtWorker_SharedBed. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: sharing bed -->
+  <SharedBed.stages.sharing_bed.label>مشاركة السرير</SharedBed.stages.sharing_bed.label>
+  <!-- EN: I have to share a bed with someone who I don't particularly want to. -->
+  <SharedBed.stages.sharing_bed.description>علي مشاركة السرير مع شخص لا أرغب فيه بشكل خاص.</SharedBed.stages.sharing_bed.description>
+  
+  <!-- EN: toxic fallout -->
+  <ToxicFallout.stages.toxic_fallout.label>غبار سام</ToxicFallout.stages.toxic_fallout.label>
+  <!-- EN: Sickly yellow toxic flakes drift around me like snow. The air burns my skin, throat, and lungs everywhere it touches. -->
+  <ToxicFallout.stages.toxic_fallout.description>رقائق سامة صفراء مقززة تنجرف حولي كالثلج. الهواء يحرق بشرتي وحلقي ورئتي أينما لمسها.</ToxicFallout.stages.toxic_fallout.description>
+  
+</LanguageData>

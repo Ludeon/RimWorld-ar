@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drifter -->
+  <Drifter_Yttakin.label>متجول</Drifter_Yttakin.label>
+  <Drifter_Yttakin.labelFemale>متجولة</Drifter_Yttakin.labelFemale>
+  <Drifter_Yttakin.labelFemalePlural>متجولات</Drifter_Yttakin.labelFemalePlural>
+  <Drifter_Yttakin.labelMalePlural>متجولون</Drifter_Yttakin.labelMalePlural>
+  <Drifter_Yttakin.labelPlural>متجولون</Drifter_Yttakin.labelPlural>
+  
+  <!-- EN: elite mercenary -->
+  <Mercenary_Elite_Yttakin.label>مرتزق نخبة</Mercenary_Elite_Yttakin.label>
+  <Mercenary_Elite_Yttakin.labelFemale>مرتزقة نخبة</Mercenary_Elite_Yttakin.labelFemale>
+  <Mercenary_Elite_Yttakin.labelFemalePlural>مرتزقات نخبة</Mercenary_Elite_Yttakin.labelFemalePlural>
+  <Mercenary_Elite_Yttakin.labelMalePlural>مرتزقة نخبة</Mercenary_Elite_Yttakin.labelMalePlural>
+  <!-- EN: elite mercenaries -->
+  <Mercenary_Elite_Yttakin.labelPlural>مرتزقة نخبة</Mercenary_Elite_Yttakin.labelPlural>
+  
+  <!-- EN: mercenary gunner -->
+  <Mercenary_Gunner_Yttakin.label>قناص مرتزق</Mercenary_Gunner_Yttakin.label>
+  <Mercenary_Gunner_Yttakin.labelFemale>قناصة مرتزقة</Mercenary_Gunner_Yttakin.labelFemale>
+  <Mercenary_Gunner_Yttakin.labelFemalePlural>قناصات مرتزقات</Mercenary_Gunner_Yttakin.labelFemalePlural>
+  <Mercenary_Gunner_Yttakin.labelMalePlural>قناصون مرتزقة</Mercenary_Gunner_Yttakin.labelMalePlural>
+  <Mercenary_Gunner_Yttakin.labelPlural>قناصون مرتزقة</Mercenary_Gunner_Yttakin.labelPlural>
+  
+  <!-- EN: heavy mercenary -->
+  <Mercenary_Heavy_Yttakin.label>مرتزق ثقيل</Mercenary_Heavy_Yttakin.label>
+  <Mercenary_Heavy_Yttakin.labelFemale>مرتزقة ثقيلة</Mercenary_Heavy_Yttakin.labelFemale>
+  <Mercenary_Heavy_Yttakin.labelFemalePlural>مرتزقات ثقيلات</Mercenary_Heavy_Yttakin.labelFemalePlural>
+  <Mercenary_Heavy_Yttakin.labelMalePlural>مرتزقة ثقال</Mercenary_Heavy_Yttakin.labelMalePlural>
+  <!-- EN: heavy mercenaries -->
+  <Mercenary_Heavy_Yttakin.labelPlural>مرتزقة ثقلاء</Mercenary_Heavy_Yttakin.labelPlural>
+  
+  <!-- EN: mercenary slasher -->
+  <Mercenary_Slasher_Yttakin.label>سفاح مرتزق</Mercenary_Slasher_Yttakin.label>
+  <Mercenary_Slasher_Yttakin.labelFemale>سفاحة مرتزقة</Mercenary_Slasher_Yttakin.labelFemale>
+  <Mercenary_Slasher_Yttakin.labelFemalePlural>سفاحات مرتزقات</Mercenary_Slasher_Yttakin.labelFemalePlural>
+  <Mercenary_Slasher_Yttakin.labelMalePlural>سفاحون مرتزقة</Mercenary_Slasher_Yttakin.labelMalePlural>
+  <Mercenary_Slasher_Yttakin.labelPlural>سفاحون مرتزقة</Mercenary_Slasher_Yttakin.labelPlural>
+  
+  <!-- EN: mercenary sniper -->
+  <Mercenary_Sniper_Yttakin.label>قناص محترف مرتزق</Mercenary_Sniper_Yttakin.label>
+  <Mercenary_Sniper_Yttakin.labelFemale>قناصة محترفة مرتزقة</Mercenary_Sniper_Yttakin.labelFemale>
+  <Mercenary_Sniper_Yttakin.labelFemalePlural>قناصات محترفات مرتزقات</Mercenary_Sniper_Yttakin.labelFemalePlural>
+  <Mercenary_Sniper_Yttakin.labelMalePlural>قناصون محترفون مرتزقة</Mercenary_Sniper_Yttakin.labelMalePlural>
+  <Mercenary_Sniper_Yttakin.labelPlural>قناصون محترفون مرتزقة</Mercenary_Sniper_Yttakin.labelPlural>
+  
+  <!-- EN: pirate gunner -->
+  <Pirate_Yttakin.label>مدفعي قرصان</Pirate_Yttakin.label>
+  <Pirate_Yttakin.labelFemale>مدفعية قرصانة</Pirate_Yttakin.labelFemale>
+  <Pirate_Yttakin.labelFemalePlural>مدفعيات قرصانات</Pirate_Yttakin.labelFemalePlural>
+  <Pirate_Yttakin.labelMalePlural>مدفعيون قراصنة</Pirate_Yttakin.labelMalePlural>
+  <Pirate_Yttakin.labelPlural>مدفعيو قراصنة</Pirate_Yttakin.labelPlural>
+  
+  <!-- EN: scavenger gunner -->
+  <Scavenger_Yttakin.label>مدفعي جامع خردة</Scavenger_Yttakin.label>
+  <Scavenger_Yttakin.labelFemale>مدفعية جامعة خردة</Scavenger_Yttakin.labelFemale>
+  <Scavenger_Yttakin.labelFemalePlural>مدفعيات جامعات خردة</Scavenger_Yttakin.labelFemalePlural>
+  <Scavenger_Yttakin.labelMalePlural>مدفعيون جامعو خردة</Scavenger_Yttakin.labelMalePlural>
+  <Scavenger_Yttakin.labelPlural>مدفعيون جامعو خردة</Scavenger_Yttakin.labelPlural>
+  
+  <!-- EN: scavenger thrasher -->
+  <Thrasher_Yttakin.label>محطم جامع خردة</Thrasher_Yttakin.label>
+  <Thrasher_Yttakin.labelFemale>محطمة جامعة خردة</Thrasher_Yttakin.labelFemale>
+  <Thrasher_Yttakin.labelFemalePlural>محطمات جامعات خردة</Thrasher_Yttakin.labelFemalePlural>
+  <Thrasher_Yttakin.labelMalePlural>محطمون جامعو خردة</Thrasher_Yttakin.labelMalePlural>
+  <Thrasher_Yttakin.labelPlural>محطمون جامعو خردة</Thrasher_Yttakin.labelPlural>
+  
+</LanguageData>

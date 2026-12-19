@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cougar -->
+  <Cougar.label>كوجر</Cougar.label>
+  <Cougar.labelMale>كوجر</Cougar.labelMale>
+  <Cougar.labelMalePlural>كوجرات</Cougar.labelMalePlural>
+  <Cougar.labelPlural>كوجرات</Cougar.labelPlural>
+  <Cougar.lifeStages.0.label>شبل الكوجر</Cougar.lifeStages.0.label>
+  <Cougar.lifeStages.0.labelMale>شبل الكوجر</Cougar.lifeStages.0.labelMale>
+  <Cougar.lifeStages.0.labelMalePlural>أشبال الكوجر</Cougar.lifeStages.0.labelMalePlural>
+  <Cougar.lifeStages.0.labelPlural>أشبال الكوجر</Cougar.lifeStages.0.labelPlural>
+  <Cougar.lifeStages.1.label>كوجر يافع</Cougar.lifeStages.1.label>
+  <Cougar.lifeStages.1.labelMale>كوجر يافع</Cougar.lifeStages.1.labelMale>
+  <Cougar.lifeStages.1.labelMalePlural>كوجرات يافعة</Cougar.lifeStages.1.labelMalePlural>
+  <Cougar.lifeStages.1.labelPlural>كوجرات يافعة</Cougar.lifeStages.1.labelPlural>
+  <Cougar.lifeStages.2.label>كوجر</Cougar.lifeStages.2.label>
+  <Cougar.lifeStages.2.labelMale>كوجر</Cougar.lifeStages.2.labelMale>
+  <Cougar.lifeStages.2.labelMalePlural>كوجرات</Cougar.lifeStages.2.labelMalePlural>
+  <Cougar.lifeStages.2.labelPlural>كوجرات</Cougar.lifeStages.2.labelPlural>
+  
+  <!-- EN: lynx -->
+  <Lynx.label>وشق</Lynx.label>
+  <Lynx.labelMale>وشق</Lynx.labelMale>
+  <Lynx.labelMalePlural>أوشاق</Lynx.labelMalePlural>
+  <!-- EN: lynx -->
+  <Lynx.labelPlural>أوشاق</Lynx.labelPlural>
+  <!-- EN: lynx kitten -->
+  <Lynx.lifeStages.lynx_kitten.label>هر الوشق</Lynx.lifeStages.lynx_kitten.label>
+  <Lynx.lifeStages.lynx_kitten.labelMale>هر الوشق</Lynx.lifeStages.lynx_kitten.labelMale>
+  <Lynx.lifeStages.lynx_kitten.labelMalePlural>هررة الوشق</Lynx.lifeStages.lynx_kitten.labelMalePlural>
+  <Lynx.lifeStages.lynx_kitten.labelPlural>هررة الوشق</Lynx.lifeStages.lynx_kitten.labelPlural>
+  <Lynx.lifeStages.1.label>وشق يافع</Lynx.lifeStages.1.label>
+  <Lynx.lifeStages.1.labelMale>وشق يافع</Lynx.lifeStages.1.labelMale>
+  <Lynx.lifeStages.1.labelMalePlural>أوشاق يافعة</Lynx.lifeStages.1.labelMalePlural>
+  <Lynx.lifeStages.1.labelPlural>أوشاق يافعة</Lynx.lifeStages.1.labelPlural>
+  <Lynx.lifeStages.2.label>وشق</Lynx.lifeStages.2.label>
+  <Lynx.lifeStages.2.labelMale>وشق</Lynx.lifeStages.2.labelMale>
+  <Lynx.lifeStages.2.labelMalePlural>أوشاق</Lynx.lifeStages.2.labelMalePlural>
+  <Lynx.lifeStages.2.labelPlural>أوشاق</Lynx.lifeStages.2.labelPlural>
+  
+  <!-- EN: panther -->
+  <Panther.label>نمر</Panther.label>
+  <Panther.labelFemale>نمرة</Panther.labelFemale>
+  <Panther.labelFemalePlural>نمرات</Panther.labelFemalePlural>
+  <Panther.labelMale>نمر</Panther.labelMale>
+  <Panther.labelMalePlural>نمور</Panther.labelMalePlural>
+  <Panther.labelPlural>نمور</Panther.labelPlural>
+  <Panther.lifeStages.0.label>شبل النمر</Panther.lifeStages.0.label>
+  <Panther.lifeStages.0.labelFemale>شبلة النمر</Panther.lifeStages.0.labelFemale>
+  <Panther.lifeStages.0.labelFemalePlural>شبلات النمر</Panther.lifeStages.0.labelFemalePlural>
+  <Panther.lifeStages.0.labelMale>شبل النمر</Panther.lifeStages.0.labelMale>
+  <Panther.lifeStages.0.labelMalePlural>أشبال النمر</Panther.lifeStages.0.labelMalePlural>
+  <Panther.lifeStages.0.labelPlural>أشبال النمر</Panther.lifeStages.0.labelPlural>
+  <Panther.lifeStages.1.label>نمر يافع</Panther.lifeStages.1.label>
+  <Panther.lifeStages.1.labelFemale>نمرة يافعة</Panther.lifeStages.1.labelFemale>
+  <Panther.lifeStages.1.labelFemalePlural>نمرات يافعة</Panther.lifeStages.1.labelFemalePlural>
+  <Panther.lifeStages.1.labelMale>نمر يافع</Panther.lifeStages.1.labelMale>
+  <Panther.lifeStages.1.labelMalePlural>نمور يافعة</Panther.lifeStages.1.labelMalePlural>
+  <Panther.lifeStages.1.labelPlural>نمور يافعة</Panther.lifeStages.1.labelPlural>
+  <Panther.lifeStages.2.label>نمر</Panther.lifeStages.2.label>
+  <Panther.lifeStages.2.labelFemale>نمرة</Panther.lifeStages.2.labelFemale>
+  <Panther.lifeStages.2.labelFemalePlural>نمرات</Panther.lifeStages.2.labelFemalePlural>
+  <Panther.lifeStages.2.labelMale>نمر</Panther.lifeStages.2.labelMale>
+  <Panther.lifeStages.2.labelMalePlural>نمور</Panther.lifeStages.2.labelMalePlural>
+  <Panther.lifeStages.2.labelPlural>نمور</Panther.lifeStages.2.labelPlural>
+  
+</LanguageData>

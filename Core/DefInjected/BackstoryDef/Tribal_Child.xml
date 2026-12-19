@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] was born sickly. Thinking that [PAWN_pronoun] would only burden the tribe, [PAWN_possessive] parents exposed [PAWN_objective] to the elements. Somehow, [PAWN_pronoun] survived. -->
+  <AbandonedChild23.description>{PAWN_gender ? وُلد : وُلدت} [PAWN_nameDef] {PAWN_gender ? مريضاً : مريضة}. ولاعتقاد والديـ[PAWN_possessive] أنه لن {PAWN_gender ? يكون : تكون} [PAWN_pronoun] إلا عبئاً على القبيلة، عرّضا[PAWN_objective] للعوامل الجوية. ونجا [PAWN_pronoun] بطريقة ما.</AbandonedChild23.description>
+  <!-- EN: abandoned child -->
+  <AbandonedChild23.title>طفل منبوذ</AbandonedChild23.title>
+  <AbandonedChild23.titleFemale>طفلة منبوذة</AbandonedChild23.titleFemale>
+  <!-- EN: abandoned -->
+  <AbandonedChild23.titleShort>منبوذ</AbandonedChild23.titleShort>
+  <AbandonedChild23.titleShortFemale>منبوذة</AbandonedChild23.titleShortFemale>
+  
+  <!-- EN: Rather than socialize with the other children, [PAWN_nameDef] preferred to get lost in literature. [PAWN_pronoun] taught [PAWN_objective]self to read at an early age with books bought from passing traders. -->
+  <Bookworm19.description>بدلاً من الاختلاط بالأطفال الآخرين، {PAWN_gender ? فضّل : فضّلت} [PAWN_nameDef] أن يضيع في الأدب. {PAWN_gender ? علم : علمت} [PAWN_pronoun] نفسـ[PAWN_objective] القراءة في سن مبكرة بكتب اشتراها من التجار المارة.</Bookworm19.description>
+  <!-- EN: bookworm -->
+  <Bookworm19.title>عاشق كتب</Bookworm19.title>
+  <Bookworm19.titleFemale>عاشقة كتب</Bookworm19.titleFemale>
+  <!-- EN: bookworm -->
+  <Bookworm19.titleShort>عاشق كتب</Bookworm19.titleShort>
+  <Bookworm19.titleShortFemale>عاشقة كتب</Bookworm19.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] had a knack for art. Traders and collectors from many different societies sought to buy [PAWN_possessive] creations. -->
+  <BuddingArtist44.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] ذا موهبة في الفن. سعى التجار والجامعون من مجتمعات مختلفة لشراء إبداعاتـ[PAWN_possessive].</BuddingArtist44.description>
+  <!-- EN: budding artist -->
+  <BuddingArtist44.title>فنان واعد</BuddingArtist44.title>
+  <BuddingArtist44.titleFemale>فنانة واعدة</BuddingArtist44.titleFemale>
+  <!-- EN: artist -->
+  <BuddingArtist44.titleShort>فنان</BuddingArtist44.titleShort>
+  <BuddingArtist44.titleShortFemale>فنانة</BuddingArtist44.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] tormented other children for fun. To keep [PAWN_objective] busy, an elder assigned [PAWN_objective] to a hunting party at an early age. -->
+  <Bully70.description>{PAWN_gender ? آذى : آذت} [PAWN_nameDef] الأطفال الآخرين للمتعة. ولإشغالـ[PAWN_objective]، عيّنـ[PAWN_objective] أحد الشيوخ في فريق صيد في سن مبكرة.</Bully70.description>
+  <!-- EN: bully -->
+  <Bully70.title>متنمر</Bully70.title>
+  <Bully70.titleFemale>متنمرة</Bully70.titleFemale>
+  <!-- EN: bully -->
+  <Bully70.titleShort>متنمر</Bully70.titleShort>
+  <Bully70.titleShortFemale>متنمرة</Bully70.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a large and intricate cave complex that extended deep into a mountainside. [PAWN_pronoun] helped the adults maintain and improve the deep caves. -->
+  <CaveChild30.description>{PAWN_gender ? نشأ : نشأت} [PAWN_nameDef] في مجمع كهوف كبير ومعقد يمتد عميقاً في سفح الجبل. {PAWN_gender ? ساعد : ساعدت} [PAWN_pronoun] الكبار في صيانة وتحسين الكهوف العميقة.</CaveChild30.description>
+  <!-- EN: cave child -->
+  <CaveChild30.title>طفل الكهف</CaveChild30.title>
+  <CaveChild30.titleFemale>طفلة الكهف</CaveChild30.titleFemale>
+  <!-- EN: cave child -->
+  <CaveChild30.titleShort>طفل الكهف</CaveChild30.titleShort>
+  <CaveChild30.titleShortFemale>طفلة الكهف</CaveChild30.titleShortFemale>
+  
+  <!-- EN: As a baby, [PAWN_nameDef] was the only survivor of a deadly spacecraft crash. A passing tribe discovered [PAWN_objective] in the wreckage and adopted [PAWN_objective]. -->
+  <CrashBaby32.description>عندما {PAWN_gender ? كان : كانت} {PAWN_gender ? رضيعاً : رضيعة}، {PAWN_gender ? كان : كانت} [PAWN_nameDef] الناجي الوحيد من تحطم مركبة فضائية مميت. اكتشفـ[PAWN_objective] أفراد قبيلة عابرة بين الحطام وتبنو[PAWN_objective].</CrashBaby32.description>
+  <!-- EN: crash baby -->
+  <CrashBaby32.title>طفل التحطم</CrashBaby32.title>
+  <CrashBaby32.titleFemale>طفلة التحطم</CrashBaby32.titleFemale>
+  <!-- EN: crashbaby -->
+  <CrashBaby32.titleShort>طفل تحطم</CrashBaby32.titleShort>
+  <CrashBaby32.titleShortFemale>طفلة تحطم</CrashBaby32.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was responsible for keeping the tribe's fire going. [PAWN_pronoun] took this responsibility very seriously. -->
+  <FireKeeper44.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? مسؤولاً : مسؤولة} عن إبقاء نار القبيلة مشتعلة. {PAWN_gender ? أخذ : أخذت} [PAWN_pronoun] هذه المسؤولية بجدية بالغة.</FireKeeper44.description>
+  <!-- EN: fire keeper -->
+  <FireKeeper44.title>حافظ النار</FireKeeper44.title>
+  <FireKeeper44.titleFemale>حافظة النار</FireKeeper44.titleFemale>
+  <!-- EN: firekeep -->
+  <FireKeeper44.titleShort>حافظ نار</FireKeeper44.titleShort>
+  <FireKeeper44.titleShortFemale>حافظة نار</FireKeeper44.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] tended the muffalo herds, keeping them safe from predators and treating sick animals. It was quiet work, but [PAWN_pronoun] enjoyed being away from people. -->
+  <Herder19.description>{PAWN_gender ? رعى : رعت} [PAWN_nameDef] قطعان الموفالو، {PAWN_gender ? حامياً : حامية} إياها من الضواري {PAWN_gender ? ومعالجاً : ومعالجة} للحيوانات المريضة. كان عملاً هادئاً، لكن [PAWN_pronoun] {PAWN_gender ? استمتع : استمتعت} بالابتعاد عن الناس.</Herder19.description>
+  <!-- EN: herder -->
+  <Herder19.title>راعي ماشية</Herder19.title>
+  <Herder19.titleFemale>راعية ماشية</Herder19.titleFemale>
+  <!-- EN: herder -->
+  <Herder19.titleShort>راعي ماشية</Herder19.titleShort>
+  <Herder19.titleShortFemale>راعية ماشية</Herder19.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s overprotective parents encouraged [PAWN_objective] to stay at home nearly every day. Though [PAWN_pronoun] had a lot of time to read and pursue crafting hobbies, [PAWN_pronoun] never developed normal social skills. -->
+  <Hideaway7.description>شجعـ[PAWN_objective] والدا [PAWN_nameDef] شديدا الحماية على البقاء في المنزل كل يوم تقريباً. ورغم أنه {PAWN_gender ? كان : كانت} [PAWN_pronoun] {PAWN_gender ? يملك : تملك} وقتاً طويلاً للقراءة وممارسة هوايات الصناعة، لم {PAWN_gender ? يطور : تطور} [PAWN_pronoun] قط مهارات اجتماعية طبيعية.</Hideaway7.description>
+  <!-- EN: hideaway -->
+  <Hideaway7.title>منزوي</Hideaway7.title>
+  <Hideaway7.titleFemale>منزوية</Hideaway7.titleFemale>
+  <!-- EN: hideaway -->
+  <Hideaway7.titleShort>منزوي</Hideaway7.titleShort>
+  <Hideaway7.titleShortFemale>منزوية</Hideaway7.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] didn't learn to speak until [PAWN_pronoun] was nearly five years old. Even then [PAWN_pronoun] preferred to keep to [PAWN_objective]self.\n\nTo the chagrin of [PAWN_possessive] caretakers, [PAWN_pronoun] made a habit of wandering off to live in the wilderness for weeks at a time. -->
+  <ReclusiveChild81.description>لم {PAWN_gender ? يتعلم : تتعلم} [PAWN_nameDef] الكلام حتى {PAWN_gender ? بلغ : بلغت} [PAWN_pronoun] الخامسة تقريباً. وحتى حينها {PAWN_gender ? فضّل : فضّلت} [PAWN_pronoun] أن {PAWN_gender ? يبقى : تبقى} {PAWN_gender ? وحيداً : وحيدة} مع نفسـ[PAWN_objective].\n\nولاستياء القائمين على رعايتـ[PAWN_possessive]، {PAWN_gender ? اعتاد : اعتادت} [PAWN_pronoun] التسكع بعيداً والعيش في البرية لأسابيع متتالية.</ReclusiveChild81.description>
+  <!-- EN: reclusive child -->
+  <ReclusiveChild81.title>طفل منعزل</ReclusiveChild81.title>
+  <ReclusiveChild81.titleFemale>طفلة منعزلة</ReclusiveChild81.titleFemale>
+  <!-- EN: reclusive -->
+  <ReclusiveChild81.titleShort>منعزل</ReclusiveChild81.titleShort>
+  <ReclusiveChild81.titleShortFemale>منعزلة</ReclusiveChild81.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] spent [PAWN_possessive] childhood escaping grunt work to go digging through wrecks and ruins for treasures. [PAWN_possessive] natural curiosity got [PAWN_objective] into a lot of trouble, but it also yielded many interesting finds. -->
+  <Scavenger22.description>{PAWN_gender ? قضى : قضت} [PAWN_nameDef] طفولتـ[PAWN_possessive] {PAWN_gender ? هارباً : هاربة} من الأعمال الشاقة لينقب في الحطام والآثار بحثاً عن كنوز. فضولـ[PAWN_possessive] الطبيعي أوقعـ[PAWN_objective] في مشاكل كثيرة، {PAWN_gender ? لكنه : لكنها} أثمر أيضاً عن اكتشافات شيقة.</Scavenger22.description>
+  <!-- EN: scavenger -->
+  <Scavenger22.title>جامع خردة</Scavenger22.title>
+  <Scavenger22.titleFemale>جامعة خردة</Scavenger22.titleFemale>
+  <!-- EN: scavenger -->
+  <Scavenger22.titleShort>جامع خردة</Scavenger22.titleShort>
+  <Scavenger22.titleShortFemale>جامعة خردة</Scavenger22.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s entire tribe was wiped out in a raid. Though [PAWN_pronoun] was adopted by another group, [PAWN_pronoun] was emotionally scarred, and preferred to stay near home, cooking and tending crops. -->
+  <SoleSurvivor21.description>أُبيدت قبيلة [PAWN_nameDef] بكاملها في غارة. وإن {PAWN_gender ? كان : كانت} [PAWN_pronoun] قد {PAWN_gender ? تبنته : تبنتها} جماعة أخرى، فقد {PAWN_gender ? أصيب : أصيبت} [PAWN_pronoun] بندوب نفسية، {PAWN_gender ? وفضّل : وفضّلت} البقاء قرب المنزل، يطبخ ويرعى المحاصيل.</SoleSurvivor21.description>
+  <!-- EN: sole survivor -->
+  <SoleSurvivor21.title>الناجي الوحيد</SoleSurvivor21.title>
+  <SoleSurvivor21.titleFemale>الناجية الوحيدة</SoleSurvivor21.titleFemale>
+  <!-- EN: survivor -->
+  <SoleSurvivor21.titleShort>ناجٍ</SoleSurvivor21.titleShort>
+  <SoleSurvivor21.titleShortFemale>ناجية</SoleSurvivor21.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a tribe, running around the village, moving with the muffalo herds, learning essential skills from [PAWN_possessive] parents.\n\n[PAWN_pronoun] never learned to read and never saw a machine that wasn't an ancient ruin. -->
+  <TribeChild40.description>{PAWN_gender ? نشأ : نشأت} [PAWN_nameDef] في قبيلة، يركض في أرجاء القرية، ويتنقل مع قطعان الموفالو، {PAWN_gender ? ويتعلم : وتتعلم} مهارات أساسية من والديـ[PAWN_possessive].\n\nلم {PAWN_gender ? يتعلم : تتعلم} [PAWN_pronoun] القراءة قط، ولم يرَ قط آلة لا تُعد من الأطلال القديمة.</TribeChild40.description>
+  <!-- EN: tribe child -->
+  <TribeChild40.title>طفل القبيلة</TribeChild40.title>
+  <TribeChild40.titleFemale>طفلة القبيلة</TribeChild40.titleFemale>
+  <!-- EN: tribal -->
+  <TribeChild40.titleShort>قبلي</TribeChild40.titleShort>
+  <TribeChild40.titleShortFemale>قبلية</TribeChild40.titleShortFemale>
+  
+  <!-- EN: As a child, [PAWN_nameDef] returned to [PAWN_possessive] village to find that it had been wiped out by bandits. [PAWN_pronoun] swore revenge on the attackers and began a violent rampage across the wilderness. -->
+  <VengefulChild43.description>عندما {PAWN_gender ? كان : كانت} {PAWN_gender ? طفلاً : طفلة}، {PAWN_gender ? عاد : عادت} [PAWN_nameDef] إلى قريتـ[PAWN_possessive] ليجدها قد أُبيدت على يد قطاع الطرق. {PAWN_gender ? أقسم : أقسمت} [PAWN_pronoun] بالانتقام من المهاجمين {PAWN_gender ? وبدأ : وبدأت} هياجاً عنيفاً عبر البرية.</VengefulChild43.description>
+  <!-- EN: vengeful child -->
+  <VengefulChild43.title>طفل ثائر</VengefulChild43.title>
+  <VengefulChild43.titleFemale>طفلة ثائرة</VengefulChild43.titleFemale>
+  <!-- EN: vengeful -->
+  <VengefulChild43.titleShort>ثائر</VengefulChild43.titleShort>
+  <VengefulChild43.titleShortFemale>ثائرة</VengefulChild43.titleShortFemale>
+  
+</LanguageData>

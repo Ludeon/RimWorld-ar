@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cassowary egg (fert.) -->
+  <EggCassowaryFertilized.label>بيضة كاسواري (مخصبة)</EggCassowaryFertilized.label>
+  <!-- EN: A fertilized cassowary egg. If all goes well, it should hatch into a baby cassowary. It can be eaten raw, but it's much better cooked. -->
+  <EggCassowaryFertilized.description>بيضة كاسواري مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ كاسواري. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggCassowaryFertilized.description>
+  
+  <!-- EN: cassowary egg (unfert.) -->
+  <EggCassowaryUnfertilized.label>بيضة كاسواري (غير مخصبة)</EggCassowaryUnfertilized.label>
+  <!-- EN: An unfertilized cassowary egg. It can be eaten raw, but it's much better cooked. -->
+  <EggCassowaryUnfertilized.description>بيضة كاسواري غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggCassowaryUnfertilized.description>
+  
+  <!-- EN: chicken egg (fert.) -->
+  <EggChickenFertilized.label>بيضة دجاج (مخصبة)</EggChickenFertilized.label>
+  <!-- EN: A fertilized chicken egg. If all goes well, it should hatch into a chick. It can be eaten raw, but it's much better cooked. -->
+  <EggChickenFertilized.description>بيضة دجاج مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى كتكوت. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggChickenFertilized.description>
+  
+  <!-- EN: chicken egg (unfert.) -->
+  <EggChickenUnfertilized.label>بيضة دجاج (غير مخصبة)</EggChickenUnfertilized.label>
+  <!-- EN: An unfertilized chicken egg. It can be eaten raw, but it's much, much better cooked. -->
+  <EggChickenUnfertilized.description>بيضة دجاج غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggChickenUnfertilized.description>
+  
+  <!-- EN: cobra egg (fert.) -->
+  <EggCobraFertilized.label>بيضة كوبرا (مخصبة)</EggCobraFertilized.label>
+  <!-- EN: A fertilized cobra egg. If all goes well, it should hatch into a baby cobra. It can be eaten raw, but it's much better cooked. -->
+  <EggCobraFertilized.description>بيضة كوبرا مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ كوبرا. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggCobraFertilized.description>
+  
+  <!-- EN: cobra egg (unfert.) -->
+  <EggCobraUnfertilized.label>بيضة كوبرا (غير مخصبة)</EggCobraUnfertilized.label>
+  <!-- EN: An unfertilized cobra egg. It can be eaten raw, but it's much better cooked. -->
+  <EggCobraUnfertilized.description>بيضة كوبرا غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggCobraUnfertilized.description>
+  
+  <!-- EN: duck egg (fert.) -->
+  <EggDuckFertilized.label>بيضة بط (مخصبة)</EggDuckFertilized.label>
+  <!-- EN: A fertilized duck egg. If all goes well, it should hatch into a duckling. It can be eaten raw, but it's much better cooked. -->
+  <EggDuckFertilized.description>بيضة بط مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ بط. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggDuckFertilized.description>
+  
+  <!-- EN: duck egg (unfert.) -->
+  <EggDuckUnfertilized.label>بيضة بط (غير مخصبة)</EggDuckUnfertilized.label>
+  <!-- EN: An unfertilized duck egg. It can be eaten raw, but it's much, much better cooked. -->
+  <EggDuckUnfertilized.description>بيضة بط غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggDuckUnfertilized.description>
+  
+  <!-- EN: emu egg (fert.) -->
+  <EggEmuFertilized.label>بيضة إيمو (مخصبة)</EggEmuFertilized.label>
+  <!-- EN: A fertilized emu egg. If all goes well, it should hatch into a baby emu. It can be eaten raw, but it's much better cooked. -->
+  <EggEmuFertilized.description>بيضة إيمو مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ إيمو. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggEmuFertilized.description>
+  
+  <!-- EN: emu egg (unfert.) -->
+  <EggEmuUnfertilized.label>بيضة إيمو (غير مخصبة)</EggEmuUnfertilized.label>
+  <!-- EN: An unfertilized emu egg. It can be eaten raw, but it's much better cooked. -->
+  <EggEmuUnfertilized.description>بيضة إيمو غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggEmuUnfertilized.description>
+  
+  <!-- EN: goose egg (fert.) -->
+  <EggGooseFertilized.label>بيضة إوز (مخصبة)</EggGooseFertilized.label>
+  <!-- EN: A fertilized goose egg. If all goes well, it should hatch into a baby goose. It can be eaten raw, but it's much better cooked. -->
+  <EggGooseFertilized.description>بيضة إوز مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ إوز. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggGooseFertilized.description>
+  
+  <!-- EN: goose egg (unfert.) -->
+  <EggGooseUnfertilized.label>بيضة إوز (غير مخصبة)</EggGooseUnfertilized.label>
+  <!-- EN: An unfertilized goose egg. It can be eaten raw, but it's much, much better cooked. -->
+  <EggGooseUnfertilized.description>بيضة إوز غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggGooseUnfertilized.description>
+  
+  <!-- EN: iguana egg (fert.) -->
+  <EggIguanaFertilized.label>بيضة إغوانا (مخصبة)</EggIguanaFertilized.label>
+  <!-- EN: A fertilized iguana egg. If all goes well, it should hatch into a baby iguana. It can be eaten raw, but it's much better cooked. -->
+  <EggIguanaFertilized.description>بيضة إغوانا مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ إغوانا. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggIguanaFertilized.description>
+  
+  <!-- EN: iguana egg (unfert.) -->
+  <EggIguanaUnfertilized.label>بيضة إغوانا (غير مخصبة)</EggIguanaUnfertilized.label>
+  <!-- EN: An unfertilized iguana egg. It can be eaten raw, but it's much better cooked. -->
+  <EggIguanaUnfertilized.description>بيضة إغوانا غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggIguanaUnfertilized.description>
+  
+  <!-- EN: ostrich egg (fert.) -->
+  <EggOstrichFertilized.label>بيضة نعامة (مخصبة)</EggOstrichFertilized.label>
+  <!-- EN: A fertilized ostrich egg. If all goes well, it should hatch into a baby ostrich. It can be eaten raw, but it's much better cooked. -->
+  <EggOstrichFertilized.description>بيضة نعامة مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ نعامة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggOstrichFertilized.description>
+  
+  <!-- EN: ostrich egg (unfert.) -->
+  <EggOstrichUnfertilized.label>بيضة نعامة (غير مخصبة)</EggOstrichUnfertilized.label>
+  <!-- EN: An unfertilized ostrich egg. It can be eaten raw, but it's much better cooked. -->
+  <EggOstrichUnfertilized.description>بيضة نعامة غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggOstrichUnfertilized.description>
+  
+  <!-- EN: tortoise egg (fert.) -->
+  <EggTortoiseFertilized.label>بيضة سلحفاة (مخصبة)</EggTortoiseFertilized.label>
+  <!-- EN: A fertilized tortoise egg. If all goes well, it should hatch into a baby tortoise. It can be eaten raw, but it's much better cooked. -->
+  <EggTortoiseFertilized.description>بيضة سلحفاة مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ سلحفاة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggTortoiseFertilized.description>
+  
+  <!-- EN: tortoise egg (unfert.) -->
+  <EggTortoiseUnfertilized.label>بيضة سلحفاة (غير مخصبة)</EggTortoiseUnfertilized.label>
+  <!-- EN: An unfertilized tortoise egg. It can be eaten raw, but it's much better cooked. -->
+  <EggTortoiseUnfertilized.description>بيضة سلحفاة غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggTortoiseUnfertilized.description>
+  
+  <!-- EN: turkey egg (fert.) -->
+  <EggTurkeyFertilized.label>بيضة ديك رومي (مخصبة)</EggTurkeyFertilized.label>
+  <!-- EN: A fertilized turkey egg. If all goes well, it should hatch into a baby turkey. It can be eaten raw, but it's much better cooked. -->
+  <EggTurkeyFertilized.description>بيضة ديك رومي مخصبة. إذا سارت الأمور على ما يرام، يجب أن تفقس إلى فرخ ديك رومي. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggTurkeyFertilized.description>
+  
+  <!-- EN: turkey egg (unfert.) -->
+  <EggTurkeyUnfertilized.label>بيضة ديك رومي (غير مخصبة)</EggTurkeyUnfertilized.label>
+  <!-- EN: An unfertilized turkey egg. It can be eaten raw, but it's much better cooked. -->
+  <EggTurkeyUnfertilized.description>بيضة ديك رومي غير مخصبة. يمكن أكلها نيئة، لكنها أفضل بكثير مطبوخة.</EggTurkeyUnfertilized.description>
+  
+  <!-- EN: insect jelly -->
+  <InsectJelly.label>هلام الحشرات</InsectJelly.label>
+  <!-- EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots.\n\nOddly, its texture and nutrient balance makes it an ideal baby food. -->
+  <InsectJelly.description>هلام تخزنه وتستخدمه الحشرات العملاقة كغذاء. إنه أملس وغني ويلبي حاجة الترفيه لمن يستهلكونه. بسبب خواصه البيولوجية الفريدة، يمكنه تغذية أي مخلوق تقريباً ولا يتعفن أبداً.\n\nمن الغريب أن قوامه وتوازن مغذياته يجعله طعاماً مثالياً للأطفال.</InsectJelly.description>
+  
+  <!-- EN: milk -->
+  <Milk.label>حليب</Milk.label>
+  <!-- EN: Milk from an animal.\n\nMilk can be fed to human babies. -->
+  <Milk.description>حليب من حيوان.\n\nيمكن إطعام الحليب للأطفال البشر.</Milk.description>
+  
+  <!-- EN: skull -->
+  <Skull.label>جمجمة</Skull.label>
+  <!-- EN: A human skull. -->
+  <Skull.description>جمجمة بشرية.</Skull.description>
+  
+</LanguageData>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: beetle-like -->
+  <BeetleLike.label>شبيه بالخنفساء</BeetleLike.label>
+  <!-- EN: left elytra -->
+  <BeetleLike.corePart.parts.left_elytra.customLabel>الغمد الأيسر</BeetleLike.corePart.parts.left_elytra.customLabel>
+  <!-- EN: right elytra -->
+  <BeetleLike.corePart.parts.right_elytra.customLabel>الغمد الأيمن</BeetleLike.corePart.parts.right_elytra.customLabel>
+  <!-- EN: left eye -->
+  <BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>العين اليسرى</BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>العين اليمنى</BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+  <!-- EN: left antenna -->
+  <BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>الزبانى اليسرى</BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+  <!-- EN: right antenna -->
+  <BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>الزبانى اليمنى</BeetleLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+  <!-- EN: front left leg -->
+  <BeetleLike.corePart.parts.front_left_leg.customLabel>الساق الأمامية اليسرى</BeetleLike.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front right leg -->
+  <BeetleLike.corePart.parts.front_right_leg.customLabel>الساق الأمامية اليمنى</BeetleLike.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: middle left leg -->
+  <BeetleLike.corePart.parts.middle_left_leg.customLabel>الساق الوسطى اليسرى</BeetleLike.corePart.parts.middle_left_leg.customLabel>
+  <!-- EN: middle right leg -->
+  <BeetleLike.corePart.parts.middle_right_leg.customLabel>الساق الوسطى اليمنى</BeetleLike.corePart.parts.middle_right_leg.customLabel>
+  <!-- EN: rear left leg -->
+  <BeetleLike.corePart.parts.rear_left_leg.customLabel>الساق الخلفية اليسرى</BeetleLike.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear right leg -->
+  <BeetleLike.corePart.parts.rear_right_leg.customLabel>الساق الخلفية اليمنى</BeetleLike.corePart.parts.rear_right_leg.customLabel>
+  
+  <!-- EN: beetle-like with claw -->
+  <BeetleLikeWithClaw.label>شبيه بالخنفساء بمخلب</BeetleLikeWithClaw.label>
+  <!-- EN: left elytra -->
+  <BeetleLikeWithClaw.corePart.parts.left_elytra.customLabel>الغمد الأيسر</BeetleLikeWithClaw.corePart.parts.left_elytra.customLabel>
+  <!-- EN: right elytra -->
+  <BeetleLikeWithClaw.corePart.parts.right_elytra.customLabel>الغمد الأيمن</BeetleLikeWithClaw.corePart.parts.right_elytra.customLabel>
+  <!-- EN: left eye -->
+  <BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>العين اليسرى</BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.left_eye.customLabel>
+  <!-- EN: right eye -->
+  <BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>العين اليمنى</BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
+  <!-- EN: left antenna -->
+  <BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>الزبانى اليسرى</BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+  <!-- EN: right antenna -->
+  <BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>الزبانى اليمنى</BeetleLikeWithClaw.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+  <!-- EN: front left leg -->
+  <BeetleLikeWithClaw.corePart.parts.front_left_leg.customLabel>الساق الأمامية اليسرى</BeetleLikeWithClaw.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front right leg -->
+  <BeetleLikeWithClaw.corePart.parts.front_right_leg.customLabel>الساق الأمامية اليمنى</BeetleLikeWithClaw.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: middle left leg -->
+  <BeetleLikeWithClaw.corePart.parts.middle_left_leg.customLabel>الساق الوسطى اليسرى</BeetleLikeWithClaw.corePart.parts.middle_left_leg.customLabel>
+  <!-- EN: middle right leg -->
+  <BeetleLikeWithClaw.corePart.parts.middle_right_leg.customLabel>الساق الوسطى اليمنى</BeetleLikeWithClaw.corePart.parts.middle_right_leg.customLabel>
+  <!-- EN: rear left leg -->
+  <BeetleLikeWithClaw.corePart.parts.rear_left_leg.customLabel>الساق الخلفية اليسرى</BeetleLikeWithClaw.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear right leg -->
+  <BeetleLikeWithClaw.corePart.parts.rear_right_leg.customLabel>الساق الخلفية اليمنى</BeetleLikeWithClaw.corePart.parts.rear_right_leg.customLabel>
+  
+</LanguageData>

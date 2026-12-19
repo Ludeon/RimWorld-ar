@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_name(p=0.2)->[glacialPlain_adjective] [narrative_name]</li>
+    <li>glacialPlain_adjective(p=2)->glacial</li>
+    <li>glacialPlain_adjective->frigid</li>
+    <li>glacialPlain_adjective->icy</li>
+    <li>glacialPlain_adjective->majestic</li>
+    <li>glacialPlain_adjective->frozen</li>
+    <li>terrain_word->glacier</li>
+    <li>terrain_word(p=0.5)->icefield</li>
+    <li>terrain_word(p=0.5)->icecap</li>
+    <li>terrain_word(p=0.3)->field</li>
+    <li>terrain_word(p=0.3)->glacial plain</li>
+    <li>terrain_word(p=0.3)->stretch</li>
+    <li>terrain_word(p=0.3)->tract</li>
+    -->
+  <NamerGlacialPlain.rulePack.rulesStrings>
+    <li>terrain_word(p=0.3)->[terrain_word_f]</li>
+    <li>terrain_word(p=0.6)->[terrain_word_m]</li>
+    <li>terrain_word_f(p=0.3)->منطقة</li>
+    <li>terrain_word_m(p=0.3)->حقل</li>
+    <li>terrain_word_m(p=0.3)->امتداد</li>
+    <li>def_terrain_f->الـ[terrain_word_f]</li>
+    <li>def_terrain_m->الـ[terrain_word_m]</li>
+    <li>r_name(p=0.05)->[def_terrain_f]&#10;[def_color_f]</li>
+    <li>r_name(p=0.1)->[def_terrain_m]&#10;[def_color_m]</li>
+    <li>r_name(p=0.05)->[def_terrain_f]&#10;[def_nat_adj_f]</li>
+    <li>r_name(p=0.1)->[def_terrain_m]&#10;[def_nat_adj_m]</li>
+    <li>adjc1_noun->نهر</li>
+    <li>adjc1_adj_def->الجليدي</li>
+    <li>adjc1_adj->جليدي</li>
+    <li>r_name(p=0.256)->[adjc1_noun]&#10;[adjc1_adj_def] [name_proper]</li>
+    <li>r_name(p=0.106)->[adjc1_noun]&#10;[adjc1_adj] [name_common]</li>
+    <li>adjc2_noun->حقل</li>
+    <li>adjc2_adj_def->الجليدي</li>
+    <li>adjc2_adj->جليدي</li>
+    <li>r_name(p=0.128)->[adjc2_noun]&#10;[adjc2_adj_def] [name_proper]</li>
+    <li>r_name(p=0.053)->[adjc2_noun]&#10;[adjc2_adj] [name_common]</li>
+    <li>adjc3_noun->غطاء</li>
+    <li>adjc3_adj_def->الجليدي</li>
+    <li>adjc3_adj->جليدي</li>
+    <li>r_name(p=0.128)->[adjc3_noun]&#10;[adjc3_adj_def] [name_proper]</li>
+    <li>r_name(p=0.053)->[adjc3_noun]&#10;[adjc3_adj] [name_common]</li>
+    <li>adjc4_noun->سهل</li>
+    <li>adjc4_adj_def->الجليدي</li>
+    <li>adjc4_adj->جليدي</li>
+    <li>r_name(p=0.077)->[adjc4_noun]&#10;[adjc4_adj_def] [name_proper]</li>
+    <li>r_name(p=0.032)->[adjc4_noun]&#10;[adjc4_adj] [name_common]</li>
+    <li>r_name(p=0.133)->[terrain_word_m]&#10;[def_glacialPlain_adjective_m] [name_proper]</li>
+    <li>def_glacialPlain_adjective_m->الـ[glacialPlain_adjective_m]</li>
+    <li>glacialPlain_adjective_m(p=2)->جليدي</li>
+    <li>glacialPlain_adjective_m->قارس</li>
+    <li>glacialPlain_adjective_m->صقيعي</li>
+    <li>glacialPlain_adjective_m->مهيب</li>
+    <li>glacialPlain_adjective_m->متجمد</li>
+    <li>r_name(p=0.067)->[terrain_word_f]&#10;[def_glacialPlain_adjective_f] [name_proper]</li>
+    <li>def_glacialPlain_adjective_f->الـ[glacialPlain_adjective_f]</li>
+    <li>glacialPlain_adjective_f(p=2)->جليدية</li>
+    <li>glacialPlain_adjective_f->قارسة</li>
+    <li>glacialPlain_adjective_f->صقيعية</li>
+    <li>glacialPlain_adjective_f->مهيبة</li>
+    <li>glacialPlain_adjective_f->متجمدة</li>
+  </NamerGlacialPlain.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=0.3)->[glowForest_adjective] [narrative_name]</li>
+    <li>glowForest_adjective(p=2)->fungal</li>
+    <li>glowForest_adjective->blooming</li>
+    <li>glowForest_adjective->dark</li>
+    <li>glowForest_adjective->overgrown</li>
+    <li>glowForest_adjective->gnarled</li>
+    <li>terrain_word(p=3)->glowforest</li>
+    <li>terrain_word->mycelium bed</li>
+    <li>terrain_word->fungal forest</li>
+    <li>terrain_word->darklands</li>
+    <li>terrain_word->dark forest</li>
+    -->
+  <NamerGlowforest.rulePack.rulesStrings>
+    <li>terrain_word(p=0.5)->[terrain_word_f]</li>
+    <li>terrain_word_f(p=0.5)->غابة</li>
+    <li>def_terrain_f->الـ[terrain_word_f]</li>
+    <li>r_name(p=0.15)->[def_terrain_f]&#10;[def_color_f]</li>
+    <li>r_name(p=0.15)->[def_terrain_f]&#10;[def_nat_adj_f]</li>
+    <li>adjc1_noun->غابة</li>
+    <li>adjc1_adj_def->المتوهجة</li>
+    <li>adjc1_adj->متوهجة</li>
+    <li>r_name(p=0.318)->[adjc1_noun]&#10;[adjc1_adj_def] [name_proper]</li>
+    <li>r_name(p=0.132)->[adjc1_noun]&#10;[adjc1_adj] [name_common]</li>
+    <li>adjc2_noun->فراش</li>
+    <li>adjc2_adj_def->الفطري</li>
+    <li>adjc2_adj->فطري</li>
+    <li>r_name(p=0.106)->[adjc2_noun]&#10;[adjc2_adj_def] [name_proper]</li>
+    <li>r_name(p=0.044)->[adjc2_noun]&#10;[adjc2_adj] [name_common]</li>
+    <li>adjc3_noun->غابة</li>
+    <li>adjc3_adj_def->الفطرية</li>
+    <li>adjc3_adj->فطرية</li>
+    <li>r_name(p=0.106)->[adjc3_noun]&#10;[adjc3_adj_def] [name_proper]</li>
+    <li>r_name(p=0.044)->[adjc3_noun]&#10;[adjc3_adj] [name_common]</li>
+    <li>adjc4_noun->أراضي</li>
+    <li>adjc4_adj_def->المظلمة</li>
+    <li>adjc4_adj->مظلمة</li>
+    <li>r_name(p=0.106)->[adjc4_noun]&#10;[adjc4_adj_def] [name_proper]</li>
+    <li>r_name(p=0.044)->[adjc4_noun]&#10;[adjc4_adj] [name_common]</li>
+    <li>adjc5_noun->غابة</li>
+    <li>adjc5_adj_def->المظلمة</li>
+    <li>adjc5_adj->مظلمة</li>
+    <li>r_name(p=0.106)->[adjc5_noun]&#10;[adjc5_adj_def] [name_proper]</li>
+    <li>r_name(p=0.044)->[adjc5_noun]&#10;[adjc5_adj] [name_common]</li>
+    <li>r_name(p=0.3)->[terrain_word_f]&#10;[def_glowForest_adjective_f] [name_proper]</li>
+    <li>def_glowForest_adjective_f->الـ[glowForest_adjective_f]</li>
+    <li>glowForest_adjective_f(p=2)->فطرية</li>
+    <li>glowForest_adjective_f->مزهرة</li>
+    <li>glowForest_adjective_f->مظلمة</li>
+    <li>glowForest_adjective_f->كثيفة</li>
+    <li>glowForest_adjective_f->ملتوية</li>
+  </NamerGlowforest.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=0.3)->[grasslands_adjective] [narrative_name]</li>
+    <li>grasslands_adjective(p=2)->flat</li>
+    <li>grasslands_adjective->dry</li>
+    <li>grasslands_adjective->windswept</li>
+    <li>grasslands_adjective->rolling</li>
+    <li>grasslands_adjective->endless</li>
+    <li>terrain_word(p=2)->grasslands</li>
+    <li>terrain_word(p=2)->prairie</li>
+    <li>terrain_word(p=2)->plains</li>
+    <li>terrain_word->savanna</li>
+    <li>terrain_word->steppe</li>
+    <li>terrain_word->flats</li>
+    -->
+  <NamerGrasslands.rulePack.rulesStrings>
+    <li>terrain_word(p=9)->[terrain_word_f]</li>
+    <li>terrain_word_f(p=2)->مروج</li>
+    <li>terrain_word_f(p=2)->براري</li>
+    <li>terrain_word_f(p=3)->سهول</li>
+    <li>terrain_word_f->سافانا</li>
+    <li>terrain_word_f->سهوب</li>
+    <li>def_terrain_f->الـ[terrain_word_f]</li>
+    <li>r_name(p=0.15)->[def_terrain_f]&#10;[def_color_f]</li>
+    <li>r_name(p=0.15)->[def_terrain_f]&#10;[def_nat_adj_f]</li>
+    <li>r_name(p=0.3)->[terrain_word_f]&#10;[def_grasslands_adjective_f] [name_proper]</li>
+    <li>def_grasslands_adjective_f->الـ[grasslands_adjective_f]</li>
+    <li>grasslands_adjective_f(p=2)->منبسطة</li>
+    <li>grasslands_adjective_f->جافة</li>
+    <li>grasslands_adjective_f->عاصفة</li>
+    <li>grasslands_adjective_f->متموجة</li>
+    <li>grasslands_adjective_f->لامتناهية</li>
+  </NamerGrasslands.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=0.3)->[lavaField_adjective] [narrative_name]</li>
+    <li>lavaField_adjective(p=2)->volcanic</li>
+    <li>lavaField_adjective->fiery</li>
+    <li>lavaField_adjective->infernal</li>
+    <li>lavaField_adjective->burning</li>
+    <li>lavaField_adjective->blazing</li>
+    <li>terrain_word(p=3)->lava fields</li>
+    <li>terrain_word->rift</li>
+    <li>terrain_word->highland</li>
+    <li>terrain_word->magma plain</li>
+    <li>terrain_word->vent</li>
+    <li>terrain_word->furnace</li>
+    <li>terrain_word->inferno</li>
+    <li>terrain_word->range</li>
+    -->
+  <NamerLavaField.rulePack.rulesStrings>
+    <li>terrain_word(p=2)->[terrain_word_f]</li>
+    <li>terrain_word(p=3)->[terrain_word_m]</li>
+    <li>terrain_word(p=3)->حقول حمم</li>
+    <li>terrain_word->سهل صهارة</li>
+    <li>terrain_word->سلسلة جبال</li>
+    <li>terrain_word_f->مرتفعات</li>
+    <li>terrain_word_f->فتحة</li>
+    <li>terrain_word_m->صدع</li>
+    <li>terrain_word_m->فرن</li>
+    <li>terrain_word_m->جحيم</li>
+    <li>def_terrain_f->الـ[terrain_word_f]</li>
+    <li>def_terrain_m->الـ[terrain_word_m]</li>
+    <li>r_name(p=0.06)->[def_terrain_f]&#10;[def_color_f]</li>
+    <li>r_name(p=0.09)->[def_terrain_m]&#10;[def_color_m]</li>
+    <li>r_name(p=0.06)->[def_terrain_f]&#10;[def_nat_adj_f]</li>
+    <li>r_name(p=0.09)->[def_terrain_m]&#10;[def_nat_adj_m]</li>
+    <li>r_name(p=0.18)->[terrain_word_m]&#10;[def_lavaField_adjective_m] [name_proper]</li>
+    <li>def_lavaField_adjective_m->الـ[lavaField_adjective_m]</li>
+    <li>lavaField_adjective_m(p=2)->بركاني</li>
+    <li>lavaField_adjective_m->ناري</li>
+    <li>lavaField_adjective_m->جهنمي</li>
+    <li>lavaField_adjective_m->مشتعل</li>
+    <li>lavaField_adjective_m->ملتهب</li>
+    <li>r_name(p=0.12)->[terrain_word_f]&#10;[def_lavaField_adjective_f] [name_proper]</li>
+    <li>def_lavaField_adjective_f->الـ[lavaField_adjective_f]</li>
+    <li>lavaField_adjective_f(p=2)->بركانية</li>
+    <li>lavaField_adjective_f->نارية</li>
+    <li>lavaField_adjective_f->جهنمية</li>
+    <li>lavaField_adjective_f->مشتعلة</li>
+    <li>lavaField_adjective_f->ملتهبة</li>
+  </NamerLavaField.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=0.2)->[ruin_adjective] [narrative_name]</li>
+    <li>r_name(p=0.2)->the [narrative_name] [terrain_word]</li>
+    <li>ruin_adjective(p=2)->ruined</li>
+    <li>ruin_adjective->ancient</li>
+    <li>ruin_adjective->old</li>
+    <li>ruin_adjective->shattered</li>
+    <li>ruin_adjective->blighted</li>
+    <li>ruin_adjective->ashen</li>
+    <li>terrain_word(p=6)->ruins</li>
+    <li>terrain_word(p=3)->scarland</li>
+    <li>terrain_word->megastructure</li>
+    <li>terrain_word->wastelands</li>
+    <li>terrain_word->waste</li>
+    <li>terrain_word->barrens</li>
+    <li>terrain_word->vestige</li>
+    <li>terrain_word->toxlands</li>
+    <li>terrain_word->lands</li>
+    <li>terrain_word->bastion</li>
+    -->
+  <NamerScarlands.rulePack.rulesStrings>
+    <li>terrain_word(p=8)->[terrain_word_f]</li>
+    <li>terrain_word(p=3)->[terrain_word_m]</li>
+    <li>terrain_word(p=3)->أرض ندوب</li>
+    <li>terrain_word_f(p=6)->أطلال</li>
+    <li>terrain_word_f->بقايا</li>
+    <li>terrain_word_f->أراضي</li>
+    <li>terrain_word_m->خراب</li>
+    <li>terrain_word_m->قفر</li>
+    <li>terrain_word_m->حصن</li>
+    <li>def_terrain_f->الـ[terrain_word_f]</li>
+    <li>def_terrain_m->الـ[terrain_word_m]</li>
+    <li>r_name(p=0.109)->[def_terrain_f]&#10;[def_color_f]</li>
+    <li>r_name(p=0.041)->[def_terrain_m]&#10;[def_color_m]</li>
+    <li>r_name(p=0.109)->[def_terrain_f]&#10;[def_nat_adj_f]</li>
+    <li>r_name(p=0.041)->[def_terrain_m]&#10;[def_nat_adj_m]</li>
+    <li>adjc1_noun->مبنى</li>
+    <li>adjc1_adj_def->العملاق</li>
+    <li>adjc1_adj->عملاق</li>
+    <li>r_name(p=0.046)->[adjc1_noun]&#10;[adjc1_adj_def] [name_proper]</li>
+    <li>r_name(p=0.019)->[adjc1_noun]&#10;[adjc1_adj] [name_common]</li>
+    <li>adjc2_noun->أراضي</li>
+    <li>adjc2_adj_def->القاحلة</li>
+    <li>adjc2_adj->قاحلة</li>
+    <li>r_name(p=0.046)->[adjc2_noun]&#10;[adjc2_adj_def] [name_proper]</li>
+    <li>r_name(p=0.019)->[adjc2_noun]&#10;[adjc2_adj] [name_common]</li>
+    <li>adjc3_noun->أراضي</li>
+    <li>adjc3_adj_def->السامة</li>
+    <li>adjc3_adj->سامة</li>
+    <li>r_name(p=0.046)->[adjc3_noun]&#10;[adjc3_adj_def] [name_proper]</li>
+    <li>r_name(p=0.019)->[adjc3_noun]&#10;[adjc3_adj] [name_common]</li>
+    <li>r_name(p=0.055)->[terrain_word_m]&#10;[def_ruin_adjective_m] [name_proper]</li>
+    <li>def_ruin_adjective_m->الـ[ruin_adjective_m]</li>
+    <li>ruin_adjective_m(p=2)->مدمر</li>
+    <li>ruin_adjective_m->عتيق</li>
+    <li>ruin_adjective_m->قديم</li>
+    <li>ruin_adjective_m->محطم</li>
+    <li>ruin_adjective_m->منكوب</li>
+    <li>ruin_adjective_m->رمادي</li>
+    <li>r_name(p=0.145)->[terrain_word_f]&#10;[def_ruin_adjective_f] [name_proper]</li>
+    <li>def_ruin_adjective_f->الـ[ruin_adjective_f]</li>
+    <li>ruin_adjective_f(p=2)->مدمرة</li>
+    <li>ruin_adjective_f->عتيقة</li>
+    <li>ruin_adjective_f->قديمة</li>
+    <li>ruin_adjective_f->محطمة</li>
+    <li>ruin_adjective_f->منكوبة</li>
+    <li>ruin_adjective_f->رمادية</li>
+  </NamerScarlands.rulePack.rulesStrings>
+  
+</LanguageData>

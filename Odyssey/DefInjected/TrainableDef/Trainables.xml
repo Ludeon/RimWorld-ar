@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: attack target -->
+  <AttackTarget.label>مهاجمة الهدف</AttackTarget.label>
+  <!-- EN: Command the animal to attack a specific target. -->
+  <AttackTarget.description>إصدار أمر للحيوان بمهاجمة هدف محدد.</AttackTarget.description>
+  
+  <!-- EN: comfort -->
+  <Comfort.label>راحة</Comfort.label>
+  <!-- EN: The animal will be more emotionally supportive. It will nuzzle more often, and make your colonists happier when it does so. -->
+  <Comfort.description>سيقدم الحيوان دعماً عاطفياً أكبر. سيتودد أكثر، ويجعل مستعمريك أكثر سعادة عندما يفعل ذلك.</Comfort.description>
+  
+  <!-- EN: dig -->
+  <Dig.label>حفر</Dig.label>
+  <!-- EN: The animal will mine rock designated for mining. Animals are generally slow and inefficient at mining. -->
+  <Dig.description>سيقوم الحيوان بتعدين الصخور المخصصة للتعدين. الحيوانات عموماً بطيئة وغير فعالة في التعدين.</Dig.description>
+  
+  <!-- EN: egg spew -->
+  <EggSpew.label>قذف البيض</EggSpew.label>
+  <!-- EN: Command the queen to launch an egg sac and a spray of acidic sludge at the target area. Once trained, the queen will only produce eggs when commanded. -->
+  <EggSpew.description>إصدار أمر للملكة بإطلاق كيس بيض ورذاذ من الحمأة الحمضية على المنطقة المستهدفة. وبمجرد تدريبها، لن تنتج الملكة البيض إلا عند صدور الأمر.</EggSpew.description>
+  
+  <!-- EN: forage -->
+  <Forage.label>جمع الطعام</Forage.label>
+  <!-- EN: The animal will occasionally find berries, mushrooms, or food. Animals will find more food in biomes with higher forageability. Foraging can only be done on fertile terrain. -->
+  <Forage.description>سيعثر الحيوان أحياناً على التوت أو الفطر أو غيرهما من الطعام. تجد الحيوانات طعاماً أكثر في النطاقات الحيوية ذات القدرة الأعلى على جمع الطعام. ولا يمكن جمع الطعام إلا على الأرض الخصبة.</Forage.description>
+  
+  <!-- EN: sludge spew -->
+  <SludgeSpew.label>قذف الحمأة</SludgeSpew.label>
+  <!-- EN: Command the larva to spray an acidic sludge all over the target area. Once trained, larva will only spew sludge when commanded. -->
+  <SludgeSpew.description>إصدار أمر لليرقة برش حمأة حمضية على كامل المنطقة المستهدفة. وبمجرد تدريبها، لن تقذف اليرقة الحمأة إلا عند صدور الأمر.</SludgeSpew.description>
+  
+  <!-- EN: terror roar -->
+  <TerrorRoar.label>زئير الرعب</TerrorRoar.label>
+  <!-- EN: Command the alpha thrumbo to release a deafening roar. This has a chance to send nearby hostile humans and animals fleeing in terror. -->
+  <TerrorRoar.description>إصدار أمر لألفا ثرمبو بإطلاق زئير يصم الآذان. وقد يدفع ذلك البشر والحيوانات المعادية القريبة إلى الفرار مذعورين.</TerrorRoar.description>
+  
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>زئير الثرمبو</ThrumboRoar.label>
+  <!-- EN: Command the thrumbo to release a deafening roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <ThrumboRoar.description>إصدار أمر للثرمبو بإطلاق زئير يصم الآذان. وقد يجعل ذلك البشر والحيوانات المعادية يرتعدون خوفاً، مما يقلل من سرعة حركتهم وقدرتهم على التحكم.</ThrumboRoar.description>
+  
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>بوق الحرب</WarTrumpet.label>
+  <!-- EN: Command the animal to release a powerful roar. This has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <WarTrumpet.description>إصدار أمر للحيوان بإطلاق زئير قوي. وقد يجعل ذلك البشر والحيوانات المعادية يرتعدون خوفاً، مما يقلل من سرعة حركتهم وقدرتهم على التحكم.</WarTrumpet.description>
+  
+</LanguageData>

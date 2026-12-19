@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Research Expedition -->
+  <ResearchExpedition.label>بعثة بحثية</ResearchExpedition.label>
+  <!-- EN: A team of scientists. -->
+  <ResearchExpedition.description>فريق من العلماء.</ResearchExpedition.description>
+  <!-- EN: leader -->
+  <ResearchExpedition.leaderTitle>قائد</ResearchExpedition.leaderTitle>
+  <ResearchExpedition.leaderTitleFemale>قائدة</ResearchExpedition.leaderTitleFemale>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <ResearchExpedition.messageDefendersAttacking>يهاجم {0} من {1} {2} الخاص بك.</ResearchExpedition.messageDefendersAttacking>
+  <!-- EN: colonist -->
+  <ResearchExpedition.pawnSingular>مستعمر</ResearchExpedition.pawnSingular>
+  <!-- EN: colonists -->
+  <ResearchExpedition.pawnsPlural>مستعمرون</ResearchExpedition.pawnsPlural>
+  
+</LanguageData>

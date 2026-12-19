@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: archipelago -->
+  <Archipelago.label>أرخبيل</Archipelago.label>
+  <!-- EN: A network of several small islands dotting the coast. -->
+  <Archipelago.description>شبكة من عدة جزر صغيرة تنتشر على الساحل.</Archipelago.description>
+  
+  <!-- EN: basin -->
+  <Basin.label>حوض</Basin.label>
+  <!-- EN: A natural depression in a mountain range, in which groundwater feeds a small lake. -->
+  <Basin.description>منخفض طبيعي في سلسلة جبال، تغذي فيه المياه الجوفية بحيرة صغيرة.</Basin.description>
+  
+  <!-- EN: bay -->
+  <Bay.label>خليج</Bay.label>
+  <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
+  <Bay.description>تقعّر كبير في خط الساحل يوفر الحماية من الرياح الساحلية القوية.</Bay.description>
+  
+  <!-- EN: cave pools -->
+  <CaveLakes.label>برك كهفية</CaveLakes.label>
+  <!-- EN: Small bodies of water can be found within caves in this area. -->
+  <CaveLakes.description>يمكن العثور على مسطحات مائية صغيرة داخل الكهوف في هذه المنطقة.</CaveLakes.description>
+  
+  <!-- EN: cavern -->
+  <Cavern.label>كهف</Cavern.label>
+  <!-- EN: A network of caves formed by various geological processes. -->
+  <Cavern.description>شبكة من الكهوف تكونت بفعل عمليات جيولوجية متنوعة.</Cavern.description>
+  
+  <!-- EN: chasm -->
+  <Chasm.label>هوة</Chasm.label>
+  <!-- EN: Geological movement has caused deep fissures in this mountain. -->
+  <Chasm.description>تسببت الحركة الجيولوجية في شقوق عميقة في هذا الجبل.</Chasm.description>
+  
+  <!-- EN: cliffs -->
+  <Cliffs.label>جروف</Cliffs.label>
+  <!-- EN: Steep cliffs surround three sides of this area. -->
+  <Cliffs.description>تحيط جروف شديدة بثلاثة جوانب من هذه المنطقة.</Cliffs.description>
+  
+  <!-- EN: coastal atoll -->
+  <CoastalAtoll.label>جزيرة مرجانية ساحلية</CoastalAtoll.label>
+  <!-- EN: An island surrounding a large lagoon. There's very little land to build on here. -->
+  <CoastalAtoll.description>جزيرة تحيط ببحيرة شاطئية كبيرة. هناك مساحة صغيرة جداً من الأرض للبناء عليها هنا.</CoastalAtoll.description>
+  
+  <!-- EN: coastal island -->
+  <CoastalIsland.label>جزيرة ساحلية</CoastalIsland.label>
+  <!-- EN: A large island near the shore. -->
+  <CoastalIsland.description>جزيرة كبيرة بالقرب من الشاطئ.</CoastalIsland.description>
+  
+  <!-- EN: bay -->
+  <Cove.label>خليج صغير</Cove.label>
+  <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
+  <Cove.description>تقعّر كبير في خط الساحل يوفر الحماية من الرياح الساحلية القوية.</Cove.description>
+  
+  <!-- EN: crevasse -->
+  <Crevasse.label>شق جليدي</Crevasse.label>
+  <!-- EN: A massive rift created by glacial movement. -->
+  <Crevasse.description>شق ضخم تكوّن بفعل حركة الأنهار الجليدية.</Crevasse.description>
+  
+  <!-- EN: dry lake -->
+  <DryLake.label>بحيرة جافة</DryLake.label>
+  <!-- EN: The remains of a former lake. -->
+  <DryLake.description>بقايا بحيرة سابقة.</DryLake.description>
+  
+  <!-- EN: dunes -->
+  <Dunes.label>كثبان</Dunes.label>
+  <!-- EN: A barren expanse of sand. This area is extremely inhospitable. -->
+  <Dunes.description>مساحة قاحلة من الرمال. هذه المنطقة غير قابلة للسكن إلى حد كبير.</Dunes.description>
+  
+  <!-- EN: fertile -->
+  <Fertile.label>خصبة</Fertile.label>
+  <!-- EN: This area contains more fertile soil than normal. -->
+  <Fertile.description>تحتوي هذه المنطقة على تربة خصبة أكثر من المعتاد.</Fertile.description>
+  
+  <!-- EN: fjord -->
+  <Fjord.label>فيورد</Fjord.label>
+  <!-- EN: A long, narrow sea inlet surrounded by steep terrain. -->
+  <Fjord.description>مدخل بحري طويل وضيق تحيط به تضاريس شديدة الانحدار.</Fjord.description>
+  
+  <!-- EN: headwater -->
+  <Headwater.label>منبع النهر</Headwater.label>
+  <!-- EN: A river's origin point. -->
+  <Headwater.description>نقطة منشأ النهر.</Headwater.description>
+  
+  <!-- EN: hollow -->
+  <Hollow.label>منخفض</Hollow.label>
+  <!-- EN: A small open area surrounded by cliffs. -->
+  <Hollow.description>منطقة صغيرة مفتوحة تحيط بها الجروف.</Hollow.description>
+  
+  <!-- EN: hot springs -->
+  <HotSprings.label>ينابيع ساخنة</HotSprings.label>
+  <!-- EN: A hot water spring, heated by geothermal activity. -->
+  <HotSprings.description>ينبوع مياه ساخنة تسخنه الطاقة الحرارية الأرضية.</HotSprings.description>
+  
+  <!-- EN: iceberg -->
+  <Iceberg.label>جبل جليدي</Iceberg.label>
+  <!-- EN: A floating mass of ice, detached from the larger ice sheet. -->
+  <Iceberg.description>كتلة جليدية عائمة، انفصلت عن الغطاء الجليدي الأكبر.</Iceberg.description>
+  
+  <!-- EN: ice caves -->
+  <IceCaves.label>كهوف جليدية</IceCaves.label>
+  <!-- EN: Small cave networks can be found within the ice. -->
+  <IceCaves.description>يمكن العثور على شبكات كهوف صغيرة داخل الجليد.</IceCaves.description>
+  
+  <!-- EN: ice dunes -->
+  <IceDunes.label>كثبان جليدية</IceDunes.label>
+  <!-- EN: Massive rolling hills made from compacted windswept snow. -->
+  <IceDunes.description>تلال ضخمة متموجة مصنوعة من ثلوج متراكمة ومدمجة بفعل الرياح.</IceDunes.description>
+  
+  <!-- EN: lake -->
+  <Lake.label>بحيرة</Lake.label>
+  <!-- EN: A large body of fresh water. -->
+  <Lake.description>مسطح مائي كبير من المياه العذبة.</Lake.description>
+  
+  <!-- EN: lakeshore -->
+  <Lakeshore.label>شاطئ بحيرة</Lakeshore.label>
+  <!-- EN: This tile borders a lake. -->
+  <Lakeshore.description>هذه المنطقة على حدود بحيرة.</Lakeshore.description>
+  
+  <!-- EN: lake with island -->
+  <LakeWithIsland.label>بحيرة مع جزيرة</LakeWithIsland.label>
+  <!-- EN: A large body of fresh water encircles one or more islands. -->
+  <LakeWithIsland.description>مسطح مائي كبير من المياه العذبة يحيط بجزيرة أو أكثر.</LakeWithIsland.description>
+  
+  <!-- EN: lake with island -->
+  <LakeWithIslands.label>بحيرة مع جزيرة</LakeWithIslands.label>
+  <!-- EN: A large body of fresh water encircles one or more islands. -->
+  <LakeWithIslands.description>مسطح مائي كبير من المياه العذبة يحيط بجزيرة أو أكثر.</LakeWithIslands.description>
+  
+  <!-- EN: lava caves -->
+  <LavaCaves.label>كهوف حمم</LavaCaves.label>
+  <!-- EN: Small lava-filled cave networks can be found here. -->
+  <LavaCaves.description>يمكن العثور على شبكات كهوف صغيرة مليئة بالحمم هنا.</LavaCaves.description>
+  
+  <!-- EN: lava lake -->
+  <LavaCrater.label>بحيرة حمم</LavaCrater.label>
+  <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
+  <LavaCrater.description>بحيرة من تضاريس الحمم العميقة تحيط بها الصخور البركانية.</LavaCrater.description>
+  
+  <!-- EN: lava flow -->
+  <LavaFlow.label>تدفق حمم</LavaFlow.label>
+  <!-- EN: The surrounding landscape routinely funnels large amounts of lava into this area, making it extremely inhospitable. -->
+  <LavaFlow.description>تتدفق كميات كبيرة من الحمم بانتظام من المشهد المحيط إلى هذه المنطقة، مما يجعلها غير صالحة للسكن إطلاقاً.</LavaFlow.description>
+  
+  <!-- EN: lava lake -->
+  <LavaLake.label>بحيرة حمم</LavaLake.label>
+  <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
+  <LavaLake.description>بحيرة من تضاريس الحمم العميقة تحيط بها الصخور البركانية.</LavaLake.description>
+  
+  <!-- EN: marshy -->
+  <Marshy.label>مستنقعي</Marshy.label>
+  <!-- EN: Patches of marsh break up this area. -->
+  <Marshy.description>بقع من المستنقع تتخلل هذه المنطقة.</Marshy.description>
+  
+  <!-- EN: mixed biome -->
+  <MixedBiome.label>نطاق حيوي مختلط</MixedBiome.label>
+  <!-- EN: This area is at the boundary of two distinct biomes and has elements of both. -->
+  <MixedBiome.description>هذه المنطقة عند حدود نطاقين حيويين متميزين ولها عناصر من كليهما.</MixedBiome.description>
+  
+  <!-- EN: muddy -->
+  <Muddy.label>موحل</Muddy.label>
+  <!-- EN: This area is muddier than normal. -->
+  <Muddy.description>هذه المنطقة أكثر وحلاً من المعتاد.</Muddy.description>
+  
+  <!-- EN: oasis -->
+  <Oasis.label>واحة</Oasis.label>
+  <!-- EN: A lush spring featuring abundant plant life and water. -->
+  <Oasis.description>ينبوع خصب يتميز بوفرة الحياة النباتية والمياه.</Oasis.description>
+  
+  <!-- EN: peninsula -->
+  <Peninsula.label>شبه جزيرة</Peninsula.label>
+  <!-- EN: An outcropping of land surrounded by ocean. -->
+  <Peninsula.description>نتوء من اليابسة يحيط به المحيط.</Peninsula.description>
+  
+  <!-- EN: plateau -->
+  <Plateau.label>هضبة</Plateau.label>
+  <!-- EN: A small rise with sharp cliffs and a flat top. -->
+  <Plateau.description>مرتفع صغير بجروف حادة وقمة مسطحة.</Plateau.description>
+  
+  <!-- EN: pond -->
+  <Pond.label>بركة</Pond.label>
+  <!-- EN: A small body of fresh water. -->
+  <Pond.description>مسطح مائي صغير من المياه العذبة.</Pond.description>
+  
+  <!-- EN: river confluence -->
+  <RiverConfluence.label>ملتقى نهرين</RiverConfluence.label>
+  <!-- EN: A merging of two rivers. -->
+  <RiverConfluence.description>التقاء نهرين.</RiverConfluence.description>
+  
+  <!-- EN: delta -->
+  <RiverDelta.label>دلتا</RiverDelta.label>
+  <!-- EN: A river splitting into many branches as it enters the ocean. -->
+  <RiverDelta.description>نهر يتفرع إلى فروع كثيرة عند دخوله المحيط.</RiverDelta.description>
+  
+  <!-- EN: river island -->
+  <RiverIsland.label>جزيرة نهرية</RiverIsland.label>
+  <!-- EN: A river splitting into two and then merging again. -->
+  <RiverIsland.description>نهر ينقسم إلى اثنين ثم يلتقي مرة أخرى.</RiverIsland.description>
+  
+  <!-- EN: sandy -->
+  <Sandy.label>رملي</Sandy.label>
+  <!-- EN: Large patches of sand are scattered throughout this area. -->
+  <Sandy.description>بقع كبيرة من الرمال منتشرة في جميع أنحاء هذه المنطقة.</Sandy.description>
+  
+  <!-- EN: terraforming scar -->
+  <TerraformingScar.label>ندبة التشكيل البيئي</TerraformingScar.label>
+  <!-- EN: A misaligned blast from an ancient terraforming device has warped the earth into serpentine spirals. The area has since recovered, though the twisted and deformed hills remain. -->
+  <TerraformingScar.description>انفجار منحرف من جهاز تشكيل بيئي قديم شوّه الأرض إلى حلزونات أفعوانية. تعافت المنطقة منذ ذلك الحين، لكن التلال الملتوية والمشوهة ما زالت قائمة.</TerraformingScar.description>
+  
+  <!-- EN: toxic lake -->
+  <ToxicLake.label>بحيرة سامة</ToxicLake.label>
+  <!-- EN: A body of water that has been poisoned by chemicals leaching out of the ground. The water will cause toxic buildup. -->
+  <ToxicLake.description>مسطح مائي تسمم بفعل مواد كيميائية ترشحت من الأرض. ستسبب المياه تراكماً ساماً.</ToxicLake.description>
+  
+  <!-- EN: valley -->
+  <Valley.label>وادٍ</Valley.label>
+  <!-- EN: A steep valley carved through a mountain. -->
+  <Valley.description>وادٍ شديد الانحدار منحوت عبر جبل.</Valley.description>
+  
+  <!-- EN: wetland -->
+  <Wetland.label>أرض رطبة</Wetland.label>
+  <!-- EN: Large interconnected waterways dominate the area. -->
+  <Wetland.description>تهيمن على المنطقة ممرات مائية كبيرة مترابطة.</Wetland.description>
+  
+</LanguageData>

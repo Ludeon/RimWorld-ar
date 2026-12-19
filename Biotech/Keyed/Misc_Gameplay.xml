@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Dormant self-charging -->
+  <SelfShutdown>شحن ذاتي خامل</SelfShutdown>
+  <!-- EN: Carry to recharger -->
+  <CarryToRecharger>حمل إلى الشاحن</CarryToRecharger>
+  <!-- EN: Must be carried to recharger. -->
+  <MustBeCarriedToRecharger>يجب حمله إلى الشاحن.</MustBeCarriedToRecharger>
+  <!-- EN: Danger -->
+  <Danger>خطر</Danger>
+  <!-- EN: {0} damage -->
+  <DamageType>ضرر {0}</DamageType>
+  <!-- EN: Contained {0_labelPlural} -->
+  <ContainedThings>المحتوى: {0_labelPlural}</ContainedThings>
+  <!-- EN: Time until next atomization -->
+  <DurationUntilNextAtomization>الوقت حتى التذرير التالي</DurationUntilNextAtomization>
+  <!-- EN: Finishes in -->
+  <FinishesIn>ينتهي في</FinishesIn>
+  <!-- EN: with -->
+  <WithLower>مع</WithLower>
+  <!-- EN: tiles -->
+  <TilesLower>خلايا</TilesLower>
+  <!-- EN: 1 mech -->
+  <CaravanMech>ميكانويد واحد</CaravanMech>
+  <!-- EN: {0} mechs -->
+  <CaravanMechsCount>{0} ميكانويد</CaravanMechsCount>
+  <!-- EN: {BOSS} with {APPAREL} -->
+  <BossWithApparel>{BOSS} مع {APPAREL}</BossWithApparel>
+  <!-- EN: Resulting from gene -->
+  <ComesFromGene>ناتج عن مورثة</ComesFromGene>
+
+  <!-- Job reports -->
+  <!-- EN: removing {0}. -->
+  <ReportRemovingMechlink>يزيل {0}.</ReportRemovingMechlink>
+  <!-- EN: from {TEACHER_labelShort} -->
+  <ReportTakingLessonFrom>من {TEACHER_labelShort}</ReportTakingLessonFrom>
+
+  <!-- Areas -->
+  <!-- EN: Pollution clear -->
+  <PollutionClear>إزالة التلوث</PollutionClear>
+
+  <!-- Mechanitor -->
+  <!-- EN: Overseer -->
+  <Overseer>المشرف</Overseer>
+  <!-- EN: None (not under control) -->
+  <OverseerNone>لا يوجد (خارج السيطرة)</OverseerNone>
+  <!-- EN: May go feral at any moment -->
+  <MayGoFeral>قد يتوحش في أي لحظة</MayGoFeral>
+  <!-- EN: Bandwidth -->
+  <Bandwidth>عرض النطاق</Bandwidth>
+  <!-- EN: bandwidth -->
+  <BandwidthLower>عرض النطاق</BandwidthLower>
+  <!-- EN: A mechanitor can only oversee a mech if there is enough bandwidth to do so. Each mech consumes a different amount of bandwidth.\n\nGain more bandwidth by constructing band nodes and tuning the mechanitor to them, or by equipping special mechanitor apparel. -->
+  <BandwidthGizmoTip>لا يمكن للميكانيتور الإشراف على ميكانويد إلا بتوفر عرض نطاق كافٍ. يستهلك كل ميكانويد مقداراً مختلفاً من عرض النطاق.\n\nيمكنك زيادة عرض النطاق ببناء عقد النطاق وضبط الميكانيتور عليها، أو بارتداء ملابس ميكانيتور خاصة.</BandwidthGizmoTip>
+  <!-- EN: Control group -->
+  <ControlGroup>مجموعة التحكم</ControlGroup>
+  <!-- EN: Current mode -->
+  <CurrentMechWorkMode>الوضع الحالي</CurrentMechWorkMode>
+  <!-- EN: Assigned mechs -->
+  <AssignedMechs>الميكانويدات المعينة</AssignedMechs>
+  <!-- EN: Tuned to -->
+  <BandNodeTunedTo>مضبوط على</BandNodeTunedTo>
+  <!-- EN: Tune to -->
+  <BandNodeTuneTo>ضبط على</BandNodeTuneTo>
+  <!-- EN: Tuning to -->
+  <BandNodeTuningTo>جاري الضبط على</BandNodeTuningTo>
+  <!-- EN: Retune -->
+  <BandNodeRetuneTo>إعادة ضبط</BandNodeRetuneTo>
+  <!-- EN: Tune this band node to a mechanitor. Tuning will take {0} to complete. -->
+  <BandNodeTuningDesc>اضبط عقدة النطاق هذه على ميكانيتور. سيستغرق الضبط {0}.</BandNodeTuningDesc>
+  <!-- EN: Retune this band node to another mechanitor. Retuning will take {0} to complete. -->
+  <BandNodeRetuningDesc>أعد ضبط عقدة النطاق هذه على ميكانيتور آخر. ستستغرق إعادة الضبط {0}.</BandNodeRetuningDesc>
+  <!-- EN: Removing {0} will change {1_labelShort}'s bandwidth from {2} to {3}. This will mean the following mechs will no longer be under control -->
+  <DropThingBandwidthApparel>ستؤدي إزالة {0} إلى تغيير عرض النطاق لدى {1_labelShort} من {2} إلى {3}. وهذا يعني أن الميكانويدات التالية لن تبقى تحت السيطرة:</DropThingBandwidthApparel>
+  <!-- EN: no mechs -->
+  <NoMechs>لا توجد ميكانويدات</NoMechs>
+  <!-- EN: Group -->
+  <Group>مجموعة</Group>
+  <!-- EN: Groups -->
+  <Groups>مجموعات</Groups>
+  <!-- EN: Loading mech gestation resources -->
+  <LoadingMechGestator>جاري تحميل موارد احتضان الميكانويدات</LoadingMechGestator>
+  <!-- EN: Time left this cycle -->
+  <GestatingInspect>الوقت المتبقي في هذه الدورة</GestatingInspect>
+  <!-- EN: Initiating mech gestation cycle -->
+  <InitMechGestationCycle>بدء دورة احتضان الميكانويدات</InitMechGestationCycle>
+  <!-- EN: Initiating mech birth -->
+  <InitMechBirth>بدء ولادة الميكانويد</InitMechBirth>
+  <!-- EN: Mech energy -->
+  <MechEnergy>طاقة الميكانويد</MechEnergy>
+  <!-- EN: Energy -->
+  <Energy>الطاقة</Energy>
+  <!-- EN: energy -->
+  <EnergyLower>طاقة</EnergyLower>
+  <!-- EN: Bandwidth usage -->
+  <BandwidthUsage>استهلاك عرض النطاق</BandwidthUsage>
+  <!-- EN: Mech gestation bandwidth -->
+  <MechGestationBandwidthUsed>عرض نطاق احتضان الميكانويدات</MechGestationBandwidthUsed>
+  <!-- EN: Cannot summon {0} threat -->
+  <CannotSummon>لا يمكن استدعاء تهديد {0}</CannotSummon>
+  <!-- EN: {0} threat ready to summon -->
+  <ReadyToSummonThreat>تهديد {0} جاهز للاستدعاء</ReadyToSummonThreat>
+  <!-- EN: Summon {0} threat -->
+  <Summon>استدعاء تهديد {0}</Summon>
+  <!-- EN: Mechanoids disabled -->
+  <MechsDisabled>الميكانويدات معطلة</MechsDisabled>
+  <!-- EN: No reachable {0} -->
+  <NoReachableBossgroupCaller>لا يمكن الوصول إلى {0}</NoReachableBossgroupCaller>
+  <!-- EN: No reservable {0} -->
+  <NoReservableBossgroupCaller>لا يمكن حجز {0}</NoReservableBossgroupCaller>
+  <!-- EN: No powered {0} -->
+  <NoPoweredBossgroupCaller>لا يوجد {0} متصل بالطاقة</NoPoweredBossgroupCaller>
+  <!-- EN: already used -->
+  <AlreadyUsed>مستخدم بالفعل</AlreadyUsed>
+  <!-- EN: Gestating -->
+  <Gestating>قيد الاحتضان</Gestating>
+  <!-- EN: Escorting {TARGET_labelShort}. -->
+  <Escorting>يرافق {TARGET_labelShort}.</Escorting>
+  <!-- EN: Worker -->
+  <Worker>عامل</Worker>
+  <!-- EN: Waiting for -->
+  <WaitingFor>بانتظار</WaitingFor>
+  <!-- EN: Uncontrolled -->
+  <Uncontrolled>خارج السيطرة</Uncontrolled>
+  <!-- EN: incoming {0} -->
+  <BossgroupIncoming>{0} قادم</BossgroupIncoming>
+
+  <!-- Sanguophage -->
+  <!-- EN: hemogen -->
+  <Hemogen>الهيموجين</Hemogen>
+  <!-- EN: Hemogen is a biological energy source derived from compounds in human blood. Baseliner humans produce it endogenously and consume it over time in their own internal balance. Some human xenotypes use it as a kind of fuel for specific abilities, while others must consume it to survive at all. -->
+  <HemogenDesc>الهيموجين مصدر طاقة حيوي مستخلص من مركبات في الدم البشري. ينتجه البشر الأساسيون داخلياً ويستهلكونه تدريجياً ضمن توازنهم الداخلي. وتستخدمه بعض الأنماط الجينية البشرية كوقود لقدرات معينة، بينما يتعين على أنماط أخرى استهلاكه كي تبقى على قيد الحياة.</HemogenDesc>
+  <!-- EN: deathrest capacity -->
+  <DeathrestCapacity>سعة سبات الموت</DeathrestCapacity>
+  <!-- EN: This determines how many deathrest buildings a person can connect to while deathresting. Each deathrest building confers a specific benefit, so it's better to be able to connect to more of them.\n\nDeathrest capacity can be increased using deathrest capacity serums. These serums can be purchased from traders. -->
+  <DeathrestCapacityDesc>يحدد هذا عدد مباني سبات الموت التي يمكن للشخص الاتصال بها أثناء سبات الموت. يمنح كل مبنى من مباني سبات الموت فائدة محددة، لذا كلما أمكن الاتصال بعدد أكبر منها كان ذلك أفضل.\n\nيمكن زيادة سعة سبات الموت باستخدام أمصال سعة سبات الموت، ويمكن شراء هذه الأمصال من التجار.</DeathrestCapacityDesc>
+  <!-- EN: {PAWN_nameDef} is connected to {CURRENT} / {MAX} (max) deathrest buildings. -->
+  <PawnIsConnectedToBuildings>{PAWN_nameDef} {PAWN_gender ? متصل : متصلة} بـ{CURRENT} / {MAX} (الحد الأقصى) من مباني سبات الموت.</PawnIsConnectedToBuildings>
+  <!-- EN: wake now -->
+  <Wake>استيقظ الآن</Wake>
+  <!-- EN: Wake up from deathrest.\n\n{PAWN_nameDef} has been in deathrest for {DURATION}. -->
+  <WakeDesc>استيقظ من سبات الموت.\n\n{PAWN_nameDef} في سبات الموت منذ {DURATION}.</WakeDesc>
+  <!-- EN: {PAWN_nameDef} needs to deathrest for at least {TOTAL}. Waking {PAWN_objective} early will make {PAWN_objective} ill, and {PAWN_pronoun} will not benefit from any deathrest buildings. -->
+  <WakeExtraDesc_Exhaustion>{PAWN_gender ? يحتاج : تحتاج} {PAWN_nameDef} إلى سبات الموت لمدة لا تقل عن {TOTAL}. إيقاظـ{PAWN_objective} مبكراً سيصيبـ{PAWN_objective} بالمرض، ولن {PAWN_gender ? يستفيد : تستفيد} {PAWN_pronoun} من أي من مباني سبات الموت.</WakeExtraDesc_Exhaustion>
+  <!-- EN: {PAWN_nameDef} can now wake safely. -->
+  <WakeExtraDesc_Safe>يمكن لـ{PAWN_nameDef} الاستيقاظ بأمان الآن.</WakeExtraDesc_Safe>
+  <!-- EN: Cannot wake. Need at least {0} hemogen. -->
+  <CannotWakeNotEnoughHemogen>لا يمكن الاستيقاظ. يلزم توفر {0} هيموجين على الأقل.</CannotWakeNotEnoughHemogen>
+  <!-- EN: Auto-wake -->
+  <AutoWake>استيقاظ تلقائي</AutoWake>
+  <!-- EN: When on, {PAWN_nameDef} will automatically wake once {PAWN_possessive} deathrest is complete.\n\nWhile off, {PAWN_pronoun} will continue deathresting until you wake {PAWN_objective} manually. -->
+  <AutoWakeDesc>عند التفعيل، {PAWN_gender ? يستيقظ : تستيقظ} {PAWN_nameDef} تلقائياً بمجرد انتهاء سبات موتـ{PAWN_possessive}.\n\nعند التعطيل، {PAWN_gender ? يستمر : تستمر} {PAWN_pronoun} في سبات الموت حتى توقظـ{PAWN_objective} يدوياً.</AutoWakeDesc>
+  <!-- EN: {PAWN_nameDef} is deathresting. -->
+  <IsDeathresting>{PAWN_nameDef} في سبات الموت.</IsDeathresting>
+  <!-- EN: cannot deathrest -->
+  <CannotDeathrest>لا يمكنه الدخول في سبات الموت</CannotDeathrest>
+  <!-- EN: Start deathrest -->
+  <StartDeathrest>بدء سبات الموت</StartDeathrest>
+  <!-- EN: Safely completing deathrest takes {MINDURATION}, but {PAWN_nameDef} has only been deathresting for {CURDURATION}.\n\nWaking {PAWN_nameDef} now would interrupt {PAWN_possessive} deathrest, throwing {PAWN_possessive} metabolism out of balance and making {PAWN_objective} sick for days to come.\n\nAre you sure you wish to wake {PAWN_objective}? -->
+  <ConfirmExitDeathrestUnderMinDays>يستغرق إتمام سبات الموت بأمان {MINDURATION}، لكن {PAWN_nameDef} لم {PAWN_gender ? يقضِ : تقضِ} سوى {CURDURATION} في سبات الموت.\n\nإيقاظ {PAWN_nameDef} الآن سيقطع سبات موتـ{PAWN_possessive} ويخل بتوازن أيضـ{PAWN_possessive}، مما يصيبـ{PAWN_objective} بالمرض لأيام قادمة.\n\nهل أنت متأكد أنك تريد إيقاظـ{PAWN_objective}؟</ConfirmExitDeathrestUnderMinDays>
+  <!-- EN: deathresting -->
+  <Deathresting>في سبات الموت</Deathresting>
+  <!-- EN: can wake safely now. -->
+  <CanWakeSafely>يمكنه الاستيقاظ بأمان الآن.</CanWakeSafely>
+  <!-- EN: Disabled by gene -->
+  <DisabledByGene>معطّل بسبب مورثة</DisabledByGene>
+  <!-- EN: {PAWN_nameDef} is in critical condition. -->
+  <WakeDisabledCriticalCondition>{PAWN_nameDef} في حالة حرجة.</WakeDisabledCriticalCondition>
+  <!-- EN: Drain rate -->
+  <DrainRate>معدل الاستنزاف</DrainRate>
+  <!-- EN: Regeneration rate -->
+  <RegenerationRate>معدل التجدد</RegenerationRate>
+  <!-- EN: {PAWN_nameDef} should deathrest in {DURATION} to avoid exhaustion. -->
+  <NextDeathrestNeed>ينبغي أن {PAWN_gender ? يدخل : تدخل} {PAWN_nameDef} في سبات الموت خلال {DURATION} لتجنب الإرهاق.</NextDeathrestNeed>
+  <!-- EN: {PAWN_nameDef} should deathrest soon to avoid exhaustion. -->
+  <PawnShouldDeathrestNow>ينبغي أن {PAWN_gender ? يدخل : تدخل} {PAWN_nameDef} في سبات الموت قريباً لتجنب الإرهاق.</PawnShouldDeathrestNow>
+  <!-- EN: This determines whether {PAWN_nameDef} will automatically ingest hemogen packs when {PAWN_possessive} hemogen is below {MIN}.\n\nAutomatic ingestion is currently {ONOFF}. -->
+  <AutoTakeHemogenDesc>يحدد هذا ما إذا {PAWN_gender ? كان : كانت} {PAWN_nameDef} {PAWN_gender ? سيتناول : ستتناول} حقائب هيموجين تلقائياً عندما ينخفض الهيموجين لديـ{PAWN_possessive} عن {MIN}.\n\nالتناول التلقائي حالياً: {ONOFF}.</AutoTakeHemogenDesc>
+  <!-- EN: Consume hemogen below -->
+  <ConsumeHemogenBelow>تناول الهيموجين عند الانخفاض دون</ConsumeHemogenBelow>
+  <!-- EN: Never consume hemogen. -->
+  <NeverConsumeHemogen>عدم تناول الهيموجين مطلقاً.</NeverConsumeHemogen>
+  <!-- EN: Will kill -->
+  <WillKill>سيقتل</WillKill>
+  <!-- EN: Will cause major blood loss -->
+  <WillCauseSeriousBloodloss>سيسبب نزفاً حاداً</WillCauseSeriousBloodloss>
+  <!-- EN: too small -->
+  <TooSmall>صغير جداً</TooSmall>
+
+  <!-- Deathrest buildings -->
+  <!-- EN: Bound to -->
+  <BoundTo>مرتبط بـ</BoundTo>
+  <!-- EN: Will bind permanently on first use. -->
+  <WillBindOnFirstUse>سيرتبط نهائياً عند أول استخدام.</WillBindOnFirstUse>
+  <!-- EN: Time active this deathrest -->
+  <TimeActiveThisDeathrest>وقت النشاط في سبات الموت هذا</TimeActiveThisDeathrest>
+  <!-- EN: Minimum is {0} to apply -->
+  <MinimumNeededToApply>الحد الأدنى للتطبيق {0}</MinimumNeededToApply>
+  <!-- EN: Cannot deathrest -->
+  <CannotAssignBedCannotDeathrest>لا يمكنه الدخول في سبات الموت</CannotAssignBedCannotDeathrest>
+  <!-- EN: Already bound to {0_nameDef} -->
+  <CannotAssignAlreadyBound>مرتبط مسبقاً بـ{0_nameDef}</CannotAssignAlreadyBound>
+  <!-- EN: Cannot bind to more {BUILDING_labelPlural} -->
+  <CannotAssignBedCannotBindToMoreBuildings>لا يمكن الارتباط بمزيد من {BUILDING_labelPlural}</CannotAssignBedCannotBindToMoreBuildings>
+
+  <!-- Aptitudes -->
+  <!-- EN: aptitude -->
+  <Aptitude>جدارة</Aptitude>
+  <!-- EN: aptitudes -->
+  <Aptitudes>جدارات</Aptitudes>
+  <!-- EN: aptitudes -->
+  <AptitudePlural>جدارات</AptitudePlural>
+  <!-- EN: Aptitude makes an individual perform at a higher or lower level than their learned skill.\n\nFor example, an aptitude of +1 for a skill means that a person with level 5 in that skill will perform as though they were at level 6.\n\nThe total value cannot exceed level 20 or fall below level 1. -->
+  <AptitudesDesc>الجدارة تجعل أداء الفرد أعلى أو أدنى من مهارته المكتسبة.\n\nمثلاً، جدارة +1 في مهارة تجعل صاحب المستوى 5 يؤدي وكأنه في المستوى 6.\n\nلا تتجاوز القيمة الكلية المستوى 20 ولا تقل عن 1.</AptitudesDesc>
+  <!-- EN: total -->
+  <Total>الإجمالي</Total>
+  
+  <!-- Human pregnancy -->
+  <!-- EN: Father -->
+  <FatherTip>الأب</FatherTip>
+  <!-- EN: Genetic mother -->
+  <MotherTip>الأم الوراثية</MotherTip>
+  <!-- EN: an unoccupied bed -->
+  <RitualTargetChildBirth>سرير شاغر</RitualTargetChildBirth>
+  <!-- EN: No appropriate bed for giving birth. -->
+  <NoAppropriateBedChildBirth>لا يوجد سرير مناسب للولادة.</NoAppropriateBedChildBirth>
+  <!-- EN: No doctor around. -->
+  <NoDoctorChildBirth>لا يوجد طبيب في الجوار.</NoDoctorChildBirth>
+  <!-- EN: Can't use this bed. -->
+  <CantUseThisBed>لا يمكن استخدام هذا السرير.</CantUseThisBed>
+  <!-- EN: Not in labor. -->
+  <NotInLabor>ليست في مخاض.</NotInLabor>
+  <!-- EN: labor -->
+  <Labor>مخاض</Labor>
+  <!-- EN: dilation -->
+  <LaborDilation>توسع</LaborDilation>
+  <!-- EN: normal -->
+  <PregnancyApproach_Normal>عادي</PregnancyApproach_Normal>
+  <!-- EN: avoid pregnancy -->
+  <PregnancyApproach_AvoidPregnancy>تجنب الحمل</PregnancyApproach_AvoidPregnancy>
+  <!-- EN: try for baby -->
+  <PregnancyApproach_TryForBaby>محاولة الإنجاب</PregnancyApproach_TryForBaby>
+  <!-- EN: pregnancy chance -->
+  <PregnancyChance>فرصة الحمل</PregnancyChance>
+  <!-- EN: Pregnancy approach -->
+  <PregnancyApproach>نهج الحمل</PregnancyApproach>
+  <!-- EN: Click to change pregnancy approach. -->
+  <ClickToChangePregnancyApproach>انقر لتغيير نهج الحمل.</ClickToChangePregnancyApproach>
+  <!-- EN: Pregnancy is not possible -->
+  <PregnancyNotPossible>الحمل غير ممكن</PregnancyNotPossible>
+  <!-- EN: The chance of a healthy birth at this quality level was {0_percentage}. -->
+  <BirthRitualHealthyBabyChance>كانت فرصة الولادة الصحية عند هذا المستوى {0_percentage}.</BirthRitualHealthyBabyChance>
+  <!-- EN: Giving birth. -->
+  <GivingBirth>تلد.</GivingBirth>
+
+  <!-- Genes -->
+  <!-- EN: genes -->
+  <Genes>مورثات</Genes>
+  <!-- EN: The genes associated with this xenotype. -->
+  <GenesDesc>المورثات المرتبطة بهذا النمط الجيني.</GenesDesc>
+  <!-- EN: suppressed -->
+  <Suppressed>مكبوت</Suppressed>
+  <!-- EN: active -->
+  <Active>نشط</Active>
+  <!-- EN: This trait has been suppressed by a conflicting forced genetic trait or gene. It will not be active until all conflicts are removed -->
+  <SuppressedDesc>كُبتت هذه السمة بفعل سمة وراثية قسرية أو مورثة متعارضة معها. لن تنشط حتى تُزال جميع التعارضات</SuppressedDesc>
+  <!-- EN: trait -->
+  <Trait>سمة</Trait>
+  <!-- EN: gene -->
+  <Gene>مورثة</Gene>
+  <!-- EN: Added by gene -->
+  <AddedByGene>مضاف بواسطة مورثة</AddedByGene>
+  <!-- EN: Eject all -->
+  <EjectAll>إخراج الكل</EjectAll>
+  <!-- EN: Drop all contained genepacks onto the ground. -->
+  <EjectAllDesc>إلقاء جميع حزم المورثات الموجودة على الأرض.</EjectAllDesc>
+  <!-- EN: Genepacks stored -->
+  <GenepacksStored>حزم مورثات مخزنة</GenepacksStored>
+  <!-- EN: Auto-load -->
+  <GenepackAutoLoad>تحميل تلقائي</GenepackAutoLoad>
+  <!-- EN: If active, haulers will automatically store this genepack in a gene bank. -->
+  <GenepackAutoLoadDesc>إذا كان نشطاً، سيقوم المستعمرون المكلفون بالنقل بتخزين حزمة المورثات هذه تلقائياً في بنك المورثات.</GenepackAutoLoadDesc>
+  <!-- EN: Forced traits -->
+  <ForcedTraits>سمات قسرية</ForcedTraits>
+  <!-- EN: Suppressed traits -->
+  <SuppressedTraits>سمات مكبوتة</SuppressedTraits>
+  <!-- EN: These traits will be added. All conflicting traits will become suppressed. -->
+  <ForcedTraitsDesc>ستُضاف هذه السمات، وتُكبت كل السمات المتعارضة.</ForcedTraitsDesc>
+  <!-- EN: Complexity -->
+  <Complexity>التعقيد</Complexity>
+  <!-- EN: How much complexity this adds to the process of gene assembly. -->
+  <ComplexityDesc>ما يضيفه هذا من تعقيد لعملية تجميع المورثات.</ComplexityDesc>
+  <!-- EN: Maximum complexity can be increased by building gene processors near the gene assembler. -->
+  <MaxComplexityDesc>يمكن زيادة التعقيد الأقصى ببناء معالجات مورثات قرب مجمّع المورثات.</MaxComplexityDesc>
+  <!-- EN: Total complexity -->
+  <ComplexityTotal>التعقيد الكلي</ComplexityTotal>
+  <!-- EN: The total complexity of all the genes in use. -->
+  <ComplexityTotalDesc>التعقيد الكلي لجميع المورثات المستخدمة.</ComplexityTotalDesc>
+  <!-- EN: metabolic efficiency -->
+  <Metabolism>الكفاءة الأيضية</Metabolism>
+  <!-- EN: The total metabolic efficiency of these genes when assembled. High efficiency means a person needs less food; low efficiency means they must eat more. -->
+  <MetabolismDesc>الكفاءة الأيضية الكلية لهذه المورثات عند تجميعها. الكفاءة العالية تعني أن الشخص يحتاج إلى طعام أقل، أما الكفاءة المنخفضة فتعني أنه يجب أن يأكل أكثر.</MetabolismDesc>
+  <!-- EN: Metabolic efficiency -->
+  <MetabolismTotal>الكفاءة الأيضية</MetabolismTotal>
+  <!-- EN: The total metabolic efficiency of all genes in the genome. High efficiency means a person needs less food; low efficiency means they must eat more. -->
+  <MetabolismTotalDesc>الكفاءة الأيضية الكلية لجميع مورثات الجينوم. الكفاءة العالية تعني أن الشخص يحتاج إلى طعام أقل، أما الكفاءة المنخفضة فتعني أنه يجب أن يأكل أكثر.</MetabolismTotalDesc>
+  <!-- EN: Number of genes -->
+  <NumberOfGenes>عدد المورثات</NumberOfGenes>
+  <!-- EN: Gene price factors -->
+  <GenePriceFactors>عوامل سعر المورثات</GenePriceFactors>
+  <!-- EN: any -->
+  <AnyLower>أي</AnyLower>
+  <!-- EN: Archite total -->
+  <ArchitesTotal>إجمالي الآركايت</ArchitesTotal>
+  <!-- EN: Archite capsules -->
+  <ArchitesRequired>كبسولات آركايت</ArchitesRequired>
+  <!-- EN: Archites are archotech mechanites - microscopic devices which can operate directly on cells and molecules, created by superintelligent archotechs. They are capable of unexplainable feats, and some genes only function when supported by the otherworldly machinery of the archotechs. Humans cannot create archites - only find them when an archotech happens to produce some for its own unknowable reason. -->
+  <ArchitesRequiredDesc>الآركايت هي ميكانيتات آركوتيكية، وهي أجهزة مجهرية تعمل مباشرة على الخلايا والجزيئات، صنعتها كيانات آركوتيكية فائقة الذكاء. وهي قادرة على إنجازات يتعذر تفسيرها، وبعض المورثات لا تعمل إلا بدعم من الآلية الغريبة عن هذا العالم التي تمتلكها الآركوتيك. لا يستطيع البشر صنع الآركايت، بل يعثرون عليها فقط حين تنتج الآركوتيك بعضاً منها لسبب مجهول لا يمكن إدراكه.</ArchitesRequiredDesc>
+  <!-- EN: Cancel xenogerm -->
+  <CancelXenogerm>إلغاء الزينوجرم</CancelXenogerm>
+  <!-- EN: Stop all work on the current xenogerm. -->
+  <CancelXenogermDesc>إيقاف العمل على الزينوجرم الحالي.</CancelXenogermDesc>
+  <!-- EN: Allow all genepacks -->
+  <AllowAllGenepacks>السماح بكل حزم المورثات</AllowAllGenepacks> 
+  <!-- EN: Whether or not colonists are allowed to automatically store any genepack into this container. Turn this off if you want to specify which specific genepacks should be stored here. -->
+  <AllowAllGenepacksDesc>ما إذا كان يُسمح للمستعمرين بتخزين أي حزمة مورثات تلقائياً في هذه الحاوية. أوقف هذا الخيار إذا أردت تحديد الحزم التي ينبغي تخزينها هنا.</AllowAllGenepacksDesc> 
+  <!-- EN: The genepacks currently inside this container. -->
+  <ContainedGenepacksDesc>حزم المورثات الموجودة حالياً داخل الحاوية.</ContainedGenepacksDesc> 
+  <!-- EN: The genepacks designated to be loaded into this container. -->
+  <GenepacksToLoadDesc>حزم المورثات المخصصة للتحميل في الحاوية.</GenepacksToLoadDesc> 
+  <!-- EN: Unstored genepacks that are not designated to be loaded into this container. -->
+  <GenepacksIgnoredDesc>حزم المورثات غير المخزنة وغير المخصصة للتحميل في الحاوية.</GenepacksIgnoredDesc> 
+  <!-- EN: Genepacks to load -->
+  <GenepacksToLoad>حزم المورثات للتحميل</GenepacksToLoad> 
+  <!-- EN: Genepacks to ignore -->
+  <GenepacksToIgnore>حزم المورثات للتجاهل</GenepacksToIgnore> 
+  <!-- EN: Eject this genepack from the container. -->
+  <EjectGenepackDesc>أخرج حزمة المورثات هذه من الحاوية.</EjectGenepackDesc> 
+  <!-- EN: Do you really want to eject {0}? It will be immediately ejected onto the ground nearby. -->
+  <ConfirmRemoveGenepack>هل تريد حقاً إخراج {0}؟ ستُلقى على الأرض القريبة فوراً.</ConfirmRemoveGenepack> 
+  <!-- EN: Missing required research -->
+  <MissingRequiredResearch>البحث المطلوب مفقود</MissingRequiredResearch>
+  <!-- EN: No genepacks available in nearby gene banks. -->
+  <NoGenepacksAvailable>لا تتوفر حزم مورثات في بنوك المورثات القريبة.</NoGenepacksAvailable> 
+  <!-- EN: Allow this genepack to be loaded into this container. -->
+  <AddToLoadingListDesc>اسمح بتحميل حزمة المورثات هذه في الحاوية.</AddToLoadingListDesc> 
+  <!-- EN: Remove this genepack from the loading list. -->
+  <RemoveFromLoadingListDesc>أزل حزمة المورثات هذه من قائمة التحميل.</RemoveFromLoadingListDesc> 
+  <!-- EN: Recombine -->
+  <Recombine>إعادة التركيب</Recombine>
+  <!-- EN: Create a new implantable xenogerm using data from genepacks in your gene library. -->
+  <RecombineDesc>أنشئ زينوجرماً جديداً قابلاً للزرع باستخدام بيانات حزم المورثات في مكتبة المورثات لديك.</RecombineDesc>
+  <!-- EN: Genes -->
+  <ContainedGenesDesc>المورثات</ContainedGenesDesc>
+  <!-- EN: Order implantation -->
+  <ImplantXenogerm>أمر بالزرع</ImplantXenogerm>
+  <!-- EN: Implant this into a person to partially override their genetic code.\n\nThis is a surgical operation, so it requires a doctor, medical bed and {MEDICINEAMOUNT} medicine. -->
+  <ImplantXenogermDesc>ازرع هذا في شخص لتجاوز شفرته الوراثية جزئياً.\n\nهذه عملية جراحية، لذا تتطلب طبيباً وسريراً طبياً و {MEDICINEAMOUNT} من الدواء.</ImplantXenogermDesc>
+  <!-- EN: Implanting a xenogerm will put {PAWN_nameDef} in a coma as the xenogerm integrates itself. On average, this lasts for {COMADURATION}. The length of the coma is dependent on the doctor's medical skill and the quality of your medical facilities. -->
+  <ImplantXenogermWarningDesc>سيُدخل زرع الزينوجرم {PAWN_nameDef} في غيبوبة أثناء اندماج الزينوجرم في الجسم، وتدوم في المتوسط {COMADURATION}. وتعتمد مدة الغيبوبة على مهارة الطبيب الطبية وجودة مرافقك الطبية.</ImplantXenogermWarningDesc>
+  <!-- EN: Additionally, implanting a xenogerm will overwrite existing xenogenes. {PAWN_nameDef}'s current xenotype is '{XENOTYPE}'. {PAWN_pronoun} has the following xenogenes:\n{XENOGENES} -->
+  <ImplantXenogermWarningOverwriteXenogenes>بالإضافة إلى ذلك، سيستبدل زرع الزينوجرم المورثات الدخيلة الموجودة. النمط الجيني الحالي لـ{PAWN_nameDef} هو '{XENOTYPE}'. {PAWN_gender ? يمتلك : تمتلك} {PAWN_pronoun} المورثات الدخيلة التالية:\n{XENOGENES}</ImplantXenogermWarningOverwriteXenogenes>
+  <!-- EN: After implantation, {PAWN_nameDef} will have a metabolism value of {MET} and a food consumption multiplier of {CONSUMPTION}. -->
+  <ImplantXenogermWarningNewMetabolism>بعد الزرع، ستصبح قيمة أيض {PAWN_nameDef} {MET} ومضاعف استهلاك الطعام {CONSUMPTION}.</ImplantXenogermWarningNewMetabolism>
+  <!-- EN: Would you like to continue? -->
+  <WouldYouLikeToContinue>هل ترغب في المتابعة؟</WouldYouLikeToContinue>
+  <!-- EN: Cancel implanting -->
+  <CancelImplanting>إلغاء الزرع</CancelImplanting>
+  <!-- EN: Cancel implanting this xenogerm into {PAWN_nameDef}. -->
+  <CancelImplantingDesc>إلغاء زرع هذا الزينوجرم في {PAWN_nameDef}.</CancelImplantingDesc>
+  <!-- EN: Xenotype -->
+  <Xenotype>النمط الجيني</Xenotype>
+  <!-- EN: unique -->
+  <Unique>فريد</Unique>
+  <!-- EN: A unique human variant with a set of xenogenes that do not fall into any known xenotype. -->
+  <UniqueXenotypeDesc>صنف بشري فريد يحمل مجموعة من المورثات الدخيلة لا تنتمي إلى أي نمط جيني معروف.</UniqueXenotypeDesc>
+  <!-- EN: Factor for genetic metabolism -->
+  <FactorForMetabolism>عامل الأيض الوراثي</FactorForMetabolism>
+  <!-- EN: Progress -->
+  <Progress>التقدم</Progress>
+  <!-- EN: In sunlight -->
+  <InSunlight>في ضوء الشمس</InSunlight>
+  <!-- EN: {0_labelShort} is exposed to the sky. -->
+  <ThingIsSkyExposed>{0_labelShort} مكشوف للسماء.</ThingIsSkyExposed>
+  <!-- EN: Insert person -->
+  <InsertPerson>إدخال شخص</InsertPerson>
+  <!-- EN: Insert a person into the gene extractor. Their genetic material will be extracted and used to create a genepack containing a random selection of their genes.\n\nGene extraction is painful and will leave the subject weak and drowsy for a number of days. The process is lethal for those whose genes are currently regrowing. -->
+  <InsertPersonGeneExtractorDesc>أدخل شخصاً في مستخرج المورثات. ستُستخلص مادته الوراثية وتُستخدم لإنشاء حزمة مورثات تحتوي على مجموعة عشوائية من مورثاته.\n\nاستخراج المورثات عملية مؤلمة، وتترك الشخص ضعيفاً ونعساناً لعدة أيام. وهي مميتة لمن تعاود مورثاتهم النمو حالياً.</InsertPersonGeneExtractorDesc>
+  <!-- EN: Warning: {PAWN_nameDef}'s genes are regrowing. Extracting {PAWN_possessive} genes before they are regrown will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
+  <ConfirmExtractXenogermWillKill>تحذير: مورثات {PAWN_nameDef} تعاود النمو. استخراج مورثاتـ{PAWN_possessive} قبل أن تكتمل سيقتلـ{PAWN_objective}.\n\nهل أنت متأكد أنك تريد المتابعة؟</ConfirmExtractXenogermWillKill>
+  <!-- EN: Gene extraction complete for {PAWN_nameDef}. Extracted -->
+  <GeneExtractionComplete>اكتمل استخراج المورثات من {PAWN_nameDef}. استُخرجت</GeneExtractionComplete>
+  <!-- EN: Insert xenogerm -->
+  <InsertXenogerm>إدخال زينوجرم</InsertXenogerm>
+  <!-- EN: Insert a xenogerm to apply during growth. -->
+  <InsertXenogermDesc>أدخل زينوجرماً ليُطبق أثناء النمو.</InsertXenogermDesc>
+  <!-- EN: Waiting for {PAWN_nameDef}. -->
+  <WaitingForPawn>بانتظار {PAWN_nameDef}.</WaitingForPawn>
+  <!-- EN: Extracting genes from {PAWN_nameDef}. -->
+  <ExtractingXenogermFrom>يستخرج المورثات من {PAWN_nameDef}.</ExtractingXenogermFrom>
+  <!-- EN: Extraction paused: No power (interrupt in {TIME}) -->
+  <ExtractionPausedNoPower>الاستخراج متوقف: لا طاقة (سيُقطع بعد {TIME})</ExtractionPausedNoPower>
+  <!-- EN: Last ingested {CHEMICAL_label} {DURATION} ago. -->
+  <LastIngestedDurationAgo>آخر تناول لـ{CHEMICAL_label} كان منذ {DURATION}.</LastIngestedDurationAgo>
+  <!-- EN: {NAME} xenogerm -->
+  <NamedXenogerm>زينوجرم {NAME}</NamedXenogerm>
+  <!-- EN: Inserted {0} -->
+  <InsertedThing>أُدخل {0}</InsertedThing>
+  <!-- EN: Assembly paused -->
+  <AssemblyPaused>التجميع متوقف</AssemblyPaused>
+  <!-- EN: Required gene bank unpowered -->
+  <GenebankUnpowered>بنك المورثات المطلوب بدون طاقة</GenebankUnpowered>
+  <!-- EN: deathless -->
+  <Deathless>خالد</Deathless>
+  <!-- EN: {PAWN_nameDef} needs to ingest {0} on a regular basis to survive. After {DEFICIENCYDURATION} without {0}, {PAWN_pronoun} will suffer from {0} deficiency. After {COMADURATION}, {PAWN_pronoun} will fall into a coma. After {DEATHDURATION}, {PAWN_pronoun} will die. -->
+  <GeneDefChemicalNeedDurationDesc>{PAWN_gender ? يحتاج : تحتاج} {PAWN_nameDef} إلى تناول {0} بانتظام {PAWN_gender ? ليبقى : لتبقى} على قيد الحياة. بعد {DEFICIENCYDURATION} دون {0}، {PAWN_gender ? يعاني : تعاني} {PAWN_pronoun} من نقص {0}. وبعد {COMADURATION}، {PAWN_gender ? يدخل : تدخل} {PAWN_pronoun} في غيبوبة. وبعد {DEATHDURATION}، {PAWN_gender ? يموت : تموت} {PAWN_pronoun}.</GeneDefChemicalNeedDurationDesc>
+  <!-- EN: {CHEMICAL_label} dependency -->
+  <ChemicalDependency>اعتماد على {CHEMICAL_label}</ChemicalDependency>
+  <!-- EN: Xenogerm -->
+  <Xenogerm>الزينوجرم</Xenogerm>
+  <!-- EN: {PAWN_nameDef} will continue deathresting so long as {PAWN_pronoun} has lethal injuries. -->
+  <PawnWillKeepDeathrestingLethalInjuries>{PAWN_gender ? سيستمر : ستستمر} {PAWN_nameDef} في سبات الموت ما دام {PAWN_pronoun} {PAWN_gender ? مصاباً : مصابة} بإصابات مميتة.</PawnWillKeepDeathrestingLethalInjuries>
+  <!-- EN: {PAWN_nameDef} will remain in a regeneration coma so long as {PAWN_pronoun} has lethal injuries. -->
+  <PawnWillKeepRegeneratingLethalInjuries>{PAWN_gender ? سيبقى : ستبقى} {PAWN_nameDef} في غيبوبة التجدد ما دام {PAWN_pronoun} {PAWN_gender ? مصاباً : مصابة} بإصابات مميتة.</PawnWillKeepRegeneratingLethalInjuries>
+  <!-- EN: Deathrest stopped -->
+  <DeathrestPaused>توقف سبات الموت</DeathrestPaused>
+  <!-- EN: Lethal injuries -->
+  <LethalInjuries>إصابات مميتة</LethalInjuries>
+  <!-- EN: deathrest -->
+  <Deathrest>سبات الموت</Deathrest>
+  <!-- EN: capacity -->
+  <Capacity>السعة</Capacity>
+  <!-- EN: Non-{GENE} romance chance -->
+  <MissingGeneRomanceChance>فرصة مغازلة غير حاملي {GENE}</MissingGeneRomanceChance>
+  <!-- EN: Not in gene bank -->
+  <NotInGeneBank>ليس في بنك مورثات</NotInGeneBank>
+
+  <!-- Child birth -->
+  <!-- EN: Gather to help a mother give birth. A doctor can help deliver the baby. -->
+  <ChildBirthAlwaysHealthy_Desc>تجمّع لمساعدة أم على الولادة. يمكن للطبيب المساعدة في توليد الرضيع.</ChildBirthAlwaysHealthy_Desc>
+  <!-- EN: until the baby is born -->
+  <UntilBabyIsBorn>حتى ولادة الرضيع</UntilBabyIsBorn>
+
+  <!-- EN: Children want to learn from different activities at different times. -->
+  <LearningDesireTooltip>يرغب الأطفال في التعلم من أنشطة مختلفة في أوقات مختلفة.</LearningDesireTooltip>
+  <!-- EN: Development health is the average of a child's learning need since their last birthday.\n\nChildren with higher development health will have more options during growth moments and will gain more passions for skills. -->
+  <DevelopmentHealthGizmoTooltip>الصحة النمائية هي متوسط حاجة الطفل إلى التعلم منذ آخر عيد ميلاد له.\n\nيحصل الأطفال ذوو الصحة النمائية الأعلى على خيارات أكثر خلال مراحل النمو، ويكتسبون شغفاً أكبر بالمهارات.</DevelopmentHealthGizmoTooltip>
+
+  <!-- EN: Must not be placed close to another {0_label} -->
+  <MustNotBePlacedCloseToAnother>يجب عدم وضعه قرب {0_label} آخر</MustNotBePlacedCloseToAnother>
+  <!-- EN: Next terrain pollution in -->
+  <PollutingTerrainProgress>تلوث الأرض التالي خلال</PollutingTerrainProgress>
+  <!-- EN: Poisoned {0} -->
+  <PoisonedTerrain>{0} مسمم</PoisonedTerrain>
+  <!-- EN: Assign to control group {0} -->
+  <AssignMechToControlGroup>تعيين إلى مجموعة التحكم {0}</AssignMechToControlGroup>
+  <!-- EN: Fall per day -->
+  <CurrentMechEnergyFallPerDay>الانخفاض اليومي</CurrentMechEnergyFallPerDay>
+  <!-- EN: Cannot assign to control group {0} -->
+  <CannotAssignMechToControlGroup>لا يمكن التعيين إلى مجموعة التحكم {0}</CannotAssignMechToControlGroup>
+  <!-- EN: Already assigned -->
+  <AssignMechAlreadyAssigned>معين مسبقاً</AssignMechAlreadyAssigned>
+
+  <!-- Lactation -->
+  <!-- EN: Consuming an extra {0} nutrition per day to produce milk (milk production speed is {1_percentage} because of the current food level). -->
+  <LactatingAddedNutritionPerDay>يستهلك {0} من التغذية الإضافية يومياً لإنتاج الحليب (سرعة إنتاج الحليب {1_percentage} بسبب مستوى الغذاء الحالي).</LactatingAddedNutritionPerDay>
+  <!-- EN: Lactation is paused because milk fullness is 100% -->
+  <LactatingStoppedBecauseFull>توقف الإدرار مؤقتاً لأن امتلاء الحليب بلغ 100%</LactatingStoppedBecauseFull>
+  <!-- EN: Lactation is paused due to starvation. -->
+  <LactatingStoppedBecauseHungry>توقف الإدرار مؤقتاً بسبب التضور جوعاً.</LactatingStoppedBecauseHungry>
+
+  <!-- Mech gestating -->
+  <!-- EN: Current gestation cycle -->
+  <CurrentGestationCycle>دورة الاحتضان الحالية</CurrentGestationCycle>
+  <!-- EN: Gestation cycles remaining -->
+  <RemainingGestationCycles>دورات الاحتضان المتبقية</RemainingGestationCycles>
+  <!-- EN: Gestation cycles -->
+  <GestationCycles>دورات الاحتضان</GestationCycles>
+  <!-- EN: Gestating {0} -->
+  <GestatingMech>تكوين {0}</GestatingMech>
+  <!-- EN: Gestated {0} -->
+  <GestatedMech>تم احتضان {0}</GestatedMech>
+  <!-- EN: Requires {PAWN_nameDef} to continue gestating -->
+  <GestatingMechRequiresMechanitor>يتطلب وجود {PAWN_nameDef} لمواصلة الاحتضان</GestatingMechRequiresMechanitor>
+  <!-- EN: Requires {PAWN_nameDef} to complete -->
+  <GestatedMechRequiresMechanitor>يتطلب وجود {PAWN_nameDef} للإكمال</GestatedMechRequiresMechanitor>
+  <!-- EN: Gestation complete -->
+  <GestationComplete>اكتمل الاحتضان</GestationComplete>
+  <!-- EN: Resurrecting {0} -->
+  <ResurrectingMech>إحياء {0}</ResurrectingMech>
+  <!-- EN: Resurrected {0} -->
+  <ResurrectedMech>أُحيي {0}</ResurrectedMech>
+
+  <!-- Carrier -->
+  <!-- EN: Release {0} -->
+  <MechCarrierRelease>إطلاق {0}</MechCarrierRelease>
+  <!-- EN: Release a swarm of up to {0} {1}. Each {2} costs {3} {4} to build. If the parent is destroyed then all the linked {1} will die. {1} cannot be recharged and will die once their power source runs out. -->
+  <MechCarrierDesc>إطلاق سرب يصل إلى {0} من {1}. تكلفة بناء كل {2} هي {3} من {4}. إذا دُمّر الميكانويد الأم، فستموت جميع {1} المرتبطة به. ولا يمكن إعادة شحن {1}، وستموت بمجرد نفاد مصدر طاقتها.</MechCarrierDesc>
+  <!-- EN: Not enough resources -->
+  <MechCarrierNotEnoughResources>الموارد غير كافية</MechCarrierNotEnoughResources>
+  <!-- EN: Autofill -->
+  <MechCarrierAutofillResources>ملء تلقائي</MechCarrierAutofillResources>
+  <!-- EN: Click to set the desired autofill amount. -->
+  <MechCarrierClickToSetAutofillAmount>انقر لتحديد كمية الملء التلقائي.</MechCarrierClickToSetAutofillAmount>
+  <!-- EN: This autofill amount determines the maximum amount of resources your colonists will automatically place in this {0}. Resources can be used to create {1}. -->
+  <MechCarrierAutofillDesc>تحدد هذه الكمية الحد الأقصى للموارد التي يضعها المستعمرون تلقائياً في {0}، وتستخدم لإنشاء {1}.</MechCarrierAutofillDesc>
+
+  <!-- Mech power cell -->
+  <!-- EN: Power cell -->
+  <MechPowerCell>خلية طاقة</MechPowerCell>
+  <!-- EN: War urchins have a one-time power source. When the power cell runs out, the mechanoid dies. -->
+  <MechPowerCellTip>قنافذ الحرب لها مصدر طاقة يُستخدم لمرة واحدة. عند نفاد خلية الطاقة، يموت الميكانويد.</MechPowerCellTip>
+  
+
+  <!-- Bossgroup -->
+  <!-- EN: available in {0}. -->
+  <BossgroupAvailableIn>متاح خلال {0}.</BossgroupAvailableIn>
+  <!-- EN: requires mechanitor -->
+  <RequiresMechanitor>يتطلب ميكانيتور</RequiresMechanitor>
+
+  <!-- Abilities -->
+  <!-- EN: {0_labelShort} is not hemogenic. -->
+  <AbilityDisabledNoHemogenGene>{0_labelShort} ليس {0_gender ? لديه : لديها} مورثات هيموجين.</AbilityDisabledNoHemogenGene>
+  <!-- EN: {0_labelShort} does not have enough hemogen. -->
+  <AbilityDisabledNoHemogen>لا {0_gender ? يملك : تملك} {0_labelShort} هيموجين كافياً.</AbilityDisabledNoHemogen>
+  <!-- EN: children cannot do this. -->
+  <AbilityStartRitualDisabledChild>لا يمكن للأطفال فعل هذا.</AbilityStartRitualDisabledChild>
+  <!-- EN: need a {0}. -->
+  <AbilityStartRitualNoMembersOfIdeo>تحتاج {0}.</AbilityStartRitualNoMembersOfIdeo>
+  <!-- EN: Hemogen cost -->
+  <AbilityHemogenCost>تكلفة الهيموجين</AbilityHemogenCost>
+  <!-- EN: Base hemogen gain -->
+  <AbilityHemogenGain>اكتساب الهيموجين الأساسي</AbilityHemogenGain>
+  <!-- EN: Smokepop charged -->
+  <AbilityMechSmokepopCharged>فرقعة الدخان جاهزة</AbilityMechSmokepopCharged>
+  <!-- EN: Smokepop recharged in {0} -->
+  <AbilityMechSmokepopRecharging>إعادة شحن فرقعة الدخان خلال {0}</AbilityMechSmokepopRecharging>
+  <!-- EN: Firefoam pop charged -->
+  <AbilityMechFirefoampopCharged>فرقعة رغوة الحريق جاهزة</AbilityMechFirefoampopCharged>
+  <!-- EN: Firefoam pop recharged in {0} -->
+  <AbilityMechFirefoampopRecharging>إعادة شحن فرقعة رغوة الحريق خلال {0}</AbilityMechFirefoampopRecharging>
+
+  <!-- EN: Polluted {0} -->
+  <PollutedTerrain>{0} ملوث</PollutedTerrain>
+
+  <!-- Growth vat -->
+  <!-- EN: Biostarvation -->
+  <Biostarvation>التضوّر الحيوي</Biostarvation>
+  <!-- EN: One or more growth vats are experiencing biostarvation from lack of nutrition or power.\n\nIf biostarvation reaches 100%, the contained people will die. -->
+  <BiostarvationExplanation>يعاني حوض نمو واحد أو أكثر من التضوّر الحيوي بسبب نقص التغذية أو الطاقة.\n\nإذا بلغ التضوّر الحيوي 100%، يموت الأشخاص الموجودون بداخله.</BiostarvationExplanation>
+  <!-- EN: Insert a person into the growth vat. They will age 20 times as fast as normal. -->
+  <InsertPersonGrowthVatDesc>أدخل شخصاً إلى حوض النمو. سيتقدم في العمر بمعدل 20 ضعف المعدل الطبيعي.</InsertPersonGrowthVatDesc>
+  <!-- EN: Implant an embryo into the growth vat. After gestating for {0} a fully formed baby will be produced by the vat, hopefully in good health. -->
+  <InsertEmbryoGrowthVatDesc>ازرع جنيناً في حوض النمو. بعد فترة حمل تستمر {0}، سينتج الحوض رضيعاً مكتمل التكوين، ونأمل أن يكون بصحة جيدة.</InsertEmbryoGrowthVatDesc>
+  <!-- EN: Insert embryo -->
+  <ImplantEmbryo>إدخال الجنين</ImplantEmbryo>
+  <!-- EN: Cannot insert embryo -->
+  <CannotInsertEmbryo>لا يمكن إدخال الجنين</CannotInsertEmbryo>
+  <!-- EN: Already contains embryo. -->
+  <EmbryoAlreadyInside>يحتوي مسبقاً على جنين.</EmbryoAlreadyInside>
+  <!-- EN: No embryos -->
+  <ImplantNoEmbryos>لا توجد أجنة</ImplantNoEmbryos>
+  <!-- EN: Time until birth -->
+  <EmbryoTimeUntilBirth>الوقت حتى الولادة</EmbryoTimeUntilBirth>
+  <!-- EN: Birth quality -->
+  <EmbryoBirthQuality>جودة الولادة</EmbryoBirthQuality>
+  <!-- EN: Embryo selected -->
+  <EmbryoSelected>تم اختيار الجنين</EmbryoSelected>
+  <!-- EN: Person selected -->
+  <PersonSelected>تم اختيار الشخص</PersonSelected>
+  <!-- EN: No non-biostarving people of acceptable age. To enter the growth vat, the person must be below {0} years old and not currently biostarving. -->
+  <NoPawnsCanEnterGrowthVat>لا يوجد أشخاص في العمر المقبول ممن لا يعانون من التضوّر الحيوي. للدخول إلى حوض النمو، يجب أن يقل عمر الشخص عن {0} سنة وألا يعاني حالياً من التضوّر الحيوي.</NoPawnsCanEnterGrowthVat>
+  <!-- EN: Aging speed -->
+  <AgingSpeed>سرعة التقدم في العمر</AgingSpeed>
+
+  <!-- Mech charger -->
+  <!-- EN: Waste -->
+  <WasteLevel>النفايات</WasteLevel>
+
+  <!-- Dissolution -->
+  <!-- EN: indoors -->
+  <DissolutionRateIndoors>داخل المبنى</DissolutionRateIndoors>
+  <!-- EN: raining -->
+  <DissolutionRain>أثناء المطر</DissolutionRain>
+  <!-- EN: One wastepack dissolves every {0} -->
+  <DissolvesEvery>تذوب حزمة نفايات كل {0}</DissolvesEvery>
+  <!-- EN: Frozen (won't dissolve). -->
+  <DissolutionFrozen>متجمدة (لن تذوب).</DissolutionFrozen>
+
+  <!-- EN: {0} cells / day -->
+  <CellsPerDay>{0} خلية / يوم</CellsPerDay>
+
+  <!-- EN: {0} cannot wear clothing for {1} -->
+  <WrongDevelopmentalStageForClothing>{0} لا يمكنه ارتداء ملابس {1}</WrongDevelopmentalStageForClothing> 
+
+  <!-- Subcore scanner -->
+  <!-- EN: Start scanner -->
+  <SubcoreScannerStart>بدء الماسح</SubcoreScannerStart>
+  <!-- EN: Produces -->
+  <SubcoreScannerProduces>ينتج</SubcoreScannerProduces>
+  <!-- EN: Once the {0} is filled with the required ingredients, {1}, select a colonist and right-click on the {0} or on a downed person to start the scanner. -->
+  <SubcoreScannerStartDesc>بعد ملء {0} بالمكونات المطلوبة، {1}، اختر مستعمراً وانقر بزر الماوس الأيمن على {0} أو على شخص مطروح أرضاً لبدء الماسح.</SubcoreScannerStartDesc>
+  <!-- EN: Completes in -->
+  <SubcoreScannerCompletesIn>يكتمل خلال</SubcoreScannerCompletesIn>
+  <!-- EN: Waiting for occupant -->
+  <SubcoreScannerWaitingForOccupant>بانتظار الشاغل</SubcoreScannerWaitingForOccupant>
+  <!-- EN: Waiting for ingredients -->
+  <SubcoreScannerWaitingForIngredients>بانتظار المكونات</SubcoreScannerWaitingForIngredients>
+  <!-- EN: The following ingredients must be loaded first -->
+  <SubcoreScannerWaitingForIngredientsDesc>يجب تحميل المكونات التالية أولاً</SubcoreScannerWaitingForIngredientsDesc>
+  <!-- EN: Has {0} -->
+  <SubcoreScannerPawnHasSickness>يعاني من {0}</SubcoreScannerPawnHasSickness>
+  <!-- EN: Babies are not allowed -->
+  <SubcoreScannerBabyNotAllowed>لا يُسمح بالرضّع</SubcoreScannerBabyNotAllowed>
+  <!-- EN: Insert a person into the {0}. -->
+  <InsertPersonSubcoreScannerDesc>أدخل شخصاً في {0}.</InsertPersonSubcoreScannerDesc>
+
+  <!-- EN: Duration (hours) -->
+  <DurationHours>المدة (ساعات)</DurationHours>
+
+  <!-- Age -->
+  <!-- EN: adult -->
+  <Adult>بالغ</Adult>
+  <!-- EN: adults -->
+  <Adults>بالغون</Adults>
+  <!-- EN: child -->
+  <Child>طفل</Child>
+  <!-- EN: children -->
+  <Children>أطفال</Children>
+  <!-- EN: baby -->
+  <Baby>رضيع</Baby>
+  <!-- EN: babies -->
+  <Babies>رضّع</Babies>
+  <!-- EN: feral child -->
+  <FeralChild>طفل متوحش</FeralChild>
+  <!-- EN: Wearable by -->
+  <WearableBy>يمكن ارتداؤه من قبل</WearableBy>
+
+  <!-- EN: Xenogerm implantation -->
+  <Reward_ReimplantXenogerm_Label>زرع الزينوجرم</Reward_ReimplantXenogerm_Label>
+  <!-- EN: One member of the group will reimplant their xenogerm into a colonist of your choice, thus turning your colonist into one of them. Your colonist will remain part of your faction and under your control. -->
+  <Reward_ReimplantXenogerm_Desc>سيعيد أحد أفراد المجموعة زرع زينوجرمه في مستعمر من اختيارك، ليحوّله إلى واحد منهم. سيبقى مستعمرك جزءاً من فصيلك وتحت سيطرتك.</Reward_ReimplantXenogerm_Desc>
+
+  <!-- Mech resurrection -->
+  <!-- EN: Mech resurrection charges -->
+  <MechResurrectionCharges>شحنات إحياء الميكانويد</MechResurrectionCharges>
+
+  <!-- Mechs -->
+  <!-- EN: Mech stun pulse on death -->
+  <MechStunPulseWarning>نبضة صعق عند موت الميكانويد</MechStunPulseWarning>
+  <!-- EN: {PAWN_nameDef} is in self-shutdown from low energy. -->
+  <IsLowEnergySelfShutdown>{PAWN_nameDef} في وضع الإغلاق الذاتي بسبب انخفاض الطاقة.</IsLowEnergySelfShutdown>
+  
+  <!-- Pollution -->
+  <!-- EN: Toggle pollution overlay. This displays which areas of terrain are polluted.\n\nExposure to polluted terrain causes toxic buildup which can lead to death. Most plants cannot live on polluted terrain. -->
+  <ShowPollutionOverlayToggleButton>تبديل طبقة عرض التلوث. تُظهر أي مناطق من الأرض ملوثة.\n\nيسبب التعرض للأرض الملوثة تراكماً ساماً قد يؤدي إلى الموت. ولا تستطيع معظم النباتات العيش على الأرض الملوثة.</ShowPollutionOverlayToggleButton>
+  <!-- EN: None -->
+  <TilePollutionNone>لا شيء</TilePollutionNone>
+  <!-- EN: Light -->
+  <TilePollutionLight>خفيف</TilePollutionLight>
+  <!-- EN: Moderate -->
+  <TilePollutionModerate>متوسط</TilePollutionModerate>
+  <!-- EN: Extreme -->
+  <TilePollutionExtreme>شديد</TilePollutionExtreme>
+  <!-- EN: Pollution -->
+  <TilePollution>التلوث</TilePollution>
+  <!-- EN: Nearby pollution -->
+  <TilePollutionNearby>التلوث المجاور</TilePollutionNearby>
+  <!-- EN: The sum of pollution levels of all tiles within a {0} tile radius. As the distance from this tile increases, the pollution contribution decreases:\n\n{1}\n\nThe higher the nearby pollution the greater the chance of acidic smog occurring. -->
+  <NearbyPollutionTip>مجموع مستويات التلوث في جميع الخلايا ضمن نصف قطر {0} خلية. وكلما ابتعدت عن هذه الخلية قلّت مساهمة التلوث:\n\n{1}\n\nكلما زاد التلوث المجاور زادت فرصة حدوث الضباب الدخاني الحمضي.</NearbyPollutionTip>
+  <!-- EN: This tile will have acidic smog every {0} days on average. -->
+  <NoxiousHazeInterval>ستشهد هذه الخلية ضباباً دخانياً حمضياً كل {0} يوم في المتوسط.</NoxiousHazeInterval>
+  <!-- EN: This tile will never have acidic smog. -->
+  <NoxiousHazeNeverOccurring>لن تشهد هذه الخلية ضباباً دخانياً حمضياً أبداً.</NoxiousHazeNeverOccurring>
+  <!-- EN: tiles away -->
+  <NearbyPollutionTilesAway>خلايا بعيداً</NearbyPollutionTilesAway>
+  <!-- EN: pollution -->
+  <PollutionLower>التلوث</PollutionLower>
+  <!-- EN: Cannot absorb pollution: Buildings too close -->
+  <CannotAbsorbPollution>لا يمكن امتصاص التلوث: مبانٍ قريبة جداً</CannotAbsorbPollution>
+  <!-- EN: Can absorb pollution from nearby terrain -->
+  <CanAbsorbPollution>يمكنه امتصاص التلوث من الأرض المجاورة</CanAbsorbPollution>
+  <!-- EN: Absorbing pollution: Next in {0} -->
+  <AbsorbingPollutionNext>يمتص التلوث: التالي خلال {0}</AbsorbingPollutionNext>
+  <!-- EN: How polluted the terrain is on this tile.\n\nExposure to polluted terrain causes toxic buildup which can lead to death. Most crops cannot live on polluted terrain. -->
+  <TerrainPollutionTip>مستوى تلوث الأرض في هذه الخلية.\n\nيسبب التعرض للأرض الملوثة تراكماً ساماً قد يؤدي إلى الموت. ولا تستطيع معظم المحاصيل النمو على الأرض الملوثة.</TerrainPollutionTip>
+
+  <!-- Research -->
+  <!-- EN: Requires study of -->
+  <StudyRequirementTip>يتطلب دراسة</StudyRequirementTip>
+
+  <!-- Insect -->
+  <!-- EN: Trigger radius -->
+  <TriggerRadius>نصف قطر التفعيل</TriggerRadius>
+  <!-- EN: Opening -->
+  <DormantCompOpening>جارٍ الفتح</DormantCompOpening>
+  
+  <!-- Fertility -->
+  <!-- EN: ova extracted recently -->
+  <SurgeryDisableReasonOvumExtracted>بويضات مستخرجة مؤخراً</SurgeryDisableReasonOvumExtracted>
+  <!-- EN: Fertilize -->
+  <Fertilize>تخصيب</Fertilize>
+  <!-- EN: Fertilize {0_label} -->
+  <FertilizeThing>تخصيب {0_label}</FertilizeThing>
+  <!-- EN: Cannot fertilize -->
+  <FertilizeCannotFloatOption>لا يمكن التخصيب</FertilizeCannotFloatOption>
+  <!-- EN: Choose a man to fertilize this ovum to create an embryo. The embryo can then be implanted in a mother to start a pregnancy, or in a growth vat. The biological parents of the resulting child will be the woman who provided the ovum and man who fertilized it. -->
+  <FertilizeGizmoDescription>اختر رجلاً لتخصيب هذه البويضة وتكوين جنين. يمكن بعد ذلك زرع الجنين في أم لبدء الحمل، أو في حوض النمو. سيكون الوالدان البيولوجيان للطفل الناتج هما المرأة التي قدمت البويضة والرجل الذي خصّبها.</FertilizeGizmoDescription>
+  <!-- EN: Cancel fertilization by {0} -->
+  <FertilizeCancel>إلغاء التخصيب بواسطة {0}</FertilizeCancel>
+  <!-- EN: sterile -->
+  <CannotSterile>عقيم</CannotSterile>
+  <!-- EN: pregnant -->
+  <CannotPregnant>حامل</CannotPregnant>
+  <!-- EN: must be {0} -->
+  <CannotMustBeAge>يجب أن يكون {0}</CannotMustBeAge>
+  <!-- EN: already having embryo implanted -->
+  <CannotImplantingOtherEmbryo>جنين مزروع مسبقاً</CannotImplantingOtherEmbryo>
+  <!-- EN: {0} ({1}) -->
+  <DisabledOption>{0} ({1})</DisabledOption>
+  <!-- EN: No men can fertilize this ovum. -->
+  <FertilizeDisabledNoMales>لا يوجد رجال لتخصيب هذه البويضة.</FertilizeDisabledNoMales>
+  
+  <!-- EN: Implant embryo -->
+  <ImplantLabel>زرع الجنين</ImplantLabel>
+  <!-- EN: Implant this embryo in a surrogate mother to begin a pregnancy. -->
+  <ImplantDescription>ازرع هذا الجنين في أم بديلة لبدء الحمل.</ImplantDescription>
+  <!-- EN: Insert in growth vat -->
+  <InsertGrowthVatLabel>إدخال في حوض النمو</InsertGrowthVatLabel>
+
+  <!-- EN: Cannot implant -->
+  <ImplantCannotFloatOption>لا يمكن الزرع</ImplantCannotFloatOption>
+  <!-- EN: No woman can be a surrogate mother. -->
+  <ImplantDisabledNoWomen>لا توجد امرأة تصلح أماً بديلة.</ImplantDisabledNoWomen>
+  <!-- EN: No available growth vats. -->
+  <ImplantDisabledNoVats>لا توجد أحواض نمو متاحة.</ImplantDisabledNoVats>
+  <!-- EN: Implant {0} -->
+  <ImplantSurgeryLabel>زرع {0}</ImplantSurgeryLabel>
+  <!-- EN: The implantation success chance for the {0} in {1} is {2}.\n\nThe implantation success chance is dependent on the fertility of the surrogate mother. It will be lower if the mother is too old or too young. -->
+  <ImplantSurgeryConfirm>فرصة نجاح زرع {0} في {1} هي {2}.\n\nتعتمد فرصة نجاح الزرع على خصوبة الأم البديلة. وتقل هذه الفرصة إذا كانت الأم كبيرة جداً في السن أو صغيرة جداً.</ImplantSurgeryConfirm>
+  <!-- EN: Ejecting the {0} from the growth vat right now will destroy it before a baby is formed.\n\nWould you like to continue? -->
+  <ImplantEmbryoCancelVat>إخراج {0} من حوض النمو الآن سيدمره قبل تكوّن الرضيع.\n\nهل تريد المتابعة؟</ImplantEmbryoCancelVat>
+  <!-- EN: Implanting the {0} in {1} was unsuccessful. -->
+  <ImplantFailedMessage>فشل زرع {0} في {1}.</ImplantFailedMessage>
+  <!-- EN: Cancel embryo insertion -->
+  <ImplantEmbryoCancel>إلغاء إدخال الجنين</ImplantEmbryoCancel>
+  <!-- EN: The {0} was ejected from a growth vat and destroyed. -->
+  <EmbryoEjectedFromGrowthVat>أُخرج {0} من حوض النمو ودُمّر.</EmbryoEjectedFromGrowthVat>
+  <!-- EN: The {0} was destroyed in a growth vat due to biostarvation. -->
+  <EmbryoEjectedFromGrowthVatBiostarvation>دُمّر {0} في حوض النمو بسبب التضوّر الحيوي.</EmbryoEjectedFromGrowthVatBiostarvation>
+
+  <!-- EN: {0} has successfully become pregnant from embryo implantation! -->
+  <IvfPregnancyLetterText>أصبحت {0} حاملاً بنجاح بعد زرع الجنين!</IvfPregnancyLetterText>
+  <!-- EN: The baby will have the genetic makeup of {0} and {1}. -->
+  <IvfPregnancyLetterParents>سيحمل الرضيع التركيبة الوراثية لـ{0} و {1}.</IvfPregnancyLetterParents>
+
+  <!-- Remote mech shield -->
+  <!-- EN: A remote shield projected by a mechanitor. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. It prevents the wearer from firing out, and shuts down instantly if hit by EMP -->
+  <RemoteMechShieldTip>درع عن بُعد يُسقطه ميكانيتور. يحاول صد المقذوفات أو الشظايا القادمة، لكنه لا يفيد ضد الهجمات القريبة أو الحرارة. يمنع مرتديه من إطلاق النار إلى الخارج، ويتوقف فوراً إذا أصابته نبضة كهرومغناطيسية</RemoteMechShieldTip>
+
+  <!-- Thoughtdef fallbacks -->
+  <!-- EN: my child is happy -->
+  <MyChildIsHappy>طفلي سعيد</MyChildIsHappy>
+  <!-- EN: my child is sad -->
+  <MyChildIsSad>طفلي حزين</MyChildIsSad> 
+  
+  <!-- EN: Genetic {CHEMICAL_label} dependency -->
+  <GeneticChemicalDependency_Label>اعتماد وراثي على {CHEMICAL_label}</GeneticChemicalDependency_Label>
+  <!-- EN: I need {CHEMICAL_label} because of my genetic deficiency. It's been so long since I've had any. -->
+  <GeneticChemicalDependency_Desc>أحتاج إلى {CHEMICAL_label} بسبب نقصي الوراثي. مر وقت طويل جداً منذ آخر مرة تناولته فيها.</GeneticChemicalDependency_Desc>
+
+</LanguageData>

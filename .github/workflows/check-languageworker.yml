@@ -12,20 +12,22 @@ on:
       - 'LanguageWorker_Arabic/**'
       - 'Scripts/process.ts'
       - 'Scripts/build.ts'
+      - 'Scripts/packs.ts'
       - 'Scripts/check-wordinfo.ts'
       - 'Scripts/test-process.ts'
-      - 'Data/Core/Languages/Arabic/LanguageInfo.xml'
-      - 'Data/*/Languages/Arabic/WordInfo/**'
+      - 'Core/LanguageInfo.xml'
+      - '*/WordInfo/**'
       - '.github/workflows/check-languageworker.yml'
   pull_request:
     paths:
       - 'LanguageWorker_Arabic/**'
       - 'Scripts/process.ts'
       - 'Scripts/build.ts'
+      - 'Scripts/packs.ts'
       - 'Scripts/check-wordinfo.ts'
       - 'Scripts/test-process.ts'
-      - 'Data/Core/Languages/Arabic/LanguageInfo.xml'
-      - 'Data/*/Languages/Arabic/WordInfo/**'
+      - 'Core/LanguageInfo.xml'
+      - '*/WordInfo/**'
       - '.github/workflows/check-languageworker.yml'
 
 env:

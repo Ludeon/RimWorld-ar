@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: blunt damage -->
+  <BluntDamageMultiplier.label>ضرر الصدم</BluntDamageMultiplier.label>
+  <!-- EN: A multiplier on damage from blunt-type attacks for weapons made of this material. -->
+  <BluntDamageMultiplier.description>مضاعف على الضرر الناتج عن هجمات الصدم للأسلحة المصنوعة من هذه المادة.</BluntDamageMultiplier.description>
+  
+  <!-- EN: melee armor penetration -->
+  <MeleeWeapon_AverageArmorPenetration.label>اختراق درع الاشتباك</MeleeWeapon_AverageArmorPenetration.label>
+  <!-- EN: Average armor penetration in melee combat. -->
+  <MeleeWeapon_AverageArmorPenetration.description>متوسط اختراق الدرع في قتال الاشتباك.</MeleeWeapon_AverageArmorPenetration.description>
+  
+  <!-- EN: melee damage per second -->
+  <MeleeWeapon_AverageDPS.label>الضرر بالاشتباك في الثانية</MeleeWeapon_AverageDPS.label>
+  <!-- EN: Average damage dealt per second in melee combat, if all attacks hit. -->
+  <MeleeWeapon_AverageDPS.description>متوسط الضرر الناتج في الثانية في قتال الاشتباك، إذا أصابت جميع الهجمات.</MeleeWeapon_AverageDPS.description>
+  
+  <!-- EN: melee cooldown -->
+  <MeleeWeapon_CooldownMultiplier.label>فترة انتظار الاشتباك</MeleeWeapon_CooldownMultiplier.label>
+  <!-- EN: A multiplier on attack delay for weapons made of this material. -->
+  <MeleeWeapon_CooldownMultiplier.description>مضاعف على تأخير الهجوم للأسلحة المصنوعة من هذه المادة.</MeleeWeapon_CooldownMultiplier.description>
+  
+  <!-- EN: melee damage multiplier -->
+  <MeleeWeapon_DamageMultiplier.label>مضاعف ضرر الاشتباك</MeleeWeapon_DamageMultiplier.label>
+  <!-- EN: A damage multiplier applied to melee combat. -->
+  <MeleeWeapon_DamageMultiplier.description>مضاعف ضرر مطبق على قتال الاشتباك.</MeleeWeapon_DamageMultiplier.description>
+  
+  <!-- EN: sharp damage -->
+  <SharpDamageMultiplier.label>الضرر الحاد</SharpDamageMultiplier.label>
+  <!-- EN: A multiplier on damage from sharp-type attacks for weapons made of this material. -->
+  <SharpDamageMultiplier.description>مضاعف على الضرر الناتج عن هجمات النوع الحاد للأسلحة المصنوعة من هذه المادة.</SharpDamageMultiplier.description>
+  
+</LanguageData>

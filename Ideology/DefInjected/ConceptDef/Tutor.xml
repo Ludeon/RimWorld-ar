@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: editing memes -->
+  <EditingMemes.label>تحرير المبادئ</EditingMemes.label>
+  <!-- EN: You can edit memes by clicking on them. -->
+  <EditingMemes.helpText>يمكنك تحرير المبادئ بالنقر عليها.</EditingMemes.helpText>
+  
+  <!-- EN: editing precepts -->
+  <EditingPrecepts.label>تحرير الوصايا</EditingPrecepts.label>
+  <!-- EN: You can edit precepts by clicking on them. -->
+  <EditingPrecepts.helpText>يمكنك تحرير الوصايا بالنقر عليها.</EditingPrecepts.helpText>
+  
+</LanguageData>

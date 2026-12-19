@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: auburn -->
+  <Structure_Auburn.label>بني محمر</Structure_Auburn.label>
+  
+  <!-- EN: black -->
+  <Structure_Black.label>أسود</Structure_Black.label>
+  
+  <!-- EN: blue -->
+  <Structure_Blue.label>أزرق</Structure_Blue.label>
+  
+  <!-- EN: ice blue -->
+  <Structure_BlueIce.label>أزرق جليدي</Structure_BlueIce.label>
+  
+  <!-- EN: pastel blue -->
+  <Structure_BluePastel.label>أزرق باستيل</Structure_BluePastel.label>
+  
+  <!-- EN: sky blue -->
+  <Structure_BlueSky.label>أزرق سماوي</Structure_BlueSky.label>
+  
+  <!-- EN: subtle blue -->
+  <Structure_BlueSubtle.label>أزرق خافت</Structure_BlueSubtle.label>
+  
+  <!-- EN: dark brown -->
+  <Structure_BrownDark.label>بني غامق</Structure_BrownDark.label>
+  
+  <!-- EN: dirt brown -->
+  <Structure_BrownDirt.label>بني ترابي</Structure_BrownDirt.label>
+  
+  <!-- EN: faded brown -->
+  <Structure_BrownFaded.label>بني باهت</Structure_BrownFaded.label>
+  
+  <!-- EN: light brown -->
+  <Structure_BrownLight.label>بني فاتح</Structure_BrownLight.label>
+  
+  <!-- EN: subtle brown -->
+  <Structure_BrownSubtle.label>بني خافت</Structure_BrownSubtle.label>
+  
+  <!-- EN: wood brown -->
+  <Structure_BrownWood.label>بني خشبي</Structure_BrownWood.label>
+  
+  <!-- EN: burgundy -->
+  <Structure_Burgundy.label>عنابي</Structure_Burgundy.label>
+  
+  <!-- EN: cream -->
+  <Structure_Cream.label>كريمي</Structure_Cream.label>
+  
+  <!-- EN: dark mauve -->
+  <Structure_DarkMauve.label>موف غامق</Structure_DarkMauve.label>
+  
+  <!-- EN: dusk -->
+  <Structure_Dusk.label>شفقي</Structure_Dusk.label>
+  
+  <!-- EN: granite -->
+  <Structure_Granite.label>غرانيتي</Structure_Granite.label>
+  
+  <!-- EN: grape -->
+  <Structure_Grape.label>عنب</Structure_Grape.label>
+  
+  <!-- EN: light gray -->
+  <Structure_GrayLight.label>رمادي فاتح</Structure_GrayLight.label>
+  
+  <!-- EN: green -->
+  <Structure_Green.label>أخضر</Structure_Green.label>
+  
+  <!-- EN: faded green -->
+  <Structure_GreenFaded.label>أخضر باهت</Structure_GreenFaded.label>
+  
+  <!-- EN: forest green -->
+  <Structure_GreenForest.label>أخضر غابي</Structure_GreenForest.label>
+  
+  <!-- EN: marsh green -->
+  <Structure_GreenMarsh.label>أخضر مستنقعي</Structure_GreenMarsh.label>
+  
+  <!-- EN: muddy green -->
+  <Structure_GreenMuddy.label>أخضر طيني</Structure_GreenMuddy.label>
+  
+  <!-- EN: pastel green -->
+  <Structure_GreenPastel.label>أخضر باستيل</Structure_GreenPastel.label>
+  
+  <!-- EN: pine green -->
+  <Structure_GreenPine.label>أخضر صنوبري</Structure_GreenPine.label>
+  
+  <!-- EN: swamp green -->
+  <Structure_GreenSwamp.label>أخضر سبخي</Structure_GreenSwamp.label>
+  
+  <!-- EN: dark grey -->
+  <Structure_GreyDark.label>رمادي غامق</Structure_GreyDark.label>
+  
+  <!-- EN: indigo -->
+  <Structure_Indigo.label>نيلي</Structure_Indigo.label>
+  
+  <!-- EN: light indigo -->
+  <Structure_IndigoLight.label>نيلي فاتح</Structure_IndigoLight.label>
+  
+  <!-- EN: pale lime -->
+  <Structure_LimePale.label>ليمي شاحب</Structure_LimePale.label>
+  
+  <!-- EN: limestone -->
+  <Structure_Limestone.label>كلسي</Structure_Limestone.label>
+  
+  <!-- EN: magenta -->
+  <Structure_Magenta.label>ماجنتا</Structure_Magenta.label>
+  
+  <!-- EN: subtle magenta -->
+  <Structure_MagentaSubtle.label>ماجنتا خافت</Structure_MagentaSubtle.label>
+  
+  <!-- EN: marble -->
+  <Structure_Marble.label>رخامي</Structure_Marble.label>
+  
+  <!-- EN: marine -->
+  <Structure_Marine.label>بحري</Structure_Marine.label>
+  
+  <!-- EN: moss -->
+  <Structure_Moss.label>طحلبي</Structure_Moss.label>
+  
+  <!-- EN: bright moss -->
+  <Structure_MossBright.label>طحلبي زاهي</Structure_MossBright.label>
+  
+  <!-- EN: mustard -->
+  <Structure_Mustard.label>خردلي</Structure_Mustard.label>
+  
+  <!-- EN: olive -->
+  <Structure_Olive.label>زيتوني</Structure_Olive.label>
+  
+  <!-- EN: dark olive -->
+  <Structure_OliveDark.label>زيتوني غامق</Structure_OliveDark.label>
+  
+  <!-- EN: orange -->
+  <Structure_Orange.label>برتقالي</Structure_Orange.label>
+  
+  <!-- EN: pastel orange -->
+  <Structure_OrangePastel.label>برتقالي باستيل</Structure_OrangePastel.label>
+  
+  <!-- EN: pastel pink -->
+  <Structure_Pink.label>زهري باستيل</Structure_Pink.label>
+  
+  <!-- EN: plum -->
+  <Structure_Plum.label>برقوقي</Structure_Plum.label>
+  
+  <!-- EN: purple -->
+  <Structure_Purple.label>أرجواني</Structure_Purple.label>
+  
+  <!-- EN: deep purple -->
+  <Structure_PurpleDeep.label>أرجواني عميق</Structure_PurpleDeep.label>
+  
+  <!-- EN: muted purple -->
+  <Structure_PurpleMuted.label>أرجواني خافت</Structure_PurpleMuted.label>
+  
+  <!-- EN: subtle purple -->
+  <Structure_PurpleSubtle.label>أرجواني ناعم</Structure_PurpleSubtle.label>
+  
+  <!-- EN: red -->
+  <Structure_Red.label>أحمر</Structure_Red.label>
+  
+  <!-- EN: pastel red -->
+  <Structure_RedPastel.label>أحمر باستيل</Structure_RedPastel.label>
+  
+  <!-- EN: subtle red -->
+  <Structure_RedSubtle.label>أحمر خافت</Structure_RedSubtle.label>
+  
+  <!-- EN: sage -->
+  <Structure_Sage.label>مريمية</Structure_Sage.label>
+  
+  <!-- EN: sandstone -->
+  <Structure_Sandstone.label>رملي</Structure_Sandstone.label>
+  
+  <!-- EN: scarlet -->
+  <Structure_Scarlet.label>قرمزي</Structure_Scarlet.label>
+  
+  <!-- EN: slate -->
+  <Structure_Slate.label>صخري</Structure_Slate.label>
+  
+  <!-- EN: teal -->
+  <Structure_Teal.label>تيل</Structure_Teal.label>
+  
+  <!-- EN: burnt umber -->
+  <Structure_UmberBurnt.label>بني محروق</Structure_UmberBurnt.label>
+  
+  <!-- EN: viridian -->
+  <Structure_Viridian.label>فيريدي</Structure_Viridian.label>
+  
+  <!-- EN: subtle viridian -->
+  <Structure_ViridianSubtle.label>فيريدي خافت</Structure_ViridianSubtle.label>
+  
+  <!-- EN: white -->
+  <Structure_White.label>أبيض</Structure_White.label>
+  
+  <!-- EN: pastel yellow -->
+  <Structure_YellowPastel.label>أصفر باستيل</Structure_YellowPastel.label>
+  
+</LanguageData>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: make beret -->
+  <Make_Apparel_Beret.label>صنع بيريه</Make_Apparel_Beret.label>
+  <!-- EN: Make beret. -->
+  <Make_Apparel_Beret.description>صنع بيريه.</Make_Apparel_Beret.description>
+  <!-- EN: Making beret. -->
+  <Make_Apparel_Beret.jobString>صنع بيريه.</Make_Apparel_Beret.jobString>
+  
+  <!-- EN: make coronet -->
+  <Make_Apparel_Coronet.label>صنع تاج صغير</Make_Apparel_Coronet.label>
+  <!-- EN: Make coronet. -->
+  <Make_Apparel_Coronet.description>صنع تاج صغير.</Make_Apparel_Coronet.description>
+  <!-- EN: Making coronet. -->
+  <Make_Apparel_Coronet.jobString>صنع تاج صغير.</Make_Apparel_Coronet.jobString>
+  
+  <!-- EN: make corset -->
+  <Make_Apparel_Corset.label>صنع مشد</Make_Apparel_Corset.label>
+  <!-- EN: Make corset. -->
+  <Make_Apparel_Corset.description>صنع مشد.</Make_Apparel_Corset.description>
+  <!-- EN: Making corset. -->
+  <Make_Apparel_Corset.jobString>صنع مشد.</Make_Apparel_Corset.jobString>
+  
+  <!-- EN: make ladies hat -->
+  <Make_Apparel_HatLadies.label>صنع قبعة نسائية</Make_Apparel_HatLadies.label>
+  <!-- EN: Make ladies hat. -->
+  <Make_Apparel_HatLadies.description>صنع قبعة نسائية.</Make_Apparel_HatLadies.description>
+  <!-- EN: Making ladies hat. -->
+  <Make_Apparel_HatLadies.jobString>صنع قبعة نسائية.</Make_Apparel_HatLadies.jobString>
+  
+  <!-- EN: make top hat -->
+  <Make_Apparel_HatTop.label>صنع قبعة أسطوانية</Make_Apparel_HatTop.label>
+  <!-- EN: Make top hat. -->
+  <Make_Apparel_HatTop.description>صنع قبعة أسطوانية.</Make_Apparel_HatTop.description>
+  <!-- EN: Making top hat. -->
+  <Make_Apparel_HatTop.jobString>صنع قبعة أسطوانية.</Make_Apparel_HatTop.jobString>
+  
+  <!-- EN: make prestige robe -->
+  <Make_Apparel_RobeRoyal.label>صنع رداء ملكي فاخر</Make_Apparel_RobeRoyal.label>
+  <!-- EN: Make prestige robe. -->
+  <Make_Apparel_RobeRoyal.description>صنع رداء ملكي فاخر.</Make_Apparel_RobeRoyal.description>
+  <!-- EN: Making prestige robe. -->
+  <Make_Apparel_RobeRoyal.jobString>صنع رداء ملكي فاخر.</Make_Apparel_RobeRoyal.jobString>
+  
+  <!-- EN: make formal shirt -->
+  <Make_Apparel_ShirtRuffle.label>صنع قميص رسمي</Make_Apparel_ShirtRuffle.label>
+  <!-- EN: Make formal shirt. -->
+  <Make_Apparel_ShirtRuffle.description>صنع قميص رسمي.</Make_Apparel_ShirtRuffle.description>
+  <!-- EN: Making formal shirt. -->
+  <Make_Apparel_ShirtRuffle.jobString>صنع قميص رسمي.</Make_Apparel_ShirtRuffle.jobString>
+  
+  <!-- EN: make formal vest -->
+  <Make_Apparel_VestRoyal.label>صنع صدرية رسمية</Make_Apparel_VestRoyal.label>
+  <!-- EN: Make formal vest. -->
+  <Make_Apparel_VestRoyal.description>صنع صدرية رسمية.</Make_Apparel_VestRoyal.description>
+  <!-- EN: Making formal vest. -->
+  <Make_Apparel_VestRoyal.jobString>صنع صدرية رسمية.</Make_Apparel_VestRoyal.jobString>
+  
+  <!-- EN: make axe -->
+  <Make_MeleeWeapon_Axe.label>صنع فأس</Make_MeleeWeapon_Axe.label>
+  <!-- EN: Make axe. -->
+  <Make_MeleeWeapon_Axe.description>صنع فأس.</Make_MeleeWeapon_Axe.description>
+  <!-- EN: Making axe. -->
+  <Make_MeleeWeapon_Axe.jobString>صنع فأس.</Make_MeleeWeapon_Axe.jobString>
+  
+  <!-- EN: make warhammer -->
+  <Make_MeleeWeapon_Warhammer.label>صنع مطرقة حرب</Make_MeleeWeapon_Warhammer.label>
+  <!-- EN: Make warhammer. -->
+  <Make_MeleeWeapon_Warhammer.description>صنع مطرقة حرب.</Make_MeleeWeapon_Warhammer.description>
+  <!-- EN: Making warhammer. -->
+  <Make_MeleeWeapon_Warhammer.jobString>صنع مطرقة حرب.</Make_MeleeWeapon_Warhammer.jobString>
+  
+</LanguageData>

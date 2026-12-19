@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: recent apostasy -->
+  <ChangedIdeo_Know_Abhorrent.stages.recent_apostasy.label>ارتداد حديث</ChangedIdeo_Know_Abhorrent.stages.recent_apostasy.label>
+  <!-- EN: recent apostasy (social) -->
+  <ChangedIdeo_Know_Abhorrent.stages.recent_apostasy.labelSocial>{OTHERPAWN_gender ? مرتد حديث : مرتدة حديثة}</ChangedIdeo_Know_Abhorrent.stages.recent_apostasy.labelSocial>
+  
+  <!-- EN: recent apostasy -->
+  <ChangedIdeo_Know_Disapproved.stages.recent_apostasy.label>ارتداد حديث</ChangedIdeo_Know_Disapproved.stages.recent_apostasy.label>
+  <!-- EN: recent apostasy (social) -->
+  <ChangedIdeo_Know_Disapproved.stages.recent_apostasy.labelSocial>{OTHERPAWN_gender ? مرتد حديث : مرتدة حديثة}</ChangedIdeo_Know_Disapproved.stages.recent_apostasy.labelSocial>
+  
+  <!-- EN: recent apostasy -->
+  <ChangedIdeo_Know_Horrible.stages.recent_apostasy.label>ارتداد حديث</ChangedIdeo_Know_Horrible.stages.recent_apostasy.label>
+  <!-- EN: recent apostasy (social) -->
+  <ChangedIdeo_Know_Horrible.stages.recent_apostasy.labelSocial>{OTHERPAWN_gender ? مرتد حديث : مرتدة حديثة}</ChangedIdeo_Know_Horrible.stages.recent_apostasy.labelSocial>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_IsApostate_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: apostate -->
+  <IsApostate_Abhorrent_Social.stages.apostate.label>{PAWN_gender ? مرتد : مرتدة}</IsApostate_Abhorrent_Social.stages.apostate.label>
+  <!-- EN: apostate (social) -->
+  <IsApostate_Abhorrent_Social.stages.apostate.labelSocial>{OTHERPAWN_gender ? مرتد : مرتدة}</IsApostate_Abhorrent_Social.stages.apostate.labelSocial>
+  
+  <!-- EN: apostate -->
+  <IsApostate_Disapproved_Social.stages.apostate.label>{PAWN_gender ? مرتد : مرتدة}</IsApostate_Disapproved_Social.stages.apostate.label>
+  <!-- EN: apostate (social) -->
+  <IsApostate_Disapproved_Social.stages.apostate.labelSocial>{OTHERPAWN_gender ? مرتد : مرتدة}</IsApostate_Disapproved_Social.stages.apostate.labelSocial>
+  
+  <!-- EN: apostate -->
+  <IsApostate_Horrible_Social.stages.apostate.label>{PAWN_gender ? مرتد : مرتدة}</IsApostate_Horrible_Social.stages.apostate.label>
+  <!-- EN: apostate (social) -->
+  <IsApostate_Horrible_Social.stages.apostate.labelSocial>{OTHERPAWN_gender ? مرتد : مرتدة}</IsApostate_Horrible_Social.stages.apostate.labelSocial>
+  
+</LanguageData>

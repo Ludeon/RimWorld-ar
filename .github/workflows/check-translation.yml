@@ -1,7 +1,7 @@
 # Manually-triggered translation check. Shows up under the "Actions" tab as
 # "Check Arabic Translation" — click "Run workflow" whenever you want to
-# validate the translation. It never creates a release, zip, or NexusMods
-# upload, so you can run it as often as you like.
+# validate the translation. It never creates a release or a zip, so you can
+# run it as often as you like.
 
 name: Check Arabic Translation
 

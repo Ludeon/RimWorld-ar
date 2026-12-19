@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: digestion -->
+  <Digested.label>هضم</Digested.label>
+  <!-- EN: This part has been digested. -->
+  <Digested.description>تم هضم هذا الجزء.</Digested.description>
+  <!-- EN: Digested -->
+  <Digested.injuryProps.destroyedLabel>مهضوم</Digested.injuryProps.destroyedLabel>
+  <!-- EN: a digested part -->
+  <Digested.labelNoun>جزء مهضوم</Digested.labelNoun>
+  <!-- EN: digested {1} -->
+  <Digested.labelNounPretty>{1} مهضوم</Digested.labelNounPretty>
+  
+  <!-- EN: energy bolt -->
+  <EnergyBolt.label>صاعقة طاقة</EnergyBolt.label>
+  <!-- EN: A wound from an energy bolt. -->
+  <EnergyBolt.description>جرح ناتج عن صاعقة طاقة.</EnergyBolt.description>
+  <!-- EN: set -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelSolidTendedWell>مُثبَّت</EnergyBolt.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: bandaged -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelTendedWell>مُضَمَّد</EnergyBolt.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: sutured -->
+  <EnergyBolt.comps.HediffComp_TendDuration.labelTendedWellInner>مُخاط</EnergyBolt.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: permanent energy bolt wound -->
+  <EnergyBolt.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>جرح صاعقة طاقة دائم</EnergyBolt.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+  <!-- EN: old energy bolt wound -->
+  <EnergyBolt.comps.HediffComp_GetsPermanent.permanentLabel>جرح صاعقة طاقة قديم</EnergyBolt.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Blasted off -->
+  <EnergyBolt.injuryProps.destroyedLabel>مبتور بالتفجير</EnergyBolt.injuryProps.destroyedLabel>
+  <!-- EN: Blasted out -->
+  <EnergyBolt.injuryProps.destroyedOutLabel>مقتلع بالتفجير</EnergyBolt.injuryProps.destroyedOutLabel>
+  <!-- EN: an energy bolt wound -->
+  <EnergyBolt.labelNoun>جرح صاعقة طاقة</EnergyBolt.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <EnergyBolt.labelNounPretty>{0} في ال{1}</EnergyBolt.labelNounPretty>
+  
+  <!-- EN: psychic burn -->
+  <PsychicInjury.label>حرق نفسي</PsychicInjury.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjury.description>حرق نفسي.</PsychicInjury.description>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelSolidTendedWell>عولِج</PsychicInjury.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelTendedWell>عولِج</PsychicInjury.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjury.comps.HediffComp_TendDuration.labelTendedWellInner>عولِج</PsychicInjury.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: psychic scarring -->
+  <PsychicInjury.comps.HediffComp_GetsPermanent.permanentLabel>ندبة نفسية</PsychicInjury.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjury.injuryProps.destroyedLabel>مُرمَّد نفسياً</PsychicInjury.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjury.labelNoun>حرق نفسي</PsychicInjury.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjury.labelNounPretty>{0} في ال{1}</PsychicInjury.labelNounPretty>
+  
+  <!-- EN: psychic burn -->
+  <PsychicInjurySkin.label>حرق نفسي</PsychicInjurySkin.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjurySkin.description>حرق نفسي.</PsychicInjurySkin.description>
+  <!-- EN: treated -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelSolidTendedWell>عولِج</PsychicInjurySkin.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: bandaged -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWell>مُضَمَّد</PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: dressed -->
+  <PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWellInner>مُضَمَّد</PsychicInjurySkin.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: psychic scarring -->
+  <PsychicInjurySkin.comps.HediffComp_GetsPermanent.permanentLabel>ندبة نفسية</PsychicInjurySkin.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjurySkin.injuryProps.destroyedLabel>مُرمَّد نفسياً</PsychicInjurySkin.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjurySkin.labelNoun>حرق نفسي</PsychicInjurySkin.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjurySkin.labelNounPretty>{0} في ال{1}</PsychicInjurySkin.labelNounPretty>
+  
+  <!-- EN: psychic burn -->
+  <PsychicInjurySolid.label>حرق نفسي</PsychicInjurySolid.label>
+  <!-- EN: A psychic burn. -->
+  <PsychicInjurySolid.description>حرق نفسي.</PsychicInjurySolid.description>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelSolidTendedWell>عولِج</PsychicInjurySolid.comps.HediffComp_TendDuration.labelSolidTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWell>عولِج</PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: treated -->
+  <PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWellInner>عولِج</PsychicInjurySolid.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: permanent psychic scarring -->
+  <PsychicInjurySolid.comps.HediffComp_GetsPermanent.permanentLabel>ندبة نفسية دائمة</PsychicInjurySolid.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: Psychically incinerated -->
+  <PsychicInjurySolid.injuryProps.destroyedLabel>مُرمَّد نفسياً</PsychicInjurySolid.injuryProps.destroyedLabel>
+  <!-- EN: a psychic burn -->
+  <PsychicInjurySolid.labelNoun>حرق نفسي</PsychicInjurySolid.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PsychicInjurySolid.labelNounPretty>{0} في ال{1}</PsychicInjurySolid.labelNounPretty>
+  
+</LanguageData>

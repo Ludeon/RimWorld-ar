@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: pig elite -->
+  <Mercenary_Elite_Pig.label>خنزير نخبة</Mercenary_Elite_Pig.label>
+  <Mercenary_Elite_Pig.labelFemale>خنزيرة نخبة</Mercenary_Elite_Pig.labelFemale>
+  <Mercenary_Elite_Pig.labelFemalePlural>خنزيرات نخبة</Mercenary_Elite_Pig.labelFemalePlural>
+  <Mercenary_Elite_Pig.labelMalePlural>خنازير نخبة</Mercenary_Elite_Pig.labelMalePlural>
+  <!-- EN: elite mercenaries -->
+  <Mercenary_Elite_Pig.labelPlural>مرتزقة نخبة</Mercenary_Elite_Pig.labelPlural>
+  
+  <!-- EN: pig gunner -->
+  <Mercenary_Gunner_Pig.label>قناص خنزير</Mercenary_Gunner_Pig.label>
+  <Mercenary_Gunner_Pig.labelFemale>قناصة خنزيرة</Mercenary_Gunner_Pig.labelFemale>
+  <Mercenary_Gunner_Pig.labelFemalePlural>قناصات خنزيرات</Mercenary_Gunner_Pig.labelFemalePlural>
+  <Mercenary_Gunner_Pig.labelMalePlural>قناصو خنازير</Mercenary_Gunner_Pig.labelMalePlural>
+  <Mercenary_Gunner_Pig.labelPlural>قناصون خنازير</Mercenary_Gunner_Pig.labelPlural>
+  
+  <!-- EN: town councilman -->
+  <Town_Councilman_Pig.label>عضو مجلس المدينة</Town_Councilman_Pig.label>
+  <Town_Councilman_Pig.labelFemale>عضوة مجلس المدينة</Town_Councilman_Pig.labelFemale>
+  <Town_Councilman_Pig.labelFemalePlural>عضوات مجلس المدينة</Town_Councilman_Pig.labelFemalePlural>
+  <Town_Councilman_Pig.labelMalePlural>أعضاء مجلس المدينة</Town_Councilman_Pig.labelMalePlural>
+  <!-- EN: town councilmen -->
+  <Town_Councilman_Pig.labelPlural>أعضاء مجلس المدينة</Town_Councilman_Pig.labelPlural>
+  
+  <!-- EN: town guard -->
+  <Town_Guard_Pig.label>حارس المدينة</Town_Guard_Pig.label>
+  <Town_Guard_Pig.labelFemale>حارسة المدينة</Town_Guard_Pig.labelFemale>
+  <Town_Guard_Pig.labelFemalePlural>حارسات المدينة</Town_Guard_Pig.labelFemalePlural>
+  <Town_Guard_Pig.labelMalePlural>حراس المدينة</Town_Guard_Pig.labelMalePlural>
+  <Town_Guard_Pig.labelPlural>حراس المدينة</Town_Guard_Pig.labelPlural>
+  
+  <!-- EN: town trader -->
+  <Town_Trader_Pig.label>تاجر المدينة</Town_Trader_Pig.label>
+  <Town_Trader_Pig.labelFemale>تاجرة المدينة</Town_Trader_Pig.labelFemale>
+  <Town_Trader_Pig.labelFemalePlural>تاجرات المدينة</Town_Trader_Pig.labelFemalePlural>
+  <Town_Trader_Pig.labelMalePlural>تجار المدينة</Town_Trader_Pig.labelMalePlural>
+  <Town_Trader_Pig.labelPlural>تجار المدينة</Town_Trader_Pig.labelPlural>
+  
+  <!-- EN: villager -->
+  <Villager_Child_Pig.label>قروي</Villager_Child_Pig.label>
+  <Villager_Child_Pig.labelFemale>قروية</Villager_Child_Pig.labelFemale>
+  <Villager_Child_Pig.labelFemalePlural>قرويات</Villager_Child_Pig.labelFemalePlural>
+  <Villager_Child_Pig.labelMalePlural>قرويون</Villager_Child_Pig.labelMalePlural>
+  <Villager_Child_Pig.labelPlural>قرويون</Villager_Child_Pig.labelPlural>
+  
+  <!-- EN: villager -->
+  <Villager_Pig.label>قروي</Villager_Pig.label>
+  <Villager_Pig.labelFemale>قروية</Villager_Pig.labelFemale>
+  <Villager_Pig.labelFemalePlural>قرويات</Villager_Pig.labelFemalePlural>
+  <Villager_Pig.labelMalePlural>قرويون</Villager_Pig.labelMalePlural>
+  <Villager_Pig.labelPlural>قرويون</Villager_Pig.labelPlural>
+  
+</LanguageData>

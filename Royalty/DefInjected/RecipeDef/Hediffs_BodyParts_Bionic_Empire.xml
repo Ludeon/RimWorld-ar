@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: install aesthetic nose -->
+  <InstallAestheticNose.label>تركيب أنف تجميلي</InstallAestheticNose.label>
+  <!-- EN: Install an aesthetic nose. -->
+  <InstallAestheticNose.description>تركيب أنف تجميلي.</InstallAestheticNose.description>
+  <!-- EN: Installing aesthetic nose. -->
+  <InstallAestheticNose.jobString>تركيب أنف تجميلي.</InstallAestheticNose.jobString>
+  
+  <!-- EN: install aesthetic shaper -->
+  <InstallAestheticShaper.label>تركيب مشكل جمالي</InstallAestheticShaper.label>
+  <!-- EN: Install an aesthetic shaper. -->
+  <InstallAestheticShaper.description>تركيب مشكل جمالي.</InstallAestheticShaper.description>
+  <!-- EN: Installing aesthetic shaper. -->
+  <InstallAestheticShaper.jobString>تركيب مشكل جمالي.</InstallAestheticShaper.jobString>
+  
+  <!-- EN: install armorskin gland -->
+  <InstallArmorskinGland.label>تركيب غدة جلد درعي</InstallArmorskinGland.label>
+  <!-- EN: Install an armorskin gland. -->
+  <InstallArmorskinGland.description>تركيب غدة جلد درعي.</InstallArmorskinGland.description>
+  <!-- EN: Installing armorskin gland. -->
+  <InstallArmorskinGland.jobString>تركيب غدة جلد درعي.</InstallArmorskinGland.jobString>
+  
+  <!-- EN: install circadian assistant -->
+  <InstallCircadianAssistant.label>تركيب مساعد نظم يومي</InstallCircadianAssistant.label>
+  <!-- EN: Install a circadian assistant. -->
+  <InstallCircadianAssistant.description>تركيب مساعد نظم يومي.</InstallCircadianAssistant.description>
+  <!-- EN: Installing circadian assistant. -->
+  <InstallCircadianAssistant.jobString>تركيب مساعد نظم يومي.</InstallCircadianAssistant.jobString>
+  
+  <!-- EN: install circadian half-cycler -->
+  <InstallCircadianHalfCycler.label>تركيب مُنصِّف نظم يومي</InstallCircadianHalfCycler.label>
+  <!-- EN: Install a circadian half-cycler. -->
+  <InstallCircadianHalfCycler.description>تركيب مُنصِّف نظم يومي.</InstallCircadianHalfCycler.description>
+  <!-- EN: Installing circadian half-cycler. -->
+  <InstallCircadianHalfCycler.jobString>تركيب مُنصِّف نظم يومي.</InstallCircadianHalfCycler.jobString>
+  
+  <!-- EN: install coagulator -->
+  <InstallCoagulator.label>تركيب مخثر</InstallCoagulator.label>
+  <!-- EN: Install a coagulator. -->
+  <InstallCoagulator.description>تركيب مخثر.</InstallCoagulator.description>
+  <!-- EN: Installing coagulator. -->
+  <InstallCoagulator.jobString>تركيب مخثر.</InstallCoagulator.jobString>
+  
+  <!-- EN: install sterilizing stomach -->
+  <InstallDetoxifierStomach.label>تركيب معدة معقمة</InstallDetoxifierStomach.label>
+  <!-- EN: Install a sterilizing stomach. -->
+  <InstallDetoxifierStomach.description>تركيب معدة معقمة.</InstallDetoxifierStomach.description>
+  <!-- EN: Installing sterilizing stomach. -->
+  <InstallDetoxifierStomach.jobString>تركيب معدة معقمة.</InstallDetoxifierStomach.jobString>
+  
+  <!-- EN: install gastro-analyzer -->
+  <InstallGastroAnalyzer.label>تركيب محلل معدي</InstallGastroAnalyzer.label>
+  <!-- EN: Install a gastro-analyzer. -->
+  <InstallGastroAnalyzer.description>تركيب محلل معدي.</InstallGastroAnalyzer.description>
+  <!-- EN: Installing gastro-analyzer. -->
+  <InstallGastroAnalyzer.jobString>تركيب محلل معدي.</InstallGastroAnalyzer.jobString>
+  
+  <!-- EN: install healing enhancer -->
+  <InstallHealingEnhancer.label>تركيب محسن الشفاء</InstallHealingEnhancer.label>
+  <!-- EN: Install a healing enhancer. -->
+  <InstallHealingEnhancer.description>تركيب محسن الشفاء.</InstallHealingEnhancer.description>
+  <!-- EN: Installing healing enhancer. -->
+  <InstallHealingEnhancer.jobString>تركيب محسن الشفاء.</InstallHealingEnhancer.jobString>
+  
+  <!-- EN: install immunoenhancer -->
+  <InstallImmunoenhancer.label>تركيب محسن المناعة</InstallImmunoenhancer.label>
+  <!-- EN: Install an immunoenhancer. -->
+  <InstallImmunoenhancer.description>تركيب محسن المناعة.</InstallImmunoenhancer.description>
+  <!-- EN: Installing immunoenhancer. -->
+  <InstallImmunoenhancer.jobString>تركيب محسن المناعة.</InstallImmunoenhancer.jobString>
+  
+  <!-- EN: install learning assistant -->
+  <InstallLearningAssistant.label>تركيب مساعد التعلم</InstallLearningAssistant.label>
+  <!-- EN: Install a learning assistant. -->
+  <InstallLearningAssistant.description>تركيب مساعد التعلم.</InstallLearningAssistant.description>
+  <!-- EN: Installing learning assistant. -->
+  <InstallLearningAssistant.jobString>تركيب مساعد التعلم.</InstallLearningAssistant.jobString>
+  
+  <!-- EN: install love enhancer -->
+  <InstallLoveEnhancer.label>تركيب محسن الحب</InstallLoveEnhancer.label>
+  <!-- EN: Install a love enhancer. -->
+  <InstallLoveEnhancer.description>تركيب محسن الحب.</InstallLoveEnhancer.description>
+  <!-- EN: Installing love enhancer. -->
+  <InstallLoveEnhancer.jobString>تركيب محسن الحب.</InstallLoveEnhancer.jobString>
+  
+  <!-- EN: install neurocalculator -->
+  <InstallNeurocalculator.label>تركيب حاسبة عصبية</InstallNeurocalculator.label>
+  <!-- EN: Install a neurocalculator. -->
+  <InstallNeurocalculator.description>تركيب حاسبة عصبية.</InstallNeurocalculator.description>
+  <!-- EN: Installing neurocalculator. -->
+  <InstallNeurocalculator.jobString>تركيب حاسبة عصبية.</InstallNeurocalculator.jobString>
+  
+  <!-- EN: install nuclear stomach -->
+  <InstallNuclearStomach.label>تركيب معدة نووية</InstallNuclearStomach.label>
+  <!-- EN: Install a nuclear stomach. -->
+  <InstallNuclearStomach.description>تركيب معدة نووية.</InstallNuclearStomach.description>
+  <!-- EN: Installing nuclear stomach. -->
+  <InstallNuclearStomach.jobString>تركيب معدة نووية.</InstallNuclearStomach.jobString>
+  
+  <!-- EN: install reprocessor stomach -->
+  <InstallReprocessorStomach.label>تركيب معدة معيد معالجة</InstallReprocessorStomach.label>
+  <!-- EN: Install a reprocessor stomach. -->
+  <InstallReprocessorStomach.description>تركيب معدة معيد معالجة.</InstallReprocessorStomach.description>
+  <!-- EN: Installing reprocessor stomach. -->
+  <InstallReprocessorStomach.jobString>تركيب معدة معيد معالجة.</InstallReprocessorStomach.jobString>
+  
+  <!-- EN: install stoneskin gland -->
+  <InstallStoneskinGland.label>تركيب غدة جلد حجري</InstallStoneskinGland.label>
+  <!-- EN: Install a stoneskin gland. -->
+  <InstallStoneskinGland.description>تركيب غدة جلد حجري.</InstallStoneskinGland.description>
+  <!-- EN: Installing stoneskin gland. -->
+  <InstallStoneskinGland.jobString>تركيب غدة جلد حجري.</InstallStoneskinGland.jobString>
+  
+  <!-- EN: install toughskin gland -->
+  <InstallToughskinGland.label>تركيب غدة جلد متين</InstallToughskinGland.label>
+  <!-- EN: Install a toughskin gland. -->
+  <InstallToughskinGland.description>تركيب غدة جلد متين.</InstallToughskinGland.description>
+  <!-- EN: Installing toughskin gland. -->
+  <InstallToughskinGland.jobString>تركيب غدة جلد متين.</InstallToughskinGland.jobString>
+  
+  <!-- EN: remove aesthetic nose -->
+  <RemoveAestheticNose.label>إزالة أنف تجميلي</RemoveAestheticNose.label>
+  <!-- EN: Remove aesthetic nose. -->
+  <RemoveAestheticNose.description>إزالة أنف تجميلي.</RemoveAestheticNose.description>
+  <!-- EN: Removing aesthetic nose. -->
+  <RemoveAestheticNose.jobString>إزالة أنف تجميلي.</RemoveAestheticNose.jobString>
+  
+  <!-- EN: remove aesthetic shaper -->
+  <RemoveAestheticShaper.label>إزالة مشكل جمالي</RemoveAestheticShaper.label>
+  <!-- EN: Remove aesthetic shaper. -->
+  <RemoveAestheticShaper.description>إزالة مشكل جمالي.</RemoveAestheticShaper.description>
+  <!-- EN: Removing aesthetic shaper. -->
+  <RemoveAestheticShaper.jobString>إزالة مشكل جمالي.</RemoveAestheticShaper.jobString>
+  
+  <!-- EN: remove armorskin gland -->
+  <RemoveArmorskinGland.label>إزالة غدة جلد درعي</RemoveArmorskinGland.label>
+  <!-- EN: Remove armorskin gland. -->
+  <RemoveArmorskinGland.description>إزالة غدة جلد درعي.</RemoveArmorskinGland.description>
+  <!-- EN: Removing armorskin gland. -->
+  <RemoveArmorskinGland.jobString>إزالة غدة جلد درعي.</RemoveArmorskinGland.jobString>
+  
+  <!-- EN: remove circadian assistant -->
+  <RemoveCircadianAssistant.label>إزالة مساعد نظم يومي</RemoveCircadianAssistant.label>
+  <!-- EN: Remove circadian assistant. -->
+  <RemoveCircadianAssistant.description>إزالة مساعد نظم يومي.</RemoveCircadianAssistant.description>
+  <!-- EN: Removing circadian assistant. -->
+  <RemoveCircadianAssistant.jobString>إزالة مساعد نظم يومي.</RemoveCircadianAssistant.jobString>
+  
+  <!-- EN: remove circadian half-cycler -->
+  <RemoveCircadianHalfCycler.label>إزالة مُنصِّف نظم يومي</RemoveCircadianHalfCycler.label>
+  <!-- EN: Remove circadian half-cycler. -->
+  <RemoveCircadianHalfCycler.description>إزالة مُنصِّف نظم يومي.</RemoveCircadianHalfCycler.description>
+  <!-- EN: Removing circadian half-cycler. -->
+  <RemoveCircadianHalfCycler.jobString>إزالة مُنصِّف نظم يومي.</RemoveCircadianHalfCycler.jobString>
+  
+  <!-- EN: remove coagulator -->
+  <RemoveCoagulator.label>إزالة مخثر</RemoveCoagulator.label>
+  <!-- EN: Remove coagulator. -->
+  <RemoveCoagulator.description>إزالة مخثر.</RemoveCoagulator.description>
+  <!-- EN: Removing coagulator. -->
+  <RemoveCoagulator.jobString>إزالة مخثر.</RemoveCoagulator.jobString>
+  
+  <!-- EN: remove gastro-analyzer -->
+  <RemoveGastroAnalyzer.label>إزالة محلل معدي</RemoveGastroAnalyzer.label>
+  <!-- EN: Remove gastro-analyzer. -->
+  <RemoveGastroAnalyzer.description>إزالة محلل معدي.</RemoveGastroAnalyzer.description>
+  <!-- EN: Removing gastro-analyzer. -->
+  <RemoveGastroAnalyzer.jobString>إزالة محلل معدي.</RemoveGastroAnalyzer.jobString>
+  
+  <!-- EN: remove healing enhancer -->
+  <RemoveHealingEnhancer.label>إزالة محسن الشفاء</RemoveHealingEnhancer.label>
+  <!-- EN: Remove healing enhancer. -->
+  <RemoveHealingEnhancer.description>إزالة محسن الشفاء.</RemoveHealingEnhancer.description>
+  <!-- EN: Removing healing enhancer. -->
+  <RemoveHealingEnhancer.jobString>إزالة محسن الشفاء.</RemoveHealingEnhancer.jobString>
+  
+  <!-- EN: remove immunoenhancer -->
+  <RemoveImmunoenhancer.label>إزالة محسن المناعة</RemoveImmunoenhancer.label>
+  <!-- EN: Remove immunoenhancer. -->
+  <RemoveImmunoenhancer.description>إزالة محسن المناعة.</RemoveImmunoenhancer.description>
+  <!-- EN: Removing immunoenhancer. -->
+  <RemoveImmunoenhancer.jobString>إزالة محسن المناعة.</RemoveImmunoenhancer.jobString>
+  
+  <!-- EN: remove learning assistant -->
+  <RemoveLearningAssistant.label>إزالة مساعد التعلم</RemoveLearningAssistant.label>
+  <!-- EN: Remove learning assistant. -->
+  <RemoveLearningAssistant.description>إزالة مساعد التعلم.</RemoveLearningAssistant.description>
+  <!-- EN: Removing learning assistant. -->
+  <RemoveLearningAssistant.jobString>إزالة مساعد التعلم.</RemoveLearningAssistant.jobString>
+  
+  <!-- EN: remove love enhancer -->
+  <RemoveLoveEnhancer.label>إزالة محسن الحب</RemoveLoveEnhancer.label>
+  <!-- EN: Remove love enhancer. -->
+  <RemoveLoveEnhancer.description>إزالة محسن الحب.</RemoveLoveEnhancer.description>
+  <!-- EN: Removing love enhancer. -->
+  <RemoveLoveEnhancer.jobString>إزالة محسن الحب.</RemoveLoveEnhancer.jobString>
+  
+  <!-- EN: remove neurocalculator -->
+  <RemoveNeurocalculator.label>إزالة حاسبة عصبية</RemoveNeurocalculator.label>
+  <!-- EN: Remove neurocalculator. -->
+  <RemoveNeurocalculator.description>إزالة حاسبة عصبية.</RemoveNeurocalculator.description>
+  <!-- EN: Removing neurocalculator. -->
+  <RemoveNeurocalculator.jobString>إزالة حاسبة عصبية.</RemoveNeurocalculator.jobString>
+  
+  <!-- EN: remove stoneskin gland -->
+  <RemoveStoneskinGland.label>إزالة غدة جلد حجري</RemoveStoneskinGland.label>
+  <!-- EN: Remove stoneskin gland. -->
+  <RemoveStoneskinGland.description>إزالة غدة جلد حجري.</RemoveStoneskinGland.description>
+  <!-- EN: Removing stoneskin gland. -->
+  <RemoveStoneskinGland.jobString>إزالة غدة جلد حجري.</RemoveStoneskinGland.jobString>
+  
+  <!-- EN: remove toughskin gland -->
+  <RemoveToughskinGland.label>إزالة غدة جلد متين</RemoveToughskinGland.label>
+  <!-- EN: Remove toughskin gland. -->
+  <RemoveToughskinGland.description>إزالة غدة جلد متين.</RemoveToughskinGland.description>
+  <!-- EN: Removing toughskin gland. -->
+  <RemoveToughskinGland.jobString>إزالة غدة جلد متين.</RemoveToughskinGland.jobString>
+  
+</LanguageData>

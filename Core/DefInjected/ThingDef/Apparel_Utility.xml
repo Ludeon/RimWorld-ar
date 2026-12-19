@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psychic insanity lance -->
+  <Apparel_PsychicInsanityLance.label>رمح الجنون النفسي</Apparel_PsychicInsanityLance.label>
+  <!-- EN: A limited-use psychic effector. It overwhelms the target's mind with terrifying perceptual distortions, driving them into a berserk state. There is a risk of brain damage. It has a long range, but requires line of sight. -->
+  <Apparel_PsychicInsanityLance.description>عامل مؤثر نفسي محدود الاستخدام. يغمر عقل الهدف بتشوهات إدراكية مرعبة، مما يدفعه إلى حالة هائج. هناك خطر تلف الدماغ. له مدى طويل، لكنه يتطلب خط رؤية.</Apparel_PsychicInsanityLance.description>
+  <!-- EN: charge -->
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>شحنة</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>في فترة الانتظار</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: psychic insanity lance -->
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>رمح الجنون النفسي</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>
+  <!-- EN: psychic insanity immune -->
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>مناعة ضد الجنون النفسي</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>
+  
+  <!-- EN: psychic shock lance -->
+  <Apparel_PsychicShockLance.label>رمح الصدمة النفسية</Apparel_PsychicShockLance.label>
+  <!-- EN: A limited-use psychic effector. It shocks the target's mind with chaotic images, blocking coherent perception and dropping them into a state of psychic shock. There is a risk of brain damage. It has a long range, but requires line of sight. -->
+  <Apparel_PsychicShockLance.description>عامل مؤثر نفسي محدود الاستخدام. يصدم عقل الهدف بصور فوضوية، مما يمنع الإدراك المتسق ويسقطهم في حالة صدمة نفسية. هناك خطر تلف الدماغ. له مدى طويل، لكنه يتطلب خط رؤية.</Apparel_PsychicShockLance.description>
+  <!-- EN: charge -->
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>شحنة</Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>في فترة الانتظار</Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: psychic shock lance -->
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>رمح الصدمة النفسية</Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>
+  <!-- EN: psychic shock immune -->
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>مناعة ضد الصدمة النفسية</Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>
+  
+</LanguageData>

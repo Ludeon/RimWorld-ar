@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drained my skills -->
+  <DrainedMySkills.stages.drained_my_skills.label>{PAWN_gender ? استنزف : استنزفت} مهاراتي</DrainedMySkills.stages.drained_my_skills.label>
+  
+  <!-- EN: used me for psychic ritual -->
+  <UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>{PAWN_gender ? استخدمني : استخدمتني} في طقوس نفسية</UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>
+  
+</LanguageData>

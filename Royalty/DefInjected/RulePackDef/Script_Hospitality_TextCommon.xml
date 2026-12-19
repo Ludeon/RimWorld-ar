@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>allLodgerInfo->[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount>=2)->[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount>=2)->the [lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-></li>
+    <li>includesChildren(childCount==1)->\n\nOne of [lodgersLabelSingOrPluralDef] is a child.</li>
+    <li>includesChildren(childCount>=2)->\n\nSome of [lodgersLabelSingOrPluralDef] are children.</li>
+    <li>healthInfo-></li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo->[lodgersLabelSingOrPluralDef] [areIs] suffering from paralytic abasia and must be kept in bed.</li>
+    <li>bloodRotInfo->[lodgersLabelSingOrPluralDef] [areIs] sick with blood rot and will require daily treatment. The disease can be slowed with high-quality care and medicine, but generally cannot be cured outright. If the disease becomes severe, [lodgersLabelSingOrPluralDef] will die, so ensure you have the necessary medical supplies.</li>
+    <li>minMoodInfo-></li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold>0,priority=1)->\n\nyou must keep the mood of [lodgersLabelSingOrPluralDef] above [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-></li>
+    <li>workInfo(lodgersWillNotWork==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] will not do any work.</li>
+    <li>commonDescEnding->[helpersParagraph]</li>
+    <li>enemyGroupsParagraph->[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->there will be (*Threat)a raid(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->there will be (*Threat)a raid(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->there will be (*Threat)[threatCount] raids(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->there will be (*Threat)[threatCount] raids(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)a mech cluster(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)two mech clusters(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)a mech cluster(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)two mech clusters(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechClustersMultiPrisoners->The prisoners recently [mechViolation], and have been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by a mechanoid hive.</li>
+    <li>threatsInfoMechRaidsMultiHuman->They recently [mechViolation], and have been targeted by a mechanoid hive.</li>
+    <li>mechViolation->angered a machine persona somehow</li>
+    <li>mechViolation->violated an ancient supercomputer terminal</li>
+    <li>mechViolation->murdered a human child favored by an archotech</li>
+    <li>mechViolation->attempted to hack a mechanoid control node</li>
+    <li>mechViolation->attempted to steal from an ancient storage site</li>
+    <li>letterSubject->{SUBJECT_definite}</li>
+    <li>lodgersHasHave(lodgersCount==1)->has</li>
+    <li>lodgersHasHave(lodgersCount>=2)->have</li>
+    <li>lodgersObjective(lodgersCount==1)->[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount>=2)->them</li>
+    <li>areIs(lodgersCount==1)->is</li>
+    <li>areIs(lodgersCount>=2)->are</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-></li>
+    <li>remainingWillNowLeave(lodgersCount>=2)->Any remaining [lodgersLabelPlural] will now leave. </li>
+    <li>failLetterEndingQuest->You have failed the quest '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)->[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon->[failLetterEndingQuest]\n\nYour relations with [asker_faction_name] have decreased by [goodwillPenalty].</li>
+  -->
+  <QuestHospitalityCommon.rulePack.rulesStrings>
+    <li>allLodgerInfo->[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount&gt;=2)->[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount&gt;=2)->[lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-></li>
+    <li>includesChildren(childCount==1)->\n\nأحد [lodgersLabelSingOrPluralDef] طفل.</li>
+    <li>includesChildren(childCount&gt;=2)->\n\nبعض [lodgersLabelSingOrPluralDef] أطفال.</li>
+    <li>healthInfo-></li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo(lodgersCount==1,lodgers0_gender!=Female)->[lodgersLabelSingOrPluralDef] يعاني من عجز حركي شللي ويجب أن يبقى في السرير.</li>
+    <li>paralyzedInfo(lodgersCount==1,lodgers0_gender==Female)->[lodgersLabelSingOrPluralDef] تعاني من عجز حركي شللي ويجب أن تبقى في السرير.</li>
+    <li>paralyzedInfo(lodgersCount&gt;=2)->[lodgersLabelSingOrPluralDef] يعانون من عجز حركي شللي ويجب أن يبقوا في الأسرّة.</li>
+    <li>bloodRotInfo(lodgersCount==1,lodgers0_gender!=Female)->[lodgersLabelSingOrPluralDef] مصاب بعفونة الدم وسيتطلب علاجاً يومياً. يمكن إبطاء المرض بالرعاية والأدوية عالية الجودة، لكن لا يمكن علاجه بشكل كامل عادة. إذا أصبح المرض شديداً، سيموت [lodgersLabelSingOrPluralDef]، لذا تأكد من توفر المستلزمات الطبية اللازمة.</li>
+    <li>bloodRotInfo(lodgersCount==1,lodgers0_gender==Female)->[lodgersLabelSingOrPluralDef] مصابة بعفونة الدم وستتطلب علاجاً يومياً. يمكن إبطاء المرض بالرعاية والأدوية عالية الجودة، لكن لا يمكن علاجه بشكل كامل عادة. إذا أصبح المرض شديداً، ستموت [lodgersLabelSingOrPluralDef]، لذا تأكد من توفر المستلزمات الطبية اللازمة.</li>
+    <li>bloodRotInfo(lodgersCount&gt;=2)->[lodgersLabelSingOrPluralDef] مصابون بعفونة الدم وسيتطلبون علاجاً يومياً. يمكن إبطاء المرض بالرعاية والأدوية عالية الجودة، لكن لا يمكن علاجه بشكل كامل عادة. إذا أصبح المرض شديداً، سيموتون [lodgersLabelSingOrPluralDef]، لذا تأكد من توفر المستلزمات الطبية اللازمة.</li>
+    <li>minMoodInfo-></li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)->\n\nيجب الحفاظ على مزاج [lodgersLabelSingOrPluralDef] فوق [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-></li>
+    <li>workInfo(lodgersWillNotWork==true,lodgersCount==1,lodgers0_gender!=Female,priority=1)->\n\n[lodgersLabelSingOrPluralDef] لن يقوم بأي عمل.</li>
+    <li>workInfo(lodgersWillNotWork==true,lodgersCount==1,lodgers0_gender==Female,priority=1)->\n\n[lodgersLabelSingOrPluralDef] لن تقوم بأي عمل.</li>
+    <li>workInfo(lodgersWillNotWork==true,lodgersCount&gt;=2,priority=1)->\n\n[lodgersLabelSingOrPluralDef] لن يقوموا بأي عمل.</li>
+    <li>commonDescEnding->[helpersParagraph]</li>
+    <li>enemyGroupsParagraph->[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->سيكون هناك (*Threat)غارة(/Threat) بهذا الحجم تقريباً:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)->سيكون هناك (*Threat)غارة(/Threat) بقوة [threatSize]x وبهذا الحجم تقريباً:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)->سيكون هناك (*Threat)[threatCount] غارات(/Threat) بهذا الحجم تقريباً:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)->سيكون هناك (*Threat)[threatCount] غارات(/Threat) بقوة [threatSize]x وبهذا الحجم تقريباً:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)عنقود ميكانويدات(/Threat) سيُنشر في مكان قريب.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)عنقودا ميكانويدات(/Threat) سيُنشران في مكان قريب.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)->(*Threat)عنقود ميكانويدات(/Threat) بحجم [threatSize]x سيُنشر في مكان قريب.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)->(*Threat)عنقودا ميكانويدات(/Threat) بحجم [threatSize]x سيُنشران في مكان قريب.</li>
+    <li>threatsInfoMechClustersSingleHuman(lodgers0_gender!=Female)->قام [lodgers0_nameDef] مؤخراً بـ[mechViolation]، واستهدفه سرب ميكانويدات مداري.</li>
+    <li>threatsInfoMechClustersSingleHuman(lodgers0_gender==Female)->قامت [lodgers0_nameDef] مؤخراً بـ[mechViolation]، واستهدفها سرب ميكانويدات مداري.</li>
+    <li>threatsInfoMechClustersMultiPrisoners->قام السجناء مؤخراً بـ[mechViolation]، واستهدفهم سرب ميكانويدات مداري.</li>
+    <li>threatsInfoMechRaidsSingleHuman(lodgers0_gender!=Female)->قام [lodgers0_nameDef] مؤخراً بـ[mechViolation]، واستهدفته خلية ميكانويد.</li>
+    <li>threatsInfoMechRaidsSingleHuman(lodgers0_gender==Female)->قامت [lodgers0_nameDef] مؤخراً بـ[mechViolation]، واستهدفتها خلية ميكانويد.</li>
+    <li>threatsInfoMechRaidsMultiHuman->قاموا مؤخراً بـ[mechViolation]، واستهدفتهم خلية ميكانويد.</li>
+    <li>mechViolation->إغضاب شخصية آلة بطريقة ما</li>
+    <li>mechViolation->انتهاك محطة حاسوب فائق أثرية</li>
+    <li>mechViolation->قتل طفل بشري مفضل لدى آركوتيك</li>
+    <li>mechViolation->محاولة اختراق عقدة تحكم ميكانويد</li>
+    <li>mechViolation->محاولة السرقة من موقع تخزين أثري</li>
+    <li>letterSubject->{SUBJECT_definite}</li>
+    <li>lodgersHasHave(lodgersCount==1)->قد</li>
+    <li>lodgersHasHave(lodgersCount&gt;=2)->قد</li>
+    <li>lodgersObjective(lodgersCount==1)->[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount&gt;=2)->هم</li>
+    <li>areIs(lodgersCount==1)->يكون</li>
+    <li>areIs(lodgersCount&gt;=2)->يكونون</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-></li>
+    <li>remainingWillNowLeave(lodgersCount&gt;=2)->سيغادر الآن كل من تبقى من [lodgersLabelPlural]. </li>
+    <li>failLetterEndingQuest->لقد فشلت في مهمة '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)->[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon->[failLetterEndingQuest]\n\nعلاقاتك مع [asker_faction_name] انخفضت بمقدار [goodwillPenalty].</li>
+ </QuestHospitalityCommon.rulePack.rulesStrings>
+  
+</LanguageData>

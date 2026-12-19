@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Mechanitor -->
+  <!-- EN: Mech(s) gone feral -->
+  <LetterLabelMechsFeral>ميكانويدات توحشت</LetterLabelMechsFeral>
+  <!-- EN: Some mech(s) which were wandering without an overseer have linked with ancient planet-wide mech control signals. They have joined {0} and become hostile, and appear to be trying to fight their way off the map.\n\nFeral mechanoids cannot be resurrected at a gestator when killed.\n\nThese mechs are involved:\n\n{1} -->
+  <LetterMechsFeral>بعض الميكانويدات التي كانت تتجول دون مشرف ارتبطت بإشارات تحكم كوكبية قديمة. انضمت إلى {0} وأصبحت معادية، ويبدو أنها تحاول شقّ طريقها للخروج من الخريطة بالقتال.\n\nلا يمكن إحياء الميكانويدات المتوحشة في حاضنة الميكانويدات بعد مقتلها.\n\nالميكانويدات المعنية:\n\n{1}</LetterMechsFeral>
+  <!-- EN: Mechlink installed -->
+  <LetterLabelMechlinkInstalled>تم تركيب وصلة الميكانيتور</LetterLabelMechlinkInstalled>
+  <!-- EN: {PAWN_labelShort} has installed a mechlink! {PAWN_pronoun} is now a mechanitor and can create and control mechanoids.\n\nResearch basic mechtech to get started.\n\n(*SectionTitle)Creating mechs:(/SectionTitle) Your mechanitor can create mechs at a production building called a mech gestator.\n\n(*SectionTitle)About bandwidth:(/SectionTitle) Mechanitors can control as many mechs as their total bandwidth allows. Select {PAWN_labelShort} and look at {PAWN_possessive} 'Bandwidth' readout to see how much bandwidth {PAWN_pronoun} is currently using and how much {PAWN_pronoun} has available. Bandwidth can be increased with certain apparel and by building band node buildings.\n\n(*SectionTitle)About control groups:(/SectionTitle) Mechanitors control mechs in groups. Each control group can be set to one of these modes:\n\n- Work\n- Escort\n- Recharge\n- Dormant self-charge\n\nTo learn more about what each mode does, select the work mode icon on one of {PAWN_labelShort}'s control groups and hover over the different work orders. The maximum number of control groups can be increased with apparel and implants.\n\n(*SectionTitle)About threat calling:(/SectionTitle) Mechanitors can signal ancient leader mechs to attack in order to obtain rare items from them. You must do this to improve your mechanitor past certain limits, but beware the danger. -->
+  <LetterMechlinkInstalled>{PAWN_gender ? قام : قامت} {PAWN_labelShort} بتركيب وصلة الميكانيتور! {PAWN_gender ? أصبح : أصبحت} {PAWN_pronoun} الآن ميكانيتوراً {PAWN_gender ? ويمكنه : ويمكنها} إنشاء الميكانويدات والتحكم بها.\n\nابحث في تقنية الميكانويد الأساسية للبدء.\n\n(*SectionTitle)إنشاء الميكانويدات:(/SectionTitle) يمكن للميكانيتور إنشاء الميكانويدات في مبنى إنتاج يُسمى حاضنة الميكانويدات.\n\n(*SectionTitle)حول عرض النطاق:(/SectionTitle) يستطيع الميكانيتور التحكم بعدد من الميكانويدات بقدر ما يسمح به إجمالي عرض النطاق {PAWN_gender ? لديه : لديها}. اختر {PAWN_labelShort} وانظر إلى مؤشر 'عرض النطاق' لديـ{PAWN_possessive} لتعرف مقدار عرض النطاق الذي {PAWN_gender ? يستخدمه : تستخدمه} {PAWN_pronoun} حالياً ومقدار ما {PAWN_gender ? يملكه : تملكه} {PAWN_pronoun} منه. يمكن زيادة عرض النطاق بارتداء بعض الملابس وببناء عقد النطاق.\n\n(*SectionTitle)حول مجموعات التحكم:(/SectionTitle) يتحكم الميكانيتور بالميكانويدات في مجموعات. يمكن ضبط كل مجموعة على أحد هذه الأوضاع:\n\n- عمل\n- مرافقة\n- إعادة شحن\n- شحن ذاتي خامل\n\nلمعرفة وظيفة كل وضع، اختر أيقونة وضع العمل في إحدى مجموعات التحكم الخاصة بـ{PAWN_labelShort}، ثم مرّر المؤشر فوق أوامر العمل المختلفة. يمكن زيادة الحد الأقصى لعدد مجموعات التحكم بالملابس والزرعات.\n\n(*SectionTitle)حول استدعاء التهديد:(/SectionTitle) يستطيع الميكانيتور إرسال إشارة إلى ميكانويدات قائدة قديمة لتهاجمه، بغية الحصول على عناصر نادرة منها. وعليك فعل ذلك لتطوير ميكانيتورك إلى ما بعد حدود معينة، لكن احذر الخطر.</LetterMechlinkInstalled>
+
+  <!-- EN: This happened because of -->
+  <MentalStateReason_Gene>حدث هذا بسبب</MentalStateReason_Gene>
+
+  <!-- EN: {0} summoned -->
+  <LetterLabelBossgroupSummoned>تم استدعاء {0}</LetterLabelBossgroupSummoned>
+  <!-- EN: Attracted by your mech-band signals, an ultra-heavy mech from {0} will arrive soon. Be prepared. -->
+  <LetterBossgroupSummoned>انجذب ميكانويد بالغ الثقل من {0} إلى إشارات نطاق الميكانويدات لديك، وسيصل قريباً. كن مستعداً.</LetterBossgroupSummoned>
+
+  <!-- EN: {0} arrived -->
+  <LetterLabelBossgroupArrived>وصل {0}</LetterLabelBossgroupArrived>
+  <!-- EN: An ultra-heavy mech from {0} has come to eradicate you, along with escorts.\n\n{1}\n\nThe assault group is composed of the following {3}:\n\n{4}\n\nThey will prepare for a while before attacking. -->
+  <LetterBossgroupArrived>جاء ميكانويد بالغ الثقل من {0} ليبيدك مع مرافقيه.\n\n{1}\n\nتتألف مجموعة الهجوم من الـ{3} التالية:\n\n{4}\n\nسيستعدون لبرهة قبل الهجوم.</LetterBossgroupArrived>
+
+  <!-- EN: Summon {LEADER_label} available -->
+  <LetterLabelCommsConsoleSpawned>استدعاء {LEADER_label} متاح</LetterLabelCommsConsoleSpawned>
+  <!-- EN: A mechanitor can use the {PARENT_label} to summon a dangerous and hostile {LEADER_label} mechanoid. Be prepared, {LEADER_label} mechanoids are extremely powerful.\n\nIf you defeat the {LEADER_label}, it will drop the following items:\n\n{REWARDSLIST} -->
+  <LetterCommsConsoleSpawned>يمكن للميكانيتور استخدام {PARENT_label} لاستدعاء ميكانويد {LEADER_label} خطير ومعادٍ. كن مستعداً، فميكانويدات {LEADER_label} بالغة القوة.\n\nإذا هزمت {LEADER_label}، فسيخلّف العناصر التالية:\n\n{REWARDSLIST}</LetterCommsConsoleSpawned>
+
+  <!-- EN: Summon {LEADER_label} possible -->
+  <LetterLabelBossgroupCallerUnlocked>استدعاء {LEADER_label} ممكن</LetterLabelBossgroupCallerUnlocked>
+  <!-- EN: You can now build a {PARENT_label} which a mechanitor can use to summon a {LEADER_label}. If you defeat the {LEADER_label}, it will drop the following items:\n\n{REWARDSLIST} -->
+  <LetterBossgroupCallerUnlocked>يمكنك الآن بناء {PARENT_label} ليستخدمه الميكانيتور في استدعاء {LEADER_label}. إذا هزمت {LEADER_label}، فسيخلّف العناصر التالية:\n\n{REWARDSLIST}</LetterBossgroupCallerUnlocked>
+
+  <!-- EN: {PAWN_nameDef}'s mechlink available -->
+  <LetterLabelMechanitorCasketOpened>وصلة الميكانيتور الخاصة بـ{PAWN_nameDef} متاحة</LetterLabelMechanitorCasketOpened>
+  <!-- EN: You have found the corpse of an ancient mechanitor!\n\nExtract {PAWN_possessive} mechlink by selecting a colonist and right-clicking the corpse. -->
+  <LetterMechanitorCasketOpened>عثرت على جثة ميكانيتور عتيق!\n\nاستخرج وصلة الميكانيتور الخاصة بـ{PAWN_possessive} باختيار مستعمر والنقر بزر الماوس الأيمن على الجثة.</LetterMechanitorCasketOpened>
+  <!-- EN: Mechanitor casket found -->
+  <LetterLabelMechanitorCasketFound>عُثر على تابوت ميكانيتور</LetterLabelMechanitorCasketFound>
+  <!-- EN: You have discovered a mechanitor's cryptosleep casket!\n\nOpen it to find them inside. -->
+  <LetterMechanitorCasketFound>اكتشفت تابوت سبات تجميدي يحتوي على ميكانيتور!\n\nافتحه لتجده في الداخل.</LetterMechanitorCasketFound>
+  
+  <!-- Pawns lost because map closed (including mechs) -->
+  <!-- EN: Your caravan has been lost. The following people, animals and mechanoids have been lost with it -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Caravan>فُقدت قافلتك، وفُقد معها الأشخاص والحيوانات والميكانويدات التالية</LetterPawnsLostIncMechsBecauseMapClosed_Caravan>
+  <!-- EN: The following people, animals and mechanoids have been abandoned -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Home>تم التخلي عن الأشخاص والحيوانات والميكانويدات التالية</LetterPawnsLostIncMechsBecauseMapClosed_Home>
+  
+
+  <!-- Children -->
+  <!-- EN: {0_nameDef} became a child -->
+  <LetterLabelBecameChild>{0_gender ? أصبح : أصبحت} {0_nameDef} {0_gender ? طفلاً : طفلة}</LetterLabelBecameChild>
+  <!-- EN: {0_nameDef} became an adult -->
+  <LetterLabelBecameAdult>{0_gender ? أصبح : أصبحت} {0_nameDef} {0_gender ? بالغاً : بالغة}</LetterLabelBecameAdult>
+  <!-- EN: Baby {0_nameDef} has grown up and become a child! {0_pronoun} is now old enough to do the following work: -->
+  <LetterBecameChild>{0_gender ? كبر : كبرت} {0_gender ? الرضيع : الرضيعة} {0_nameDef} {0_gender ? وأصبح : وأصبحت} {0_gender ? طفلاً : طفلة}! {0_gender ? أصبح : أصبحت} {0_pronoun} الآن بعمر يؤهله للقيام بالأعمال التالية:</LetterBecameChild>
+  <!-- EN: Children can do various types of work. As they get older, they become able to do more work types.\n\nThey also do various child-specific recreational activities.\n\nChildren need to wear special child-sized apparel. -->
+  <LetterBecameChildChanges>يمكن للأطفال القيام بأنواع مختلفة من العمل. ومع تقدمهم في العمر، تزيد أنواع العمل المتاحة لهم.\n\nكما يمارسون أنشطة ترفيهية خاصة بالأطفال.\n\nيحتاج الأطفال إلى ارتداء ملابس خاصة بمقاس الأطفال.</LetterBecameChildChanges>
+  <!-- EN: By tradition {0_nameDef}, {0_parentage}, is a {0_legalStatus}, but exceptions can be made....  Should {0_nameDef} remain a {0_legalStatus}? -->
+  <LetterChildLegalStatus>بموجب التقاليد، {0_nameDef}، {0_parentage}، {0_gender ? يُعتبر : تُعتبر} {0_legalStatus}، لكن يمكن إجراء استثناءات.... هل {0_gender ? يبقى : تبقى} {0_nameDef} {0_legalStatus}؟</LetterChildLegalStatus>
+  <!-- EN: {0_labelShort} has decided to become a follower of the ideoligion {1_name}. -->
+  <LetterChildFollowIdeo>{0_gender ? قرر : قررت} {0_labelShort} أن {0_gender ? يصبح : تصبح} {0_gender ? تابعاً : تابعة} لعقيدة {1_name}.</LetterChildFollowIdeo>
+  <!-- EN: {0_nameDef}'s slave status has already changed since {0_possessive} birthday. -->
+  <CannotChangeChildStatusReason>تغيرت حالة العبودية لدى {0_nameDef} بالفعل منذ عيد ميلاد{0_possessive}.</CannotChangeChildStatusReason>
+  <!-- EN: enslave -->
+  <Enslave>استعباد</Enslave>
+  <!-- EN: emancipate -->
+  <Emancipate>تحرير</Emancipate>
+  <!-- EN: remain {0} -->
+  <RemainX>يبقى {0}</RemainX>
+  <!-- EN: {BABY_nameDef} adopted -->
+  <LetterLabelAdopted>تم تبني {BABY_nameDef}</LetterLabelAdopted>
+  <!-- EN: {BABY_nameDef}, a baby, has been adopted by your colony. You may want to assign colonists to the 'childcare' work type to take care of {BABY_objective}. -->
+  <LetterTextAdopted>تبنّت مستعمرتك الرضيع {BABY_nameDef}. قد ترغب في تكليف مستعمرين بنوع عمل 'رعاية الأطفال' للاعتناء بـ{BABY_objective}.</LetterTextAdopted>
+
+  <!-- EN: {0_nameDef}'s baby prep -->
+  <LetterLabelThirdTrimester>الاستعداد لرضيع {0_nameDef}</LetterLabelThirdTrimester>
+  <!-- EN: {0_nameDef} is due to give birth in less than 6 days. You can prepare for the baby:\n\n- Build a birth room with a clean floor and good bed.\n- Get a skilled doctor ready.\n- In the work tab, assign at least one person to childcare\n- Prepare a food source for the baby. {0_nameDef} can breastfeed the baby, or you can feed them baby food, milk, or insect jelly.\n- Build a crib. High quality cribs will make a baby happy.\n\nYou can make baby food at a stove or campfire. -->
+  <LetterTextThirdTrimester>من المقرر أن تلد {0_nameDef} خلال أقل من 6 أيام. يمكنك الاستعداد للرضيع:\n\n- بناء غرفة ولادة بأرضية نظيفة وسرير جيد.\n- تجهيز طبيب ماهر.\n- في تبويب العمل، تكليف شخص واحد على الأقل برعاية الأطفال.\n- تجهيز مصدر غذاء للرضيع. يمكن لـ{0_nameDef} إرضاعه طبيعياً، أو يمكنك إطعامه طعام الرضّع أو الحليب أو هلام الحشرات.\n- بناء مهد. المهود عالية الجودة تُسعد الرضيع.\n\nيمكنك صنع طعام الرضّع على الموقد أو نار المخيم.</LetterTextThirdTrimester>
+
+  <!-- EN: {0} vat birth -->
+  <LetterVatBirth>ولادة {0} من الحوض</LetterVatBirth>
+  <!-- EN: The embryo of {0_nameDef} and {1_nameDef} has finished gestating in a growth vat and has become a healthy baby! -->
+  <LetterVatHealthyBaby>أتم جنين {0_nameDef} و {1_nameDef} فترة الحمل في حوض النمو وأصبح رضيعاً سليماً!</LetterVatHealthyBaby>
+  <!-- EN: An embryo has finished gestating in a growth vat and become a healthy baby! -->
+  <LetterVatHealthyBabyNoParents>أتم جنين فترة الحمل في حوض النمو وأصبح رضيعاً سليماً!</LetterVatHealthyBabyNoParents>
+  <!-- EN: The embryo of {0_nameDef} and {1_nameDef} has finished gestating in a growth vat and has become a baby. Unfortunately, the baby is sick. -->
+  <LetterVatInfantIllness>أتم جنين {0_nameDef} و {1_nameDef} فترة الحمل في حوض النمو وأصبح رضيعاً. للأسف، الرضيع مريض.</LetterVatInfantIllness>
+  <!-- EN: An embryo has finished gestating in a growth vat and has become a baby. Unfortunately, the baby is sick. -->
+  <LetterVatInfantIllnessNoParents>أتم جنين فترة الحمل في حوض النمو وأصبح رضيعاً. للأسف، الرضيع مريض.</LetterVatInfantIllnessNoParents>
+  <!-- EN: The baby formed in a growth vat from the embryo of {0_nameDef} and {1_nameDef} was stillborn. -->
+  <LetterVatStillborn>الرضيع الذي تكوّن في حوض النمو من جنين {0_nameDef} و {1_nameDef} وُلد ميتاً.</LetterVatStillborn>
+  <!-- EN: The baby formed in a growth vat was stillborn. -->
+  <LetterVatSillbornNoParents>الرضيع الذي تكوّن في حوض النمو وُلد ميتاً.</LetterVatSillbornNoParents>
+  <!-- EN: {0_labelShort} in labor! -->
+  <LetterColonistPregnancyLaborLabel>{0_labelShort} في المخاض!</LetterColonistPregnancyLaborLabel>
+  <!-- EN: {0_labelShort} is about to give birth! She's going to have contractions for a few hours before delivering a baby. The labor may go through several stages of different levels of difficulty and danger.\n\nTo improve the baby's chances, gather a doctor and others to help with the birth. Select {0_labelShort} and press 'Gather for birth' to start the procedure. -->
+  <LetterColonistPregnancyLabor>{0_labelShort} على وشك الولادة! ستعاني من انقباضات لبضع ساعات قبل أن تضع الرضيع. قد تمر الولادة بعدة مراحل متفاوتة الصعوبة والخطورة.\n\nلتحسين فرص الرضيع، اجمع طبيباً وآخرين للمساعدة في الولادة. اختر {0_labelShort} واضغط 'تجمع للولادة' لبدء الإجراء.</LetterColonistPregnancyLabor>
+  <!-- EN: {0_labelShort} has died due to complications after giving birth. -->
+  <LetterPartColonistDiedAfterChildbirth>توفيت {0_labelShort} بسبب مضاعفات ما بعد الولادة.</LetterPartColonistDiedAfterChildbirth>
+  <!-- EN: The baby was created from in vitro fertilization and has the genetic makeup of {0_labelShort} and {1_labelShort}. -->
+  <LetterPartSurrogacy>تكوّن الرضيع بالتلقيح الاصطناعي ويحمل التركيبة الوراثية لـ{0_labelShort} و {1_labelShort}.</LetterPartSurrogacy>
+  <!-- EN: The baby shows signs of genetic abnormalities due to inbreeding. -->
+  <InbredBabyBorn>تظهر على الرضيع علامات تشوهات وراثية بسبب التزاوج بين الأقارب.</InbredBabyBorn>
+
+  <!-- EN: {0_nameDef} has already been named. -->
+  <BabyAlreadyNamed>تمت تسمية {0_nameDef} بالفعل.</BabyAlreadyNamed>
+  <!-- EN: name baby -->
+  <NameBaby>تسمية الرضيع</NameBaby>
+  <!-- EN: immediately -->
+  <Immediately>فوراً</Immediately>
+  <!-- EN: within -->
+  <Within>خلال</Within>
+  <!-- EN: The baby has been given the temporary name {0_nameFull}. -->
+  <LetterPartTempBabyName>أُعطي الرضيع الاسم المؤقت {0_nameFull}.</LetterPartTempBabyName>
+  <!-- EN: You can change it until {0} after birth. -->
+  <LetterPartLiveBirthNameDeadline>يمكنك تغييره حتى {0} بعد الولادة.</LetterPartLiveBirthNameDeadline>
+  <!-- EN: Would you like to give the baby another name? -->
+  <LetterPartStillbirthNameDeadline>هل ترغب في إعطاء الرضيع اسماً آخر؟</LetterPartStillbirthNameDeadline>
+  <!-- EN: The baby was given the temporary name {0_nameFull}. You can change it as long as the baby is less than {1} old. -->
+  <LetterPartNameBabyAdopt>أُعطي الرضيع الاسم المؤقت {0_nameFull}. يمكنك تغييره ما دام عمر الرضيع أقل من {1}.</LetterPartNameBabyAdopt>
+
+  <!-- EN: Growth moment for {PAWNNAME} -->
+  <BirthdayGrowthMoment>مرحلة نمو لـ{PAWNNAME}</BirthdayGrowthMoment>
+  <!-- EN: {0_nameFull} has reached the biological age of {1} and has experienced a growth moment! -->
+  <BirthdayBiologicalGrowthMoment>{0_gender ? بلغ : بلغت} {0_nameFull} العمر البيولوجي {1} {0_gender ? ومرّ : ومرّت} بمرحلة نمو!</BirthdayBiologicalGrowthMoment>
+  <!-- EN: {0_nameDef} is now old enough to do the following work -->
+  <BirthdayBiologicalAgeWorkTypes>{0_gender ? أصبح : أصبحت} {0_nameDef} الآن بعمر يؤهله للقيام بالأعمال التالية</BirthdayBiologicalAgeWorkTypes>
+  <!-- EN: Choose 1 skill for {0_nameDef} to increase {0_possessive} passion for -->
+  <BirthdayPickPassion>اختر مهارة واحدة لـ{0_nameDef} لزيادة شغفـ{0_possessive} بها</BirthdayPickPassion>
+  <!-- EN: Choose {1} skills for {0_nameDef} to increase {0_possessive} passion for -->
+  <BirthdayPickPassions>اختر {1} من المهارات لـ{0_nameDef} لزيادة شغفـ{0_possessive} بها</BirthdayPickPassions>
+  <!-- EN: Choose a trait for {0_nameDef} to gain -->
+  <BirthdayPickTrait>اختر سمة {0_gender ? ليكتسبها : لتكتسبها} {0_nameDef}</BirthdayPickTrait>
+  <!-- EN: When this growth moment happened, {0_nameDef} was at growth tier {1}. Children at higher growth tiers get more trait and passion options to choose from, and more passions overall. Satisfying the learning need helps the child gain growth tiers faster. Growth tiers are reset after each growth moment. -->
+  <BirthdayGrowthTier>عند حدوث مرحلة النمو هذه، {0_gender ? كان : كانت} {0_nameDef} في مستوى النمو {1}. يحصل الأطفال في مستويات النمو الأعلى على خيارات أكثر من السمات والشغف، وعلى عدد أكبر من الشغف إجمالاً. ويساعد إشباع حاجة التعلم الطفل على بلوغ مستويات النمو بوتيرة أسرع. وتُعاد مستويات النمو إلى الصفر بعد كل مرحلة نمو.</BirthdayGrowthTier>
+  <!-- EN: Open this letter to choose how {0_nameDef} will grow. -->
+  <BirthdayChooseHowPawnWillGrow>افتح هذه الرسالة لاختيار كيفية نمو {0_nameDef}.</BirthdayChooseHowPawnWillGrow>
+
+  <!-- EN: Passion was increased for {0}. -->
+  <BirthdayPassionArchive>زاد الشغف بـ{0}.</BirthdayPassionArchive>
+  <!-- EN: The trait {0} was gained. -->
+  <BirthdayTraitArchive>اكتُسبت سمة {0}.</BirthdayTraitArchive>
+  <!-- EN: No trait -->
+  <BirthdayNoTraitChoice>بدون سمة</BirthdayNoTraitChoice>
+  <!-- EN: {0} does not gain a trait. -->
+  <BirthdayNoTraitChoiceTooltip>{0} لا يكتسب أي سمة.</BirthdayNoTraitChoiceTooltip>
+
+  <!-- EN: Make choices to close -->
+  <BirthdayMakeChoices>اتخذ خياراتك للإغلاق</BirthdayMakeChoices>
+  <!-- EN: {0} has gained the nickname {1}. -->
+  <BirthdayNickname>اكتسب {0} اللقب {1}.</BirthdayNickname>
+  <!-- EN: Select a trait. -->
+  <SelectATrait>اختر سمة.</SelectATrait>
+  <!-- EN: Select a passion. -->
+  <SelectPassionSingular>اختر شغفاً.</SelectPassionSingular>
+  <!-- EN: Select {0} passions. -->
+  <SelectPassionsPlural>اختر {0} من الشغف.</SelectPassionsPlural>
+  <!-- EN: Later -->
+  <Later>لاحقاً</Later>
+  
+  <!-- EN: Mechlink available -->
+  <LetterLabelMechlinkAvailable>وصلة الميكانيتور متاحة</LetterLabelMechlinkAvailable>
+  <!-- EN: An opportunity to acquire the unique mechlink implant has become available via the quest '{0}'.\n\nInstalling a mechlink will turn a colonist into a mechanitor. Mechanitors can create, control, and manipulate mechanoids for use in work and in combat. -->
+  <LetterMechlinkAvailable>أصبحت فرصة الحصول على زرعة وصلة الميكانيتور الفريدة متاحة عبر المهمة '{0}'.\n\nتركيب وصلة الميكانيتور يحول المستعمر إلى ميكانيتور. يستطيع الميكانيتور إنشاء الميكانويدات والتحكم بها وتوجيهها لاستخدامها في العمل والقتال.</LetterMechlinkAvailable>
+
+  <!-- Genes -->
+  <!-- EN: Xenogerm implantation ordered -->
+  <LetterLabelXenogermOrderedImplanted>طُلب زرع زينوجرم</LetterLabelXenogermOrderedImplanted>
+  <!-- EN: You have ordered a xenogerm be implanted in {PAWN_nameDef}. This procedure requires a medical bed and {MEDICINENEEDED} medicine.{BEDINFO}{MEDICINEINFO}\n\nYou can cancel this procedure by going to {PAWN_nameDef}'s health -> operations tab. -->
+  <LetterXenogermOrderedImplanted>أمرت بزرع زينوجرم في {PAWN_nameDef}. يتطلب هذا الإجراء سريراً طبياً و {MEDICINENEEDED} دواء.{BEDINFO}{MEDICINEINFO}\n\nيمكنك إلغاء هذا الإجراء بالذهاب إلى تبويب صحة {PAWN_nameDef} -> العمليات.</LetterXenogermOrderedImplanted>
+  <!-- EN: \n\nYou do not have any medical beds available for {PAWN_nameDef}. Consider marking a bed as medical. -->
+  <XenogermOrderedImplantedBedNeeded>\n\nليس لديك أي سرير طبي متاح لـ{PAWN_nameDef}. فكّر في تحديد أحد الأسرّة كسرير طبي.</XenogermOrderedImplantedBedNeeded>
+  <!-- EN: \n\nYou do not have enough medicine to implant the xenogerm. Implanting cannot begin until you get {MEDICINENEEDED} medicine. -->
+  <XenogermOrderedImplantedMedicineNeeded>\n\nليس لديك دواء كافٍ لزرع الزينوجرم. لا يمكن بدء الزرع حتى تحصل على {MEDICINENEEDED} دواء.</XenogermOrderedImplantedMedicineNeeded>
+  <!-- EN: Involuntary deathrest -->
+  <LetterLabelInvoluntaryDeathrest>سبات الموت لا إرادي</LetterLabelInvoluntaryDeathrest>
+  <!-- EN: Regeneration coma -->
+  <LetterLabelRegenerationComa>غيبوبة التجدد</LetterLabelRegenerationComa>
+  <!-- EN: {PAWN_nameDef}'s deathless gene has prevented {PAWN_objective} from dying. {HEDIFFINFO} -->
+  <LetterTextInvoluntaryDeathrestOrComa>مورثة الخلود لدى {PAWN_nameDef} منعتـ{PAWN_objective} من الموت. {HEDIFFINFO}</LetterTextInvoluntaryDeathrestOrComa>
+  <!-- EN: Instead, {PAWN_pronoun} has fallen into a deathrest. -->
+  <LetterTextDeathrest>بدلاً من ذلك، {PAWN_gender ? دخل : دخلت} {PAWN_pronoun} في سبات الموت.</LetterTextDeathrest>
+  <!-- EN: Instead, {PAWN_pronoun} has fallen into a regeneration coma. -->
+  <LetterTextRegenerationComa>بدلاً من ذلك، {PAWN_gender ? دخل : دخلت} {PAWN_pronoun} في غيبوبة التجدد.</LetterTextRegenerationComa>
+  <!-- EN: Due to the neural shock of traumatic deathrest, {PAWN_nameDef} has lost {XPLOSS} XP in {PAWN_possessive} {SKILL} skill. -->
+  <DeathrestLostSkill>نتيجة الصدمة العصبية لسبات الموت الرضّي، {PAWN_gender ? فقد : فقدت} {PAWN_nameDef} {XPLOSS} نقطة خبرة في مهارة {SKILL} لديـ{PAWN_possessive}.</DeathrestLostSkill>
+  <!-- EN: Lethal damage taken. -->
+  <DeathrestLethalDamage>تلقى ضرراً مميتاً.</DeathrestLethalDamage>
+
+  <!-- EN: Xenogerm implantation -->
+  <LetterLabelSanguophageWaitingToReimplant>زرع الزينوجرم</LetterLabelSanguophageWaitingToReimplant>
+  <!-- EN: As thanks for allowing {PAWN_objective} and {PAWN_possessive} fellow sanguophages meet here, {PAWN_nameDef} is willing to share a copy of {PAWN_possessive} xenogerm with one of your colonists. This will turn your colonist into a sanguophage.\n\nTo accept, select a colonist and right click on {PAWN_nameDef}.\n\nIf no colonists have claimed the reward in {DURATION}, the sanguophages will leave. -->
+  <LetterTextSanguophageWaitingToReimplant>امتناناً لسماحك لـ{PAWN_objective} ولرفاقـ{PAWN_possessive} من السانغوفاج بالالتقاء هنا، {PAWN_nameDef} {PAWN_gender ? مستعد : مستعدة} لمشاركة نسخة من زينوجرمـ{PAWN_possessive} مع أحد مستعمريك. سيحوّل هذا مستعمرك إلى سانغوفاج.\n\nللقبول، اختر مستعمراً وانقر بزر الماوس الأيمن على {PAWN_nameDef}.\n\nإذا لم يطالب أي مستعمر بالمكافأة خلال {DURATION}، فسيغادر السانغوفاج.</LetterTextSanguophageWaitingToReimplant>
+
+  <!-- EN: Genes reimplanted -->
+  <LetterLabelGenesImplanted>أُعيد زرع المورثات</LetterLabelGenesImplanted>
+  <!-- EN: {CASTER_nameDef} has implanted a copy of {CASTER_possessive} xenogerm into {TARGET_nameDef}, passing all xenogenes onto {TARGET_objective}.\n\n{TARGET_nameDef} will be in a xenogermination coma for the next {COMADURATION} while {TARGET_possessive} body adjusts to the changes.\n\n{CASTER_nameDef} will suffer from gene loss shock for the next {SHOCKDURATION}. {CASTER_possessive} genes will also need to regrow. This process takes time. If {CASTER_nameDef} implants {CASTER_possessive} xenogerm again before {CASTER_possessive} genes have regrown, {CASTER_pronoun} will die. -->
+  <LetterTextGenesImplanted>{CASTER_gender ? زرع : زرعت} {CASTER_nameDef} نسخة من زينوجرمـ{CASTER_possessive} في {TARGET_nameDef}، {CASTER_gender ? ناقلاً : ناقلة} كل المورثات الدخيلة إليـ{TARGET_objective}.\n\n{TARGET_gender ? سيبقى : ستبقى} {TARGET_nameDef} في غيبوبة إنبات الزينوجرم لمدة {COMADURATION} من الآن بينما يتكيف جسمـ{TARGET_possessive} مع التغييرات.\n\n{CASTER_gender ? سيعاني : ستعاني} {CASTER_nameDef} من صدمة فقدان المورثات لمدة {SHOCKDURATION} من الآن. كما ستحتاج مورثاتـ{CASTER_possessive} إلى إعادة النمو، وتستغرق هذه العملية وقتاً. وإذا {CASTER_gender ? زرع : زرعت} {CASTER_nameDef} زينوجرمـ{CASTER_possessive} مرة أخرى قبل أن تعاود مورثاتـ{CASTER_possessive} النمو، {CASTER_gender ? فسيموت : فستموت} {CASTER_pronoun}.</LetterTextGenesImplanted>
+  
+  <!-- EN: A baby named {PAWN_nameDef} from {PAWN_factionName} is crashing in a transport pod nearby.\n\nYou may choose to adopt {PAWN_objective} with the 'adopt' command or ignore {PAWN_objective}. -->
+  <RefugeePodCrashBaby>رضيع يدعى {PAWN_nameDef} من {PAWN_factionName} يتحطم بكبسولة نقل قريبة.\n\nيمكنك اختيار تبنيـ{PAWN_objective} بأمر 'تبنَّ' أو تجاهلـ{PAWN_objective}.</RefugeePodCrashBaby>
+  <!-- EN: The body of {PAWN_nameDef}'s deceased parent is contained within the transport pod as well. -->
+  <RefugeePodCrashBabyHasParent>جثة أحد والدي {PAWN_nameDef} المتوفى موجودة أيضاً في كبسولة النقل.</RefugeePodCrashBabyHasParent>
+
+  <!-- EN: Instinctively seeking a mate, {BONDPAWN_nameDef} has formed a psychically-bonded romantic relationship with {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} will benefit psychologically from the connection to {BONDPAWN_nameDef}, but if they are separated onto different world tiles, both will suffer from psychic stress. If one dies, the other will be driven to madness. -->
+  <LetterPsychicBondCreated>بدافع غريزي للبحث عن شريك، {BONDPAWN_gender ? أقام : أقامت} {BONDPAWN_nameDef} علاقة عاطفية مع {OTHERPAWN_nameDef} تربطهما رابطة نفسية. {OTHERPAWN_gender ? سيستفيد : ستستفيد} {OTHERPAWN_nameDef} نفسياً من الارتباط بـ{BONDPAWN_nameDef}، لكن إذا انفصلا إلى خلايا عالم مختلفة، فسيعاني كلاهما من إجهاد نفسي. وإذا مات أحدهما، فسيُدفع الآخر إلى الجنون.</LetterPsychicBondCreated>
+
+  <!-- EN: Psychic bond -->
+  <LetterPsychicBondCreatedLovinLabel>رابطة نفسية</LetterPsychicBondCreatedLovinLabel>
+  <!-- EN: {BONDPAWN_nameDef} has formed a psychically-bonded romantic relationship with {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} will benefit psychologically from the connection to {BONDPAWN_nameDef}, but if they are separated onto different world tiles, both will suffer from psychic stress. If one dies, the other will be driven to madness. -->
+  <LetterPsychicBondCreatedLovinText>{BONDPAWN_gender ? أقام : أقامت} {BONDPAWN_nameDef} علاقة عاطفية مع {OTHERPAWN_nameDef} تربطهما رابطة نفسية. {OTHERPAWN_gender ? سيستفيد : ستستفيد} {OTHERPAWN_nameDef} نفسياً من الارتباط بـ{BONDPAWN_nameDef}، لكن إذا انفصلا إلى خلايا عالم مختلفة، فسيعاني كلاهما من إجهاد نفسي. وإذا مات أحدهما، فسيُدفع الآخر إلى الجنون.</LetterPsychicBondCreatedLovinText>
+
+</LanguageData>

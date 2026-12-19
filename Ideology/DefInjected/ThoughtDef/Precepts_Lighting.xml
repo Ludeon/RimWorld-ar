@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_OutdoorBlindingLight. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: blinding light -->
+  <Darklight_Preferred_BlindingLight.stages.blinding_light.label>ضوء مبهر</Darklight_Preferred_BlindingLight.stages.blinding_light.label>
+  <!-- EN: I cannot stand this terrible light. My senses are overwhelmed! -->
+  <Darklight_Preferred_BlindingLight.stages.blinding_light.description>لا أستطيع تحمل هذا الضوء الفظيع. حواسي غارقة!</Darklight_Preferred_BlindingLight.stages.blinding_light.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Darklight. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: darklight -->
+  <Darklight_Preferred_Darklight.stages.darklight.label>ضوء داكن</Darklight_Preferred_Darklight.stages.darklight.label>
+  <!-- EN: This dim light is perfect. I feel focused and energized. -->
+  <Darklight_Preferred_Darklight.stages.darklight.description>هذا الضوء الخافت مثالي. أشعر بالتركيز والنشاط.</Darklight_Preferred_Darklight.stages.darklight.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_IndoorLight. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: indoor light -->
+  <Darklight_Preferred_IndoorLight.stages.indoor_light.label>ضوء داخلي</Darklight_Preferred_IndoorLight.stages.indoor_light.label>
+  <!-- EN: This indoor light is too bright. I would prefer something dimmer. -->
+  <Darklight_Preferred_IndoorLight.stages.indoor_light.description>هذا الضوء الداخلي ساطع جداً. أفضل شيئاً أكثر خفوتاً.</Darklight_Preferred_IndoorLight.stages.indoor_light.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Eclipse. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: beautiful eclipse -->
+  <Eclipse_Beautiful.stages.beautiful_eclipse.label>كسوف جميل</Eclipse_Beautiful.stages.beautiful_eclipse.label>
+  <!-- EN: I have a moment's respite from the blinding sunlight. -->
+  <Eclipse_Beautiful.stages.beautiful_eclipse.description>لدي لحظة راحة من ضوء الشمس المبهر.</Eclipse_Beautiful.stages.beautiful_eclipse.description>
+  
+</LanguageData>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood behind bars. Following an unsuccessful escape attempt, [PAWN_pronoun] was pressed into the military. -->
+  <Delinquent13.description>{PAWN_gender ? قضى : قضت} [PAWN_nameDef] معظم طفولتـ[PAWN_possessive] خلف القضبان. بعد محاولة هروب فاشلة، {PAWN_gender ? أُجبر : أُجبرت} [PAWN_pronoun] على الانضمام إلى الجيش.</Delinquent13.description>
+  <!-- EN: delinquent -->
+  <Delinquent13.title>جانح</Delinquent13.title>
+  <Delinquent13.titleFemale>جانحة</Delinquent13.titleFemale>
+  <!-- EN: delinquent -->
+  <Delinquent13.titleShort>جانح</Delinquent13.titleShort>
+  <Delinquent13.titleShortFemale>جانحة</Delinquent13.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] had a knack for machinery. [PAWN_pronoun] supplemented [PAWN_possessive] family's income by repairing and modifying black market weapons. -->
+  <Machinist56.description>{PAWN_gender ? كان : كانت} [PAWN_nameDef] {PAWN_gender ? بارعاً : بارعة} في الآلات. {PAWN_gender ? دعم : دعمت} [PAWN_pronoun] دخل عائلتـ[PAWN_possessive] بإصلاح وتعديل أسلحة السوق السوداء.</Machinist56.description>
+  <!-- EN: machinist -->
+  <Machinist56.title>ميكانيكي</Machinist56.title>
+  <Machinist56.titleFemale>ميكانيكية</Machinist56.titleFemale>
+  <!-- EN: machinist -->
+  <Machinist56.titleShort>ميكانيكي</Machinist56.titleShort>
+  <Machinist56.titleShortFemale>ميكانيكية</Machinist56.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was levied from [PAWN_possessive] family at a young age to become a soldier. [PAWN_pronoun] lived in barracks with other military kids, learning about duty, weapons, pain, and victory.\n\nThe trainers sometimes let the kids escape the base to enjoy the wider world. They wanted soldiers who can think independently. -->
+  <MilitaryCadet46.description>{PAWN_gender ? جُند : جُندت} [PAWN_nameDef] من عائلتـ[PAWN_possessive] في سن مبكرة {PAWN_gender ? ليصبح جندياً : لتصبح جندية}. {PAWN_gender ? عاش : عاشت} [PAWN_pronoun] في ثكنات مع أطفال عسكريين آخرين، يتعلمون عن الواجب والأسلحة والألم والنصر.\n\nكان المدربون يسمحون أحياناً للأطفال بالهروب من القاعدة للاستمتاع بالعالم الأوسع. لقد أرادوا جنوداً يمكنهم التفكير باستقلالية.</MilitaryCadet46.description>
+  <!-- EN: military cadet -->
+  <MilitaryCadet46.title>تلميذ عسكري</MilitaryCadet46.title>
+  <MilitaryCadet46.titleFemale>تلميذة عسكرية</MilitaryCadet46.titleFemale>
+  <!-- EN: cadet -->
+  <MilitaryCadet46.titleShort>تلميذ عسكري</MilitaryCadet46.titleShort>
+  <MilitaryCadet46.titleShortFemale>تلميذة عسكرية</MilitaryCadet46.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was kidnapped by a rival family and held for ransom. To pass the time in captivity, [PAWN_pronoun] read books and practiced martial arts. [PAWN_nameDef] had few opportunities to develop [PAWN_possessive] social skills. -->
+  <PoliticalCaptive7.description>{PAWN_gender ? اختُطف : اختُطفت} [PAWN_nameDef] من قبل عائلة منافسة {PAWN_gender ? واحتُجز : واحتُجزت} للحصول على فدية. لتمضية الوقت في الأسر، {PAWN_gender ? قرأ : قرأت} [PAWN_pronoun] الكتب {PAWN_gender ? ومارس : ومارست} فنون الدفاع عن النفس. كانت فرص [PAWN_nameDef] قليلة لتطوير مهاراتـ[PAWN_possessive] الاجتماعية.</PoliticalCaptive7.description>
+  <!-- EN: political captive -->
+  <PoliticalCaptive7.title>أسير سياسي</PoliticalCaptive7.title>
+  <PoliticalCaptive7.titleFemale>أسيرة سياسية</PoliticalCaptive7.titleFemale>
+  <!-- EN: captive -->
+  <PoliticalCaptive7.titleShort>أسير سياسي</PoliticalCaptive7.titleShort>
+  <PoliticalCaptive7.titleShortFemale>أسيرة سياسية</PoliticalCaptive7.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] came from a wealthy and influential bloodline. [PAWN_possessive] expensive education included lessons on dueling, leadership, and military strategy. -->
+  <RichKid61.description>{PAWN_gender ? ينحدر : تنحدر} [PAWN_nameDef] من سلالة ثرية وذات نفوذ. تعليمـ[PAWN_possessive] الباهظ شمل دروساً في المبارزة والقيادة والاستراتيجية العسكرية.</RichKid61.description>
+  <!-- EN: rich kid -->
+  <RichKid61.title>طفل غني</RichKid61.title>
+  <RichKid61.titleFemale>طفلة غنية</RichKid61.titleFemale>
+  <!-- EN: rich kid -->
+  <RichKid61.titleShort>ثري</RichKid61.titleShort>
+  <RichKid61.titleShortFemale>ثرية</RichKid61.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was born to low-ranked servants on an ancient starship. The ship's machine persona was like a third parent to [PAWN_objective], and the parts crafting crew [PAWN_pronoun] worked for was like a second family.\n\n[PAWN_nameDef] rarely saw plants or animals, and still finds them unnerving to touch. -->
+  <ShipBoy89.description>{PAWN_gender ? وُلد : وُلدت} [PAWN_nameDef] لخدم ذوي رتبة منخفضة على متن سفينة فضاء قديمة. كانت شخصية السفينة الآلية بمثابة والد ثالث لـ[PAWN_objective]، وكان طاقم تصنيع القطع الذي {PAWN_gender ? عمل : عملت} لديه [PAWN_pronoun] بمثابة عائلة ثانية.\n\nنادراً ما {PAWN_gender ? رأى : رأت} [PAWN_nameDef] النباتات أو الحيوانات، {PAWN_gender ? ولا يزال يجد : ولا تزال تجد} لمسها مثيراً للتوتر.</ShipBoy89.description>
+  <!-- EN: ship boy -->
+  <ShipBoy89.title>فتى السفينة</ShipBoy89.title>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleFemale>فتاة السفينة</ShipBoy89.titleFemale>
+  <!-- EN: ship boy -->
+  <ShipBoy89.titleShort>فتى السفينة</ShipBoy89.titleShort>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleShortFemale>فتاة السفينة</ShipBoy89.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was raised on the ancient starship where [PAWN_possessive] parents were stationed. [PAWN_pronoun] learned the basics of firearm operations and maintenance from the soldiers on board. [PAWN_nameDef] became accustomed to a strict routine and frequent discipline. -->
+  <SoldiersKid55.description>{PAWN_gender ? نشأ : نشأت} [PAWN_nameDef] على متن سفينة الفضاء القديمة حيث كان والدا[PAWN_possessive] متمركزين. {PAWN_gender ? تعلم : تعلمت} [PAWN_pronoun] أساسيات تشغيل وصيانة الأسلحة النارية من الجنود على متنها. {PAWN_gender ? اعتاد : اعتادت} [PAWN_nameDef] على روتين صارم وانضباط متكرر.</SoldiersKid55.description>
+  <!-- EN: soldier's kid -->
+  <SoldiersKid55.title>طفل جندي</SoldiersKid55.title>
+  <SoldiersKid55.titleFemale>طفلة جندي</SoldiersKid55.titleFemale>
+  <!-- EN: soldier kid -->
+  <SoldiersKid55.titleShort>طفل جندي</SoldiersKid55.titleShort>
+  <SoldiersKid55.titleShortFemale>طفلة جندي</SoldiersKid55.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] belonged to a gang of street thieves. [PAWN_possessive] days were spent picking pockets, settling disputes over territory, or high on whatever drugs [PAWN_pronoun] could get [PAWN_possessive] hands on. -->
+  <StreetRat81.description>{PAWN_gender ? انتمى : انتمت} [PAWN_nameDef] إلى عصابة من لصوص الشوارع. قُضيت أيامـ[PAWN_possessive] في النشل، وتسوية النزاعات على المناطق، أو {PAWN_gender ? منتشياً : منتشية} بأي مخدرات {PAWN_gender ? استطاع : استطاعت} [PAWN_pronoun] الحصول عليها بين يديـ[PAWN_possessive].</StreetRat81.description>
+  <!-- EN: street rat -->
+  <StreetRat81.title>فأر شوارع</StreetRat81.title>
+  <!-- EN: street rat -->
+  <StreetRat81.titleFemale>فأرة شوارع</StreetRat81.titleFemale>
+  <!-- EN: street rat -->
+  <StreetRat81.titleShort>فأر شوارع</StreetRat81.titleShort>
+  <!-- EN: street rat -->
+  <StreetRat81.titleShortFemale>فأرة شوارع</StreetRat81.titleShortFemale>
+  
+</LanguageData>

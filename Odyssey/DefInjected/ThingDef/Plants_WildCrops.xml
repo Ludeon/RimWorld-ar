@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: wild cotton plant -->
+  <Plant_Cotton_Wild.label>نبتة قطن برية</Plant_Cotton_Wild.label>
+  <!-- EN: A mid-size crop that yields fine white cotton fibers. These are used to make cloth. -->
+  <Plant_Cotton_Wild.description>محصول متوسط الحجم ينتج ألياف قطن بيضاء ناعمة. تستخدم لصنع القماش.</Plant_Cotton_Wild.description>
+  
+  <!-- EN: wild fibercorn -->
+  <Plant_Fibercorn_Wild.label>ذرة الألياف البرية</Plant_Fibercorn_Wild.label>
+  <!-- EN: An inedible, fibrous plant which produces a small amount of a wood-like substance. -->
+  <Plant_Fibercorn_Wild.description>نبات ليفي غير صالح للأكل ينتج كمية صغيرة من مادة تشبه الخشب.</Plant_Fibercorn_Wild.description>
+  
+  <!-- EN: wild psychoid plant -->
+  <Plant_Psychoid_Wild.label>نبتة سايكويد برية</Plant_Psychoid_Wild.label>
+  <!-- EN: A leafy plant which generates the chemical compound psychite. Originally evolved as a defense mechanism to ward off plant-eating animals by overstimulating and sickening them, the psychite drug can be extracted and refined into various forms for recreational use. It is addictive. -->
+  <Plant_Psychoid_Wild.description>نبات ورقي ينتج المركب الكيميائي سايكايت. تطور في الأصل كآلية دفاعية لردع الحيوانات الآكلة للنباتات عن طريق التحفيز المفرط وإصابتها بالمرض، ويمكن استخلاص عقار السايكايت وتكريره إلى أشكال مختلفة للاستخدام الترفيهي. إنه يسبب الإدمان.</Plant_Psychoid_Wild.description>
+  
+  <!-- EN: wild smokeleaf plant -->
+  <Plant_Smokeleaf_Wild.label>نبتة ورق الدخان البرية</Plant_Smokeleaf_Wild.label>
+  <!-- EN: A leafy crop grown for the psychological effects of chemicals in its leaves. Smokeleaf leaves can be prepared into joints at the crafting spot. Smokeleaf makes a user feel relaxed, but reduces motivation, and can be addictive. -->
+  <Plant_Smokeleaf_Wild.description>محصول ورقي يُزرع من أجل التأثيرات النفسية للمواد الكيميائية في أوراقه. يمكن تحويل أوراق ورق الدخان إلى لفافات في مكان التصنيع. يشعر المستخدم بالاسترخاء عند تدخين ورق الدخان، لكنه يقلل الدافع ويمكن أن يسبب الإدمان.</Plant_Smokeleaf_Wild.description>
+  
+  <!-- EN: wild strawberry plant -->
+  <Plant_Strawberry_Wild.label>نبتة فراولة برية</Plant_Strawberry_Wild.label>
+  <!-- EN: A low bush-like plant that yields fragile but delicious strawberries. While it isn't quite as productive calorie-for-calorie as other crops, strawberries are delicious even when raw. -->
+  <Plant_Strawberry_Wild.description>نبات شجيري منخفض ينتج فراولة هشة لكنها لذيذة. رغم أنها ليست بنفس إنتاجية السعرات الحرارية مقارنة بالمحاصيل الأخرى، فإن الفراولة لذيذة حتى عندما تكون نيئة.</Plant_Strawberry_Wild.description>
+  
+  <!-- EN: wild tinctoria -->
+  <Plant_Tinctoria_Wild.label>تينكتوريا برية</Plant_Tinctoria_Wild.label>
+  <!-- EN: A genetically-engineered flower-like crop which secretes a self-altering dye. Tinctoria dye can be coaxed into different colors and used to change the color of walls, buildings, and more. -->
+  <Plant_Tinctoria_Wild.description>محصول زهري معدل وراثياً يفرز صبغة ذاتية التغيير. يمكن توجيه صبغة التينكتوريا إلى ألوان مختلفة واستخدامها لتغيير لون الجدران والمباني وغيرها.</Plant_Tinctoria_Wild.description>
+  
+  <!-- EN: wild cocoa tree -->
+  <Plant_TreeCocoa_Wild.label>شجرة كاكاو برية</Plant_TreeCocoa_Wild.label>
+  <!-- EN: A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in slightly less-warm climates. -->
+  <Plant_TreeCocoa_Wild.description>شجرة استوائية تنتج الشوكولاتة، معدلة وراثياً لتحلية منتجها بنفسها، وللبقاء في مناخات أقل دفئاً قليلاً.</Plant_TreeCocoa_Wild.description>
+  
+</LanguageData>

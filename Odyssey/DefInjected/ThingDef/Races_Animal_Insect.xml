@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: hive queen -->
+  <HiveQueen.label>ملكة الخلية</HiveQueen.label>
+  <!-- EN: The birth mother of an insect megahive. Under suitable conditions, several distinct insect hives will merge together and produce a hive queen. The queen quickly grows in size, becoming trapped in her own burrow. -->
+  <HiveQueen.description>الأم المنجبة لخلية حشرات عملاقة. في الظروف المناسبة، تندمج عدة خلايا حشرات منفصلة وتنتج ملكة خلية. وتنمو الملكة بسرعة في الحجم حتى تصبح محاصرة في جحرها.</HiveQueen.description>
+  <!-- EN: Hive queen -->
+  <HiveQueen.comps.CompLetterOnRevealed.label>ملكة الخلية</HiveQueen.comps.CompLetterOnRevealed.label>
+  <!-- EN: You've discovered the center of the nest. It's guarded by a massive insect queen! -->
+  <HiveQueen.comps.CompLetterOnRevealed.text>اكتشفت مركز العش. تحرسه ملكة حشرات ضخمة!</HiveQueen.comps.CompLetterOnRevealed.text>
+  <!-- EN: head claw -->
+  <HiveQueen.tools.head_claw.label>مخلب الرأس</HiveQueen.tools.head_claw.label>
+  <!-- EN: head -->
+  <HiveQueen.tools.head.label>رأس</HiveQueen.tools.head.label>
+  
+  <!-- EN: larva -->
+  <Larva.label>يرقة</Larva.label>
+  <!-- EN: The juvenile form of larger bioengineered insects. Larva maintain and expand hives using an acidic secretion. If provoked, they defend themselves by spewing sludge. -->
+  <Larva.description>الطور اليافع لحشرات أكبر مهندسة حيوياً. تصون اليرقات الخلايا وتوسعها بإفراز حمضي. وإذا استُفزت، دافعت عن نفسها بقذف الحمأة.</Larva.description>
+  <!-- EN: mandibles -->
+  <Larva.tools.mandibles.label>فكوك</Larva.tools.mandibles.label>
+  <!-- EN: head -->
+  <Larva.tools.head.label>رأس</Larva.tools.head.label>
+  
+  <!-- EN: locust -->
+  <Locust.label>جرادة</Locust.label>
+  <!-- EN: A bioengineered insect capable of flying short distances. Specialized chemical receptors allow locusts to effectively forage for food. While relatively weak on their own, swarms of locusts can be deadly. -->
+  <Locust.description>حشرة مهندسة حيوياً قادرة على الطيران لمسافات قصيرة. تتيح لها مستقبلات كيميائية متخصصة البحث عن الطعام بفعالية. ورغم أنها ضعيفة نسبياً بمفردها، فإن أسراب الجراد قد تكون مميتة.</Locust.description>
+  <!-- EN: mandibles -->
+  <Locust.tools.mandibles.label>فكوك</Locust.tools.mandibles.label>
+  <!-- EN: head -->
+  <Locust.tools.head.label>رأس</Locust.tools.head.label>
+  
+</LanguageData>

@@ -8,12 +8,13 @@
 // has no Arabic letter of its own, so process.ts can not tell from the line alone whether its pieces are Arabic
 // chunks (whose order has to be reversed, like the words of an Arabic sentence) or Latin / numeric chunks such as
 // "[Digit][Digit]" (which must stay as written). The answer is in the pieces: this module reads every rule keyword of
-// Data/ (rulesStrings of the DefInjected files and the word lists of rulesFiles) and says which keywords expand into
+// the packs (rulesStrings of the DefInjected files and the word lists of rulesFiles) and says which keywords expand into
 // Arabic. process.ts then reorders such a rule only when all of its pieces are Arabic.
 
 import * as fs from 'fs';
 import * as path from 'path';
 import { hasRtl } from './process';
+import { findPacks } from './packs';
 
 /** keyword -> every alternative text it can expand to (rules of rulesStrings + lines of the rulesFiles lists). */
 export type RuleAlternatives = Map<string, string[]>;
@@ -51,7 +52,7 @@ function wordListLines(file: string): string[] {
 }
 
 /**
- * Reads the rule keywords of one language folder of one pack (Data/<pack>/Languages/<language>) into `map`.
+ * Reads the rule keywords of the language folder of one pack (the pack folder itself: <pack>/DefInjected, <pack>/Strings, ...) into `map`.
  * `lists` collects the word lists the keywords of rulesFiles point to: relative path (without .txt) -> file.
  */
 function readLanguageFolder(langDir: string, map: RuleAlternatives, pendingFiles: [string, string][]): void {
@@ -77,20 +78,16 @@ function readLanguageFolder(langDir: string, map: RuleAlternatives, pendingFiles
   }
 }
 
-/** Every rule keyword of Data/ (all packs, all languages) with all of its alternatives. */
-export function collectRuleAlternatives(dataDir: string): RuleAlternatives {
+/** Every rule keyword of the packs (all packs) with all of its alternatives. `packsDir` holds the pack folders (the repo root). */
+export function collectRuleAlternatives(packsDir: string): RuleAlternatives {
   const map: RuleAlternatives = new Map();
   const pendingFiles: [string, string][] = [];
   const stringsRoots: string[] = [];
 
-  for (const pack of fs.readdirSync(dataDir, { withFileTypes: true }).filter((e) => e.isDirectory())) {
-    const languagesDir = path.join(dataDir, pack.name, 'Languages');
-    if (!fs.existsSync(languagesDir)) continue;
-    for (const lang of fs.readdirSync(languagesDir, { withFileTypes: true }).filter((e) => e.isDirectory())) {
-      const langDir = path.join(languagesDir, lang.name);
-      readLanguageFolder(langDir, map, pendingFiles);
-      stringsRoots.push(path.join(langDir, 'Strings'));
-    }
+  for (const pack of findPacks(packsDir)) {
+    const langDir = path.join(packsDir, pack);   // the pack folder is the language folder of the pack
+    readLanguageFolder(langDir, map, pendingFiles);
+    stringsRoots.push(path.join(langDir, 'Strings'));
   }
 
   // "keyword->Words/Nouns/Animals" is the list Strings/Words/Nouns/Animals.txt of every pack (the build appends them).
@@ -125,7 +122,7 @@ export function arabicKeywordsOf(alternatives: RuleAlternatives): Set<string> {
     if (filled.length > 0 && filled.every((text) => NAME_JOINER_TEXT.test(text))) arabic.add(keyword);
   }
 
-  // "[ANYPAWN_nameFull]": the name of a pawn, which only the game can fill in (no rule of Data/ defines it), is just a
+  // "[ANYPAWN_nameFull]": the name of a pawn, which only the game can fill in (no rule of the packs defines it), is just a
   // name - it says nothing about the language of the keyword: "author_storyname" is either a pawn name or an Arabic
   // title with a name.
   const isPawnName = (text: string): boolean => {
@@ -202,9 +199,9 @@ export function replaceKeywordsOf(alternatives: RuleAlternatives): Set<string> {
 }
 
 /**
- * Keywords that the game itself fills in at runtime (no rule of Data/ defines them) with a chunk of Arabic text: the
+ * Keywords that the game itself fills in at runtime (no rule of the packs defines them) with a chunk of Arabic text: the
  * name of the key deity of an ideoligion, the label of a relic, the name of a ready-made ideoligion. They are
- * pieces of the same names as the keywords of Data/, so they count as Arabic keywords too.
+ * pieces of the same names as the keywords of the packs, so they count as Arabic keywords too.
  */
 export const RUNTIME_ARABIC_KEYWORDS: readonly string[] = [
   'keyDeity',
@@ -217,11 +214,11 @@ export const RUNTIME_ARABIC_KEYWORDS: readonly string[] = [
 ];
 
 /**
- * The keywords of Data/ that expand into Arabic text on ONE line (see arabicKeywordsOf and multilineKeywordsOf): the
+ * The keywords of the packs that expand into Arabic text on ONE line (see arabicKeywordsOf and multilineKeywordsOf): the
  * pieces of a generated name or phrase, whose order has to be reversed for the right-to-left reading direction.
  */
-export function collectArabicKeywords(dataDir: string): Set<string> {
-  const alternatives = collectRuleAlternatives(dataDir);
+export function collectArabicKeywords(packsDir: string): Set<string> {
+  const alternatives = collectRuleAlternatives(packsDir);
   const multiline = multilineKeywordsOf(alternatives);
   const replaced = replaceKeywordsOf(alternatives);
   const keywords = new Set(

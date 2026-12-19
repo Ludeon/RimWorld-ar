@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: shield core -->
+  <BroadshieldCore.label>نواة درع</BroadshieldCore.label>
+  <!-- EN: A piece of ultratechnology that can generate a momentum-repulsor shield. This can't do anything on its own, but it is necessary to craft some other usable shield items.\n\nShield cores can be obtained by deconstructing mechanoid shield generators. -->
+  <BroadshieldCore.description>قطعة من التقنية الفائقة يمكنها توليد درع طارد للزخم. لا يمكنها فعل أي شيء بمفردها، لكنها ضرورية لصنع بعض عناصر الدرع الأخرى القابلة للاستخدام.\n\nيمكن الحصول على أنوية الدروع بتفكيك مولدات الدروع الخاصة بالميكانويدات.</BroadshieldCore.description>
+  
+</LanguageData>

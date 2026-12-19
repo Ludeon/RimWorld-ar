@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: wastepack infestation -->
+  <WastepackInfestation.label>اجتياح حزم النفايات</WastepackInfestation.label>
+  <!-- EN: Wastepack infestation -->
+  <WastepackInfestation.letterLabel>اجتياح حزم النفايات</WastepackInfestation.letterLabel>
+  <!-- EN: A group of burrowed insect stasis cocoons have picked up the scent of a recently-dissolved toxic wastepack. They're tunneling upwards to get closer to the chemicals!\n\nThe cocoons will emerge in a dormant state. They will remain dormant indefinitely. If someone approaches or disturbs them, they will open and release enraged insects. -->
+  <WastepackInfestation.letterText>التقطت مجموعة من شرانق السبات الحشرية المدفونة رائحة حزمة نفايات سامة تحللت مؤخراً. إنها تحفر صعوداً للاقتراب من المواد الكيميائية!\n\nستظهر الشرانق في حالة خمول، وستبقى خاملة إلى أجل غير مسمى. فإذا اقترب منها أحد أو أزعجها، فتحت وأطلقت حشرات غاضبة.</WastepackInfestation.letterText>
+  
+</LanguageData>

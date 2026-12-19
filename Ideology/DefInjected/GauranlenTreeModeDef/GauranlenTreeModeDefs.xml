@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: barkskin -->
+  <Barkskin.label>لحائي</Barkskin.label>
+  <!-- EN: A dryad caste specialized in absorbing hits during combat. Barkskin dryads are covered by a thick bark-like hide which is partly formed by the Gauranlen tree itself. Under human influence, it can act as a damage-absorbing fighter. -->
+  <Barkskin.description>طبقة درايد متخصصة في امتصاص الضربات أثناء القتال. الدرايدات اللحائية مغطاة بجلد سميك يشبه اللحاء يتكون جزئياً من شجرة غورانلين نفسها. تحت التأثير البشري، يمكنها العمل كمقاتل يمتص الضرر.</Barkskin.description>
+  
+  <!-- EN: berrymaker -->
+  <Berrymaker.label>صانع التوت</Berrymaker.label>
+  <!-- EN: A dryad caste specialized in food production. Together with its Gauranlen tree, this dryad can generate nourishing berries on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Berrymaker.description>طبقة درايد متخصصة في إنتاج الطعام. إلى جانب شجرة غورانلين الخاصة به، يمكن لهذا الدرايد إنتاج توت مغذٍ بشكل مستمر. ومع ذلك، فهو بطيء وغير فعال في العمل أو القتال.</Berrymaker.description>
+  
+  <!-- EN: carrier -->
+  <Carrier.label>ناقل</Carrier.label>
+  <!-- EN: A dryad caste specialized in carrying items. Under human influence, it can help haul things where they need to go. -->
+  <Carrier.description>طبقة درايد متخصصة في حمل العناصر. تحت التأثير البشري، يمكنه المساعدة في نقل الأشياء إلى حيث يجب أن تذهب.</Carrier.description>
+  
+  <!-- EN: clawer -->
+  <Clawer.label>مخلبي</Clawer.label>
+  <!-- EN: A dryad caste specialized in aggression and damage-dealing attacks. The clawer dryad is named for its massive claws. Though it can do tremendous damage, it is vulnerable to attacks itself. -->
+  <Clawer.description>طبقة درايد متخصصة في العدوان والهجمات المسببة للضرر. درايد المخلبي سمي بمخالبه الضخمة. رغم أنه يمكن أن يحدث ضرراً هائلاً، إلا أنه عرضة للهجمات نفسه.</Clawer.description>
+  
+  <!-- EN: gaumaker -->
+  <Gaumaker.label>صانع الغاو</Gaumaker.label>
+  <!-- EN: A dryad caste with the unique ability to produce new Gauranlen pods and reproduce the Gauranlen tree along with its symbiote, the dryad queen. To do this, three gaumaker dryads must slowly merge. -->
+  <Gaumaker.description>طبقة درايد بقدرة فريدة على إنتاج أجربة غورانلين جديدة وتكاثر شجرة غورانلين مع متكافلها، ملكة الدرايد. للقيام بذلك، يجب أن تندمج ثلاثة درايدات من صانع الغاو ببطء.</Gaumaker.description>
+  
+  <!-- EN: medicinemaker -->
+  <Medicinemaker.label>صانع الأدوية</Medicinemaker.label>
+  <!-- EN: A dryad caste specialized in medicine production. Together with its Gauranlen tree, this dryad can generate medicinal herbs on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Medicinemaker.description>طبقة درايد متخصصة في إنتاج الدواء. إلى جانب شجرة غورانلين الخاصة به، يمكن لهذا الدرايد إنتاج أعشاب طبية بشكل مستمر. ومع ذلك، فهو بطيء وغير فعال في العمل أو القتال.</Medicinemaker.description>
+  
+  <!-- EN: woodmaker -->
+  <Woodmaker.label>صانع الخشب</Woodmaker.label>
+  <!-- EN: A slow, bumbling caste of dryad which specializes in wood production. Together with its Gauranlen tree, this dryad can generate a wood-like material on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Woodmaker.description>طبقة درايد بطيئة ومتخبطة متخصصة في إنتاج الخشب. إلى جانب شجرة غورانلين الخاصة به، يمكن لهذا الدرايد إنتاج مادة تشبه الخشب بشكل مستمر. ومع ذلك، فهو بطيء وغير فعال في العمل أو القتال.</Woodmaker.description>
+  
+</LanguageData>

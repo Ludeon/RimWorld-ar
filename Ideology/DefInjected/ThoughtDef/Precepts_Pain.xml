@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Pain. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: minor pain -->
+  <Pain_Idealized.stages.minor_pain.label>ألم طفيف</Pain_Idealized.stages.minor_pain.label>
+  <!-- EN: The pain grounds me. I appreciate it. -->
+  <Pain_Idealized.stages.minor_pain.description>الألم يرسخني. أنا أقدره.</Pain_Idealized.stages.minor_pain.description>
+  <!-- EN: serious pain -->
+  <Pain_Idealized.stages.serious_pain.label>ألم خطير</Pain_Idealized.stages.serious_pain.label>
+  <!-- EN: The pain cleanses me. I like it. -->
+  <Pain_Idealized.stages.serious_pain.description>الألم يطهرني. أحبه.</Pain_Idealized.stages.serious_pain.description>
+  <!-- EN: intense pain -->
+  <Pain_Idealized.stages.intense_pain.label>ألم شديد</Pain_Idealized.stages.intense_pain.label>
+  <!-- EN: The pain purifies me. I need it! -->
+  <Pain_Idealized.stages.intense_pain.description>الألم ينقيني. أحتاج إليه!</Pain_Idealized.stages.intense_pain.description>
+  <!-- EN: mind-shattering pain -->
+  <Pain_Idealized.stages.mindshattering_pain.label>ألم مدمّر للعقل</Pain_Idealized.stages.mindshattering_pain.label>
+  <!-- EN: The pain makes me sublime! I wish to become it! -->
+  <Pain_Idealized.stages.mindshattering_pain.description>الألم يجعلني {PAWN_gender ? سامياً : سامية}! أتمنى أن أتحول إلى الألم نفسه!</Pain_Idealized.stages.mindshattering_pain.description>
+  
+</LanguageData>

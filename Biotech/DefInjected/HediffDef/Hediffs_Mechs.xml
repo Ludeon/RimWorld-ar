@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: dormant self-charging -->
+  <SelfShutdown.label>شحن ذاتي خامل</SelfShutdown.label>
+  <!-- EN: This mech doesn't have enough energy to remain active. It has gone dormant to recharge itself. Self-recharging is much slower than recharging at a charging station. -->
+  <SelfShutdown.description>لا يملك هذا الميكانويد طاقة كافية ليبقى نشطاً، فدخل في حالة خمول ليعيد شحن نفسه. والشحن الذاتي أبطأ بكثير من الشحن عبر الشاحن.</SelfShutdown.description>
+  
+</LanguageData>

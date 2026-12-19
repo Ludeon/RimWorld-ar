@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: blinding ceremony -->
+  <BlindingCeremony_Know_Horrible.stages.blinding_ceremony.label>مراسم تعمية</BlindingCeremony_Know_Horrible.stages.blinding_ceremony.label>
+  <!-- EN: We blinded someone over ideoligious beliefs! This is wrong! -->
+  <BlindingCeremony_Know_Horrible.stages.blinding_ceremony.description>أعمينا شخصاً بسبب معتقدات عقائدية! هذا خطأ!</BlindingCeremony_Know_Horrible.stages.blinding_ceremony.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Elevated.stages.was_blinded.label>{PAWN_gender ? أصيب : أصيبت} بالعمى</BlindingCeremony_Self_Elevated.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Elevated.stages.was_blinded.description>أُعميتُ في مراسم مقدسة. أخيراً، يمكنني البدء بتعلم الرؤية.</BlindingCeremony_Self_Elevated.stages.was_blinded.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Respected.stages.was_blinded.label>{PAWN_gender ? أصيب : أصيبت} بالعمى</BlindingCeremony_Self_Respected.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Respected.stages.was_blinded.description>أُعميتُ في مراسم مقدسة. أخيراً، يمكنني البدء بتعلم الرؤية.</BlindingCeremony_Self_Respected.stages.was_blinded.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Sublime.stages.was_blinded.label>{PAWN_gender ? أصيب : أصيبت} بالعمى</BlindingCeremony_Self_Sublime.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Sublime.stages.was_blinded.description>أُعميتُ في مراسم مقدسة. أخيراً، يمكنني البدء بتعلم الرؤية.</BlindingCeremony_Self_Sublime.stages.was_blinded.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_ArtificialBlind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: vision blocked -->
+  <Blindness_ArtificialBlind.stages.vision_blocked.label>الرؤية محجوبة</Blindness_ArtificialBlind.stages.vision_blocked.label>
+  <!-- EN: Blocking my vision gives my mind closer access to true reality. It's not as good as a permanent blinding, but it's acceptable. -->
+  <Blindness_ArtificialBlind.stages.vision_blocked.description>حجب رؤيتي يمنح عقلي وصولاً أقرب للواقع الحقيقي. إنه ليس بجودة التعمية الدائمة، لكنه مقبول.</Blindness_ArtificialBlind.stages.vision_blocked.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Blind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: blind -->
+  <Blindness_Elevated_Blind.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Elevated_Blind.stages.blind.label>
+  <!-- EN: I can explore a greater awareness through my inability to see. -->
+  <Blindness_Elevated_Blind.stages.blind.description>يمكنني استكشاف وعي أكبر من خلال عدم قدرتي على الرؤية.</Blindness_Elevated_Blind.stages.blind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_Blind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: blind -->
+  <Blindness_Elevated_Blind_Social.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Elevated_Blind_Social.stages.blind.label>
+  <!-- EN: blind (social) -->
+  <Blindness_Elevated_Blind_Social.stages.blind.labelSocial>{OTHERPAWN_gender ? أعمى : عمياء}</Blindness_Elevated_Blind_Social.stages.blind.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_HalfBlind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: half-blind -->
+  <Blindness_Elevated_HalfBlind.stages.halfblind.label>{PAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Elevated_HalfBlind.stages.halfblind.label>
+  <!-- EN: I am on my way to enlightenment through blindness. -->
+  <Blindness_Elevated_HalfBlind.stages.halfblind.description>أنا في طريقي إلى الاستنارة عبر العمى.</Blindness_Elevated_HalfBlind.stages.halfblind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_HalfBlind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: half-blind -->
+  <Blindness_Elevated_HalfBlind_Social.stages.halfblind.label>{PAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Elevated_HalfBlind_Social.stages.halfblind.label>
+  <!-- EN: half-blind (social) -->
+  <Blindness_Elevated_HalfBlind_Social.stages.halfblind.labelSocial>{OTHERPAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Elevated_HalfBlind_Social.stages.halfblind.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_NonBlind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: not blind -->
+  <Blindness_Elevated_NonBlind.stages.not_blind.label>{PAWN_gender ? غير أعمى : غير عمياء}</Blindness_Elevated_NonBlind.stages.not_blind.label>
+  <!-- EN: I wish to be blind so I can connect better with the true reality. Or, at a minimum, I should be blindfolded. -->
+  <Blindness_Elevated_NonBlind.stages.not_blind.description>أتمنى أن أكون {PAWN_gender ? أعمى : عمياء} لأتواصل بشكل أفضل مع الواقع الحقيقي. أو على الأقل، يجب أن أعصب عيني.</Blindness_Elevated_NonBlind.stages.not_blind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_NonBlind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: sighted -->
+  <Blindness_Elevated_NonBlind_Social.stages.sighted.label>{PAWN_gender ? مبصر : مبصرة}</Blindness_Elevated_NonBlind_Social.stages.sighted.label>
+  <!-- EN: sighted (social) -->
+  <Blindness_Elevated_NonBlind_Social.stages.sighted.labelSocial>{OTHERPAWN_gender ? مبصر : مبصرة}</Blindness_Elevated_NonBlind_Social.stages.sighted.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Blind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: blind -->
+  <Blindness_Respected_Blind.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Respected_Blind.stages.blind.label>
+  <!-- EN: Now that my sight is gone, I can see clearly. -->
+  <Blindness_Respected_Blind.stages.blind.description>الآن بعد أن زال بصري، يمكنني الرؤية بوضوح.</Blindness_Respected_Blind.stages.blind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_Blind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: blind -->
+  <Blindness_Respected_Blind_Social.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Respected_Blind_Social.stages.blind.label>
+  <!-- EN: blind (social) -->
+  <Blindness_Respected_Blind_Social.stages.blind.labelSocial>{OTHERPAWN_gender ? أعمى : عمياء}</Blindness_Respected_Blind_Social.stages.blind.labelSocial>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_NonBlind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: sighted -->
+  <Blindness_Respected_NonBlind_Social.stages.sighted.label>{PAWN_gender ? مبصر : مبصرة}</Blindness_Respected_NonBlind_Social.stages.sighted.label>
+  <!-- EN: sighted (social) -->
+  <Blindness_Respected_NonBlind_Social.stages.sighted.labelSocial>{OTHERPAWN_gender ? مبصر : مبصرة}</Blindness_Respected_NonBlind_Social.stages.sighted.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_Blind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: blind -->
+  <Blindness_Sublime_Blind.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Sublime_Blind.stages.blind.label>
+  <!-- EN: I am free to explore the depths of my mind and the true reality without my sight limiting me. -->
+  <Blindness_Sublime_Blind.stages.blind.description>أنا {PAWN_gender ? حر : حرة} لاستكشاف أعماق عقلي والواقع الحقيقي دون أن يحدني بصري.</Blindness_Sublime_Blind.stages.blind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_Blind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: blind -->
+  <Blindness_Sublime_Blind_Social.stages.blind.label>{PAWN_gender ? أعمى : عمياء}</Blindness_Sublime_Blind_Social.stages.blind.label>
+  <!-- EN: blind (social) -->
+  <Blindness_Sublime_Blind_Social.stages.blind.labelSocial>{OTHERPAWN_gender ? أعمى : عمياء}</Blindness_Sublime_Blind_Social.stages.blind.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_HalfBlind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: half-blind -->
+  <Blindness_Sublime_HalfBlind.stages.halfblind.label>{PAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Sublime_HalfBlind.stages.halfblind.label>
+  <!-- EN: I am on the verge of true enlightenment through blindness. -->
+  <Blindness_Sublime_HalfBlind.stages.halfblind.description>أنا على وشك الاستنارة الحقيقية عبر العمى.</Blindness_Sublime_HalfBlind.stages.halfblind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_HalfBlind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: half-blind -->
+  <Blindness_Sublime_HalfBlind_Social.stages.halfblind.label>{PAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Sublime_HalfBlind_Social.stages.halfblind.label>
+  <!-- EN: half-blind (social) -->
+  <Blindness_Sublime_HalfBlind_Social.stages.halfblind.labelSocial>{OTHERPAWN_gender ? نصف أعمى : نصف عمياء}</Blindness_Sublime_HalfBlind_Social.stages.halfblind.labelSocial>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_NonBlind. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: not blind -->
+  <Blindness_Sublime_NonBlind.stages.not_blind.label>{PAWN_gender ? غير أعمى : غير عمياء}</Blindness_Sublime_NonBlind.stages.not_blind.label>
+  <!-- EN: I wish to be blind so much. I need these physical sights gone so I can touch the true reality. At a minimum, I should wear a blindfold. -->
+  <Blindness_Sublime_NonBlind.stages.not_blind.description>أتمنى بشدة أن أكون {PAWN_gender ? أعمى : عمياء}. أحتاج أن تختفي هذه المشاهد الجسدية لأتمكن من لمس الواقع الحقيقي. على الأقل، يجب أن أرتدي عصابة العينين.</Blindness_Sublime_NonBlind.stages.not_blind.description>
+  
+  <!-- Thought_SituationalSocial, ThoughtWorker_Precept_NonBlind_Social. Label: {PAWN}. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: sighted -->
+  <Blindness_Sublime_NonBlind_Social.stages.sighted.label>{PAWN_gender ? مبصر : مبصرة}</Blindness_Sublime_NonBlind_Social.stages.sighted.label>
+  <!-- EN: sighted (social) -->
+  <Blindness_Sublime_NonBlind_Social.stages.sighted.labelSocial>{OTHERPAWN_gender ? مبصر : مبصرة}</Blindness_Sublime_NonBlind_Social.stages.sighted.labelSocial>
+  
+</LanguageData>

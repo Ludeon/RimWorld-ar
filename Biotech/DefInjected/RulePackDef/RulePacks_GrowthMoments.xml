@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_root->[firstSentence] [secondSentence]</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] has demonstrated excellent [nounGrowth] and has [adjGood] [nounAttitudeGood] for [nounFuture].</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] has developed a number of new passions by [situationLearning].</li>
+    <li>firstSentence(tierSection==4)->By [situationLearning], [PAWN_pronoun] has gained a number of new passions.</li>
+    <li>firstSentence(tierSection==4)->In the last year, [PAWN_pronoun] has shown excellent [nounGrowth].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] wants to spend more time [situationLearning] and [situationFun].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] enjoys [situationLearning] but most of all [PAWN_pronoun] loves [situationFun].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] enjoys [situationLearning] and dreams of [situationAspirational].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] hopes that by [situationLearning], [PAWN_pronoun] can end up [situationAspirational].</li>
+    <li>firstSentence(tierSection==3)->Recently, [PAWN_pronoun] has shown [adjGood] [nounAttitudeGood] for [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] is feeling [nounAttitudeGood] for [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] has become interested in a number of new activities including [situationLearning].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] has demonstrated excellent [nounGrowth].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] is thankful that [PAWN_pronoun] rarely feels [feelingBad] and is interested in spending more time [situationFun].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] likes [situationLearning] but [PAWN_pronoun] is happiest while [situationFun].</li>
+    <li>secondSentence(tierSection==3)->When [PAWN_nameDef] is older, [PAWN_pronoun] wants to spend [PAWN_possessive] time [taskWork].</li>
+    <li>secondSentence(tierSection==3)->Most of all, [PAWN_nameDef] loves [situationFun].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] has shown some [nounGrowth] and wants to keep [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] has some [nounAttitudeGood] for learning more.</li>
+    <li>firstSentence(tierSection==2)->Excited about [nounFuture], [PAWN_pronoun] would like to spend time [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] has developed a new passion by [situationLearning].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] enjoys [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] hopes to spend more time [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] thinks [taskWork] is boring.</li>
+    <li>secondSentence(tierSection==2)->Specifically, [PAWN_nameDef] would like to focus on [situationLearning].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] has shown little [nounGrowth] and has low expectations for [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->While optimistic about [nounFuture], [PAWN_pronoun] has shown little [nounGrowth].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] hopes that things will improve in [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] has shown minimal [nounGrowth], complaining that [situationLearning] is boring.</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] wishes to spend more time [situationFun] but is too busy worrying about [situationBad].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] often feels [feelingBad] while [situationFun].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] has a strange fear that by [situationFun] [PAWN_pronoun] will end up [situationBad].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] has regular nightmares about [situationBad].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] often wants to be [situationLearning] but [PAWN_pronoun] rarely has the chance to do it.</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] has shown no [nounGrowth].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] has failed to develop any new passions and has little [nounAttitudeGood] for [nounFuture].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] has shown little interest in learning and especially dislikes [situationLearning].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] is only interested in [situationFun].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] is constantly held back by a fear of [situationBad].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] lives in fear of being badly injured as a result of [situationBad].</li>
+    <li>secondSentence(tierSection==0)->[PAWN_nameDef] has a recurring nightmare in which [PAWN_pronoun] is [situationFun] which results in [situationBad].</li>
+    <li>adjGood->great</li>
+    <li>adjGood->insatiable</li>
+    <li>adjGood->intense</li>
+    <li>adjGood->lively</li>
+    <li>adjGood->genuine</li>
+    <li>adjGood->boundless</li>
+    <li>adjGood->immense</li>
+    <li>adjGood->laudable</li>
+    <li>adjGood->endless</li>
+    <li>adjGood->pure</li>
+    <li>adjGood->impressive</li>
+    <li>feelingBad->alone</li>
+    <li>feelingBad->afraid</li>
+    <li>feelingBad->hurt</li>
+    <li>feelingBad->violently ill</li>
+    <li>feelingBad->sick</li>
+    <li>nounAttitudeGood->enthusiasm</li>
+    <li>nounAttitudeGood->excitement</li>
+    <li>nounAttitudeGood->optimism</li>
+    <li>nounFuture->the next few weeks</li>
+    <li>nounFuture->the coming months</li>
+    <li>nounFuture->the next year</li>
+    <li>nounFuture->the future</li>
+    <li>nounGrowth->personal growth</li>
+    <li>nounGrowth->personal development</li>
+    <li>situationFun->exploring the wilderness with [friendNamePlural]</li>
+    <li>situationFun->playing [Game]</li>
+    <li>situationFun->playing [Game] with friends</li>
+    <li>situationFun->playing with a [friendNameSingular]</li>
+    <li>situationFun->chatting with a [friendNameSingular]</li>
+    <li>situationFun->gossiping about [friendNamePlural]</li>
+    <li>situationFun->making friends</li>
+    <li>situationFun->being outside in the sun</li>
+    <li>situationFun->watching the night sky for meteorites</li>
+    <li>situationFun->talking on the radio about [topicLearning]</li>
+    <li>situationFun->chatting on the radio with outsiders</li>
+    <li>situationFun->drawing pictures of [friendNamePlural] on the floor</li>
+    <li>situationFun->daydreaming about [topicLearning]</li>
+    <li>situationFun->nature running</li>
+    <li>situationFun->having adventures with [friendNamePlural]</li>
+    <li>situationFun->finding hidden treasure</li>
+    <li>situationFun->drawing pictures of [enemyNamePlural]</li>
+    <li>situationFun->drawing pictures of a [friendNameSingular]</li>
+    <li>situationFun->writing a story about a [friendNameSingular] who hunts [enemyNamePlural]</li>
+    <li>situationFun->pretending to fight [enemyNamePlural]</li>
+    <li>situationFun->telling stories about [enemyNamePlural]</li>
+    <li>situationLearning->watching others [taskWork]</li>
+    <li>situationLearning->learning about [taskWork]</li>
+    <li>situationLearning->learning about [topicLearning]</li>
+    <li>situationLearning->studying [topicLearning]</li>
+    <li>situationLearning->reading about [topicLearning]</li>
+    <li>situationLearning->doing meaningful work</li>
+    <li>situationAspirational->making a difference in the world</li>
+    <li>situationAspirational->becoming very wealthy</li>
+    <li>situationAspirational->saving the world</li>
+    <li>situationAspirational->helping others</li>
+    <li>situationAspirational->becoming very famous</li>
+    <li>situationAspirational->leaving this planet</li>
+    <li>situationBad->getting attacked by [enemyNamePlural]</li>
+    <li>situationBad->getting kidnapped by [enemyNamePlural]</li>
+    <li>situationBad->getting hunted by a [enemyNameSingular]</li>
+    <li>situationBad->being chased by a [enemyNameSingular]</li>
+    <li>situationBad->inhaling tox gas</li>
+    <li>situationBad->catching lung rot</li>
+    <li>situationBad->catching the plague</li>
+    <li>situationBad->getting food poisoning</li>
+    <li>situationBad->seeing loved ones die</li>
+    <li>situationBad->eating without a table</li>
+    <li>topicLearning->the universe</li>
+    <li>topicLearning->science</li>
+    <li>topicLearning->different cultures</li>
+    <li>topicLearning->archotechs</li>
+    <li>topicLearning->planetary economics</li>
+    <li>topicLearning->psychology</li>
+    <li>topicLearning->insect biology</li>
+    <li>topicLearning->mechanoid gestation</li>
+    <li>topicLearning->gene editing</li>
+    <li>topicLearning->rocket science</li>
+    <li>topicLearning->ore mining</li>
+    <li>taskWork->cooking meals</li>
+    <li>taskWork->training animals</li>
+    <li>taskWork->caring for sick people</li>
+    <li>taskWork->helping [friendNamePlural]</li>
+    <li>taskWork->hunting muffalo</li>
+    <li>taskWork->growing food</li>
+    <li>taskWork->tailoring clothes</li>
+    <li>friendNamePlural->friends</li>
+    <li>friendNamePlural->loved ones</li>
+    <li>friendNamePlural->[friendAdj] animals</li>
+    <li>friendNamePlural->[friendAdj] mechanoids</li>
+    <li>friendNamePlural->[friendAdj] kids</li>
+    <li>friendNamePlural->imaginary friends</li>
+    <li>friendNameSingular->friend</li>
+    <li>friendNameSingular->dog</li>
+    <li>friendNameSingular->[friendAdj] cat</li>
+    <li>friendNameSingular->kid</li>
+    <li>friendNameSingular->[friendAdj] kid</li>
+    <li>friendNameSingular->family member</li>
+    <li>friendAdj->kind</li>
+    <li>friendAdj->helpful</li>
+    <li>friendAdj->friendly</li>
+    <li>friendAdj->mischievous</li>
+    <li>friendAdj->funny</li>
+    <li>enemyNamePlural->raiders</li>
+    <li>enemyNamePlural->[AdjectiveBadass] raiders</li>
+    <li>enemyNamePlural->mysterious strangers</li>
+    <li>enemyNamePlural->[AdjectiveBadass] insects</li>
+    <li>enemyNamePlural->manhunting boomalopes</li>
+    <li>enemyNamePlural->secretive blood drinkers</li>
+    <li>enemyNamePlural->machine gods</li>
+    <li>enemyNamePlural->feral mechanoids</li>
+    <li>enemyNamePlural->psychic beings with terrible powers</li>
+    <li>enemyNameSingular->[AdjectiveBadass] [Enemy]</li>
+    <li>enemyNameSingular->[AdjectiveBadass] [AnimalBadass]</li>
+    <li>enemyNameSingular->[AnimalBadass]</li>
+    <li>enemyNameSingular->[Mechanoid]</li>
+    <li>enemyNameSingular->[AdjectiveBadass] waster</li>
+    <li>enemyNameSingular->stranger</li>
+    <li>enemyNameSingular->sanguophage</li>
+    <li>enemyNameSingular->woman with no eyes</li>
+    <li>enemyNameSingular->man with a hook for a hand</li>
+  -->
+  <GrowthMomentFlavor.rulePack.rulesStrings>
+    <li>r_root->[secondSentence] [firstSentence]</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} قدراً ممتازاً من [nounGrowth]، {PAWN_gender ? ولديه : ولديها} [nounAttitudeGood] [adjGood] تجاه [nounFuture].</li>
+    <li>firstSentence(tierSection==4)->[PAWN_pronoun] {PAWN_gender ? طوّر : طورت} عدداً من أوجه الشغف الجديدة من خلال [situationLearning].</li>
+    <li>firstSentence(tierSection==4)->من خلال [situationLearning]، {PAWN_gender ? اكتسب : اكتسبت} [PAWN_pronoun] عدداً من أوجه الشغف الجديدة.</li>
+    <li>firstSentence(tierSection==4)->في السنة الماضية، {PAWN_gender ? أظهر : أظهرت} [PAWN_pronoun] قدراً ممتازاً من [nounGrowth].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] {PAWN_gender ? يريد : تريد} قضاء المزيد من الوقت في [situationLearning] وفي [situationFun].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] {PAWN_gender ? يجد : تجد} المتعة في [situationLearning]، لكن [PAWN_pronoun] {PAWN_gender ? يحب : تحب} [situationFun] قبل كل شيء.</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] {PAWN_gender ? يجد : تجد} المتعة في [situationLearning] {PAWN_gender ? ويطمح : وتطمح} إلى [situationAspirational].</li>
+    <li>secondSentence(tierSection==4)->[PAWN_nameDef] {PAWN_gender ? يأمل : تأمل} {PAWN_gender ? أنه : أنها} من خلال [situationLearning] قد {PAWN_gender ? ينتهي : تنتهي} [PAWN_pronoun] إلى [situationAspirational].</li>
+    <li>firstSentence(tierSection==3)->مؤخراً، {PAWN_gender ? أظهر : أظهرت} [PAWN_pronoun] قدراً من [nounAttitudeGood] [adjGood] تجاه [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] {PAWN_gender ? يشعر : تشعر} بقدر من [nounAttitudeGood] تجاه [nounFuture].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] {PAWN_gender ? أصبح مهتماً : أصبحت مهتمة} بعدد من الأنشطة الجديدة، ومنها [situationLearning].</li>
+    <li>firstSentence(tierSection==3)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} قدراً ممتازاً من [nounGrowth].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] {PAWN_gender ? ممتن : ممتنة}، إذ [PAWN_pronoun] نادراً ما {PAWN_gender ? يعاني : تعاني} من [feelingBad]، {PAWN_gender ? ويهتم : وتهتم} بقضاء المزيد من الوقت في [situationFun].</li>
+    <li>secondSentence(tierSection==3)->[PAWN_nameDef] {PAWN_gender ? يحب : تحب} [situationLearning]، لكن [PAWN_pronoun] {PAWN_gender ? يكون أسعد ما يكون : تكون أسعد ما تكون} أثناء [situationFun].</li>
+    <li>secondSentence(tierSection==3)->عندما {PAWN_gender ? يكبر : تكبر} [PAWN_nameDef]، {PAWN_gender ? يريد : تريد} [PAWN_pronoun] قضاء وقتـ[PAWN_possessive] في [taskWork].</li>
+    <li>secondSentence(tierSection==3)->أكثر من أي شيء، {PAWN_gender ? يحب : تحب} [PAWN_nameDef] [situationFun].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} قدراً من [nounGrowth]، {PAWN_gender ? ويرغب : وترغب} في مواصلة [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] {PAWN_gender ? لديه : لديها} قدر من [nounAttitudeGood] لتعلم المزيد.</li>
+    <li>firstSentence(tierSection==2)->{PAWN_gender ? متحمساً : متحمسة} بشأن [nounFuture]، {PAWN_gender ? يود : تود} [PAWN_pronoun] قضاء بعض الوقت في [situationLearning].</li>
+    <li>firstSentence(tierSection==2)->[PAWN_pronoun] {PAWN_gender ? طوّر : طورت} شغفاً جديداً من خلال [situationLearning].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] {PAWN_gender ? يجد : تجد} المتعة في [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] {PAWN_gender ? يأمل : تأمل} قضاء المزيد من الوقت في [situationFun].</li>
+    <li>secondSentence(tierSection==2)->[PAWN_nameDef] {PAWN_gender ? يرى : ترى} أن [taskWork] أمر ممل.</li>
+    <li>secondSentence(tierSection==2)->تحديداً، {PAWN_gender ? يود : تود} [PAWN_nameDef] التركيز على [situationLearning].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} قدراً ضئيلاً من [nounGrowth]، {PAWN_gender ? ولديه : ولديها} توقعات متدنية بشأن [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->على الرغم من {PAWN_gender ? تفاؤله : تفاؤلها} بشأن [nounFuture]، {PAWN_gender ? أظهر : أظهرت} [PAWN_pronoun] قدراً ضئيلاً من [nounGrowth].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] {PAWN_gender ? يأمل : تأمل} أن تتحسن الأمور في [nounFuture].</li>
+    <li>firstSentence(tierSection==1)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} أدنى قدر من [nounGrowth]، {PAWN_gender ? شاكياً : شاكيةً} من أن [situationLearning] أمر ممل.</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] {PAWN_gender ? يتمنى : تتمنى} قضاء المزيد من الوقت في [situationFun]، {PAWN_gender ? لكنه : لكنها} {PAWN_gender ? مشغول : مشغولة} جداً بالقلق بشأن [situationBad].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] غالباً ما {PAWN_gender ? يعاني : تعاني} من [feelingBad] أثناء [situationFun].</li>
+    <li>secondSentence(tierSection==1)->[PAWN_nameDef] {PAWN_gender ? لديه : لديها} خوف غريب من أن {PAWN_gender ? ينتهي : تنتهي} [PAWN_pronoun] إلى [situationBad] بسبب [situationFun].</li>
+    <li>secondSentence(tierSection==1)->تراود [PAWN_nameDef] كوابيس متكررة حول [situationBad].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] كثيراً ما {PAWN_gender ? يريد : تريد} [situationLearning]، لكن [PAWN_pronoun] نادراً ما تتاح {PAWN_gender ? له : لها} الفرصة للقيام بذلك.</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] لم {PAWN_gender ? يُظهر : تُظهر} أي قدر من [nounGrowth].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] {PAWN_gender ? فشل : فشلت} في تطوير أي شغف جديد، {PAWN_gender ? ولديه : ولديها} قدر ضئيل من [nounAttitudeGood] تجاه [nounFuture].</li>
+    <li>firstSentence(tierSection==0)->[PAWN_pronoun] {PAWN_gender ? أظهر : أظهرت} اهتماماً ضئيلاً بالتعلم، {PAWN_gender ? ويكره : وتكره} على وجه الخصوص [situationLearning].</li>
+    <li>secondSentence(tierSection==0)->ينصب اهتمام [PAWN_nameDef] بالكامل على [situationFun].</li>
+    <li>secondSentence(tierSection==0)->يقف الخوف من [situationBad] عائقاً دائماً أمام [PAWN_nameDef].</li>
+    <li>secondSentence(tierSection==0,PAWN_gender==Female)->تعيش [PAWN_nameDef] في خوف من التعرض لإصابة بالغة نتيجة [situationBad].</li>
+    <li>secondSentence(tierSection==0,PAWN_gender!=Female)->يعيش [PAWN_nameDef] في خوف من التعرض لإصابة بالغة نتيجة [situationBad].</li>
+    <li>secondSentence(tierSection==0)->يراود [PAWN_nameDef] كابوس متكرر {PAWN_gender ? ينهمك : تنهمك} فيه [PAWN_pronoun] في [situationFun]، مما يؤدي إلى [situationBad].</li>
+    <li>adjGood->عظيم</li>
+    <li>adjGood->نهم</li>
+    <li>adjGood->شديد</li>
+    <li>adjGood->حيوي</li>
+    <li>adjGood->صادق</li>
+    <li>adjGood->لا حدود له</li>
+    <li>adjGood->هائل</li>
+    <li>adjGood->جدير بالثناء</li>
+    <li>adjGood->لا ينضب</li>
+    <li>adjGood->خالص</li>
+    <li>adjGood->مثير للإعجاب</li>
+    <li>feelingBad->الوحدة</li>
+    <li>feelingBad->الخوف</li>
+    <li>feelingBad->الألم</li>
+    <li>feelingBad->المرض الشديد</li>
+    <li>feelingBad->الغثيان</li>
+    <li>nounAttitudeGood->حماس</li>
+    <li>nounAttitudeGood->ترقب</li>
+    <li>nounAttitudeGood->تفاؤل</li>
+    <li>nounFuture->الأسابيع القليلة القادمة</li>
+    <li>nounFuture->الأشهر القادمة</li>
+    <li>nounFuture->السنة القادمة</li>
+    <li>nounFuture->المستقبل</li>
+    <li>nounGrowth->النمو الشخصي</li>
+    <li>nounGrowth->التطور الشخصي</li>
+    <li>situationFun->استكشاف البرية مع [friendNamePlural]</li>
+    <li>situationFun->لعب [Game]</li>
+    <li>situationFun->لعب [Game] مع الأصدقاء</li>
+    <li>situationFun->اللعب مع [friendNameSingular]</li>
+    <li>situationFun->الدردشة مع [friendNameSingular]</li>
+    <li>situationFun->النميمة عن [friendNamePlural]</li>
+    <li>situationFun->تكوين صداقات</li>
+    <li>situationFun->التواجد في الهواء الطلق تحت الشمس</li>
+    <li>situationFun->مراقبة السماء ليلاً بحثاً عن نيازك</li>
+    <li>situationFun->التحدث عبر الراديو عن [topicLearning]</li>
+    <li>situationFun->الدردشة عبر الراديو مع الغرباء</li>
+    <li>situationFun->رسم صور [friendNamePlural] على الأرض</li>
+    <li>situationFun->الاستغراق في أحلام اليقظة حول [topicLearning]</li>
+    <li>situationFun->الجري في الطبيعة</li>
+    <li>situationFun->خوض مغامرات مع [friendNamePlural]</li>
+    <li>situationFun->العثور على كنز دفين</li>
+    <li>situationFun->رسم صور [enemyNamePlural]</li>
+    <li>situationFun->رسم صورة [friendNameSingular]</li>
+    <li>situationFun->كتابة قصة عن [friendNameSingular] صائد [enemyNamePlural]</li>
+    <li>situationFun->التظاهر بقتال [enemyNamePlural]</li>
+    <li>situationFun->رواية قصص عن [enemyNamePlural]</li>
+    <li>situationLearning->مشاهدة الآخرين أثناء [taskWork]</li>
+    <li>situationLearning->التعلم عن [taskWork]</li>
+    <li>situationLearning->التعلم عن [topicLearning]</li>
+    <li>situationLearning->دراسة [topicLearning]</li>
+    <li>situationLearning->القراءة عن [topicLearning]</li>
+    <li>situationLearning->القيام بعمل ذي معنى</li>
+    <li>situationAspirational->إحداث فرق في العالم</li>
+    <li>situationAspirational->تحقيق ثراء كبير</li>
+    <li>situationAspirational->إنقاذ العالم</li>
+    <li>situationAspirational->مساعدة الآخرين</li>
+    <li>situationAspirational->نيل شهرة واسعة</li>
+    <li>situationAspirational->مغادرة هذا الكوكب</li>
+    <li>situationBad->التعرض لهجوم من [enemyNamePlural]</li>
+    <li>situationBad->التعرض للاختطاف على يد [enemyNamePlural]</li>
+    <li>situationBad->التعرض للصيد على يد [enemyNameSingular]</li>
+    <li>situationBad->التعرض للمطاردة على يد [enemyNameSingular]</li>
+    <li>situationBad->استنشاق الغاز السام</li>
+    <li>situationBad->الإصابة بتعفن الرئة</li>
+    <li>situationBad->الإصابة بالطاعون</li>
+    <li>situationBad->الإصابة بتسمم غذائي</li>
+    <li>situationBad->رؤية الأحباء يموتون</li>
+    <li>situationBad->تناول الطعام دون طاولة</li>
+    <li>topicLearning->الكون</li>
+    <li>topicLearning->العلوم</li>
+    <li>topicLearning->ثقافات مختلفة</li>
+    <li>topicLearning->الآركوتيكات</li>
+    <li>topicLearning->الاقتصاد الكوكبي</li>
+    <li>topicLearning->علم النفس</li>
+    <li>topicLearning->بيولوجيا الحشرات</li>
+    <li>topicLearning->احتضان الميكانويدات</li>
+    <li>topicLearning->تحرير المورثات</li>
+    <li>topicLearning->علم الصواريخ</li>
+    <li>topicLearning->تعدين الخامات</li>
+    <li>taskWork->طهي الوجبات</li>
+    <li>taskWork->تدريب الحيوانات</li>
+    <li>taskWork->رعاية المرضى</li>
+    <li>taskWork->مساعدة [friendNamePlural]</li>
+    <li>taskWork->صيد المافالو</li>
+    <li>taskWork->زراعة الطعام</li>
+    <li>taskWork->خياطة الملابس</li>
+    <li>friendNamePlural->أصدقاء</li>
+    <li>friendNamePlural->أحباء</li>
+    <li>friendNamePlural->حيوانات من النوع [friendAdj]</li>
+    <li>friendNamePlural->ميكانويدات من النوع [friendAdj]</li>
+    <li>friendNamePlural->أطفال من النوع [friendAdj]</li>
+    <li>friendNamePlural->أصدقاء خياليين</li>
+    <li>friendNameSingular->صديق</li>
+    <li>friendNameSingular->كلب</li>
+    <li>friendNameSingular->قط من النوع [friendAdj]</li>
+    <li>friendNameSingular->طفل</li>
+    <li>friendNameSingular->طفل من النوع [friendAdj]</li>
+    <li>friendNameSingular->فرد من العائلة</li>
+    <li>friendAdj->اللطيف</li>
+    <li>friendAdj->المتعاون</li>
+    <li>friendAdj->الودود</li>
+    <li>friendAdj->المشاغب</li>
+    <li>friendAdj->المضحك</li>
+    <li>enemyNamePlural->غزاة</li>
+    <li>enemyNamePlural->غزاة بطابع [AdjectiveBadass]</li>
+    <li>enemyNamePlural->غرباء غامضين</li>
+    <li>enemyNamePlural->حشرات بطابع [AdjectiveBadass]</li>
+    <li>enemyNamePlural->بومالوبات صائدة البشر</li>
+    <li>enemyNamePlural->شاربي دماء متكتمين</li>
+    <li>enemyNamePlural->آلهة آلية</li>
+    <li>enemyNamePlural->ميكانويدات متوحشة</li>
+    <li>enemyNamePlural->كائنات نفسية ذات قوى رهيبة</li>
+    <li>enemyNameSingular->[Enemy] بطابع [AdjectiveBadass]</li>
+    <li>enemyNameSingular->[AnimalBadass] بطابع [AdjectiveBadass]</li>
+    <li>enemyNameSingular->[AnimalBadass]</li>
+    <li>enemyNameSingular->[Mechanoid]</li>
+    <li>enemyNameSingular->وايستر بطابع [AdjectiveBadass]</li>
+    <li>enemyNameSingular->غريب</li>
+    <li>enemyNameSingular->سانغوفاج</li>
+    <li>enemyNameSingular->امرأة بلا عيون</li>
+    <li>enemyNameSingular->رجل بخطاف بدلاً من اليد</li>
+ </GrowthMomentFlavor.rulePack.rulesStrings>
+  
+</LanguageData>

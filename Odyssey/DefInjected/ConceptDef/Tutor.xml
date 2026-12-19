@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: fishing -->
+  <Fishing.label>صيد السمك</Fishing.label>
+  <!-- EN: Place a 'fishing zone' where your colonists will fish. Larger bodies of water are better for fishing.\n\nFishing reduces the fish population in a body of water.\n\nAvoid overfishing - fewer fish will be caught if a body of water has under 300 fish.\n\nColonists with a high animals skill catch more fish faster. -->
+  <Fishing.helpText>ضع "منطقة صيد السمك" حيث سيصطاد مستعمروك السمك. المسطحات المائية الأكبر أفضل لصيد السمك.\n\nيقلل صيد السمك من تعداد الأسماك في المسطح المائي.\n\nتجنب الإفراط في الصيد - ستقل كمية الأسماك المصطادة إذا كان في المسطح المائي أقل من 300 سمكة.\n\nيصطاد المستعمرون ذوو مهارة الحيوانات العالية كمية أكبر من الأسماك وبسرعة أكبر.</Fishing.helpText>
+  
+  <!-- EN: gravship -->
+  <Gravship.label>سفينة الجاذبية</Gravship.label>
+  <!-- EN: Build a gravship around your grav engine. When you launch the ship will carry the entire structure to a new map.\n\nLaunching the gravship destroys the current map. You can build a grav anchor to prevent this.\n\nTo launch, a gravship needs:\n     - Pilot console\n     - Fuel tanks\n     - Thrusters\n\nResearch 'basic gravtech' to unlock these.\n\nYou can only build a limited amount of substructure. To increase this limit, find gravcores and gravlite panels.\n\nGravship substructure can be removed using the 'remove foundation' designator.\n\nYour grav engine will occasionally detect gravtech around the planet and mark it on your world map. -->
+  <Gravship.helpText>ابنِ سفينة جاذبية حول محرك الجاذبية. عند الإطلاق، ستنقل السفينة هيكلها بالكامل إلى خريطة جديدة.\n\nيؤدي إطلاق سفينة الجاذبية إلى تدمير الخريطة الحالية. يمكنك بناء مرساة جاذبية لمنع ذلك.\n\nلكي تنطلق، تحتاج سفينة الجاذبية إلى:\n     - وحدة تحكم الطيار\n     - خزانات الوقود\n     - الدوافع\n\nابحث في "تقنية الجاذبية الأساسية" لفتحها.\n\nيمكنك بناء كمية محدودة فقط من البنية التحتية. لزيادة هذا الحد، اعثر على أنوية الجاذبية وألواح الجاذبية الخفيفة.\n\nيمكن إزالة البنية التحتية لسفينة الجاذبية باستخدام أداة "إزالة الأساس".\n\nسيكتشف محرك الجاذبية أحياناً تقنيات جاذبية حول الكوكب ويحددها على خريطة العالم.</Gravship.helpText>
+  
+  <!-- EN: orbit -->
+  <Orbit.label>مدار</Orbit.label>
+  <!-- EN: On the world map, use the 'view planet' and 'view orbit' buttons to switch between planetary and orbital views.\n\nYou can travel to orbital locations using transport pods, shuttles, or gravships.\n\nColonists need vacsuits or other advanced armor to survive in the vacuum of space.\n\nIf using a gravship, make sure it's well-heated. Build oxygen pumps to maintain breathable air and enclose your ship with airtight walls and doors. Avoid using wood or stone for exterior walls and doors.\n\nPlan your return trip before you launch. Living in orbit for a long time is very challenging. Getting stranded in orbit is deadly. -->
+  <Orbit.helpText>على خريطة العالم، استخدم زري "عرض الكوكب" و"عرض المدار" للتبديل بين المنظر الكوكبي والمنظر المداري.\n\nيمكنك السفر إلى المواقع المدارية باستخدام كبسولات النقل أو المكوكات أو سفن الجاذبية.\n\nيحتاج المستعمرون إلى بدلات فراغ أو دروع متقدمة أخرى للبقاء على قيد الحياة في فراغ الفضاء.\n\nإذا كنت تستخدم سفينة جاذبية، فتأكد من تدفئتها جيداً. ابنِ مضخات أكسجين للحفاظ على هواء صالح للتنفس، وأحكم إغلاق سفينتك بجدران وأبواب محكمة الإغلاق. تجنب استخدام الخشب أو الحجر في الجدران والأبواب الخارجية.\n\nخطط لرحلة العودة قبل الإطلاق. العيش في المدار لفترة طويلة أمر بالغ الصعوبة، والبقاء عالقاً في المدار قاتل.</Orbit.helpText>
+  
+</LanguageData>

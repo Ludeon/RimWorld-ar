@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alphabeaver -->
+  <Alphabeaver.label>القندس ألفا</Alphabeaver.label>
+  <!-- EN: A large beaver-like creature genetically engineered to harvest wood with machine-like efficiency. In the absence of specialized feed, these animals will enter a manic state that compels them to eat trees whole, and are likely to attack if disturbed. -->
+  <Alphabeaver.description>مخلوق كبير يشبه القندس تم هندسته وراثياً لحصاد الخشب بكفاءة آلية. في غياب العلف المتخصص، ستدخل هذه الحيوانات حالة هوس تدفعها لأكل الأشجار كاملة، ومن المرجح أن تهاجم إذا تم إزعاجها.</Alphabeaver.description>
+  <!-- EN: left claw -->
+  <Alphabeaver.tools.left_claw.label>المخلب الأيسر</Alphabeaver.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Alphabeaver.tools.left_claw.labelNoLocation>مخلب</Alphabeaver.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Alphabeaver.tools.right_claw.label>المخلب الأيمن</Alphabeaver.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Alphabeaver.tools.right_claw.labelNoLocation>مخلب</Alphabeaver.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Alphabeaver.tools.head.label>رأس</Alphabeaver.tools.head.label>
+  
+  <!-- EN: cobra -->
+  <Cobra.label>كوبرا</Cobra.label>
+  <!-- EN: A large predatory snake. Cobras can be highly aggressive if provoked, and their bite injects toxic venom into the victim. -->
+  <Cobra.description>ثعبان مفترس كبير. يمكن للكوبرا أن تكون عدوانية جداً إذا تم استفزازها، وتحقن عضتها سماً ساماً في الضحية.</Cobra.description>
+  <!-- EN: cobra meat -->
+  <Cobra.race.meatLabel>لحم كوبرا</Cobra.race.meatLabel>
+  <!-- EN: venom-fangs -->
+  <Cobra.tools.venomfangs.label>أنياب السم</Cobra.tools.venomfangs.label>
+  <!-- EN: head -->
+  <Cobra.tools.head.label>رأس</Cobra.tools.head.label>
+  
+  <!-- EN: thrumbo -->
+  <Thrumbo.label>الثرمبو</Thrumbo.label>
+  <!-- EN: A gigantic, graceful creature of unknown origin. The thrumbo is gentle by nature, but extremely dangerous when enraged. While its long fur is exceptionally beautiful, its hide is also incredibly resistant to damage. Its razor-sharp horn fetches a huge price.\n\nLegends say that an old thrumbo is the wisest creature in the universe - it simply chooses not to speak. -->
+  <Thrumbo.description>مخلوق ضخم ورشيق من أصل مجهول. الثرمبو لطيف بطبيعته، لكنه خطير للغاية عندما يغضب. بينما فرائه الطويل جميل بشكل استثنائي، جلده أيضاً مقاوم بشكل لا يصدق للضرر. قرنه الحاد كالموسى يجلب سعراً ضخماً.\n\nتقول الأساطير أن الثرمبو العجوز هو أحكم مخلوق في الكون - إنه ببساطة يختار ألا يتكلم.</Thrumbo.description>
+  <!-- EN: horn -->
+  <Thrumbo.tools.horn.label>قرن</Thrumbo.tools.horn.label>
+  <!-- EN: left foot -->
+  <Thrumbo.tools.left_foot.label>القدم اليسرى</Thrumbo.tools.left_foot.label>
+  <!-- EN: foot -->
+  <Thrumbo.tools.left_foot.labelNoLocation>قدم</Thrumbo.tools.left_foot.labelNoLocation>
+  <!-- EN: right foot -->
+  <Thrumbo.tools.right_foot.label>القدم اليمنى</Thrumbo.tools.right_foot.label>
+  <!-- EN: foot -->
+  <Thrumbo.tools.right_foot.labelNoLocation>قدم</Thrumbo.tools.right_foot.labelNoLocation>
+  <!-- EN: head -->
+  <Thrumbo.tools.head.label>رأس</Thrumbo.tools.head.label>
+  
+  <!-- EN: tortoise -->
+  <Tortoise.label>سلحفاة</Tortoise.label>
+  <!-- EN: This heavily armored land-dwelling reptile is known for its slow moving speed and surprisingly vicious bite. Because of its natural armor, it is tough to kill and can do serious damage during drawn-out melee fights. -->
+  <Tortoise.description>هذا الزاحف البري المدرع بشدة معروف بسرعته البطيئة في الحركة وعضته الشرسة بشكل مدهش. بسبب درعه الطبيعي، من الصعب قتله ويمكنه إحداث أضرار خطيرة أثناء معارك الاشتباك المطولة.</Tortoise.description>
+  <!-- EN: beak -->
+  <Tortoise.tools.beak.label>منقار</Tortoise.tools.beak.label>
+  <!-- EN: head -->
+  <Tortoise.tools.head.label>رأس</Tortoise.tools.head.label>
+  
+</LanguageData>

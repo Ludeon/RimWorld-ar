@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: attacked member -->
+  <AttackedMember.label>هاجم عضواً</AttackedMember.label>
+  
+  <!-- EN: tended to member -->
+  <FriendlyExitedMapTended.label>عالج عضواً عند خروجه من الخريطة</FriendlyExitedMapTended.label>
+  
+  <!-- EN: guilty prisoner died -->
+  <GuiltyPrisonerDied.label>سجين مذنب مات</GuiltyPrisonerDied.label>
+  
+  <!-- EN: innocent prisoner died -->
+  <InnocentPrisonerDied.label>سجين بريء مات</InnocentPrisonerDied.label>
+  
+  <!-- EN: member captured -->
+  <MemberCaptured.label>أُسر عضو</MemberCaptured.label>
+  
+  <!-- EN: member crushed -->
+  <MemberCrushed.label>سُحق عضو</MemberCrushed.label>
+  
+  <!-- EN: member exited map healthy -->
+  <MemberExitedMapHealthy.label>عضو غادر الخريطة سالماً</MemberExitedMapHealthy.label>
+  
+  <!-- EN: member killed -->
+  <MemberKilled.label>قُتل عضو</MemberKilled.label>
+  
+  <!-- EN: member died -->
+  <MemberNeutrallyDied.label>مات عضو</MemberNeutrallyDied.label>
+  
+  <!-- EN: member sold -->
+  <MemberSold.label>بِيع عضو</MemberSold.label>
+  
+  <!-- EN: member stripped -->
+  <MemberStripped.label>جُرّد عضو</MemberStripped.label>
+  
+  <!-- EN: harmful surgery on member -->
+  <PerformedHarmfulSurgery.label>جراحة ضارة على عضو</PerformedHarmfulSurgery.label>
+  
+  <!-- EN: prisoner died -->
+  <PrisonerDied.label>مات سجين</PrisonerDied.label>
+  
+  <!-- EN: harmed member -->
+  <UsedHarmfulItem.label>أذى عضواً</UsedHarmfulItem.label>
+  
+  <!-- EN: member's xenogerm absorbed -->
+  <XenogermAbsorbed.label>امتُص زينوجرم عضو</XenogermAbsorbed.label>
+  
+</LanguageData>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <TalelessImages.rulePack.rulesFiles>
+    <li>noun_random->Words/Nouns/Random</li>
+    <li>noun_random_acc->Words/Nouns/Random_Acc</li>
+    <li>concept_random->Words/Nouns/Concepts_Random</li>
+    <li>action_random->Words/Verbs/Action</li>
+    <li>action_randomFem->Words/Verbs/Action_Fem</li>
+    <li>action_womit->Words/Verbs/Womit</li>
+    <li>action_womitFem->Words/Verbs/Womit_Fem</li>
+    <li>adverb_random->Words/Adverbs/Random</li>
+  </TalelessImages.rulePack.rulesFiles>
+  <!-- EN:
+    <li>image->a solitary [Character] [desc_pawn]</li>
+    <li>image->a solitary [Character] [desc_pawn] near a [TerrainFeature]</li>
+    <li>image->a solitary [Character] [desc_pawn] near a [Community]</li>
+    <li>image->a [Character] [desc_pawn] surrounded by [Character]s</li>
+    <li>image->[Character]s playing [Game]</li>
+    <li>image->a [Character] [desc_pawn] playing [Game] with [Quantity_adjphrase] [Character]s</li>
+    <li>image->a [Character] [desc_pawn] holding a [Weapon]</li>
+    <li>image->a [Character] [desc_pawn] eating a [Vegetable]</li>
+    <li>image->[Quantity_adjphrase] [PersonJob]s and [PersonJob]s eating [Vegetable]s together</li>
+    <li>image->the minor celebrity [NamePerson] [desc_pawn]</li>
+    <li>image->a [Character] wearing a [Apparel] [desc_pawn]</li>
+    <li>image->a [Community]</li>
+    <li>image->a [TerrainFeature]</li>
+    <li>image->a [Weapon]</li>
+    <li>image->a [TreeType] tree</li>
+    <li>image->a [NaturalObject]</li>
+    <li>image->[Quantity_adjphrase] [Weapon]s</li>
+    <li>image->[Quantity_adjphrase] [Vegetable]s</li>
+    <li>image->an empty [Apparel]</li>
+    <li>image->a [Shape]</li>
+    <li>image->a [Shape] surrounded by [Shape]s</li>
+    <li>image->an abstracted rendering of [ConceptAny]</li>
+    <li>image->a [AdjectiveAny] abstract shape</li>
+    <li>desc_pawn(p=12)-></li>
+    <li>desc_pawn->flying through the air</li>
+    <li>desc_pawn->suspended in the air</li>
+    <li>desc_pawn->moving to the left</li>
+    <li>desc_pawn->moving to the right</li>
+    <li>desc_pawn->sitting on a table</li>
+    <li>desc_pawn->seen through a looking glass</li>
+    <li>desc_pawn->rendered in silhouette</li>
+    <li>desc_pawn->riding on a [Animal] wearing a [Apparel]</li>
+    <li>desc_pawn->looking [AdjectiveAny]</li>
+    <li>desc_pawn->covered in [Gore]</li>
+  -->
+  <TalelessImages.rulePack.rulesStrings>
+    <li>image(p=0.571)->[CharacterMale] في عزلة [desc_pawnMale]</li>
+    <li>image(p=0.429)->[CharacterFem] في عزلة [desc_pawnFem]</li>
+    <li>image(p=0.571)->[CharacterMale] في عزلة [desc_pawnMale] بالقرب من [TerrainFeature]</li>
+    <li>image(p=0.429)->[CharacterFem] في عزلة [desc_pawnFem] بالقرب من [TerrainFeature]</li>
+    <li>image(p=0.571)->[CharacterMale] في عزلة [desc_pawnMale] بالقرب من [Community]</li>
+    <li>image(p=0.429)->[CharacterFem] في عزلة [desc_pawnFem] بالقرب من [Community]</li>
+    <li>image(p=0.571)->[CharacterMale] [desc_pawnMale] وسط مجموعة من [CharacterPlural]</li>
+    <li>image(p=0.429)->[CharacterFem] [desc_pawnFem] وسط مجموعة من [CharacterPlural]</li>
+    <li>image(p=0.571)->[CharacterMale] ورفاقه يلعبون [Game]</li>
+    <li>image(p=0.429)->[CharacterFem] ورفاقها يلعبون [Game]</li>
+    <li>image(p=0.571)->[CharacterMale] [desc_pawnMale] يلعب [Game] مع [Quantity_of] [CharacterPlural]</li>
+    <li>image(p=0.429)->[CharacterFem] [desc_pawnFem] تلعب [Game] مع [Quantity_of] [CharacterPlural]</li>
+    <li>image(p=0.571)->[CharacterMale] [desc_pawnMale] يحمل [Weapon]</li>
+    <li>image(p=0.429)->[CharacterFem] [desc_pawnFem] تحمل [Weapon]</li>
+    <li>image(p=0.571)->[CharacterMale] [desc_pawnMale] يأكل [Vegetable]</li>
+    <li>image(p=0.429)->[CharacterFem] [desc_pawnFem] تأكل [Vegetable]</li>
+    <li>image->[Quantity_of] [PersonJobPlural] ومن [PersonJobPlural] يأكلون [VegetablePlural] معاً</li>
+    <li>image->شخصية محلية شهيرة [NamePerson] [desc_pawn]</li>
+    <li>image(p=0.571)->[CharacterMale] يرتدي [Apparel] [desc_pawnMale]</li>
+    <li>image(p=0.429)->[CharacterFem] ترتدي [Apparel] [desc_pawnFem]</li>
+    <li>image->[Community]</li>
+    <li>image->[TerrainFeature]</li>
+    <li>image->[Weapon]</li>
+    <li>image->شجرة [TreeType]</li>
+    <li>image->[NaturalObject]</li>
+    <li>image->[WeaponPlural] [Quantity_of]</li>
+    <li>image->[VegetablePlural] [Quantity_of]</li>
+    <li>image->[Apparel] بلا صاحب</li>
+    <li>image->[Shape]</li>
+    <li>image->[Shape] وسط مجموعة من الأشكال المماثلة</li>
+    <li>image->تجسيد تجريدي لمفهوم [ConceptAny]</li>
+    <li>image->شكل تجريدي [AdjectiveAnyMale]</li>
+    <li>desc_pawn(p=12)-></li>
+    <li>desc_pawn->يطير في الهواء</li>
+    <li>desc_pawn->معلق في الهواء</li>
+    <li>desc_pawn->يتحرك إلى اليسار</li>
+    <li>desc_pawn->يتحرك إلى اليمين</li>
+    <li>desc_pawn->يجلس على طاولة</li>
+    <li>desc_pawn->يُرى عبر مرآة</li>
+    <li>desc_pawn->مرسوم كصورة ظلية</li>
+    <li>desc_pawn->يركب [Animal] ويرتدي [Apparel]</li>
+    <li>desc_pawn->يبدو [AdjectiveAny]</li>
+    <li>desc_pawn->مغطى بـ[Gore]</li>
+    <li>desc_pawnMale(p=12)-></li>
+    <li>desc_pawnFem(p=12)-></li>
+    <li>desc_pawnMale->يطير في الهواء</li>
+    <li>desc_pawnFem->تطير في الهواء</li>
+    <li>desc_pawnMale->معلق في الهواء</li>
+    <li>desc_pawnFem->معلقة في الهواء</li>
+    <li>desc_pawnMale->يتحرك إلى اليسار</li>
+    <li>desc_pawnFem->تتحرك إلى اليسار</li>
+    <li>desc_pawnMale->يتحرك إلى اليمين</li>
+    <li>desc_pawnFem->تتحرك إلى اليمين</li>
+    <li>desc_pawnMale->يجلس على طاولة</li>
+    <li>desc_pawnFem->تجلس على طاولة</li>
+    <li>desc_pawnMale->يُرى عبر مرآة</li>
+    <li>desc_pawnFem->تُرى عبر مرآة</li>
+    <li>desc_pawnMale->مرسوم كصورة ظلية</li>
+    <li>desc_pawnFem->مرسومة كصورة ظلية</li>
+    <li>desc_pawnMale->يركب [Animal] ويرتدي [Apparel]</li>
+    <li>desc_pawnFem->تركب [Animal] وترتدي [Apparel]</li>
+    <li>desc_pawnMale->يبدو [AdjectiveAnyMale]</li>
+    <li>desc_pawnFem->تبدو [AdjectiveAnyFem]</li>
+    <li>desc_pawnMale->مغطى بـ[Gore]</li>
+    <li>desc_pawnFem->مغطاة بـ[Gore]</li>
+    <li>image(p=0.5)->[noun_random] لـ[concept_random]</li>
+    <li>image(p=0.5)->مخاوف شخص ما الدفينة على هيئة [concept_random]</li>
+    <li>image(p=0.5)->أحلام شخص ما الدفينة على هيئة [concept_random]</li>
+    <li>image(p=0.571)->[noun_random_acc] [action_random] [CharacterMale]</li>
+    <li>image(p=0.429)->[noun_random_acc] [action_randomFem] [CharacterFem]</li>
+    <li>image(p=0.285)->[adverb_random] [noun_random_acc] [action_random] [CharacterMale]</li>
+    <li>image(p=0.215)->[adverb_random] [noun_random_acc] [action_randomFem] [CharacterFem]</li>
+    <li>image(p=0.057)->[Gore] [action_womit] [CharacterMale]</li>
+    <li>image(p=0.043)->[Gore] [action_womitFem] [CharacterFem]</li>
+ </TalelessImages.rulePack.rulesStrings>
+  
+</LanguageData>

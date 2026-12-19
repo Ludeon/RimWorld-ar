@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: aesthetic nose -->
+  <AestheticNose.label>أنف تجميلي</AestheticNose.label>
+  <!-- EN: An installed aesthetic nose. Can be shaped to the user's desired form, matching prevalent beauty standards and enhancing physical impressions. -->
+  <AestheticNose.description>أنف تجميلي مزروع. يمكن تشكيله بالشكل الذي يرغبه المستخدم، مطابقاً معايير الجمال السائدة ومعززاً الانطباعات الجسدية.</AestheticNose.description>
+  <!-- EN: an aesthetic nose -->
+  <AestheticNose.labelNoun>أنف تجميلي</AestheticNose.labelNoun>
+  
+  <!-- EN: aesthetic shaper -->
+  <AestheticShaper.label>مشكل جمالي</AestheticShaper.label>
+  <!-- EN: An installed aesthetic shaper. A sophisticated package of hormonal and mechanite influences shapes the muscles and fat on the body, adding non-functional aesthetic tissue where needed to achieve a desired appearance. This implant can be configured to form various body shapes according to the user's taste - or that of their partner. -->
+  <AestheticShaper.description>مشكل جمالي مزروع. حزمة متطورة من التأثيرات الهرمونية والميكانيتية تشكل العضلات والدهون على الجسم، مضيفة أنسجة تجميلية غير وظيفية حيث يلزم لتحقيق المظهر المرغوب. يمكن ضبط هذه الزرعة لتشكيل هيئات جسدية متنوعة حسب ذوق المستخدم - أو شريكه.</AestheticShaper.description>
+  <!-- EN: an aesthetic shaper -->
+  <AestheticShaper.labelNoun>مشكل جمالي</AestheticShaper.labelNoun>
+  
+  <!-- EN: armorskin gland -->
+  <ArmorskinGland.label>غدة جلد درعي</ArmorskinGland.label>
+  <!-- EN: An installed armorskin gland. Releases chemicals and nanomachines that toughen the skin and add flexible subdermal keratin plates at strategic points. This makes the user more resistant to damage across their whole body. Unfortunately, these changes make the skin appear leathery, with wrinkles across the whole body and face, which is generally considered ugly. -->
+  <ArmorskinGland.description>غدة جلد درعي مزروعة. تطلق كيماويات وآلات نانوية تقوي الجلد وتضيف صفائح كيراتين مرنة تحت الجلد في نقاط استراتيجية. هذا يجعل المستخدم أكثر مقاومة للضرر في كامل جسمه. لكن للأسف، هذه التغييرات تجعل الجلد يبدو جلدياً، مع تجاعيد في كامل الجسم والوجه، وهو ما يُعتبر قبيحاً بشكل عام.</ArmorskinGland.description>
+  <!-- EN: a armorskin gland -->
+  <ArmorskinGland.labelNoun>غدة جلد درعي</ArmorskinGland.labelNoun>
+  
+  <!-- EN: circadian assistant -->
+  <CircadianAssistant.label>مساعد نظم يومي</CircadianAssistant.label>
+  <!-- EN: An installed circadian assistant. Produces chemicals and nanomachines that clear toxin buildup from the brain. -->
+  <CircadianAssistant.description>مساعد نظم يومي مزروع. ينتج كيماويات وآلات نانوية تزيل تراكم السموم من الدماغ.</CircadianAssistant.description>
+  <!-- EN: a circadian assistant -->
+  <CircadianAssistant.labelNoun>مساعد نظم يومي</CircadianAssistant.labelNoun>
+  
+  <!-- EN: circadian half-cycler -->
+  <CircadianHalfCycler.label>مُنصِّف نظم يومي</CircadianHalfCycler.label>
+  <!-- EN: An installed circadian half-cycler. Isolates half of the brain, allowing the other half to sleep while the user remains outwardly awake. By alternating brain halves, the user never needs to sleep. Unfortunately, two hemispheres are better than one - working with half a brain causes a reduction in consciousness. -->
+  <CircadianHalfCycler.description>مُنصِّف نظم يومي مزروع. يعزل نصف الدماغ، سامحاً للنصف الآخر بالنوم بينما يبقى المستخدم مستيقظاً ظاهرياً. بتبديل نصفي الدماغ، لا يحتاج المستخدم للنوم أبداً. للأسف، نصفان أفضل من واحد - العمل بنصف دماغ يسبب انخفاضاً في الوعي.</CircadianHalfCycler.description>
+  <!-- EN: a circadian half-cycler -->
+  <CircadianHalfCycler.labelNoun>مُنصِّف نظم يومي</CircadianHalfCycler.labelNoun>
+  
+  <!-- EN: coagulator -->
+  <Coagulator.label>مُخثّر</Coagulator.label>
+  <!-- EN: An installed coagulator implant. Releases coagulating factors in response to blood loss, reducing bleeding rates significantly. -->
+  <Coagulator.description>زرعة مُخثّر مزروعة. تطلق عوامل تخثر استجابة لفقدان الدم، مقللة معدلات النزيف بشكل ملحوظ.</Coagulator.description>
+  <!-- EN: a coagulator -->
+  <Coagulator.labelNoun>مُخثّر</Coagulator.labelNoun>
+  
+  <!-- EN: sterilizing stomach -->
+  <DetoxifierStomach.label>معدة معقمة</DetoxifierStomach.label>
+  <!-- EN: An installed sterilizing stomach. Allows the user to eat almost anything without ever worrying about food poisoning. -->
+  <DetoxifierStomach.description>معدة معقمة مزروعة. تسمح للمستخدم بأكل أي شيء تقريباً دون القلق أبداً من التسمم الغذائي.</DetoxifierStomach.description>
+  <!-- EN: a sterilizing stomach -->
+  <DetoxifierStomach.labelNoun>معدة معقمة</DetoxifierStomach.labelNoun>
+  
+  <!-- EN: gastro-analyzer -->
+  <GastroAnalyzer.label>محلل معدي</GastroAnalyzer.label>
+  <!-- EN: An installed gastro-analyzer. Enhances the sense of smell, with a focus towards food-related smells. A multi-layered ultrafine absorption mesh detects compounds in the air. A microprocessor formats the readings into an olfactory nerve signal to send to the brain through a nerve-link interface. The result is that the user can smell foods with a depth, richness, and precision unknown among unenhanced humans, allowing them to cook more effectively. The whole unit is small enough to be installed in the nose without affecting the user's appearance. -->
+  <GastroAnalyzer.description>محلل معدي مزروع. يعزز حاسة الشم، مع تركيز نحو الروائح المتعلقة بالطعام. شبكة امتصاص فائقة الدقة متعددة الطبقات تكتشف المركبات في الهواء. معالج دقيق يصيغ القراءات إلى إشارة عصب شمي لإرسالها إلى الدماغ عبر واجهة ربط عصبي. النتيجة هي أن المستخدم يستطيع شم الأطعمة بعمق وغنى ودقة مجهولة لدى البشر غير المحسنين، سامحاً لهم بالطهي بفعالية أكبر. الوحدة بأكملها صغيرة بما يكفي لتُزرع في الأنف دون التأثير على مظهر المستخدم.</GastroAnalyzer.description>
+  <!-- EN: a gastro-analyzer -->
+  <GastroAnalyzer.labelNoun>محلل معدي</GastroAnalyzer.labelNoun>
+  
+  <!-- EN: healing enhancer -->
+  <HealingEnhancer.label>محسن الشفاء</HealingEnhancer.label>
+  <!-- EN: An installed healing enhancer implant. Releases nanomachines and healing factors that speed up wound healing. This implant only helps with physical wounds, and does nothing to combat disease or other health problems. -->
+  <HealingEnhancer.description>زرعة محسن الشفاء مزروعة. تطلق آلات نانوية وعوامل شفاء تسرع التئام الجروح. هذه الزرعة تساعد فقط في الجروح الجسدية، ولا تفعل شيئاً لمكافحة الأمراض أو المشاكل الصحية الأخرى.</HealingEnhancer.description>
+  <!-- EN: a healing enhancer -->
+  <HealingEnhancer.labelNoun>محسن الشفاء</HealingEnhancer.labelNoun>
+  
+  <!-- EN: immunoenhancer -->
+  <Immunoenhancer.label>محسن المناعة</Immunoenhancer.label>
+  <!-- EN: An installed immunoenhancer. An analysis computer which inspects the bloodstream, classifies pathogens, and rapidly prompts the body's natural immune system to respond to them faster than it could alone. This speeds immunity gain significantly. -->
+  <Immunoenhancer.description>محسن مناعة مزروع. حاسوب تحليل يفحص مجرى الدم، ويصنف الممرضات، ويحث بسرعة جهاز المناعة الطبيعي للجسم على الاستجابة لها بشكل أسرع مما يمكنه بمفرده. هذا يسرع اكتساب المناعة بشكل كبير.</Immunoenhancer.description>
+  <!-- EN: an immunoenhancer -->
+  <Immunoenhancer.labelNoun>محسن المناعة</Immunoenhancer.labelNoun>
+  
+  <!-- EN: learning assistant -->
+  <LearningAssistant.label>مساعد التعلم</LearningAssistant.label>
+  <!-- EN: An installed learning assistant. A sensory recording system that replays important experiences during sleep, strengthening the formation of new memories. -->
+  <LearningAssistant.description>مساعد تعلم مزروع. نظام تسجيل حسي يعيد تشغيل التجارب المهمة أثناء النوم، مقوياً تشكيل الذكريات الجديدة.</LearningAssistant.description>
+  <!-- EN: a learning assistant -->
+  <LearningAssistant.labelNoun>مساعد التعلم</LearningAssistant.labelNoun>
+  
+  <!-- EN: love enhancer -->
+  <LoveEnhancer.label>محسن الحب</LoveEnhancer.label>
+  <!-- EN: An installed love enhancer. Makes physical and chemical changes to the body which enhance the experience of lovin' for both partners - both physically and psychologically. The implant unit can adapt to enhance both men and women upon being implanted. -->
+  <LoveEnhancer.description>محسن حب مزروع. يُحدث تغييرات جسدية وكيميائية في الجسم تعزز تجربة الممارسة الحميمية لكلا الشريكين - جسدياً ونفسياً. يمكن لوحدة الزرعة التكيف لتعزيز الرجال والنساء على حد سواء عند زرعها.</LoveEnhancer.description>
+  <!-- EN: a love enhancer -->
+  <LoveEnhancer.labelNoun>محسن الحب</LoveEnhancer.labelNoun>
+  
+  <!-- EN: neurocalculator -->
+  <Neurocalculator.label>حاسبة عصبية</Neurocalculator.label>
+  <!-- EN: An installed neurocalculator. A non-intelligent microcomputer controlled by a visual/tactile neural interface. It assists with memory and calculation, like a calculator and notepad embedded in the brain. -->
+  <Neurocalculator.description>حاسبة عصبية مزروعة. حاسوب دقيق غير ذكي يتحكم به واجهة عصبية بصرية/لمسية. تساعد في الذاكرة والحساب، كآلة حاسبة ومفكرة مغروسة في الدماغ.</Neurocalculator.description>
+  <!-- EN: a neurocalculator -->
+  <Neurocalculator.labelNoun>حاسبة عصبية</Neurocalculator.labelNoun>
+  
+  <!-- EN: nuclear stomach -->
+  <NuclearStomach.label>معدة نووية</NuclearStomach.label>
+  <!-- EN: An installed nuclear stomach. A micro-nuclear reactor combined with complex chemical synthesis replaces the body's need for food energy. Food is required only to replace matter lost from the body, reducing the user's intake needs significantly. This artificial stomach cannot get food poisoning. However, there is little room to shield the reactor, so the radiation increases the risk of cancer. -->
+  <NuclearStomach.description>معدة نووية مزروعة. مفاعل نووي دقيق مدمج مع تخليق كيميائي معقد يستبدل حاجة الجسم لطاقة الطعام. الطعام مطلوب فقط لتعويض المادة المفقودة من الجسم، مقللاً احتياجات المستخدم من الأكل بشكل كبير. هذه المعدة الاصطناعية لا يمكن أن تصاب بالتسمم الغذائي. لكن، لا يوجد مجال كافٍ لتدريع المفاعل، لذا يزيد الإشعاع من خطر السرطان.</NuclearStomach.description>
+  <!-- EN: a nuclear stomach -->
+  <NuclearStomach.labelNoun>معدة نووية</NuclearStomach.labelNoun>
+  
+  <!-- EN: reprocessor stomach -->
+  <ReprocessorStomach.label>معدة معيد معالجة</ReprocessorStomach.label>
+  <!-- EN: An installed reprocessor stomach. Includes an advanced chemical processing system breaks down nutrients the body could normally never use, leading to increased efficiency. -->
+  <ReprocessorStomach.description>معدة معيد معالجة مزروعة. تتضمن نظام معالجة كيميائية متقدم يفكك المغذيات التي لا يستطيع الجسم عادة استخدامها أبداً، مؤدياً إلى زيادة الكفاءة.</ReprocessorStomach.description>
+  <!-- EN: a reprocessor stomach -->
+  <ReprocessorStomach.labelNoun>معدة معيد معالجة</ReprocessorStomach.labelNoun>
+  
+  <!-- EN: stoneskin gland -->
+  <StoneskinGland.label>غدة جلد حجري</StoneskinGland.label>
+  <!-- EN: An installed stoneskin gland. Releases chemical and nanomachines that transform the user's skin into a built-in suit of armor. The whole epidermis thickens and hardens to resist burns, while jointed exterior keratin plates form everywhere they can - including the head and face. While it's very difficult to physically hurt someone using this implant, the plates and hard skin significantly reduces the user's physical attractiveness. -->
+  <StoneskinGland.description>غدة جلد حجري مزروعة. تطلق كيماويات وآلات نانوية تحول جلد المستخدم إلى درع مدمج. تثخن البشرة بأكملها وتتصلب لمقاومة الحروق، بينما تتشكل صفائح كيراتين خارجية مفصلية أينما أمكن - بما في ذلك الرأس والوجه. في حين أنه من الصعب جداً إيذاء شخص يستخدم هذه الزرعة جسدياً، فإن الصفائح والجلد القاسي يقللان بشكل كبير من جاذبية المستخدم الجسدية.</StoneskinGland.description>
+  <!-- EN: a stoneskin gland -->
+  <StoneskinGland.labelNoun>غدة جلد حجري</StoneskinGland.labelNoun>
+  
+  <!-- EN: toughskin gland -->
+  <ToughskinGland.label>غدة جلد متين</ToughskinGland.label>
+  <!-- EN: An installed toughskin gland. Releases chemicals and nanomachines that toughen the skin, making it somewhat more resistant to damage. While it doesn't add as much protection as some other skin-hardening glands, the toughskin gland has the advantage of not noticeably altering the user's appearance. -->
+  <ToughskinGland.description>غدة جلد متين مزروعة. تطلق كيماويات وآلات نانوية تقوي الجلد، جاعلة إياه أكثر مقاومة للضرر بعض الشيء. في حين أنها لا تضيف نفس القدر من الحماية كبعض غدد تقوية الجلد الأخرى، فإن غدة الجلد المتين لديها ميزة عدم تغيير مظهر المستخدم بشكل ملحوظ.</ToughskinGland.description>
+  <!-- EN: a toughskin gland -->
+  <ToughskinGland.labelNoun>غدة جلد متين</ToughskinGland.labelNoun>
+  
+</LanguageData>

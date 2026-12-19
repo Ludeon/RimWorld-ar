@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: lake -->
+  <Lake.label>بحيرة</Lake.label>
+  <!-- EN: A large lake. Beautiful to live next to. Not so beautiful to live in. -->
+  <Lake.description>بحيرة كبيرة. جميل العيش بجانبها. ليس جميلاً العيش فيها.</Lake.description>
+  
+  <!-- EN: ocean -->
+  <Ocean.label>محيط</Ocean.label>
+  <!-- EN: Open ocean. Great for fish. Not so great for you. -->
+  <Ocean.description>محيط مفتوح. رائع للأسماك. ليس رائعاً لك.</Ocean.description>
+  
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: hermit crab -->
+  <HermitCrab.label>سرطان ناسك</HermitCrab.label>
+  <HermitCrab.labelPlural>سرطانات ناسكة</HermitCrab.labelPlural>
+  
+  <!-- EN: otter -->
+  <Otter.label>قضاعة</Otter.label>
+  <Otter.labelPlural>قضاعات</Otter.labelPlural>
+  
+  <!-- EN: seal -->
+  <Seal.label>فقمة</Seal.label>
+  <Seal.labelPlural>فقم</Seal.labelPlural>
+  <!-- EN: seal pup -->
+  <Seal.lifeStages.seal_pup.label>جرو الفقمة</Seal.lifeStages.seal_pup.label>
+  <!-- EN: seal pups -->
+  <Seal.lifeStages.seal_pup.labelPlural>جراء الفقمة</Seal.lifeStages.seal_pup.labelPlural>
+  
+  <!-- EN: sea lion -->
+  <SeaLion.label>أسد البحر</SeaLion.label>
+  <SeaLion.labelPlural>أسود البحر</SeaLion.labelPlural>
+  <!-- EN: sea lion pup -->
+  <SeaLion.lifeStages.sea_lion_pup.label>جرو أسد البحر</SeaLion.lifeStages.sea_lion_pup.label>
+  <!-- EN: sea lion pups -->
+  <SeaLion.lifeStages.sea_lion_pup.labelPlural>جراء أسد البحر</SeaLion.lifeStages.sea_lion_pup.labelPlural>
+  
+  <!-- EN: sea turtle -->
+  <SeaTurtle.label>سلحفاة بحرية</SeaTurtle.label>
+  <SeaTurtle.labelPlural>سلاحف بحرية</SeaTurtle.labelPlural>
+  
+  <!-- EN: stone crab -->
+  <StoneCrab.label>سرطان حجري</StoneCrab.label>
+  <StoneCrab.labelPlural>سرطانات حجرية</StoneCrab.labelPlural>
+  
+  <!-- EN: walrus -->
+  <Walrus.label>فظ</Walrus.label>
+  <Walrus.labelPlural>فظاظ</Walrus.labelPlural>
+  <!-- EN: walrus calf -->
+  <Walrus.lifeStages.walrus_calf.label>عجل الفظ</Walrus.lifeStages.walrus_calf.label>
+  <!-- EN: walrus calves -->
+  <Walrus.lifeStages.walrus_calf.labelPlural>عجول الفظ</Walrus.lifeStages.walrus_calf.labelPlural>
+  
+</LanguageData>

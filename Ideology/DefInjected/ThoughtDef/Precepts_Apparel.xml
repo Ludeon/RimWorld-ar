@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- WearingDesiredApparelMulti may be substituted instead of APPAREL, so the grammatical case cannot be applied here -->
+  <!-- Thought_Situational_WearingDesiredApparel, ThoughtWorker_Precept_WearingDesiredApparel. Label: {APPAREL}. Description: {PAWN}, {APPAREL}  -->
+  <!-- EN: wearing {APPAREL} -->
+  <WearingDesiredApparel_Soft.stages.wearing.label>ارتداء {APPAREL}</WearingDesiredApparel_Soft.stages.wearing.label>
+  <!-- EN: It's good to be wearing {APPAREL} in accordance with my beliefs. -->
+  <WearingDesiredApparel_Soft.stages.wearing.description>من الجيد ارتداء {APPAREL} وفقاً لمعتقداتي.</WearingDesiredApparel_Soft.stages.wearing.description>
+  
+  <!-- EN: wearing {APPAREL} -->
+  <WearingDesiredApparel_Strong.stages.wearing.label>ارتداء {APPAREL}</WearingDesiredApparel_Strong.stages.wearing.label>
+  <!-- EN: It's great to be wearing {APPAREL} in accordance with my beliefs. -->
+  <WearingDesiredApparel_Strong.stages.wearing.description>رائع ارتداء {APPAREL} وفقاً لمعتقداتي.</WearingDesiredApparel_Strong.stages.wearing.description>
+  
+</LanguageData>

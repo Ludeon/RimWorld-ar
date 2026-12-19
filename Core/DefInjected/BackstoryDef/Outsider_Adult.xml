@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Worn out by the pressures of social interaction, [PAWN_nameDef] left [PAWN_possessive] crowded city to live a simple life in the wilderness. There, [PAWN_pronoun] spent [PAWN_possessive] days alone, tending [PAWN_possessive] garden and crafting the simple tools [PAWN_pronoun] needed to survive. -->
+  <Hermit82.description>بعد أن {PAWN_gender ? أنهكته : أنهكتها} ضغوط التفاعل الاجتماعي، ترك [PAWN_nameDef] مدينتـ[PAWN_possessive] المزدحمة ليعيش حياة بسيطة في البرية. هناك، {PAWN_gender ? قضى : قضت} [PAWN_pronoun] أيامـ[PAWN_possessive] {PAWN_gender ? وحيداً : وحيدة}، يعتني بحديقتـ[PAWN_possessive] {PAWN_gender ? ويصنع : وتصنع} الأدوات البسيطة التي {PAWN_gender ? احتاجها : احتاجتها} [PAWN_pronoun] للبقاء.</Hermit82.description>
+  <!-- EN: hermit -->
+  <Hermit82.title>ناسك</Hermit82.title>
+  <Hermit82.titleFemale>ناسكة</Hermit82.titleFemale>
+  <!-- EN: hermit -->
+  <Hermit82.titleShort>ناسك</Hermit82.titleShort>
+  <Hermit82.titleShortFemale>ناسكة</Hermit82.titleShortFemale>
+  
+</LanguageData>

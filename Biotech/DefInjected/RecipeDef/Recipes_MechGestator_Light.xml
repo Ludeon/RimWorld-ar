@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: gestate agrihand -->
+  <Agrihand.label>احتضان يد زراعية</Agrihand.label>
+  <!-- EN: Gestate an agrihand mechanoid. -->
+  <Agrihand.description>احتضان ميكانويد يد زراعية.</Agrihand.description>
+  <!-- EN: Gestating mech. -->
+  <Agrihand.jobString>تكوين ميكانويد.</Agrihand.jobString>
+  
+  <!-- EN: gestate cleansweeper -->
+  <Cleansweeper.label>احتضان منظف</Cleansweeper.label>
+  <!-- EN: Gestate a cleansweeper mechanoid. -->
+  <Cleansweeper.description>احتضان ميكانويد منظف.</Cleansweeper.description>
+  <!-- EN: Gestating mech. -->
+  <Cleansweeper.jobString>تكوين ميكانويد.</Cleansweeper.jobString>
+  
+  <!-- EN: gestate constructoid -->
+  <Constructoid.label>احتضان بنّاء</Constructoid.label>
+  <!-- EN: Gestate a constructoid mechanoid. -->
+  <Constructoid.description>احتضان ميكانويد بنّاء.</Constructoid.description>
+  <!-- EN: Gestating mech. -->
+  <Constructoid.jobString>تكوين ميكانويد.</Constructoid.jobString>
+  
+  <!-- EN: gestate fabricor -->
+  <Fabricor.label>احتضان صانع</Fabricor.label>
+  <!-- EN: Gestate a fabricor mechanoid. -->
+  <Fabricor.description>احتضان ميكانويد صانع.</Fabricor.description>
+  <!-- EN: Gestating mech. -->
+  <Fabricor.jobString>تكوين ميكانويد.</Fabricor.jobString>
+  
+  <!-- EN: gestate lifter -->
+  <Lifter.label>احتضان ناقل</Lifter.label>
+  <!-- EN: Gestate a lifter mechanoid. -->
+  <Lifter.description>احتضان ميكانويد ناقل.</Lifter.description>
+  <!-- EN: Gestating mech. -->
+  <Lifter.jobString>تكوين ميكانويد.</Lifter.jobString>
+  
+  <!-- EN: gestate militor -->
+  <Militor.label>احتضان ميليتور</Militor.label>
+  <!-- EN: Gestate a militor mechanoid. -->
+  <Militor.description>احتضان ميكانويد ميليتور.</Militor.description>
+  <!-- EN: Gestating mech. -->
+  <Militor.jobString>تكوين ميكانويد.</Militor.jobString>
+  
+  <!-- EN: gestate paramedic -->
+  <Paramedic.label>احتضان مسعف</Paramedic.label>
+  <!-- EN: Gestate a paramedic mechanoid. -->
+  <Paramedic.description>احتضان ميكانويد مسعف.</Paramedic.description>
+  <!-- EN: Gestating mech. -->
+  <Paramedic.jobString>تكوين ميكانويد.</Paramedic.jobString>
+  
+</LanguageData>

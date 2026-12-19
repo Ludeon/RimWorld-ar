@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: acid spit -->
+  <Bullet_Shell_AcidSpit.label>بصاق حمضي</Bullet_Shell_AcidSpit.label>
+  
+  <!-- EN: fleshbulb -->
+  <Fleshbulb.label>بصلة لحمية</Fleshbulb.label>
+  <!-- EN: A bulbous mass of flesh. These fleshbeast organs store and refine nutrients for surrounding fleshmass. The chemical process generates a soft bioluminescent glow. -->
+  <Fleshbulb.description>كتلة منتفخة من اللحم. تخزّن هذه الأعضاء التابعة لوحوش اللحم العناصر الغذائية وتكرّرها من أجل الكتلة اللحمية المحيطة. وتولّد العملية الكيميائية توهجاً حيوياً خافتاً.</Fleshbulb.description>
+  
+  <!-- EN: fleshmass -->
+  <Fleshmass.label>كتلة لحمية</Fleshmass.label>
+  <!-- EN: A solid mass of twisted flesh. It throbs and shivers with horrible life. -->
+  <Fleshmass.description>كتلة صلبة من لحم ملتوٍ. تنبض وترتعش بحياة مرعبة.</Fleshmass.description>
+  
+  <!-- EN: fleshmass -->
+  <Fleshmass_Active.label>كتلة لحمية</Fleshmass_Active.label>
+  <!-- EN: A solid mass of twisted flesh. It throbs and shivers with horrible life. -->
+  <Fleshmass_Active.description>كتلة صلبة من لحم ملتوٍ. تنبض وترتعش بحياة مرعبة.</Fleshmass_Active.description>
+  
+  <!-- EN: fleshmass heart -->
+  <FleshmassHeart.label>قلب الكتلة اللحمية</FleshmassHeart.label>
+  <!-- EN: The primary organ of a fleshmass infestation. The heart gathers material through roots extended into the ground. Once it has collected enough, it spreads fleshmass around itself in a spurt of cancer-like growth. It will keep growing until it consumes everything.\n\nThe heart grows fleshmass spitters. These defensive organs can spit acid long distances. The heart will also generate fleshbeast defenders to protect itself.\n\nUltra-rapid regeneration makes the heart nearly invulnerable. It can only be killed by analyzing samples taken from the nerve bundles that form within its growing mass. -->
+  <FleshmassHeart.description>العضو الرئيسي في غزو الكتلة اللحمية. يجمع القلب المواد عبر جذور تمتد في الأرض. وبمجرد أن يجمع ما يكفي، ينشر الكتلة اللحمية حول نفسه في دفعة من النمو الشبيه بالسرطان. وسيواصل النمو حتى يلتهم كل شيء.\n\nينبت القلب باصقات الكتلة اللحمية. وهي أعضاء دفاعية تستطيع بصق الحمض لمسافات طويلة. كما يولّد القلب مدافعين من وحوش اللحم لحماية نفسه.\n\nيجعل التجدد فائق السرعة القلب شبه منيع. ولا يمكن قتله إلا بتحليل عينات مأخوذة من الحزم العصبية التي تتشكل داخل كتلته المتنامية.</FleshmassHeart.description>
+  <!-- EN: Use electrical pulses to induce a tachycardiac overload and kill the fleshmass heart. -->
+  <FleshmassHeart.comps.CompDestroyHeart.activateDescString>استخدم نبضات كهربائية لإحداث إجهاد ناتج عن تسرع القلب وقتل قلب الكتلة اللحمية.</FleshmassHeart.comps.CompDestroyHeart.activateDescString>
+  <!-- EN: Induce tachycardiac death... -->
+  <FleshmassHeart.comps.CompDestroyHeart.activateLabelString>إحداث الموت بتسرع القلب...</FleshmassHeart.comps.CompDestroyHeart.activateLabelString>
+  <!-- EN: Inducing tachycardiac death: {1}s -->
+  <FleshmassHeart.comps.CompDestroyHeart.activatingString>إحداث الموت بتسرع القلب: {1} ثانية</FleshmassHeart.comps.CompDestroyHeart.activatingString>
+  <!-- EN: Inducing tachycardiac death -->
+  <FleshmassHeart.comps.CompDestroyHeart.activatingStringPending>إحداث الموت بتسرع القلب</FleshmassHeart.comps.CompDestroyHeart.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <FleshmassHeart.comps.CompDestroyHeart.guiLabelString>اختر من سيفعل هذا</FleshmassHeart.comps.CompDestroyHeart.guiLabelString>
+  <!-- EN: Induce tachycardiac death -->
+  <FleshmassHeart.comps.CompDestroyHeart.jobString>إحداث الموت بتسرع القلب</FleshmassHeart.comps.CompDestroyHeart.jobString>
+  
+  <!-- EN: underground emergence -->
+  <FleshmassHeartSpawner.label>انبثاق من تحت الأرض</FleshmassHeartSpawner.label>
+  <!-- EN: Something is emerging from the ground here. -->
+  <FleshmassHeartSpawner.description>ينبثق شيء ما من الأرض هنا.</FleshmassHeartSpawner.description>
+  <!-- EN: Fleshmass heart -->
+  <FleshmassHeartSpawner.building.groundSpawnerLetterLabel>قلب الكتلة اللحمية</FleshmassHeartSpawner.building.groundSpawnerLetterLabel>
+  <!-- EN: A fleshmass heart has emerged! This cancer-like creature will expand its living mass across the surface.\n\nThe heart itself is invulnerable to normal weapons. Fleshmass nerve bundles will soon appear - attack them to gather samples and find a way to kill the heart. -->
+  <FleshmassHeartSpawner.building.groundSpawnerLetterText>انبثق قلب الكتلة اللحمية! سيوسّع هذا المخلوق الشبيه بالسرطان كتلته الحية عبر السطح.\n\nالقلب نفسه منيع ضد الأسلحة العادية. ستظهر قريباً حزم عصبية تابعة للكتلة اللحمية - هاجمها لجمع العينات وإيجاد طريقة لقتل القلب.</FleshmassHeartSpawner.building.groundSpawnerLetterText>
+  
+  <!-- EN: fleshmass spitter -->
+  <FleshmassSpitter.label>باصقة الكتلة اللحمية</FleshmassSpitter.label>
+  <!-- EN: A defensive fleshmass organ that can spit acid long distances. The acid is a natural byproduct of toxins filtered from the surrounding biomass. -->
+  <FleshmassSpitter.description>عضو دفاعي من الكتلة اللحمية يستطيع بصق الحمض لمسافات طويلة. الحمض ناتج ثانوي طبيعي للسموم المرشحة من الكتلة الحيوية المحيطة.</FleshmassSpitter.description>
+  <!-- EN: fleshmass spitter -->
+  <FleshmassSpitter.verbs.Verb_Shoot.label>باصقة الكتلة اللحمية</FleshmassSpitter.verbs.Verb_Shoot.label>
+  
+  <!-- EN: flesh sack -->
+  <FleshSack.label>كيس لحمي</FleshSack.label>
+  <!-- EN: A swollen lump of flesh with something inside. These stationary fleshbeasts act as digestive organs, supplying the surrounding fleshmass with nutrients. However, they're unable to break down non-organic matter, meaning that valuable items can occasionally be found within. -->
+  <FleshSack.description>كتلة لحم منتفخة بداخلها شيء. تعمل وحوش اللحم الثابتة هذه كأعضاء هضمية تزوّد الكتلة اللحمية المحيطة بالعناصر الغذائية. لكنها عاجزة عن تفكيك المواد غير العضوية، مما يعني أنه يمكن العثور أحياناً على أشياء قيّمة بداخلها.</FleshSack.description>
+  
+  <!-- EN: nerve bundle -->
+  <NerveBundle.label>حزمة عصبية</NerveBundle.label>
+  <!-- EN: A junction point in the fleshmass nervous system. When destroyed, it leaves behind a lump of neural tissue that you can study. Study enough different neural lumps and you can unlock a way to kill the fleshmass heart itself. -->
+  <NerveBundle.description>نقطة تقاطع في الجهاز العصبي للكتلة اللحمية. عند تدميرها، تخلّف وراءها كتلة من النسيج العصبي يمكنك دراستها. ادرس ما يكفي من الكتل العصبية المختلفة وستتمكن من فتح طريقة لقتل قلب الكتلة اللحمية نفسه.</NerveBundle.description>
+  <!-- EN: Kill to collect: Neural lump -->
+  <NerveBundle.comps.CompInspectString.inspectString>اقتل لتجمع: كتلة عصبية</NerveBundle.comps.CompInspectString.inspectString>
+  
+</LanguageData>

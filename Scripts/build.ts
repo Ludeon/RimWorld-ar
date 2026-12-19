@@ -1,25 +1,27 @@
 // Builds the outputs of this repo (zipped by the workflow):
 //   dist/ArabicSupport  -> dist/ArabicSupport.zip   the ready-to-play mods
-//   dist/Data           -> dist/Data.zip            the repo's Data/ folder with the SAME reshaping + bidi-js, same layout
+//   dist/Data           -> dist/Data.zip            the repo's packs (Core, Royalty, ...) with the SAME reshaping + bidi-js, under Data/
 //
-//   dist/Data/<Core|Royalty|...>/Languages/Arabic/       one file for one file of the repo's Data/ folder (nothing merged,
-//                                                        same names, same folders), reshaped + bidi-js exactly like the
-//                                                        merged Languages/Arabic below. Extracting Data.zip into the RimWorld
-//                                                        folder merges it into RimWorld/Data, where the game keeps its
-//                                                        official translations.
+//   dist/Data/<Core|Royalty|...>/Languages/Arabic/       one file for one file of the repo's pack folders (<pack>/Keyed/x.xml ->
+//                                                        Data/<pack>/Languages/Arabic/Keyed/x.xml, nothing merged), reshaped +
+//                                                        bidi-js exactly like the merged Languages/Arabic below. Extracting
+//                                                        Data.zip into the RimWorld folder merges it into RimWorld/Data, where
+//                                                        the game keeps its official translations.
 //
 //   dist/ArabicSupport/Mods/ArabicSupport/               the ArabicSupport mod (Mods/ArabicSupport of the repo)
 //     About/About.xml                                    reshaped + bidi-js (the Arabic text of the mod's name / description)
-//     Languages/Arabic/                                  the repo's Data/ folder (Core + every DLC) merged into ONE language
+//     Languages/Arabic/                                  the repo's pack folders (Core + every DLC) merged into ONE language
 //                                                        folder, reshaped + bidi-js. RimWorld only loads translations from a
-//                                                        mod's Languages/ folder, so it can not stay in a Data/ folder.
+//                                                        mod's Languages/ folder, so it can not stay in pack folders.
 //   dist/ArabicSupport/Mods/<other mod>/                 every other mod of Mods/ (for example Arabic AutoTranslation):
 //     About/About.xml                                    reshaped + bidi-js
 //     Languages/<Arabic folder>/                         reshaped + bidi-js (any depth: 1.6/Languages, Common/Languages, ...)
 //                                                        everything else in the mod is copied untouched
 //
 // Two different kinds of translation files, never mixed up:
-//   1. <repo>/Data/            Core + DLC translations (source of truth). Lives in the repo root, NOT in any mod.
+//   1. <repo>/<pack>/          Core + DLC translation packs (source of truth): one folder per pack
+//                              (Core, Royalty, ...) in the repo root, NOT in any mod; the pack folder is the language folder
+//                              itself (Core/Keyed, Core/LanguageInfo.xml, ...), like RimWorld-ru. See packs.ts.
 //   2. <mod>/Languages/Arabic  translations of one mod of Mods/ (found by scanning the mod).
 //
 // The only transformations are Arabic reshaping and bidi-js (see process.ts). Files without Arabic letters are not touched.
@@ -31,11 +33,12 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { processXml, processText, processWordInfoText, isWordInfoFile, hasRtl, definesNameRules } from './process';
 import { collectArabicKeywords } from './keywords';
+import { findPacks, LANGUAGE_FOLDER } from './packs';
 
 const NAME = 'ArabicSupport';
 
 const ROOT = path.resolve(__dirname, '..');
-const DATA_DIR = path.join(ROOT, 'Data');   // Core + DLC translations (repo root)
+const PACKS_DIR = ROOT;                     // Core + DLC translation packs: one folder per pack in the repo root (see packs.ts)
 const MODS_DIR = path.join(ROOT, 'Mods');   // ArabicSupport (packaging target) + the other mods
 const OUT_DIR = path.join(ROOT, 'dist', NAME);        // zip root
 const OUT_MODS_DIR = path.join(OUT_DIR, 'Mods');      // extract into the RimWorld folder: merges with RimWorld/Mods
@@ -85,7 +88,7 @@ const rel = (p: string) => path.relative(ROOT, p).replace(/\\/g, '/');
 
 /**
  * Returns the processed content of a file, or null when it needs nothing (not .xml/.txt, or no Arabic letters).
- * `arabicKeywords` (the rule keywords of Data/ that expand into Arabic, see keywords.ts) lets process.ts also put
+ * `arabicKeywords` (the rule keywords of the packs that expand into Arabic, see keywords.ts) lets process.ts also put
  * generated names such as "[SylE][place_end]" into the right order.
  */
 function processFile(file: string, arabicKeywords?: ReadonlySet<string>): string | null {
@@ -150,10 +153,10 @@ function copyShell(): string {
 }
 
 // ---------------------------------------------------------------------------
-// 2) The repo's Data/ folder (Core + DLCs) -> <ArabicSupport mod>/Languages/<language>, merged
+// 2) The repo's packs (Core + DLCs) -> <ArabicSupport mod>/Languages/<language>, merged
 // ---------------------------------------------------------------------------
 
-// The packs of Data/ all use the same relative paths (Keyed/Alerts.xml exists in Core and in every DLC), so a plain
+// The packs all use the same relative paths (Keyed/Alerts.xml exists in Core and in every DLC), so a plain
 // copy would overwrite files. What happens when a path already exists in the merged language folder:
 //   - Keyed/ and DefInjected/ .xml: the file name does not matter to RimWorld, so the file gets the pack name as prefix
 //   - .txt (WordInfo/, Strings/): word lists, one entry per line, so the lines are appended
@@ -181,41 +184,36 @@ function mergeFile(content: string | Buffer, langDir: string, pack: string, relP
 }
 
 function buildData(modDir: string) {
-  if (!fs.existsSync(DATA_DIR)) {
-    throw new Error(`Core/DLC translation folder not found: ${rel(DATA_DIR)}`);
-  }
-  const packs = subDirs(DATA_DIR)
-    .filter(p => fs.existsSync(path.join(DATA_DIR, p, 'Languages')))
-    .sort((a, b) => (a === 'Core' ? -1 : b === 'Core' ? 1 : a.localeCompare(b)));
-  if (!packs.includes('Core')) throw new Error(`${rel(DATA_DIR)}/Core/Languages is missing.`);
+  const packs = findPacks(PACKS_DIR);   // Core first, then the DLCs in alphabetical order
+  if (!packs.includes('Core')) throw new Error('The Core translation pack (the Core/ folder with Keyed/ and DefInjected/) is missing from the repo root.');
+  console.log(`  [DATA] packs: ${packs.join(', ')}`);
 
   // Rule keywords of ALL packs: a keyword of Core is used by the rules of every DLC, and the other way round.
-  const arabicKeywords = collectArabicKeywords(DATA_DIR);
+  const arabicKeywords = collectArabicKeywords(PACKS_DIR);
   console.log(`  [DATA] ${arabicKeywords.size} rule keyword(s) expand into Arabic text`);
 
   let total = 0;
+  const destLangDir = path.join(modDir, 'Languages', LANGUAGE_FOLDER);   // every pack is merged into this ONE folder
   for (const pack of packs) {
-    const languagesDir = path.join(DATA_DIR, pack, 'Languages');
-    for (const language of subDirs(languagesDir)) {
-      const srcLangDir = path.join(languagesDir, language);
-      const destLangDir = path.join(modDir, 'Languages', language);
-      const dataLangDir = path.join(OUT_DATA_DIR, pack, 'Languages', language);
-      let count = 0;
-      for (const file of getAllFiles(srcLangDir)) {
-        // processed ONCE: the same text goes into the merged ArabicSupport language folder and into Data.zip
-        const processed = processFile(file, arabicKeywords);
-        const content = processed !== null ? processed : fs.readFileSync(file);
-        const relPath = path.relative(srcLangDir, file);
-        mergeFile(content, destLangDir, pack, relPath);
-        // Data.zip: same path as in the repo's Data/ folder, one file for one file, never merged
-        const dataTarget = path.join(dataLangDir, relPath);
-        fs.mkdirSync(path.dirname(dataTarget), { recursive: true });
-        fs.writeFileSync(dataTarget, content);
-        count++;
-        if (processed !== null) total++;
-      }
-      console.log(`  [DATA] ${rel(srcLangDir)} -> ${rel(destLangDir)} (merged) + ${rel(dataLangDir)} (Data.zip): ${count} file(s)`);
+    // the pack folder IS the language folder of the pack (Core/Keyed, Core/DefInjected, ...), like in the other translation repos
+    const srcLangDir = path.join(PACKS_DIR, pack);
+    // Data.zip: the game's layout, Data/<pack>/Languages/<language>/
+    const dataLangDir = path.join(OUT_DATA_DIR, pack, 'Languages', LANGUAGE_FOLDER);
+    let count = 0;
+    for (const file of getAllFiles(srcLangDir)) {
+      // processed ONCE: the same text goes into the merged ArabicSupport language folder and into Data.zip
+      const processed = processFile(file, arabicKeywords);
+      const content = processed !== null ? processed : fs.readFileSync(file);
+      const relPath = path.relative(srcLangDir, file);
+      mergeFile(content, destLangDir, pack, relPath);
+      // Data.zip: one file for one file of the pack folder, never merged
+      const dataTarget = path.join(dataLangDir, relPath);
+      fs.mkdirSync(path.dirname(dataTarget), { recursive: true });
+      fs.writeFileSync(dataTarget, content);
+      count++;
+      if (processed !== null) total++;
     }
+    console.log(`  [DATA] ${rel(srcLangDir)} -> ${rel(destLangDir)} (merged) + ${rel(dataLangDir)} (Data.zip): ${count} file(s)`);
   }
   console.log(`  [DATA] ${total} file(s) reshaped + bidi-js, merged into ${rel(path.join(modDir, 'Languages'))} and copied 1:1 into ${rel(OUT_DATA_DIR)}`);
 }
@@ -349,7 +347,7 @@ function main() {
   console.log(`\n[1/3] ${NAME} mod (packaging target)`);
   const modDir = copyShell();
 
-  console.log(`\n[2/3] Core + DLC translations: Data/ -> ${NAME}/Languages`);
+  console.log(`\n[2/3] Core + DLC translation packs -> ${NAME}/Languages (merged) and dist/Data (Data.zip)`);
   buildData(modDir);
 
   verifyLanguageWorker(modDir);

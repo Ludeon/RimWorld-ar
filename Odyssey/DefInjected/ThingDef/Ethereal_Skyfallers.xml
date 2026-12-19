@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ancient drop pod (incoming) -->
+  <DropPodIncomingAncient.label>كبسولة إسقاط قديمة (قادمة)</DropPodIncomingAncient.label>
+  
+  <!-- EN: mechanoid drop pod (incoming) -->
+  <DropPodIncomingMechanoidSoft.label>كبسولة إسقاط ميكانويدات (قادمة)</DropPodIncomingMechanoidSoft.label>
+  
+  <!-- EN: ancient drop pod (leaving) -->
+  <DropPodLeavingAncient.label>كبسولة إسقاط قديمة (مغادرة)</DropPodLeavingAncient.label>
+  
+  <!-- EN: mechanoid drop pod (leaving) -->
+  <DropPodLeavingMechanoid.label>كبسولة إسقاط ميكانويدات (مغادرة)</DropPodLeavingMechanoid.label>
+  
+  <!-- EN: lava rock (incoming) -->
+  <LavaRockIncoming.label>صخرة حمم بركانية (قادمة)</LavaRockIncoming.label>
+  
+  <!-- EN: passenger shuttle (incoming) -->
+  <PassengerShuttleIncoming.label>مكوك ركاب (قادم)</PassengerShuttleIncoming.label>
+  
+  <!-- EN: passenger shuttle (leaving) -->
+  <PassengerShuttleLeaving.label>مكوك ركاب (مغادر)</PassengerShuttleLeaving.label>
+  
+</LanguageData>

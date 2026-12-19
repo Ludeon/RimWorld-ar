@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cassowary -->
+  <Cassowary.label>الكاسواري</Cassowary.label>
+  <!-- EN: A large flightless bird with brightly-colored feathers. While it looks beautiful, its kick is vicious. It's known for being quick to aggression when harmed by violence or confronted by incompetent animal tamers. -->
+  <Cassowary.description>طائر كبير لا يطير بريش زاهي الألوان. بينما يبدو جميلاً، ركلته شرسة. يُعرف بسرعة عدوانيته عند التعرض للأذى أو مواجهة مروضي حيوانات غير أكفاء.</Cassowary.description>
+  <!-- EN: bird meat -->
+  <Cassowary.race.meatLabel>لحم الطيور</Cassowary.race.meatLabel>
+  <!-- EN: claws -->
+  <Cassowary.tools.claws.label>مخالب</Cassowary.tools.claws.label>
+  <!-- EN: beak -->
+  <Cassowary.tools.beak.label>منقار</Cassowary.tools.beak.label>
+  <!-- EN: head -->
+  <Cassowary.tools.head.label>رأس</Cassowary.tools.head.label>
+  
+  <!-- EN: emu -->
+  <Emu.label>الإيمو</Emu.label>
+  <!-- EN: A large flightless bird with beady eyes on its ugly face. With its bad attitude, it is the jerk of the natural world. Bother it, and it is guaranteed to seek revenge. -->
+  <Emu.description>طائر كبير لا يطير بعيون خرزية على وجهه القبيح. بموقفه السيء، إنه وغد العالم الطبيعي. أزعجه، وسيضمن الانتقام.</Emu.description>
+  <!-- EN: claws -->
+  <Emu.tools.claws.label>مخالب</Emu.tools.claws.label>
+  <!-- EN: beak -->
+  <Emu.tools.beak.label>منقار</Emu.tools.beak.label>
+  <!-- EN: head -->
+  <Emu.tools.head.label>رأس</Emu.tools.head.label>
+  
+  <!-- EN: ostrich -->
+  <Ostrich.label>النعامة</Ostrich.label>
+  <!-- EN: The largest unmodified bird species, ostriches are known for their fast run, huge eggs, and powerful kick. It is easily angered. -->
+  <Ostrich.description>أكبر أنواع الطيور غير المعدلة، تشتهر النعام بجريها السريع وبيضها الضخم وركلتها القوية. إنها سهلة الغضب.</Ostrich.description>
+  <!-- EN: claws -->
+  <Ostrich.tools.claws.label>مخالب</Ostrich.tools.claws.label>
+  <!-- EN: beak -->
+  <Ostrich.tools.beak.label>منقار</Ostrich.tools.beak.label>
+  <!-- EN: head -->
+  <Ostrich.tools.head.label>رأس</Ostrich.tools.head.label>
+  
+</LanguageData>

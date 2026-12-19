@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: accept -->
+  <Accept.label>قبول</Accept.label>
+  
+  <!-- EN: cancel -->
+  <Cancel.label>إلغاء</Cancel.label>
+  
+  <!-- EN: draft -->
+  <Command_ColonistDraft.label>تجنيد</Command_ColonistDraft.label>
+  
+  <!-- EN: toggle forbidden -->
+  <Command_ItemForbid.label>تبديل الممنوع</Command_ItemForbid.label>
+  
+  <!-- EN: toggle power -->
+  <Command_TogglePower.label>تبديل الطاقة</Command_TogglePower.label>
+  
+  <!-- EN: cancel -->
+  <Designator_Cancel.label>إلغاء</Designator_Cancel.label>
+  
+  <!-- EN: deconstruct -->
+  <Designator_Deconstruct.label>تفكيك</Designator_Deconstruct.label>
+  
+  <!-- EN: next draw style -->
+  <Designator_NextDrawStyle.label>نمط الرسم التالي</Designator_NextDrawStyle.label>
+  
+  <!-- EN: previous draw style -->
+  <Designator_PreviousDrawStyle.label>نمط الرسم السابق</Designator_PreviousDrawStyle.label>
+  
+  <!-- EN: rotate left -->
+  <Designator_RotateLeft.label>تدوير لليسار</Designator_RotateLeft.label>
+  
+  <!-- EN: rotate right -->
+  <Designator_RotateRight.label>تدوير لليمين</Designator_RotateRight.label>
+  
+  <!-- EN: force square dimensions -->
+  <Designator_ShapeSnap.label>فرض أبعاد مربعة</Designator_ShapeSnap.label>
+  
+  <!-- EN: change selected debug action -->
+  <Dev_ChangeSelectedDebugAction.label>تغيير إجراء التصحيح المحدد</Dev_ChangeSelectedDebugAction.label>
+  
+  <!-- EN: tick once -->
+  <Dev_TickOnce.label>نبضة واحدة</Dev_TickOnce.label>
+  
+  <!-- EN: toggle debug actions menu -->
+  <Dev_ToggleDebugActionsMenu.label>تبديل قائمة إجراءات التصحيح</Dev_ToggleDebugActionsMenu.label>
+  
+  <!-- EN: toggle debug inspector -->
+  <Dev_ToggleDebugInspector.label>تبديل مفتش التصحيح</Dev_ToggleDebugInspector.label>
+  
+  <!-- EN: toggle debug log -->
+  <Dev_ToggleDebugLog.label>تبديل سجل التصحيح</Dev_ToggleDebugLog.label>
+  
+  <!-- EN: toggle debug log menu -->
+  <Dev_ToggleDebugLogMenu.label>تبديل قائمة سجل التصحيح</Dev_ToggleDebugLogMenu.label>
+  
+  <!-- EN: toggle debug settings menu -->
+  <Dev_ToggleDebugSettingsMenu.label>تبديل قائمة إعدادات التصحيح</Dev_ToggleDebugSettingsMenu.label>
+  
+  <!-- EN: toggle dev palette -->
+  <Dev_ToggleDevPalette.label>تبديل لوح المطور</Dev_ToggleDevPalette.label>
+  
+  <!-- EN: toggle god mode -->
+  <Dev_ToggleGodMode.label>تبديل وضع الإله</Dev_ToggleGodMode.label>
+  
+  <!-- EN: dolly down -->
+  <MapDolly_Down.label>تحريك لأسفل</MapDolly_Down.label>
+  
+  <!-- EN: dolly left -->
+  <MapDolly_Left.label>تحريك لليسار</MapDolly_Left.label>
+  
+  <!-- EN: dolly right -->
+  <MapDolly_Right.label>تحريك لليمين</MapDolly_Right.label>
+  
+  <!-- EN: dolly up -->
+  <MapDolly_Up.label>تحريك لأعلى</MapDolly_Up.label>
+  
+  <!-- EN: zoom in -->
+  <MapZoom_In.label>تقريب</MapZoom_In.label>
+  
+  <!-- EN: zoom out -->
+  <MapZoom_Out.label>تبعيد</MapZoom_Out.label>
+  
+  <!-- EN: Misc 1 -->
+  <Misc1.label>متنوعات 1</Misc1.label>
+  
+  <!-- EN: Misc 10 -->
+  <Misc10.label>متنوعات 10</Misc10.label>
+  
+  <!-- EN: Misc 11 -->
+  <Misc11.label>متنوعات 11</Misc11.label>
+  
+  <!-- EN: Misc 12 -->
+  <Misc12.label>متنوعات 12</Misc12.label>
+  
+  <!-- EN: Misc 2 -->
+  <Misc2.label>متنوعات 2</Misc2.label>
+  
+  <!-- EN: Misc 3 -->
+  <Misc3.label>متنوعات 3</Misc3.label>
+  
+  <!-- EN: Misc 4 -->
+  <Misc4.label>متنوعات 4</Misc4.label>
+  
+  <!-- EN: Misc 5 -->
+  <Misc5.label>متنوعات 5</Misc5.label>
+  
+  <!-- EN: Misc 6 -->
+  <Misc6.label>متنوعات 6</Misc6.label>
+  
+  <!-- EN: Misc 7 -->
+  <Misc7.label>متنوعات 7</Misc7.label>
+  
+  <!-- EN: Misc 8 -->
+  <Misc8.label>متنوعات 8</Misc8.label>
+  
+  <!-- EN: Misc 9 -->
+  <Misc9.label>متنوعات 9</Misc9.label>
+  
+  <!-- EN: increment 100x -->
+  <ModifierIncrement_100x.label>زيادة 100 ضعف</ModifierIncrement_100x.label>
+  
+  <!-- EN: increment 10x -->
+  <ModifierIncrement_10x.label>زيادة 10 أضعاف</ModifierIncrement_10x.label>
+  
+  <!-- EN: next colonist -->
+  <NextColonist.label>المستعمر التالي</NextColonist.label>
+  
+  <!-- EN: open search window -->
+  <OpenMapSearch.label>فتح نافذة البحث</OpenMapSearch.label>
+  
+  <!-- EN: previous colonist -->
+  <PreviousColonist.label>المستعمر السابق</PreviousColonist.label>
+  
+  <!-- EN: queue order -->
+  <QueueOrder.label>صف الأمر</QueueOrder.label>
+  
+  <!-- EN: select next in cell -->
+  <SelectNextInCell.label>اختيار التالي في الخلية</SelectNextInCell.label>
+  
+  <!-- EN: show cell inspector -->
+  <ShowCellInspector.label>إظهار مفتش الخلية</ShowCellInspector.label>
+  
+  <!-- EN: show eyedropper -->
+  <ShowEyedropper.label>إظهار القطارة</ShowEyedropper.label>
+  
+  <!-- EN: take screenshot -->
+  <TakeScreenshot.label>أخذ لقطة شاشة</TakeScreenshot.label>
+  
+  <!-- EN: game speed: Fast -->
+  <TimeSpeed_Fast.label>سرعة اللعبة: سريعة</TimeSpeed_Fast.label>
+  
+  <!-- EN: game speed: Faster -->
+  <TimeSpeed_Faster.label>سرعة اللعبة: أسرع</TimeSpeed_Faster.label>
+  
+  <!-- EN: game speed: Normal -->
+  <TimeSpeed_Normal.label>سرعة اللعبة: عادية</TimeSpeed_Normal.label>
+  
+  <!-- EN: game speed: Slower -->
+  <TimeSpeed_Slower.label>سرعة اللعبة: أبطأ</TimeSpeed_Slower.label>
+  
+  <!-- EN: game speed: Super fast -->
+  <TimeSpeed_Superfast.label>سرعة اللعبة: فائقة السرعة</TimeSpeed_Superfast.label>
+  
+  <!-- EN: game speed: Ultra fast (debug) -->
+  <TimeSpeed_Ultrafast.label>سرعة اللعبة: خارقة (تصحيح)</TimeSpeed_Ultrafast.label>
+  
+  <!-- EN: toggle beauty display -->
+  <ToggleBeautyDisplay.label>تبديل عرض الجمال</ToggleBeautyDisplay.label>
+  
+  <!-- EN: pause/resume game -->
+  <TogglePause.label>إيقاف/استئناف اللعبة</TogglePause.label>
+  
+  <!-- EN: toggle room stats display -->
+  <ToggleRoomStatsDisplay.label>تبديل عرض إحصائيات الغرفة</ToggleRoomStatsDisplay.label>
+  
+  <!-- EN: toggle screenshot mode -->
+  <ToggleScreenshotMode.label>تبديل وضع لقطة الشاشة</ToggleScreenshotMode.label>
+  
+</LanguageData>

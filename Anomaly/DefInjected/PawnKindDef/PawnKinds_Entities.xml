@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chimera -->
+  <Chimera.label>كيميرا</Chimera.label>
+  <Chimera.labelPlural>كيميرات</Chimera.labelPlural>
+  
+  <!-- EN: devourer -->
+  <Devourer.label>ملتهم</Devourer.label>
+  <Devourer.labelPlural>ملتهمات</Devourer.labelPlural>
+  
+  <!-- EN: fleshmass nucleus -->
+  <FleshmassNucleus.label>نواة الكتلة اللحمية</FleshmassNucleus.label>
+  <FleshmassNucleus.labelPlural>نوى الكتلة اللحمية</FleshmassNucleus.labelPlural>
+  
+  <!-- EN: gorehulk -->
+  <Gorehulk.label>عملاق الأحشاء</Gorehulk.label>
+  <Gorehulk.labelPlural>عمالقة الأحشاء</Gorehulk.labelPlural>
+  
+  <!-- EN: metalhorror -->
+  <Metalhorror.label>رعب المعدن</Metalhorror.label>
+  <Metalhorror.labelPlural>أهوال المعدن</Metalhorror.labelPlural>
+  
+  <!-- EN: nociosphere -->
+  <Nociosphere.label>كرة الأذى</Nociosphere.label>
+  <Nociosphere.labelPlural>كرات الأذى</Nociosphere.labelPlural>
+  
+  <!-- EN: noctol -->
+  <Noctol.label>ليلي</Noctol.label>
+  <Noctol.labelPlural>ليليات</Noctol.labelPlural>
+  
+  <!-- EN: revenant -->
+  <Revenant.label>عائد من الموت</Revenant.label>
+  <Revenant.labelPlural>عائدون من الموت</Revenant.labelPlural>
+  
+  <!-- EN: sightstealer -->
+  <Sightstealer.label>سارق الأبصار</Sightstealer.label>
+  <Sightstealer.labelPlural>سارقو الأبصار</Sightstealer.labelPlural>
+  
+</LanguageData>

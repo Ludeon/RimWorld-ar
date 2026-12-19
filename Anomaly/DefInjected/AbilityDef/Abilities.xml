@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: agony pulse -->
+  <AgonyPulse.label>نبضة ألم</AgonyPulse.label>
+  <!-- EN: Generate a pulse of psychic pain emanating from a target location. -->
+  <AgonyPulse.description>توليد نبضة من الألم النفسي يشع من موقع الهدف.</AgonyPulse.description>
+  
+  <!-- EN: consume leap -->
+  <ConsumeLeap_Devourer.label>قفزة الالتهام</ConsumeLeap_Devourer.label>
+  <!-- EN: Leap onto a target and begin digesting it. -->
+  <ConsumeLeap_Devourer.description>اقفز على الهدف وابدأ في هضمه.</ConsumeLeap_Devourer.description>
+  <!-- EN: consume leap -->
+  <ConsumeLeap_Devourer.verbProperties.label>قفزة الالتهام</ConsumeLeap_Devourer.verbProperties.label>
+  
+  <!-- EN: corrosive spray -->
+  <CorrosiveSpray.label>رذاذ آكل</CorrosiveSpray.label>
+  <!-- EN: Use the corrosive heart to spray acid a short distance. The heart pumps the corrosive fluid through a surgically implanted duct, allowing the ghoul to spew it from their mouth at high velocity. -->
+  <CorrosiveSpray.description>استخدم القلب الآكل لرش الحمض لمسافة قصيرة. يضخ القلب السائل الآكل عبر قناة مزروعة جراحياً، مما يسمح للغول بقذفه من فمه بسرعة عالية.</CorrosiveSpray.description>
+  
+  <!-- EN: entity skip -->
+  <EntitySkip.label>قفز الكيان</EntitySkip.label>
+  <!-- EN: Teleport to a target destination. -->
+  <EntitySkip.description>انتقل آنياً إلى الوجهة المحددة.</EntitySkip.description>
+  
+  <!-- EN: fleshmelter bolt -->
+  <FleshmelterBolt.label>صاعقة مذيب اللحم</FleshmelterBolt.label>
+  <!-- EN: Launch a large bolt of energy which generates a high-temperature explosion. -->
+  <FleshmelterBolt.description>أطلق صاعقة طاقة كبيرة تولد انفجاراً عالي الحرارة.</FleshmelterBolt.description>
+  
+  <!-- EN: ghoul frenzy -->
+  <GhoulFrenzy.label>هياج الغول</GhoulFrenzy.label>
+  <!-- EN: Use the adrenal heart to saturate the bloodstream with stress hormones and liquid energy, permitting the ghoul to move and attack at incredible speeds for a short time. -->
+  <GhoulFrenzy.description>استخدم القلب الكظري لإغراق مجرى الدم بهرمونات التوتر والطاقة السائلة، مما يسمح للغول بالتحرك والهجوم بسرعات مذهلة لفترة قصيرة.</GhoulFrenzy.description>
+  
+  <!-- EN: heatspikes -->
+  <Heatspikes.label>مسامير حرارية</Heatspikes.label>
+  <!-- EN: Fire a burst of low-accuracy energy bolts. -->
+  <Heatspikes.description>أطلق دفعة من صواعق الطاقة منخفضة الدقة.</Heatspikes.description>
+  
+  <!-- EN: metalblood injection -->
+  <MetalbloodInjection.label>حقن الدم المعدني</MetalbloodInjection.label>
+  <!-- EN: Use the metalblood heart to release metalblood serum into the bloodstream, reducing incoming damage for a short period of time. -->
+  <MetalbloodInjection.description>استخدم قلب الدم المعدني لإطلاق مصل الدم المعدني في مجرى الدم، مما يقلل الضرر الواقع لفترة قصيرة.</MetalbloodInjection.description>
+  
+  <!-- EN: psychic slaughter -->
+  <PsychicSlaughter.label>ذبح نفسي</PsychicSlaughter.label>
+  <!-- EN: Use dark psychic power to induce chaotic reconfiguration of flesh. This kills a flesh creature in seconds and converts its body into a pile of twisted flesh. -->
+  <PsychicSlaughter.description>استخدم قوة نفسية مظلمة لتحفيز إعادة تشكيل فوضوية للحم. يقتل هذا مخلوقاً لحمياً في ثوانٍ ويحول جسمه إلى كومة من اللحم الملتوي.</PsychicSlaughter.description>
+  
+  <!-- EN: release deadlife dust -->
+  <ReleaseDeadlifeDust.label>إطلاق غبار الحياة الميتة</ReleaseDeadlifeDust.label>
+  <!-- EN: Release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level. -->
+  <ReleaseDeadlifeDust.description>أطلق سحابة من مادة تشبه الغبار تستقر على الجثث القريبة وتبعثها كمترنحين. يهاجم المترنحون أعداءك فقط. غبار الحياة الميتة مصنوع من آركايتات نانوية تخترق الأنسجة الميتة وتعيد تحريكها على المستوى الخلوي.</ReleaseDeadlifeDust.description>
+  <!-- EN: release deadlife dust -->
+  <ReleaseDeadlifeDust.verbProperties.label>إطلاق غبار الحياة الميتة</ReleaseDeadlifeDust.verbProperties.label>
+  
+  <!-- EN: revenant invisibility -->
+  <RevenantInvisibility.label>خفاء العائد من الموت</RevenantInvisibility.label>
+  <!-- EN: Use the revenant vertebrae to temporarily turn invisible. The prosthetic manipulates the visual centers of those nearby, letting the user pass unnoticed. -->
+  <RevenantInvisibility.description>استخدم فقرات العائد من الموت لتصبح غير مرئي مؤقتاً. يتلاعب الطرف الاصطناعي بمراكز الإبصار لدى القريبين، مما يسمح للمستخدم بالمرور دون أن يلاحظه أحد.</RevenantInvisibility.description>
+  
+  <!-- EN: shape flesh -->
+  <ShapeFlesh.label>تشكيل اللحم</ShapeFlesh.label>
+  <!-- EN: Induce a dark archotech to reconfigure a corpse into a horrendous fleshbeast. The fleshbeast will be hostile to all humans, including the one who created it. -->
+  <ShapeFlesh.description>حفّز آركوتيك مظلماً لإعادة تشكيل جثة إلى وحش لحم مريع. سيكون وحش اللحم معادياً لجميع البشر، بمن فيهم من خلقه.</ShapeFlesh.description>
+  
+  <!-- EN: spike launch -->
+  <SpikeLaunch_Fingerspike.label>إطلاق شوكة</SpikeLaunch_Fingerspike.label>
+  <!-- EN: Launch a bone spike at a target. -->
+  <SpikeLaunch_Fingerspike.description>أطلق شوكة عظمية على الهدف.</SpikeLaunch_Fingerspike.description>
+  
+  <!-- EN: spike launch -->
+  <SpikeLaunch_Toughspike.label>إطلاق شوكة</SpikeLaunch_Toughspike.label>
+  <!-- EN: Launch a bone spike at a target. -->
+  <SpikeLaunch_Toughspike.description>أطلق شوكة عظمية على الهدف.</SpikeLaunch_Toughspike.description>
+  
+  <!-- EN: spine launch -->
+  <SpineLaunch_Gorehulk.label>إطلاق عمود فقري</SpineLaunch_Gorehulk.label>
+  <!-- EN: Launch a keratin spine at a target to do damage. -->
+  <SpineLaunch_Gorehulk.description>أطلق عموداً فقرياً كيراتينياً على الهدف لإحداث ضرر.</SpineLaunch_Gorehulk.description>
+  
+  <!-- EN: transmute steel -->
+  <TransmuteSteel.label>تحويل الفولاذ</TransmuteSteel.label>
+  <!-- EN: Reconfigure steel at the atomic level, turning it into a random valuable material. Can target steel, steel slag chunks, steel buildings, or steel items. -->
+  <TransmuteSteel.description>أعد تشكيل الفولاذ على المستوى الذري، محولاً إياه إلى مادة قيمة عشوائية. يمكن أن يستهدف الفولاذ، أو كتل خردة الفولاذ، أو المباني الفولاذية، أو العناصر الفولاذية.</TransmuteSteel.description>
+  <!-- EN: Must target steel, steel slag chunks, steel buildings, or steel items. -->
+  <TransmuteSteel.comps.CompAbilityEffect_Transmute.failedMessage>يجب استهداف الفولاذ، أو كتل خردة الفولاذ، أو المباني الفولاذية، أو العناصر الفولاذية.</TransmuteSteel.comps.CompAbilityEffect_Transmute.failedMessage>
+  
+  <!-- EN: entity skip -->
+  <UnnaturalCorpseSkip.label>قفز الكيان</UnnaturalCorpseSkip.label>
+  <!-- EN: Teleport to a target destination. -->
+  <UnnaturalCorpseSkip.description>انتقل آنياً إلى الوجهة المحددة.</UnnaturalCorpseSkip.description>
+  
+  <!-- EN: unnatural healing -->
+  <UnnaturalHealing.label>شفاء غير طبيعي</UnnaturalHealing.label>
+  <!-- EN: Use dark psychic influence to heal someone. The process will stop bleeding, restore blood loss, and can even heal significant injuries. However, it may also have unexpected side effects. -->
+  <UnnaturalHealing.description>استخدم تأثيراً نفسياً مظلماً لشفاء شخص ما. ستوقف العملية النزيف، وتستعيد الدم المفقود، ويمكنها حتى شفاء إصابات كبيرة. لكن قد تكون لها أيضاً آثار جانبية غير متوقعة.</UnnaturalHealing.description>
+  
+  <!-- EN: void terror -->
+  <VoidTerror.label>رعب الفراغ</VoidTerror.label>
+  <!-- EN: Psychically induce terrifying hallucinations, causing a person to flee in terror. -->
+  <VoidTerror.description>حفز نفسياً هلوسات مرعبة، مما يجعل الشخص يفر مذعوراً.</VoidTerror.description>
+  
+</LanguageData>

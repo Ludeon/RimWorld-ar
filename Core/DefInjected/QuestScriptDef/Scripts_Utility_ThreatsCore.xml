@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: <rulesStrings><li>root(priority=1,sitePart==ClimateAdjuster)->there's (*Threat)a climate adjuster machine(/Threat) there shifting the regional temperature by [temperatureOffset]</li><li>root(priority=1,sitePart==PsychicDroner)->there's (*Threat)a psychic droner machine(/Threat) there tuned to the [affectedGender] gender</li><li>root(priority=1,sitePart==PsychicSuppressor)->there's (*Threat)a psychic suppressor machine(/Threat) there tuned to the [affectedGender] gender</li><li>root(priority=1,sitePart==WeatherController)->there's (*Threat)a weather controller machine(/Threat) there forcing weather in the whole region to [weather_label]</li><li>root(priority=1,sitePart==SmokeSpewer)->there's (*Threat)a smoke spewer machine(/Threat) there belching smoke over the whole region</li><li>root(priority=1,sitePart==SunBlocker)->there's (*Threat)a sun blocker machine(/Threat) there shadowing the whole region</li><li>root(priority=1,sitePart==EMIDynamo)->there's (*Threat)an EMI dynamo machine(/Threat) there which can disable electrical devices across the region</li><li>root(priority=1,sitePart==ToxicSpewer)->there's (*Threat)a toxic spewer machine(/Threat) there blanketing the whole region in poison</li><li>root(priority=1,sitePart==RaidSource)->there's a military staging area guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat) that will launch raids on you every [mtbDays]</li><li>root(priority=1,sitePart==Outpost)->there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==BanditCamp)->there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==Manhunters,count==1)->(*Threat)a manhunting [kindLabel](/Threat) is wandering nearby</li><li>root(priority=1,sitePart==Manhunters,count>1)->(*Threat)[count] manhunting [kindLabel](/Threat) are wandering nearby</li><li>root(priority=1,sitePart==SleepingMechanoids,count==1)->(*Threat)a mechanoid(/Threat) is sleeping nearby</li><li>root(priority=1,sitePart==SleepingMechanoids,count>1)->(*Threat)[count] mechanoids(/Threat) are sleeping nearby</li><li>root(priority=1,sitePart==Turrets)->(*Threat)[threatsInfo](/Threat) defend the site</li><li>root(priority=1,sitePart==AmbushEdge)->(*Threat)an enemy force(/Threat) is waiting to ambush anyone who comes near</li><li>root(priority=1,sitePart==AmbushHidden)->(*Threat)an enemy force(/Threat) is waiting to ambush anyone who comes near</li><li>root(priority=1,sitePart==MechCluster)->there's (*Threat)a cluster of hostile mechanoid structures(/Threat)</li><li>root(priority=1,sitePart==PossibleUnknownThreatMarker)->there may be an (*Threat)unknown threat(/Threat)</li><li>root->there's a [label]</li></rulesStrings> -->
+  <Util_GenerateSite.root.singleSitePartRules.slateRef><rulesStrings><li>root(priority=1,sitePart==ClimateAdjuster)->توجد هناك (*Threat)آلة ضبط مناخ(/Threat) تغير درجة الحرارة الإقليمية بمقدار [temperatureOffset]</li><li>root(priority=1,sitePart==PsychicDroner)->توجد هناك (*Threat)آلة طنين نفسي(/Threat) مضبوطة على الجنس [affectedGender]</li><li>root(priority=1,sitePart==PsychicSuppressor)->توجد هناك (*Threat)آلة مثبط نفسي(/Threat) مضبوطة على الجنس [affectedGender]</li><li>root(priority=1,sitePart==WeatherController)->توجد هناك (*Threat)آلة تحكم بالطقس(/Threat) تفرض طقس [weather_label] على المنطقة بأكملها</li><li>root(priority=1,sitePart==SmokeSpewer)->توجد هناك (*Threat)آلة نفث دخان(/Threat) تنفث الدخان فوق المنطقة بأكملها</li><li>root(priority=1,sitePart==SunBlocker)->توجد هناك (*Threat)آلة حجب الشمس(/Threat) تظلل المنطقة بأكملها</li><li>root(priority=1,sitePart==EMIDynamo)->توجد هناك (*Threat)آلة دينامو EMI(/Threat) يمكنها تعطيل الأجهزة الكهربائية في جميع أنحاء المنطقة</li><li>root(priority=1,sitePart==ToxicSpewer)->توجد هناك (*Threat)آلة نفث سام(/Threat) تغطي المنطقة بأكملها بالسموم</li><li>root(priority=1,sitePart==RaidSource)->توجد منطقة تجمع عسكرية يحرسها (*Threat)[enemiesCount] [enemiesLabel](/Threat) ستشن غارات عليك كل [mtbDays]</li><li>root(priority=1,sitePart==Outpost)->توجد نقطة متقدمة للعدو في الموقع يحرسها (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==BanditCamp)->يوجد مخيم قطاع طرق في الموقع يحرسه (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li>root(priority=1,sitePart==Manhunters,count==1)->(*Threat)[kindLabel] صائد البشر(/Threat) يتجول بالقرب</li><li>root(priority=1,sitePart==Manhunters,count>1)->(*Threat)[count] من [kindLabel] صائدي البشر(/Threat) يتجولون بالقرب</li><li>root(priority=1,sitePart==SleepingMechanoids,count==1)->(*Threat)ميكانويد(/Threat) نائم بالقرب</li><li>root(priority=1,sitePart==SleepingMechanoids,count>1)->(*Threat)[count] ميكانويدات(/Threat) نائمة بالقرب</li><li>root(priority=1,sitePart==Turrets)->(*Threat)[threatsInfo](/Threat) تدافع عن الموقع</li><li>root(priority=1,sitePart==AmbushEdge)->(*Threat)قوة معادية(/Threat) تنتظر لكمين أي شخص يقترب</li><li>root(priority=1,sitePart==AmbushHidden)->(*Threat)قوة معادية(/Threat) تنتظر لكمين أي شخص يقترب</li><li>root(priority=1,sitePart==MechCluster)->يوجد (*Threat)عنقود من هياكل الميكانويدات المعادية(/Threat)</li><li>root(priority=1,sitePart==PossibleUnknownThreatMarker)->قد يكون هناك (*Threat)تهديد مجهول(/Threat)</li><li>root->توجد [label]</li></rulesStrings></Util_GenerateSite.root.singleSitePartRules.slateRef>
+  
+  <!-- EN:
+    <li>threatDescription->a mech cluster will land at [map_definite] containing:\n\n[allThreats]</li>
+  -->
+  <Util_MechCluster.questDescriptionRules.rulesStrings>
+    <li>threatDescription->سيحط عنقود ميكانويدات في [map_definite] يحتوي على:\n\n[allThreats]</li>
+ </Util_MechCluster.questDescriptionRules.rulesStrings>
+  
+  <!-- EN:
+    <li>threatDescription->[enemyFaction_pawnsPlural] from [enemyFaction_name] will attack you. Their group is composed of:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+  -->
+  <Util_Raid.questDescriptionRules.rulesStrings>
+    <li>threatDescription->سيهاجمك [enemyFaction_pawnsPlural] من [enemyFaction_name]. مجموعتهم مكونة من:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+ </Util_Raid.questDescriptionRules.rulesStrings>
+  
+  <!-- EN:
+    <li>pawnKindsParagraph(raidCount==1)->The group of [enemyFaction_pawnsPlural] is composed of: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]</li>
+    <li>pawnKindsParagraph(raidCount==2)->The first group of [enemyFaction_pawnsPlural] is composed of: \n\n[raid0/raidPawnKinds]\n\nThe second similar-sized group will follow soon after.</li>
+    <li>pawnKindsParagraph(raidCount==3)->The first group of [enemyFaction_pawnsPlural] is composed of: \n\n[raid0/raidPawnKinds]\n\nTwo similar-sized groups will follow soon after.</li>
+    <li>pawnKindsParagraph(raidCount>=4)->The first group of [enemyFaction_pawnsPlural] is composed of: \n\n[raid0/raidPawnKinds]\n\n[raidCountMinusOne] similar-sized groups will follow soon after.</li>
+    <li>numGroupsOf(raidCount==1)-></li>
+    <li>numGroupsOf(raidCount==2)->two groups of</li>
+    <li>numGroupsOf(raidCount==3)->three groups of</li>
+    <li>numGroupsOf(raidCount>=4)->[raidCount] groups of</li>
+  -->
+  <Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+    <li>pawnKindsParagraph(raidCount==1)->مجموعة [enemyFaction_pawnsPlural] مكونة من: \n\n[raid0/raidPawnKinds]\n\n[raid0/raidArrivalModeInfo]</li>
+    <li>pawnKindsParagraph(raidCount==2)->المجموعة الأولى من [enemyFaction_pawnsPlural] مكونة من: \n\n[raid0/raidPawnKinds]\n\nستتبعها مجموعة ثانية مماثلة في الحجم قريباً.</li>
+    <li>pawnKindsParagraph(raidCount==3)->المجموعة الأولى من [enemyFaction_pawnsPlural] مكونة من: \n\n[raid0/raidPawnKinds]\n\nستتبعها مجموعتان مماثلتان في الحجم قريباً.</li>
+    <li>pawnKindsParagraph(raidCount>=4)->المجموعة الأولى من [enemyFaction_pawnsPlural] مكونة من: \n\n[raid0/raidPawnKinds]\n\nستتبعها [raidCountMinusOne] مجموعات مماثلة في الحجم قريباً.</li>
+    <li>numGroupsOf(raidCount==1)-></li>
+    <li>numGroupsOf(raidCount==2)->مجموعتان من</li>
+    <li>numGroupsOf(raidCount==3)->ثلاث مجموعات من</li>
+    <li>numGroupsOf(raidCount>=4)->[raidCount] مجموعات من</li>
+ </Util_RaidDelayRepeatable.questDescriptionRules.rulesStrings>
+  
+</LanguageData>

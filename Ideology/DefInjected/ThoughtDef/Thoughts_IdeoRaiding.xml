@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: participated in raid -->
+  <ParticipatedInRaid_Required.stages.participated_in_raid.label>{PAWN_gender ? شارك : شاركت} في غارة</ParticipatedInRaid_Required.stages.participated_in_raid.label>
+  <!-- EN: I participated in a raid! Now they'll all know me! -->
+  <ParticipatedInRaid_Required.stages.participated_in_raid.description>لقد شاركت في غارة! الآن سيعرفونني جميعاً!</ParticipatedInRaid_Required.stages.participated_in_raid.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: participated in raid -->
+  <ParticipatedInRaid_Respected.stages.participated_in_raid.label>{PAWN_gender ? شارك : شاركت} في غارة</ParticipatedInRaid_Respected.stages.participated_in_raid.label>
+  <!-- EN: I participated in a raid! That's how we do it! -->
+  <ParticipatedInRaid_Respected.stages.participated_in_raid.description>لقد شاركت في غارة! هكذا نفعلها!</ParticipatedInRaid_Respected.stages.participated_in_raid.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_RecentConquest. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: recent conquest -->
+  <RecentConquest_Required.stages.recent_conquest.label>غزو حديث</RecentConquest_Required.stages.recent_conquest.label>
+  <!-- EN: We recently raided another faction. Their suffering will be their teacher. -->
+  <RecentConquest_Required.stages.recent_conquest.description>لقد أغارنا مؤخراً على فصيل آخر. معاناتهم ستكون معلمهم.</RecentConquest_Required.stages.recent_conquest.description>
+  <!-- EN: no recent conquest -->
+  <RecentConquest_Required.stages.no_recent_conquest.label>لا غزو حديث</RecentConquest_Required.stages.no_recent_conquest.label>
+  <!-- EN: We haven't raided anyone for so long. We're despicable - helpless worms like the rest. -->
+  <RecentConquest_Required.stages.no_recent_conquest.description>لم نغر على أحد منذ وقت طويل جداً. نحن حقيرون - ديدان عاجزة مثل البقية.</RecentConquest_Required.stages.no_recent_conquest.description>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_RecentConquest. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: recent conquest -->
+  <RecentConquest_Respected.stages.recent_conquest.label>غزو حديث</RecentConquest_Respected.stages.recent_conquest.label>
+  <!-- EN: We recently raided another faction. That'll show them who's boss. -->
+  <RecentConquest_Respected.stages.recent_conquest.description>لقد أغارنا مؤخراً على فصيل آخر. هذا سيريهم من هو الزعيم.</RecentConquest_Respected.stages.recent_conquest.description>
+  <!-- EN: no recent conquest -->
+  <RecentConquest_Respected.stages.no_recent_conquest.label>لا غزو حديث</RecentConquest_Respected.stages.no_recent_conquest.label>
+  <!-- EN: It's been far too long since we raided anyone. They might stop fearing and respecting us. -->
+  <RecentConquest_Respected.stages.no_recent_conquest.description>لقد مضى وقت طويل جداً منذ أن أغارنا على أحد. قد يتوقفون عن الخوف منا واحترامنا.</RecentConquest_Respected.stages.no_recent_conquest.description>
+  
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: resurrect heavy mechanoid -->
+  <ResurrectHeavyMech.label>إحياء ميكانويد ثقيل</ResurrectHeavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the heavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectHeavyMech.description>إحياء ميكانويد صديق من فئة الوزن الثقيل. ما دام جسم الميكانويد لم يُدمَّر بالكامل، يمكن إحياؤه.</ResurrectHeavyMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectHeavyMech.jobString>إحياء ميكانويد.</ResurrectHeavyMech.jobString>
+  
+  <!-- EN: resurrect light mechanoid -->
+  <ResurrectLightMech.label>إحياء ميكانويد خفيف</ResurrectLightMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the light weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectLightMech.description>إحياء ميكانويد صديق من فئة الوزن الخفيف. ما دام جسم الميكانويد لم يُدمَّر بالكامل، يمكن إحياؤه.</ResurrectLightMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectLightMech.jobString>إحياء ميكانويد.</ResurrectLightMech.jobString>
+  
+  <!-- EN: resurrect medium mechanoid -->
+  <ResurrectMediumMech.label>إحياء ميكانويد متوسط</ResurrectMediumMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the medium weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectMediumMech.description>إحياء ميكانويد صديق من فئة الوزن المتوسط. ما دام جسم الميكانويد لم يُدمَّر بالكامل، يمكن إحياؤه.</ResurrectMediumMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectMediumMech.jobString>إحياء ميكانويد.</ResurrectMediumMech.jobString>
+  
+  <!-- EN: resurrect ultraheavy mechanoid -->
+  <ResurrectUltraheavyMech.label>إحياء ميكانويد بالغ الثقل</ResurrectUltraheavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the ultraheavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectUltraheavyMech.description>إحياء ميكانويد صديق من فئة الوزن البالغ الثقل. ما دام جسم الميكانويد لم يُدمَّر بالكامل، يمكن إحياؤه.</ResurrectUltraheavyMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectUltraheavyMech.jobString>إحياء ميكانويد.</ResurrectUltraheavyMech.jobString>
+  
+</LanguageData>

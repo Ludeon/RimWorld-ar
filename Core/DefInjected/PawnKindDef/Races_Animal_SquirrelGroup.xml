@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: boomrat -->
+  <Boomrat.label>جرذ متفجر</Boomrat.label>
+  <Boomrat.labelMale>جرذ متفجر</Boomrat.labelMale>
+  <Boomrat.labelMalePlural>جرذان متفجرة</Boomrat.labelMalePlural>
+  <Boomrat.labelPlural>جرذان متفجرة</Boomrat.labelPlural>
+  <Boomrat.lifeStages.0.label>صغير جرذ متفجر</Boomrat.lifeStages.0.label>
+  <Boomrat.lifeStages.0.labelMale>صغير جرذ متفجر</Boomrat.lifeStages.0.labelMale>
+  <Boomrat.lifeStages.0.labelMalePlural>صغار جرذان متفجرة</Boomrat.lifeStages.0.labelMalePlural>
+  <Boomrat.lifeStages.0.labelPlural>صغار جرذان متفجرة</Boomrat.lifeStages.0.labelPlural>
+  <Boomrat.lifeStages.1.label>جرذ متفجر يافع</Boomrat.lifeStages.1.label>
+  <Boomrat.lifeStages.1.labelMale>جرذ متفجر يافع</Boomrat.lifeStages.1.labelMale>
+  <Boomrat.lifeStages.1.labelMalePlural>جرذان متفجرة يافعة</Boomrat.lifeStages.1.labelMalePlural>
+  <Boomrat.lifeStages.1.labelPlural>جرذان متفجرة يافعة</Boomrat.lifeStages.1.labelPlural>
+  <Boomrat.lifeStages.2.label>جرذ متفجر</Boomrat.lifeStages.2.label>
+  <Boomrat.lifeStages.2.labelMale>جرذ متفجر</Boomrat.lifeStages.2.labelMale>
+  <Boomrat.lifeStages.2.labelMalePlural>جرذان متفجرة</Boomrat.lifeStages.2.labelMalePlural>
+  <Boomrat.lifeStages.2.labelPlural>جرذان متفجرة</Boomrat.lifeStages.2.labelPlural>
+  
+  <!-- EN: iguana -->
+  <Iguana.label>إغوانا</Iguana.label>
+  <Iguana.labelMale>إغوانا</Iguana.labelMale>
+  <Iguana.labelMalePlural>إغوانات</Iguana.labelMalePlural>
+  <Iguana.labelPlural>إغوانات</Iguana.labelPlural>
+  <Iguana.lifeStages.0.label>صغير إغوانا</Iguana.lifeStages.0.label>
+  <Iguana.lifeStages.0.labelMale>صغير إغوانا</Iguana.lifeStages.0.labelMale>
+  <Iguana.lifeStages.0.labelMalePlural>صغار إغوانا</Iguana.lifeStages.0.labelMalePlural>
+  <Iguana.lifeStages.0.labelPlural>صغار إغوانا</Iguana.lifeStages.0.labelPlural>
+  <Iguana.lifeStages.1.label>إغوانا يافع</Iguana.lifeStages.1.label>
+  <Iguana.lifeStages.1.labelMale>إغوانا يافع</Iguana.lifeStages.1.labelMale>
+  <Iguana.lifeStages.1.labelMalePlural>إغوانات يافعة</Iguana.lifeStages.1.labelMalePlural>
+  <Iguana.lifeStages.1.labelPlural>إغوانات يافعة</Iguana.lifeStages.1.labelPlural>
+  <Iguana.lifeStages.2.label>إغوانا</Iguana.lifeStages.2.label>
+  <Iguana.lifeStages.2.labelMale>إغوانا</Iguana.lifeStages.2.labelMale>
+  <Iguana.lifeStages.2.labelMalePlural>إغوانات</Iguana.lifeStages.2.labelMalePlural>
+  <Iguana.lifeStages.2.labelPlural>إغوانات</Iguana.lifeStages.2.labelPlural>
+  
+  <!-- EN: raccoon -->
+  <Raccoon.label>راكون</Raccoon.label>
+  <Raccoon.labelMale>راكون</Raccoon.labelMale>
+  <Raccoon.labelMalePlural>راكونات</Raccoon.labelMalePlural>
+  <Raccoon.labelPlural>راكونات</Raccoon.labelPlural>
+  <Raccoon.lifeStages.0.label>صغير راكون</Raccoon.lifeStages.0.label>
+  <Raccoon.lifeStages.0.labelMale>صغير راكون</Raccoon.lifeStages.0.labelMale>
+  <Raccoon.lifeStages.0.labelMalePlural>صغار راكون</Raccoon.lifeStages.0.labelMalePlural>
+  <Raccoon.lifeStages.0.labelPlural>صغار راكون</Raccoon.lifeStages.0.labelPlural>
+  <Raccoon.lifeStages.1.label>راكون يافع</Raccoon.lifeStages.1.label>
+  <Raccoon.lifeStages.1.labelMale>راكون يافع</Raccoon.lifeStages.1.labelMale>
+  <Raccoon.lifeStages.1.labelMalePlural>راكونات يافعة</Raccoon.lifeStages.1.labelMalePlural>
+  <Raccoon.lifeStages.1.labelPlural>راكونات يافعة</Raccoon.lifeStages.1.labelPlural>
+  <Raccoon.lifeStages.2.label>راكون</Raccoon.lifeStages.2.label>
+  <Raccoon.lifeStages.2.labelMale>راكون</Raccoon.lifeStages.2.labelMale>
+  <Raccoon.lifeStages.2.labelMalePlural>راكونات</Raccoon.lifeStages.2.labelMalePlural>
+  <Raccoon.lifeStages.2.labelPlural>راكونات</Raccoon.lifeStages.2.labelPlural>
+  
+  <!-- EN: rat -->
+  <Rat.label>جرذ</Rat.label>
+  <Rat.labelFemale>جرذة</Rat.labelFemale>
+  <Rat.labelFemalePlural>جرذات</Rat.labelFemalePlural>
+  <Rat.labelMale>جرذ</Rat.labelMale>
+  <Rat.labelMalePlural>جرذان</Rat.labelMalePlural>
+  <Rat.labelPlural>جرذان</Rat.labelPlural>
+  <Rat.lifeStages.0.label>صغير جرذ</Rat.lifeStages.0.label>
+  <Rat.lifeStages.0.labelFemale>صغيرة جرذ</Rat.lifeStages.0.labelFemale>
+  <Rat.lifeStages.0.labelFemalePlural>صغيرات جرذان</Rat.lifeStages.0.labelFemalePlural>
+  <Rat.lifeStages.0.labelMale>صغير جرذ</Rat.lifeStages.0.labelMale>
+  <Rat.lifeStages.0.labelMalePlural>صغار جرذان</Rat.lifeStages.0.labelMalePlural>
+  <Rat.lifeStages.0.labelPlural>صغار جرذان</Rat.lifeStages.0.labelPlural>
+  <Rat.lifeStages.1.label>جرذ يافع</Rat.lifeStages.1.label>
+  <Rat.lifeStages.1.labelFemale>جرذة يافعة</Rat.lifeStages.1.labelFemale>
+  <Rat.lifeStages.1.labelFemalePlural>جرذات يافعة</Rat.lifeStages.1.labelFemalePlural>
+  <Rat.lifeStages.1.labelMale>جرذ يافع</Rat.lifeStages.1.labelMale>
+  <Rat.lifeStages.1.labelMalePlural>جرذان يافعة</Rat.lifeStages.1.labelMalePlural>
+  <Rat.lifeStages.1.labelPlural>جرذان يافعة</Rat.lifeStages.1.labelPlural>
+  <Rat.lifeStages.2.label>جرذ</Rat.lifeStages.2.label>
+  <Rat.lifeStages.2.labelFemale>جرذة</Rat.lifeStages.2.labelFemale>
+  <Rat.lifeStages.2.labelFemalePlural>جرذات</Rat.lifeStages.2.labelFemalePlural>
+  <Rat.lifeStages.2.labelMale>جرذ</Rat.lifeStages.2.labelMale>
+  <Rat.lifeStages.2.labelMalePlural>جرذان</Rat.lifeStages.2.labelMalePlural>
+  <Rat.lifeStages.2.labelPlural>جرذان</Rat.lifeStages.2.labelPlural>
+  
+  <!-- EN: squirrel -->
+  <Squirrel.label>سنجاب</Squirrel.label>
+  <Squirrel.labelMale>سنجاب</Squirrel.labelMale>
+  <Squirrel.labelMalePlural>سناجيب</Squirrel.labelMalePlural>
+  <Squirrel.labelPlural>سناجيب</Squirrel.labelPlural>
+  <Squirrel.lifeStages.0.label>صغير سنجاب</Squirrel.lifeStages.0.label>
+  <Squirrel.lifeStages.0.labelMale>صغير سنجاب</Squirrel.lifeStages.0.labelMale>
+  <Squirrel.lifeStages.0.labelMalePlural>صغار سناجيب</Squirrel.lifeStages.0.labelMalePlural>
+  <Squirrel.lifeStages.0.labelPlural>صغار سناجيب</Squirrel.lifeStages.0.labelPlural>
+  <Squirrel.lifeStages.1.label>سنجاب يافع</Squirrel.lifeStages.1.label>
+  <Squirrel.lifeStages.1.labelMale>سنجاب يافع</Squirrel.lifeStages.1.labelMale>
+  <Squirrel.lifeStages.1.labelMalePlural>سناجيب يافعة</Squirrel.lifeStages.1.labelMalePlural>
+  <Squirrel.lifeStages.1.labelPlural>سناجيب يافعة</Squirrel.lifeStages.1.labelPlural>
+  <Squirrel.lifeStages.2.label>سنجاب</Squirrel.lifeStages.2.label>
+  <Squirrel.lifeStages.2.labelMale>سنجاب</Squirrel.lifeStages.2.labelMale>
+  <Squirrel.lifeStages.2.labelMalePlural>سناجيب</Squirrel.lifeStages.2.labelMalePlural>
+  <Squirrel.lifeStages.2.labelPlural>سناجيب</Squirrel.lifeStages.2.labelPlural>
+  
+</LanguageData>

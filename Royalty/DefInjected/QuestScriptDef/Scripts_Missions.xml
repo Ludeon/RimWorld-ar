@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->[enemiesLabel] have set up a camp and are harassing caravans of [asker_faction_name]. [asker_nameDef] is planning an aerial assault on the camp, which is guarded by [enemiesCount] [enemiesLabel]. [asker_pronoun] wants you to provide [soldiers] to carry out the attack.\n\n[asker_pronoun] will send a shuttle to pick up your fighters, bring them to the attack site, and take them home afterward. They will be fed and medically tended en-route.\n\nOnce the attack begins, you must defeat all enemies and turrets within [timeoutTicks_duration].</li>
+    <li>soldiers(requiredPawnCount>1)->[requiredPawnCount] soldiers</li>
+    <li>soldiers(requiredPawnCount==1)->[requiredPawnCount] soldier</li>
+  -->
+  <Mission_BanditCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription->أقام [enemiesLabel] مخيماً ويضايقون قوافل [asker_faction_name]. {asker_gender ? يخطط : تخطط} [asker_nameDef] لهجوم جوي على المخيم، الذي يحرسه [enemiesCount] من [enemiesLabel]. {asker_gender ? يريد : تريد} منك [asker_pronoun] توفير [soldiers] لتنفيذ الهجوم.\n\n{asker_gender ? سيرسل : سترسل} [asker_pronoun] مكوكاً لنقل مقاتليك، وإحضارهم إلى موقع الهجوم، وإعادتهم إلى الديار بعد ذلك. سيتم إطعامهم وعلاجهم طبياً في الطريق.\n\nبمجرد بدء الهجوم، يجب عليك هزيمة كل الأعداء والأبراج خلال [timeoutTicks_duration]. </li>
+    <li>soldiers(requiredPawnCount>1)->[requiredPawnCount] جنود</li>
+    <li>soldiers(requiredPawnCount==1)->[requiredPawnCount] جندي</li>
+ </Mission_BanditCamp.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[questNameInner]</li>
+    <li>questName->[asker_nameDef]'s [questNameInner]</li>
+    <li>questNameInner->[aerial] [attack]</li>
+    <li>questNameInner->[target] [attack]</li>
+    <li>questNameInner->[attack] [work]</li>
+    <li>target->camp</li>
+    <li>target->base</li>
+    <li>target->fort</li>
+    <li>aerial->aerial</li>
+    <li>aerial->air</li>
+    <li>aerial->shuttle-borne</li>
+    <li>attack->attack</li>
+    <li>attack->assault</li>
+    <li>work->work</li>
+    <li>work->job</li>
+  -->
+  <Mission_BanditCamp.questNameRules.rulesStrings>
+    <li>questName->[questNameInner]</li>
+    <li>questName->[questNameInner] لـ[asker_nameDef]</li>
+    <li>questNameInner->[aerial] [attack]</li>
+    <li>questNameInner->[target] [attack]</li>
+    <li>questNameInner->[attack] [work]</li>
+    <li>target->مخيم</li>
+    <li>target->قاعدة</li>
+    <li>target->حصن</li>
+    <li>aerial->جوي</li>
+    <li>aerial->هوائي</li>
+    <li>aerial->بالمكوك</li>
+    <li>attack->هجوم</li>
+    <li>attack->اعتداء</li>
+    <li>work->عمل</li>
+    <li>work->مهمة</li>
+ </Mission_BanditCamp.questNameRules.rulesStrings>
+  
+</LanguageData>

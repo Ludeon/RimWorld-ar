@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: brazier -->
+  <Brazier.label>مجمرة</Brazier.label>
+  <!-- EN: A bowl-shaped furnishing used to hold a fire. Will light the surroundings and create heat. -->
+  <Brazier.description>قطعة أثاث على شكل وعاء تُستخدم لحمل النار. تضيء المناطق المحيطة وتوفر الدفء.</Brazier.description>
+  
+  <!-- EN: darklight brazier -->
+  <DarklightBrazier.label>مجمرة الضوء الداكن</DarklightBrazier.label>
+  <!-- EN: A specially treated brazier that illuminates its surroundings with darklight and creates heat. These satisfy royal brazier requirements. -->
+  <DarklightBrazier.description>مجمرة معالجة بشكل خاص تضيء المناطق المحيطة بضوء داكن وتوفر الدفء. تلبي هذه متطلبات المجامر الملكية.</DarklightBrazier.description>
+  
+  <!-- EN: drape -->
+  <Drape.label>ستارة</Drape.label>
+  <!-- EN: A decorative sheet hanging from a vertical wooden frame. Appropriate for royal rooms. -->
+  <Drape.description>غطاء زخرفي معلق من إطار خشبي عمودي. مناسب للغرف الملكية.</Drape.description>
+  
+  <!-- EN: grand meditation throne -->
+  <GrandThrone.label>عرش تأمل فخم</GrandThrone.label>
+  <!-- EN: A massive, ornate chair, designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
+  <GrandThrone.description>كرسي ضخم مزخرف، مصمم لمستخدم القدرات النفسية يركز على الكرامة ليجلس ويتأمل. التربع على العرش هو شكل من أشكال التأمل يبني التركيز النفسي. بالنسبة لمستخدمي القدرات النفسية ذوي أسلوب الكرامة، كلما زادت فخامة عرش التأمل وغرفة العرش، زاد معدل اكتساب التركيز النفسي.</GrandThrone.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>ملكية العرش تتطلب شخصاً ذا لقب ملكي.</GrandThrone.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
+  
+  <!-- EN: meditation throne -->
+  <Throne.label>عرش التأمل</Throne.label>
+  <!-- EN: A large, ornate chair designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain. -->
+  <Throne.description>كرسي كبير مزخرف، مصمم لمستخدم القدرات النفسية يركز على الكرامة ليجلس ويتأمل. التربع على العرش هو شكل من أشكال التأمل يبني التركيز النفسي. بالنسبة لمستخدمي القدرات النفسية ذوي أسلوب الكرامة، كلما زادت فخامة عرش التأمل وغرفة العرش، زاد معدل اكتساب التركيز النفسي.</Throne.description>
+  <!-- EN: Throne ownership requires a person with a royal title. -->
+  <Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>ملكية العرش تتطلب شخصاً ذا لقب ملكي.</Throne.comps.CompAssignableToPawn_Throne.noAssignablePawnsDesc>
+  
+</LanguageData>

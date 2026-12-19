@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Room requirements -->
+  <!-- EN: Need throneroom -->
+  <NeedThroneAssigned>بحاجة لغرفة عرش</NeedThroneAssigned>
+  <!-- EN: One of your people has a royal title that requires a throneroom, but no throneroom is assigned.\n\nEnsure the title holder is assigned a throne inside a throneroom.\n\nThe throneroom should be appropriately sized and decorated to satisfy the title's specific requirements.\n\nMultiple thrones may be placed in one throneroom. -->
+  <NeedThroneAssignedDesc>أحد أفرادك يحمل لقباً ملكياً يشترط غرفة عرش، لكن لم تُخصص أي غرفة عرش.\n\nتأكد من تخصيص عرش لحامل اللقب داخل غرفة عرش.\n\nيجب أن تكون غرفة العرش بحجم مناسب ومزينة بشكل يلبي متطلبات اللقب الخاصة.\n\nيمكن وضع عدة عروش في غرفة عرش واحدة.</NeedThroneAssignedDesc>
+
+  <!-- EN: Undignified bedroom -->
+  <UndignifiedBedroom>غرفة نوم غير لائقة</UndignifiedBedroom>
+  <!-- EN: One of your people has a royal title that requires a bedroom with specific features. Either no bedroom is assigned, or the assigned bedroom doesn't satisfy the requirements. -->
+  <UndignifiedBedroomDesc>أحد أفرادك يحمل لقباً ملكياً يشترط غرفة نوم بمواصفات محددة. إما أنه لم تُخصص له غرفة نوم، أو أن الغرفة المخصصة لا تستوفي المتطلبات.</UndignifiedBedroomDesc>
+
+  <!-- EN: Title requires bedroom -->
+  <NeedBedroomAssigned>اللقب يتطلب غرفة نوم</NeedBedroomAssigned>
+  <!-- EN: One of your people has a royal title that requires a personal bedroom, but no bedroom is assigned.\n\nAssign them a personal bedroom. The bedroom should be appropriately sized and decorated to satisfy the title's specific requirements. -->
+  <NeedBedroomAssignedDesc>أحد أفرادك يحمل لقباً ملكياً يشترط غرفة نوم شخصية، لكن لم تُخصص له غرفة نوم.\n\nخصص له غرفة نوم شخصية. يجب أن تكون الغرفة بالحجم المناسب ومزينة بما يلبي متطلبات اللقب الخاصة.</NeedBedroomAssignedDesc>
+
+  <!-- EN: Undignified throneroom -->
+  <UndignifiedThroneroom>غرفة عرش غير لائقة</UndignifiedThroneroom>
+  <!-- EN: One of your people has a royal title and a throne, but the throne room does not satisfy the title's requirements. -->
+  <UndignifiedThroneroomDesc>أحد أفرادك يحمل لقباً ملكياً وعرشاً، لكن غرفة العرش لا تستوفي متطلبات اللقب.</UndignifiedThroneroomDesc>
+  
+  <!-- EN: No acceptable food -->
+  <RoyalNoAcceptableFood>لا يوجد طعام مناسب</RoyalNoAcceptableFood>
+  <!-- EN: One of your people has a royal title with specific food requirements. But there's no food available that satisfies these requirements. -->
+  <RoyalNoAcceptableFoodDesc>أحد أفرادك يحمل لقباً ملكياً بمتطلبات غذائية محددة. لكن لا يتوفر طعام يستوفي هذه المتطلبات.</RoyalNoAcceptableFoodDesc>
+
+  <!-- EN: {0} days until requirement begins -->
+  <RoomRequirementGracePeriodDesc>يبدأ المتطلب بعد {0} من الأيام</RoomRequirementGracePeriodDesc>
+
+  <!-- EN: Throne not usable -->
+  <ThroneroomInvalidConfiguration>العرش غير قابل للاستخدام</ThroneroomInvalidConfiguration>
+  <!-- EN: A throne is not usable because of how it is set up: -->
+  <ThroneroomInvalidConfigurationDesc>العرش غير قابل للاستخدام بسبب طريقة إعداده:</ThroneroomInvalidConfigurationDesc>
+  
+  <!-- EN: Monument missing blueprints -->
+  <MonumentMarkerMissingBlueprints>مخططات النصب مفقودة</MonumentMarkerMissingBlueprints>
+  <!-- EN: The monument won't be completed because blueprints have not been placed for all its parts.\n\nSelect the monument marker and click "Place blueprints", or place the blueprints manually. -->
+  <MonumentMarkerMissingBlueprintsDesc>لن يكتمل النصب التذكاري لأن المخططات لم توضع لجميع أجزائه.\n\nحدد علامة موقع النصب وانقر على "وضع المخططات"، أو ضع المخططات يدوياً.</MonumentMarkerMissingBlueprintsDesc>
+
+  <!-- EN: Beacon unusable -->
+  <ShipLandingBeaconUnusable>منارة غير قابلة للاستخدام</ShipLandingBeaconUnusable>
+  <!-- EN: A ship landing beacon is powered but can't be used. To be usable, four of these must be placed on the corners of a square at least 9 tiles wide, and the entire square area must be clear of obstructions including buildings, people, and animals. -->
+  <ShipLandingBeaconUnusableDesc>منارة هبوط السفن مزودة بالطاقة لكن لا يمكن استخدامها. لتكون قابلة للاستخدام، يجب وضع أربع منها على زوايا مربع بعرض 9 خلايا على الأقل، ويجب أن تكون مساحة المربع بأكملها خالية من العوائق بما في ذلك المباني والأشخاص والحيوانات.</ShipLandingBeaconUnusableDesc>
+
+  <!-- EN: Need meditation spot -->
+  <NeedMeditationSpotAlert>بحاجة لمكان تأمل</NeedMeditationSpotAlert>
+  <!-- EN: These colonists have a psyfocus need or are scheduled to meditate, but don't have any meditation spots available for them.\n{0}\n\nPlace a meditation spot and ensure it is reachable and usable. Colonists will prefer the meditation spot near the best focus object they can use. Colonists won't meditate in another colonist's bedroom. -->
+  <NeedMeditationSpotAlertDesc>هؤلاء المستعمرون لديهم حاجة للتركيز النفسي أو مجدولون للتأمل، لكن لا توجد أي أماكن تأمل متاحة لهم.\n{0}\n\nضع مكان تأمل وتأكد من إمكانية الوصول إليه واستخدامه. سيفضل المستعمرون مكان التأمل القريب من أفضل هدف تركيز يمكنهم استخدامه. ولن يتأمل المستعمرون في غرفة نوم مستعمر آخر.</NeedMeditationSpotAlertDesc>
+
+  <!-- EN: Unusable meditation focus -->
+  <UnusableMeditationFocusAlert>هدف تأمل غير صالح للاستخدام</UnusableMeditationFocusAlert>
+  <!-- EN: These colonists are meditating near a focus object they can't use.\n{0}\n\nEach person can meditate to different objects, depending on their meditation focus types. A person's focus types depend on their backstories, traits, and titles. To see a person's meditation focus types, look at their details window by selecting them and clicking the 'i' button. -->
+  <UnusableMeditationFocusAlertDesc>هؤلاء المستعمرون يتأملون بالقرب من هدف تركيز لا يمكنهم استخدامه.\n{0}\n\nيمكن لكل شخص التأمل باستخدام أهداف مختلفة، اعتماداً على أنواع تركيز التأمل الخاصة بهم. تعتمد أنواع تركيز الشخص على قصصه الخلفية وسماته وألقابه. لرؤية أنواع تركيز التأمل لشخص ما، افتح نافذة تفاصيله بتحديده والنقر على الزر 'i'.</UnusableMeditationFocusAlertDesc>
+
+  <!-- EN: Permit choice ready -->
+  <PermitChoiceReadyAlert>اختيار التصريح جاهز</PermitChoiceReadyAlert>
+  <!-- EN: {PAWN_nameDef} can choose a new permit. -->
+  <PermitChoiceReadyAlertDesc>يمكن لـ{PAWN_nameDef} اختيار تصريح جديد.</PermitChoiceReadyAlertDesc>
+  
+  <!-- EN: Bestower waiting -->
+  <BestowerWaitingAlert>المانح ينتظر</BestowerWaitingAlert>
+  <!-- EN: A bestower is waiting to begin the bestowing ceremony. -->
+  <BestowerWaitingAlertDesc>المانح في انتظار بدء حفل المنح.</BestowerWaitingAlertDesc>
+  
+  <!-- EN: Anima linking ceremony ready -->
+  <AnimaLinkingReadyLabel>طقس ارتباط الأنيما جاهز</AnimaLinkingReadyLabel>
+  <!-- EN: An anima tree has enough anima grass to carry out the linking ceremony and level up psylink for these colonists -->
+  <AnimaLinkingReadyDesc>تمتلك شجرة الأنيما ما يكفي من عشب الأنيما لإقامة طقس الارتباط ورفع مستوى الوصلة النفسية لهؤلاء المستعمرين</AnimaLinkingReadyDesc>
+  <!-- EN: In order to start the ceremony, select a colonist, click the 'begin anima tree linking' button and select the anima tree you want to use. -->
+  <AnimaLinkingReadyDescExtra>لبدء الطقس، حدد مستعمراً، وانقر على زر 'ابدأ ربط شجرة الأنيما' واختر شجرة الأنيما التي تريد استخدامها.</AnimaLinkingReadyDescExtra>
+  
+</LanguageData>

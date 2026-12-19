@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: beggar -->
+  <Beggar.label>متسول</Beggar.label>
+  <Beggar.labelFemale>متسولة</Beggar.labelFemale>
+  <Beggar.labelFemalePlural>متسولات</Beggar.labelFemalePlural>
+  <Beggar.labelMalePlural>متسولون</Beggar.labelMalePlural>
+  <Beggar.labelPlural>متسولون</Beggar.labelPlural>
+  
+  <!-- EN: pilgrim -->
+  <PovertyPilgrim.label>حاج</PovertyPilgrim.label>
+  <PovertyPilgrim.labelFemale>حاجة</PovertyPilgrim.labelFemale>
+  <PovertyPilgrim.labelFemalePlural>حاجات</PovertyPilgrim.labelFemalePlural>
+  <PovertyPilgrim.labelMalePlural>حجاج</PovertyPilgrim.labelMalePlural>
+  <PovertyPilgrim.labelPlural>حجاج</PovertyPilgrim.labelPlural>
+  
+  <!-- EN: well-equipped traveler -->
+  <WellEquippedTraveler.label>مسافر حسن التجهيز</WellEquippedTraveler.label>
+  <WellEquippedTraveler.labelFemale>مسافرة حسنة التجهيز</WellEquippedTraveler.labelFemale>
+  <WellEquippedTraveler.labelFemalePlural>مسافرات حسنات التجهيز</WellEquippedTraveler.labelFemalePlural>
+  <WellEquippedTraveler.labelMalePlural>مسافرون حسنو التجهيز</WellEquippedTraveler.labelMalePlural>
+  <WellEquippedTraveler.labelPlural>مسافرون حسنو التجهيز</WellEquippedTraveler.labelPlural>
+  
+</LanguageData>

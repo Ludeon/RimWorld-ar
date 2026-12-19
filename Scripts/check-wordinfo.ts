@@ -14,9 +14,10 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
+import { findPacks } from './packs';
 
 const ROOT = path.resolve(__dirname, '..');
-const DATA_DIR = path.join(ROOT, 'Data');
+const PACKS_DIR = ROOT;   // the translation packs: one folder per pack in the repo root (see packs.ts)
 
 interface Issue {
   level: 'ERROR' | 'WARN';
@@ -44,7 +45,7 @@ const isWordInfoTable = (file: string) => /(^|[\\/])WordInfo[\\/][^\\/]+\.txt$/i
  */
 function labelValues(packDir: string): Set<string> {
   const values = new Set<string>();
-  const defInjected = path.join(packDir, 'Languages', 'Arabic', 'DefInjected');
+  const defInjected = path.join(packDir, 'DefInjected');
   for (const file of getAllFiles(defInjected)) {
     if (path.extname(file).toLowerCase() !== '.xml') continue;
     const xml = fs.readFileSync(file, 'utf-8');
@@ -59,11 +60,9 @@ function labelValues(packDir: string): Set<string> {
 }
 
 const issues: Issue[] = [];
-const packs = fs.existsSync(DATA_DIR)
-  ? fs.readdirSync(DATA_DIR, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
-  : ['Core'];
+const packs = findPacks(PACKS_DIR);
 
-const tables = getAllFiles(DATA_DIR).filter(isWordInfoTable);
+const tables = packs.flatMap((pack) => getAllFiles(path.join(PACKS_DIR, pack))).filter(isWordInfoTable);
 if (tables.length === 0) {
   console.log('No WordInfo tables found - nothing to check.');
   process.exit(0);
@@ -72,7 +71,7 @@ if (tables.length === 0) {
 console.log(`Checking ${tables.length} WordInfo table file(s)...\n`);
 
 for (const pack of packs) {
-  const packDir = path.join(DATA_DIR, pack);
+  const packDir = path.join(PACKS_DIR, pack);
   if (!fs.existsSync(packDir)) continue;
 
   const packTables = tables.filter((f) => f.startsWith(packDir + path.sep));
@@ -136,7 +135,7 @@ for (const pack of packs) {
         issues.push({
           level: 'WARN',
           file: rel(file),
-          message: `line ${lineNo}: key "${key}" is not a .label or .chargeNoun value in ${pack}/Languages/Arabic/DefInjected - the lookup will never match`,
+          message: `line ${lineNo}: key "${key}" is not a .label or .chargeNoun value in ${pack}/DefInjected - the lookup will never match`,
         });
       }
     });
@@ -144,7 +143,7 @@ for (const pack of packs) {
 }
 
 // The tables are only used when the language actually declares the worker, so check that link too.
-const languageInfo = path.join(DATA_DIR, 'Core', 'Languages', 'Arabic', 'LanguageInfo.xml');
+const languageInfo = path.join(PACKS_DIR, 'Core', 'LanguageInfo.xml');
 if (fs.existsSync(languageInfo)) {
   const xml = fs.readFileSync(languageInfo, 'utf-8');
   if (!/<languageWorkerClass>\s*LanguageWorker_Arabic\s*<\/languageWorkerClass>/.test(xml)) {

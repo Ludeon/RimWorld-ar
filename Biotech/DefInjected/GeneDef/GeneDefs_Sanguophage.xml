@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ageless -->
+  <Ageless.label>لا يشيخ</Ageless.label>
+  <!-- EN: Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of 13, carriers begin to biologically age slower. By 18, the aging process stops completely. -->
+  <Ageless.description>يمتلك حاملو هذه المورثة آركايتات في مجرى الدم تعكس باستمرار مسار الشيخوخة. فمنذ سن 13 يبدأ الحاملون بالتقدم في العمر بيولوجياً بوتيرة أبطأ، وبحلول سن 18 تتوقف الشيخوخة تماماً.</Ageless.description>
+  <!-- EN: god -->
+  <Ageless.symbolPack.prefixSymbols.0.symbol>إله</Ageless.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: deo -->
+  <Ageless.symbolPack.prefixSymbols.1.symbol>ديو</Ageless.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: deu -->
+  <Ageless.symbolPack.prefixSymbols.2.symbol>ديو</Ageless.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: methu -->
+  <Ageless.symbolPack.prefixSymbols.3.symbol>ميثو</Ageless.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: god -->
+  <Ageless.symbolPack.suffixSymbols.0.symbol>إله</Ageless.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: deus -->
+  <Ageless.symbolPack.suffixSymbols.1.symbol>ديوس</Ageless.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: immortal -->
+  <Ageless.symbolPack.wholeNameSymbols.0.symbol>خالد</Ageless.symbolPack.wholeNameSymbols.0.symbol>
+  <!-- EN: methuselah -->
+  <Ageless.symbolPack.wholeNameSymbols.1.symbol>متوشالح</Ageless.symbolPack.wholeNameSymbols.1.symbol>
+  
+  <!-- EN: archite metabolism -->
+  <ArchiteMetabolism.label>أيض الآركايت</ArchiteMetabolism.label>
+  <!-- EN: Carriers of this gene have special archites in their cells that facilitate and optimize metabolism. This improves overall genetic and metabolic quality. -->
+  <ArchiteMetabolism.description>يمتلك حاملو هذه المورثة آركايتات خاصة في خلاياهم تيسّر الأيض وتُحسّنه، مما يرفع الجودة الوراثية والأيضية بوجه عام.</ArchiteMetabolism.description>
+  <!-- EN: archite-metabolic -->
+  <ArchiteMetabolism.labelShortAdj>آركايتي الأيض</ArchiteMetabolism.labelShortAdj>
+  
+  <!-- EN: deathless -->
+  <Deathless.label>خالد</Deathless.label>
+  <!-- EN: Carriers of this gene have archites in the blood which will sustain their life processes no matter what. As long as the brain remains intact, a carrier of this gene will never die. -->
+  <Deathless.description>يمتلك حاملو هذه المورثة آركايتات في الدم تحافظ على عملياتهم الحيوية مهما حدث. وما دام الدماغ سليماً، فلن يموت حامل هذه المورثة أبداً.</Deathless.description>
+  <!-- EN: Can only die from destruction of brain. -->
+  <Deathless.customEffectDescriptions.0>لا يموت إلا بتدمير الدماغ.</Deathless.customEffectDescriptions.0>
+  <!-- EN: god -->
+  <Deathless.symbolPack.prefixSymbols.0.symbol>إله</Deathless.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: deo -->
+  <Deathless.symbolPack.prefixSymbols.1.symbol>ديو</Deathless.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: deu -->
+  <Deathless.symbolPack.prefixSymbols.2.symbol>ديو</Deathless.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: god -->
+  <Deathless.symbolPack.suffixSymbols.0.symbol>إله</Deathless.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: deus -->
+  <Deathless.symbolPack.suffixSymbols.1.symbol>ديوس</Deathless.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: immortal -->
+  <Deathless.symbolPack.wholeNameSymbols.0.symbol>خالد</Deathless.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: deathrest -->
+  <Deathrest.label>سبات الموت</Deathrest.label>
+  <!-- EN: Carriers of this gene must periodically regenerate themselves in a special coma called deathrest. Deathrest takes days, but can confer substantial bonuses. Deathrest can be accelerated and its effects enhanced by the use of a variety of special buildings and technologies.\n\nThose who put off deathresting will suffer from deathrest exhaustion. -->
+  <Deathrest.description>يتعيّن على حاملي هذه المورثة أن يجددوا أنفسهم دورياً في غيبوبة خاصة تُسمى سبات الموت. يستغرق سبات الموت أياماً، لكنه قد يمنح مكافآت كبيرة. ويمكن تسريعه وتعزيز آثاره باستخدام مجموعة متنوعة من المباني والتقنيات الخاصة.\n\nأما من يؤجلون سبات الموت فسيعانون من إرهاق سبات الموت.</Deathrest.description>
+  <!-- EN: death -->
+  <Deathrest.symbolPack.prefixSymbols.0.symbol>موت</Deathrest.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: dead -->
+  <Deathrest.symbolPack.prefixSymbols.1.symbol>ميت</Deathrest.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: still -->
+  <Deathrest.symbolPack.prefixSymbols.2.symbol>ساكن</Deathrest.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: rester -->
+  <Deathrest.symbolPack.suffixSymbols.0.symbol>راقد</Deathrest.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: non-senescent -->
+  <DiseaseFree.label>بلا شيخوخة</DiseaseFree.label>
+  <!-- EN: Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia. -->
+  <DiseaseFree.description>لا يمر حاملو هذه المورثة بالشيخوخة على النحو الطبيعي، فلا يصابون أبداً بالأمراض المزمنة المرتبطة بالعمر، كالسرطان والظهر السيئ وإعتام عدسة العين والخرف.</DiseaseFree.description>
+  
+  <!-- EN: pyrophobia -->
+  <FireTerror.label>رهاب النار</FireTerror.label>
+  <!-- EN: Carriers of this gene have an intense fear of fire. When fires are close, there is a chance they will have a mental breakdown at any moment. -->
+  <FireTerror.description>يعاني حاملو هذه المورثة من خوف شديد من النار. وعندما تكون الحرائق قريبة، فثمة احتمال أن يتعرضوا لانهيار عقلي في أي لحظة.</FireTerror.description>
+  <!-- EN: May have a mental breakdown when near fires. -->
+  <FireTerror.customEffectDescriptions.0>قد يتعرض لانهيار عقلي عند الاقتراب من النيران.</FireTerror.customEffectDescriptions.0>
+  <!-- EN: pyrophobic -->
+  <FireTerror.labelShortAdj>مصاب برهاب النار</FireTerror.labelShortAdj>
+  
+  <!-- EN: tinderskin -->
+  <FireWeakness.label>جلد سريع الاشتعال</FireWeakness.label>
+  <!-- EN: Carriers have dry, thin skin which burns easily from fire, and their immune systems react very poorly to this kind of threat. Damage from fire is multiplied by 4. -->
+  <FireWeakness.description>يمتلك الحاملون جلداً جافاً رقيقاً يحترق بسهولة عند ملامسة النار، كما تتفاعل أجهزتهم المناعية بصورة سيئة جداً مع هذا النوع من الخطر. ويتضاعف الضرر الناتج عن النار أربعة أضعاف.</FireWeakness.description>
+  <!-- EN: tinderskin -->
+  <FireWeakness.labelShortAdj>جلد سريع الاشتعال</FireWeakness.labelShortAdj>
+  <!-- EN: dry -->
+  <FireWeakness.symbolPack.prefixSymbols.0.symbol>جاف</FireWeakness.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: tinder -->
+  <FireWeakness.symbolPack.prefixSymbols.1.symbol>هشيم</FireWeakness.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: kindle -->
+  <FireWeakness.symbolPack.prefixSymbols.2.symbol>إشعال</FireWeakness.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: hemogen drain -->
+  <HemogenDrain.label>استنزاف الهيموجين</HemogenDrain.label>
+  <!-- EN: Carriers lose an additional 8 hemogen per day from biological entropy. -->
+  <HemogenDrain.description>يفقد الحاملون 8 وحدات إضافية من الهيموجين يومياً بسبب الإنتروبيا البيولوجية.</HemogenDrain.description>
+  <!-- EN: draining -->
+  <HemogenDrain.labelShortAdj>مستنزف</HemogenDrain.labelShortAdj>
+  <!-- EN: hemogen -->
+  <HemogenDrain.resourceLabel>هيموجين</HemogenDrain.resourceLabel>
+  
+  <!-- EN: hemogenic -->
+  <Hemogenic.label>مولّد للهيموجين</Hemogenic.label>
+  <!-- EN: Carriers of this gene have a reserve of biological strength powered by a resource called hemogen. The resource can be gained and spent in various ways, all of which are unlocked by other genes.\n\nCarriers lose 2 hemogen per day from biological entropy. -->
+  <Hemogenic.description>يمتلك حاملو هذه المورثة مخزوناً من القوة البيولوجية يعمل بمورد يسمى الهيموجين. ويمكن اكتساب هذا المورد وإنفاقه بطرق شتى، تتيحها جميعاً مورثات أخرى.\n\nيفقد الحاملون وحدتين من الهيموجين يومياً بسبب الإنتروبيا البيولوجية.</Hemogenic.description>
+  <!-- EN: Gives hemogen supply. -->
+  <Hemogenic.customEffectDescriptions.0>يمنح مخزوناً من الهيموجين.</Hemogenic.customEffectDescriptions.0>
+  <!-- EN: A reserve of biological strength which can be gained and spent in a variety of ways.\n\nHemogen can be increased by bloodfeeding from a human or consuming hemogen packs. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nIf hemogen reaches zero, {PAWN_nameDef} will become very unhappy. -->
+  <Hemogenic.resourceDescription>مخزون من القوة البيولوجية يمكن اكتسابه وإنفاقه بطرق متنوعة.\n\nيمكن زيادة الهيموجين بالتغذي على دم بشري أو بتناول حقائب الهيموجين. ويمكنك الحصول على حقائب الهيموجين عبر العملية الطبية "استخراج حقيبة هيموجين" على بشري غير مولّد للهيموجين.\n\nإذا بلغ الهيموجين الصفر، {PAWN_gender ? فسيصبح : فستصبح} {PAWN_nameDef} {PAWN_gender ? بالغ : بالغة} التعاسة.</Hemogenic.resourceDescription>
+  <!-- EN: hemogen -->
+  <Hemogenic.resourceLabel>هيموجين</Hemogenic.resourceLabel>
+  <!-- EN: hemo -->
+  <Hemogenic.symbolPack.prefixSymbols.0.symbol>هيمو</Hemogenic.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: perfect immunity -->
+  <PerfectImmunity.label>مناعة كاملة</PerfectImmunity.label>
+  <!-- EN: Carriers of this gene have archite-enhanced immune systems which intelligently destroy invaders. They are totally immune to most normal illnesses. -->
+  <PerfectImmunity.description>يمتلك حاملو هذه المورثة أجهزة مناعية معززة بالآركايت تُبيد الغزاة بذكاء. وهم محصنون تماماً من معظم الأمراض العادية.</PerfectImmunity.description>
+  <!-- EN: perfect-immune -->
+  <PerfectImmunity.labelShortAdj>كامل المناعة</PerfectImmunity.labelShortAdj>
+  
+  <!-- EN: scarless -->
+  <TotalHealing.label>بلا ندوب</TotalHealing.label>
+  <!-- EN: Carriers of this gene have a special type of regenerator cell which can heal old wounds and chronic illnesses like bad back. -->
+  <TotalHealing.description>يمتلك حاملو هذه المورثة نوعاً خاصاً من الخلايا المجدِّدة قادراً على شفاء الجروح القديمة والأمراض المزمنة كالظهر السيئ.</TotalHealing.description>
+  <!-- EN: Every (*DateTime)15-30 days(/DateTime), one old wound or chronic illness is healed. -->
+  <TotalHealing.customEffectDescriptions.0>كل (*DateTime)15-30 يوماً(/DateTime)، يُشفى جرح قديم أو مرض مزمن واحد.</TotalHealing.customEffectDescriptions.0>
+  <!-- EN: scarless -->
+  <TotalHealing.labelShortAdj>بلا ندوب</TotalHealing.labelShortAdj>
+  
+</LanguageData>

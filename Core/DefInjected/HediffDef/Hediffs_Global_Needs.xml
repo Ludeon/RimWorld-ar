@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: malnutrition -->
+  <Malnutrition.label>سوء تغذية</Malnutrition.label>
+  <!-- EN: Abnormally low body fat and weight, typically caused by lack of food. Malnutrition is always very unpleasant, but its initial effects are mild. Without food, though, a malnourished creature will waste away, losing muscle mass and capacities. Malnutrition ends with death. Upon re-feeding malnutrition naturally recovers over time. Malnourished creatures have larger appetites than normal. -->
+  <Malnutrition.description>دهون ووزن جسم منخفضان بشكل غير طبيعي، يحدثان عادة بسبب نقص الطعام. سوء التغذية دائماً مزعج جداً، لكن تأثيراته الأولية خفيفة. بدون طعام، يبدأ المخلوق المصاب بسوء التغذية في الذبول، فاقداً كتلة العضلات والقدرات. ينتهي سوء التغذية بالموت. عند إعادة التغذية، يتعافى سوء التغذية طبيعياً مع مرور الوقت. المخلوقات المصابة بسوء التغذية لديها شهية أكبر من الطبيعي.</Malnutrition.description>
+  <Malnutrition.labelNoun>سوء تغذية</Malnutrition.labelNoun>
+  <!-- EN: trivial -->
+  <Malnutrition.stages.trivial.label>تافه</Malnutrition.stages.trivial.label>
+  <!-- EN: minor -->
+  <Malnutrition.stages.minor.label>طفيف</Malnutrition.stages.minor.label>
+  <!-- EN: moderate -->
+  <Malnutrition.stages.moderate.label>متوسط</Malnutrition.stages.moderate.label>
+  <!-- EN: severe -->
+  <Malnutrition.stages.severe.label>حاد</Malnutrition.stages.severe.label>
+  <!-- EN: extreme -->
+  <Malnutrition.stages.extreme.label>شديد</Malnutrition.stages.extreme.label>
+  
+</LanguageData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: floors tab -->
+  <Architect_Floors.label>تبويب الأرضيات</Architect_Floors.label>
+  <!-- EN: Key bindings for the "Floors" section of the Architect menu -->
+  <Architect_Floors.description>مفاتيح التحكم لقسم "الأرضيات" من قائمة المهندس</Architect_Floors.description>
+  
+  <!-- EN: furniture tab -->
+  <Architect_Furniture.label>تبويب الأثاث</Architect_Furniture.label>
+  <!-- EN: Key bindings for the "Furniture" section of the Architect menu -->
+  <Architect_Furniture.description>مفاتيح التحكم لقسم "الأثاث" من قائمة المهندس</Architect_Furniture.description>
+  
+  <!-- EN: recreation tab -->
+  <Architect_Joy.label>تبويب الترفيه</Architect_Joy.label>
+  <!-- EN: Key bindings for the "Recreation" section of the Architect menu -->
+  <Architect_Joy.description>مفاتيح التحكم لقسم "الترفيه" من قائمة المهندس</Architect_Joy.description>
+  
+  <!-- EN: misc tab -->
+  <Architect_Misc.label>تبويب المتنوعات</Architect_Misc.label>
+  <!-- EN: Key bindings for the "Misc" section of the Architect menu -->
+  <Architect_Misc.description>مفاتيح التحكم لقسم "المتنوعات" من قائمة المهندس</Architect_Misc.description>
+  
+  <!-- EN: orders tab -->
+  <Architect_Orders.label>تبويب الأوامر</Architect_Orders.label>
+  <!-- EN: Key bindings for the "Orders" section of the Architect menu -->
+  <Architect_Orders.description>مفاتيح التحكم لقسم "الأوامر" من قائمة المهندس</Architect_Orders.description>
+  
+  <!-- EN: power tab -->
+  <Architect_Power.label>تبويب الطاقة</Architect_Power.label>
+  <!-- EN: Key bindings for the "Power" section of the Architect menu -->
+  <Architect_Power.description>مفاتيح التحكم لقسم "الطاقة" من قائمة المهندس</Architect_Power.description>
+  
+  <!-- EN: production tab -->
+  <Architect_Production.label>تبويب الإنتاج</Architect_Production.label>
+  <!-- EN: Key bindings for the "Production" section of the Architect menu -->
+  <Architect_Production.description>مفاتيح التحكم لقسم "الإنتاج" من قائمة المهندس</Architect_Production.description>
+  
+  <!-- EN: security tab -->
+  <Architect_Security.label>تبويب الأمن</Architect_Security.label>
+  <!-- EN: Key bindings for the "Security" section of the Architect menu -->
+  <Architect_Security.description>مفاتيح التحكم لقسم "الأمن" من قائمة المهندس</Architect_Security.description>
+  
+  <!-- EN: ship tab -->
+  <Architect_Ship.label>تبويب السفينة</Architect_Ship.label>
+  <!-- EN: Key bindings for the "Ship" section of the Architect menu -->
+  <Architect_Ship.description>مفاتيح التحكم لقسم "السفينة" من قائمة المهندس</Architect_Ship.description>
+  
+  <!-- EN: structure tab -->
+  <Architect_Structure.label>تبويب الهيكل</Architect_Structure.label>
+  <!-- EN: Key bindings for the "Structure" section of the Architect menu -->
+  <Architect_Structure.description>مفاتيح التحكم لقسم "الهيكل" من قائمة المهندس</Architect_Structure.description>
+  
+  <!-- EN: temperature tab -->
+  <Architect_Temperature.label>تبويب الحرارة</Architect_Temperature.label>
+  <!-- EN: Key bindings for the "Temperature" section of the Architect menu -->
+  <Architect_Temperature.description>مفاتيح التحكم لقسم "الحرارة" من قائمة المهندس</Architect_Temperature.description>
+  
+  <!-- EN: zone tab -->
+  <Architect_Zone.label>تبويب المنطقة</Architect_Zone.label>
+  <!-- EN: Key bindings for the "Zone" section of the Architect menu -->
+  <Architect_Zone.description>مفاتيح التحكم لقسم "المنطقة" من قائمة المهندس</Architect_Zone.description>
+  
+</LanguageData>

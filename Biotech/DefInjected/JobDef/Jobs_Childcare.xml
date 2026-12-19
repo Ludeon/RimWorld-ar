@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: playing with TargetA. -->
+  <BabyPlay.reportString>يلعب مع TargetA.</BabyPlay.reportString>
+
+  <!-- EN: feeding from TargetA. -->
+  <BabySuckle.reportString>يرضع من TargetA.</BabySuckle.reportString>
+
+  <!-- EN: feeding TargetB to TargetA. -->
+  <BottleFeedBaby.reportString>يطعم TargetA TargetB.</BottleFeedBaby.reportString>
+
+  <!-- EN: breastfeeding TargetA. -->
+  <Breastfeed.reportString>ترضع TargetA.</Breastfeed.reportString>
+
+  <!-- EN: carrying TargetA to TargetB. -->
+  <BreastfeedCarryToMom.reportString>يحمل TargetA إلى TargetB.</BreastfeedCarryToMom.reportString>
+
+  <!-- EN: putting TargetA somewhere safe. -->
+  <BringBabyToSafety.reportString>يضع TargetA في مكان آمن.</BringBabyToSafety.reportString>
+
+  <!-- EN: putting TargetA somewhere safe. -->
+  <BringBabyToSafetyUnforced.reportString>يضع TargetA في مكان آمن.</BringBabyToSafetyUnforced.reportString>
+
+  <!-- EN: carrying TargetA to TargetB. -->
+  <CarryToMomAfterBirth.reportString>يحمل TargetA إلى TargetB.</CarryToMomAfterBirth.reportString>
+
+  <!-- EN: fertilizing TargetA. -->
+  <FertilizeOvum.reportString>يخصب TargetA.</FertilizeOvum.reportString>
+
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Mechanitors can summon powerful mechs. Fight them yourself - or draw them into your enemies. -->
+  <BiotechTips.CallBossgroups>يستطيع الميكانيتوريون استدعاء ميكانويدات قوية. قاتلها بنفسك، أو اجذبها إلى أعدائك.</BiotechTips.CallBossgroups>
+  <!-- EN: Children can sleep in the same room as parents and other children without any negative mood effect. -->
+  <BiotechTips.ChildrenBarracks>يستطيع الأطفال النوم في الغرفة نفسها مع والديهم وأطفال آخرين دون أي تأثير سلبي في المزاج.</BiotechTips.ChildrenBarracks>
+  <!-- EN: The more polluted nearby world tiles are, the more often you'll get acidic smog. -->
+  <BiotechTips.NoxiousHaze>كلما زاد تلوث خلايا العالم المجاورة، زادت وتيرة ظهور الضباب الدخاني الحمضي.</BiotechTips.NoxiousHaze>
+  <!-- EN: When starting a new game, you can create custom xenotypes with any genetic combination you want. -->
+  <BiotechTips.CustomXenotypes>عند بدء لعبة جديدة، يمكنك إنشاء أنماط جينية مخصصة بأي تركيبة وراثية تريدها.</BiotechTips.CustomXenotypes>
+  <!-- EN: Enemies are less likely to attack children when they are unarmed. Keep kids safer by not giving them weapons. -->
+  <BiotechTips.ArmedChildren>يقل احتمال مهاجمة الأعداء للأطفال حين يكونون غير مسلحين. وفّر لهم أماناً أكبر بعدم منحهم الأسلحة.</BiotechTips.ArmedChildren>
+  
+</LanguageData>

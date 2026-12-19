@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: salvagers -->
+  <Salvagers.label>الناهبون</Salvagers.label>
+  <!-- EN: A ruthless faction of orbital scavengers who scour space for derelict ships and valuable wreckage. Salvagers operate entirely in space. -->
+  <Salvagers.description>فصيل عديم الرحمة من جامعي خردة المدار يجوبون الفضاء بحثاً عن السفن المهجورة والحطام الثمين. ينشط جامعو الخردة في الفضاء حصراً.</Salvagers.description>
+  <!-- EN: boss -->
+  <Salvagers.leaderTitle>زعيم</Salvagers.leaderTitle>
+  <Salvagers.leaderTitleFemale>زعيمة</Salvagers.leaderTitleFemale>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Salvagers.messageDefendersAttacking>{0} من {1} يهاجمون {2} الخاص بك.</Salvagers.messageDefendersAttacking>
+  <!-- EN: pirate -->
+  <Salvagers.pawnSingular>قرصان</Salvagers.pawnSingular>
+  <!-- EN: pirates -->
+  <Salvagers.pawnsPlural>قراصنة</Salvagers.pawnsPlural>
+  
+  <!-- EN: traders guild -->
+  <TradersGuild.label>نقابة التجار</TradersGuild.label>
+  <!-- EN: A loose coalition of orbital traders. Together they form an orbital marketplace that buys and sells goods from around the planet. Orbital traders will also buy goods from the occasional interplanetary trading vessel, giving them access to rare technologies.\n\nThese merchants are rarely found on the planet itself, preferring to live in the safety of their orbital platforms. -->
+  <TradersGuild.description>ائتلاف فضفاض من تجار المدار. يشكلون معاً سوقاً مدارياً يبيع ويشتري البضائع من جميع أنحاء الكوكب. ويشتري التجار المداريون كذلك بضائع من سفن التجارة العابرة بين الكواكب، مما يتيح لهم الوصول إلى تقنيات نادرة.\n\nنادراً ما يُرى هؤلاء التجار على الكوكب نفسه، إذ يفضلون العيش بأمان في منصاتهم المدارية.</TradersGuild.description>
+  <!-- EN: magister of trade -->
+  <TradersGuild.leaderTitle>حاكم التجارة</TradersGuild.leaderTitle>
+  <TradersGuild.leaderTitleFemale>حاكمة التجارة</TradersGuild.leaderTitleFemale>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TradersGuild.messageDefendersAttacking>{0} من {1} يهاجمون {2} الخاص بك.</TradersGuild.messageDefendersAttacking>
+  <!-- EN: guild member -->
+  <TradersGuild.pawnSingular>عضو النقابة</TradersGuild.pawnSingular>
+  <!-- EN: guild members -->
+  <TradersGuild.pawnsPlural>أعضاء النقابة</TradersGuild.pawnsPlural>
+  
+</LanguageData>

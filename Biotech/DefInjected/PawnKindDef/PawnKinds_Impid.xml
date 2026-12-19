@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: archer -->
+  <Tribal_Archer_Fire.label>رامي سهام</Tribal_Archer_Fire.label>
+  <Tribal_Archer_Fire.labelFemale>رامية سهام</Tribal_Archer_Fire.labelFemale>
+  <Tribal_Archer_Fire.labelFemalePlural>راميات سهام</Tribal_Archer_Fire.labelFemalePlural>
+  <Tribal_Archer_Fire.labelMale>رامي سهام</Tribal_Archer_Fire.labelMale>
+  <Tribal_Archer_Fire.labelMalePlural>رماة السهام</Tribal_Archer_Fire.labelMalePlural>
+  <Tribal_Archer_Fire.labelPlural>رماة السهام</Tribal_Archer_Fire.labelPlural>
+  
+  <!-- EN: villager -->
+  <Tribal_Child_Fire.label>قروي</Tribal_Child_Fire.label>
+  <Tribal_Child_Fire.labelFemale>قروية</Tribal_Child_Fire.labelFemale>
+  <Tribal_Child_Fire.labelFemalePlural>قرويات</Tribal_Child_Fire.labelFemalePlural>
+  <Tribal_Child_Fire.labelMale>قروي</Tribal_Child_Fire.labelMale>
+  <Tribal_Child_Fire.labelMalePlural>قرويون</Tribal_Child_Fire.labelMalePlural>
+  <Tribal_Child_Fire.labelPlural>قرويون</Tribal_Child_Fire.labelPlural>
+  
+  <!-- EN: hunter -->
+  <Tribal_Hunter_Fire.label>صياد</Tribal_Hunter_Fire.label>
+  <Tribal_Hunter_Fire.labelFemale>صيادة</Tribal_Hunter_Fire.labelFemale>
+  <Tribal_Hunter_Fire.labelFemalePlural>صيادات</Tribal_Hunter_Fire.labelFemalePlural>
+  <Tribal_Hunter_Fire.labelMale>صياد</Tribal_Hunter_Fire.labelMale>
+  <Tribal_Hunter_Fire.labelMalePlural>صيادون</Tribal_Hunter_Fire.labelMalePlural>
+  <Tribal_Hunter_Fire.labelPlural>صيادون</Tribal_Hunter_Fire.labelPlural>
+  
+  <!-- EN: penitent -->
+  <Tribal_Penitent_Fire.label>تائب</Tribal_Penitent_Fire.label>
+  <Tribal_Penitent_Fire.labelFemale>تائبة</Tribal_Penitent_Fire.labelFemale>
+  <Tribal_Penitent_Fire.labelFemalePlural>تائبات</Tribal_Penitent_Fire.labelFemalePlural>
+  <Tribal_Penitent_Fire.labelMale>تائب</Tribal_Penitent_Fire.labelMale>
+  <Tribal_Penitent_Fire.labelMalePlural>تائبون</Tribal_Penitent_Fire.labelMalePlural>
+  <Tribal_Penitent_Fire.labelPlural>تائبون</Tribal_Penitent_Fire.labelPlural>
+  
+  <!-- EN: warrior -->
+  <Tribal_Warrior_Fire.label>محارب</Tribal_Warrior_Fire.label>
+  <Tribal_Warrior_Fire.labelFemale>محاربة</Tribal_Warrior_Fire.labelFemale>
+  <Tribal_Warrior_Fire.labelFemalePlural>محاربات</Tribal_Warrior_Fire.labelFemalePlural>
+  <Tribal_Warrior_Fire.labelMale>محارب</Tribal_Warrior_Fire.labelMale>
+  <Tribal_Warrior_Fire.labelMalePlural>محاربون</Tribal_Warrior_Fire.labelMalePlural>
+  <Tribal_Warrior_Fire.labelPlural>محاربون</Tribal_Warrior_Fire.labelPlural>
+  
+</LanguageData>

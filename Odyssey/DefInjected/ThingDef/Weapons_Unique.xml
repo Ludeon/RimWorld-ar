@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: unique greatbow -->
+  <Bow_Great_Unique.label>قوس كبير فريد</Bow_Great_Unique.label>
+  <!-- EN: A greatbow with customized parts. -->
+  <Bow_Great_Unique.description>قوس كبير بأجزاء مخصصة.</Bow_Great_Unique.description>
+  <!-- EN: charge -->
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: greatbow -->
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>قوس كبير</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: bow -->
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>قوس</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: limb -->
+  <Bow_Great_Unique.tools.limb.label>ذراع القوس</Bow_Great_Unique.tools.limb.label>
+  <!-- EN: unique greatbow -->
+  <Bow_Great_Unique.verbs.Verb_Shoot.label>قوس كبير فريد</Bow_Great_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique assault rifle -->
+  <Gun_AssaultRifle_Unique.label>بندقية هجومية فريدة</Gun_AssaultRifle_Unique.label>
+  <!-- EN: An assault rifle with customized parts. -->
+  <Gun_AssaultRifle_Unique.description>بندقية هجومية بأجزاء مخصصة.</Gun_AssaultRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: assault rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية هجومية</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: carbine -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>بندقية قصيرة</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: battle rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>بندقية معركة</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: war rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>بندقية حرب</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: wargun -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>بندقية حربية</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: fusil -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>بندقية</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_AssaultRifle_Unique.tools.stock.label>أخمص</Gun_AssaultRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_AssaultRifle_Unique.tools.barrel.label>ماسورة</Gun_AssaultRifle_Unique.tools.barrel.label>
+  <!-- EN: unique assault rifle -->
+  <Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>بندقية هجومية فريدة</Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique beam repeater -->
+  <Gun_BeamRepeater_Unique.label>مكرر الأشعة الفريد</Gun_BeamRepeater_Unique.label>
+  <!-- EN: A beam repeater with customized parts. -->
+  <Gun_BeamRepeater_Unique.description>مكرر الأشعة بأجزاء مخصصة.</Gun_BeamRepeater_Unique.description>
+  <!-- EN: charge -->
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: repeater -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>مكرر</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: beam repeater -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>مكرر الأشعة</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: beamgun -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>مسدس أشعة</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: barrels -->
+  <Gun_BeamRepeater_Unique.tools.barrels.label>مواسير</Gun_BeamRepeater_Unique.tools.barrels.label>
+  <!-- EN: unique beam repeater -->
+  <Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>مكرر الأشعة الفريد</Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.label>بندقية برغي فريدة</Gun_BoltActionRifle_Unique.label>
+  <!-- EN: A bolt-action rifle with customized parts. -->
+  <Gun_BoltActionRifle_Unique.description>بندقية برغي بأجزاء مخصصة.</Gun_BoltActionRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية برغي</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: thumper -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>دقاقة</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: bolt-gun -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>مسدس برغي</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: rifle -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>بندقية</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: longshot -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>طويلة المدى</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: longshooter -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>قناصة طويلة</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_BoltActionRifle_Unique.tools.stock.label>أخمص</Gun_BoltActionRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BoltActionRifle_Unique.tools.barrel.label>ماسورة</Gun_BoltActionRifle_Unique.tools.barrel.label>
+  <!-- EN: unique bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>بندقية برغي فريدة</Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique chain shotgun -->
+  <Gun_ChainShotgun_Unique.label>بندقية صيد سلسلية فريدة</Gun_ChainShotgun_Unique.label>
+  <!-- EN: A chain shotgun with customized parts. -->
+  <Gun_ChainShotgun_Unique.description>بندقية صيد سلسلية بأجزاء مخصصة.</Gun_ChainShotgun_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: chain shotgun -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية صيد سلسلية</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: shotgun -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>بندقية صيد</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: chainshot -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>طلقة سلسلية</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: blaster -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>مفجّرة</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: blaststick -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>عصا التفجير</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: sweeper -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>كناسة</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: gutspewer -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>ناثرة الأحشاء</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <!-- EN: stock -->
+  <Gun_ChainShotgun_Unique.tools.stock.label>أخمص</Gun_ChainShotgun_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChainShotgun_Unique.tools.barrel.label>ماسورة</Gun_ChainShotgun_Unique.tools.barrel.label>
+  <!-- EN: unique chain shotgun -->
+  <Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>بندقية صيد سلسلية فريدة</Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique charge lance -->
+  <Gun_ChargeLance_Unique.label>رمح الشحن الفريد</Gun_ChargeLance_Unique.label>
+  <!-- EN: A charge lance with customized parts. -->
+  <Gun_ChargeLance_Unique.description>رمح الشحن بأجزاء مخصصة.</Gun_ChargeLance_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: charge lance -->
+  <Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>رمح الشحن</Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: barrel -->
+  <Gun_ChargeLance_Unique.tools.barrel.label>ماسورة</Gun_ChargeLance_Unique.tools.barrel.label>
+  <!-- EN: unique charge lance -->
+  <Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>رمح الشحن الفريد</Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique charge rifle -->
+  <Gun_ChargeRifle_Unique.label>بندقية الشحن الفريدة</Gun_ChargeRifle_Unique.label>
+  <!-- EN: A charge rifle with customized parts. -->
+  <Gun_ChargeRifle_Unique.description>بندقية الشحن بأجزاء مخصصة.</Gun_ChargeRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: charge rifle -->
+  <Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية الشحن</Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: stock -->
+  <Gun_ChargeRifle_Unique.tools.stock.label>أخمص</Gun_ChargeRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChargeRifle_Unique.tools.barrel.label>ماسورة</Gun_ChargeRifle_Unique.tools.barrel.label>
+  <!-- EN: unique charge rifle -->
+  <Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>بندقية الشحن الفريدة</Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique heavy SMG -->
+  <Gun_HeavySMG_Unique.label>رشاش ثقيل فريد</Gun_HeavySMG_Unique.label>
+  <!-- EN: A heavy SMG with customized parts. -->
+  <Gun_HeavySMG_Unique.description>رشاش ثقيل بأجزاء مخصصة.</Gun_HeavySMG_Unique.description>
+  <!-- EN: charge -->
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: heavy SMG -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>رشاش ثقيل</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: SMG -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>رشاش</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: chugger -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>هدّارة</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: grip -->
+  <Gun_HeavySMG_Unique.tools.grip.label>قبضة</Gun_HeavySMG_Unique.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_HeavySMG_Unique.tools.barrel.label>ماسورة</Gun_HeavySMG_Unique.tools.barrel.label>
+  <!-- EN: unique heavy SMG -->
+  <Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>رشاش ثقيل فريد</Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique hellcat rifle -->
+  <Gun_HellcatRifle_Unique.label>بندقية هيلكات الفريدة</Gun_HellcatRifle_Unique.label>
+  <!-- EN: A hellcat rifle with customized parts. -->
+  <Gun_HellcatRifle_Unique.description>بندقية هيلكات بأجزاء مخصصة.</Gun_HellcatRifle_Unique.description>
+  <!-- EN: burner charge -->
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة المحرقة</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: hellcat rifle -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية هيلكات</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: hellcat -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>هيلكات</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: flamer -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>قاذفة لهب</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: flamegun -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>مسدس لهب</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: burner -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>محرقة</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: burngun -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>مسدس حرق</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_HellcatRifle_Unique.tools.stock.label>أخمص</Gun_HellcatRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_HellcatRifle_Unique.tools.barrel.label>ماسورة</Gun_HellcatRifle_Unique.tools.barrel.label>
+  <!-- EN: unique hellcat rifle -->
+  <Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>بندقية هيلكات الفريدة</Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique LMG -->
+  <Gun_LMG_Unique.label>رشاش خفيف فريد</Gun_LMG_Unique.label>
+  <!-- EN: An LMG with customized parts. -->
+  <Gun_LMG_Unique.description>رشاش خفيف بأجزاء مخصصة.</Gun_LMG_Unique.description>
+  <!-- EN: charge -->
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: LMG -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>رشاش خفيف</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: machine gun -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>مدفع رشاش</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: light machine gun -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>رشاش خفيف</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: stock -->
+  <Gun_LMG_Unique.tools.stock.label>أخمص</Gun_LMG_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_LMG_Unique.tools.barrel.label>ماسورة</Gun_LMG_Unique.tools.barrel.label>
+  <!-- EN: unique LMG -->
+  <Gun_LMG_Unique.verbs.Verb_Shoot.label>رشاش خفيف فريد</Gun_LMG_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique minigun -->
+  <Gun_Minigun_Unique.label>مينيغان فريد</Gun_Minigun_Unique.label>
+  <!-- EN: A minigun with customized parts. -->
+  <Gun_Minigun_Unique.description>مينيغان بأجزاء مخصصة.</Gun_Minigun_Unique.description>
+  <!-- EN: charge -->
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: minigun -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>مينيغان</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: gatling gun -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>مدفع غاتلنغ</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: six-barrel -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>سداسي المواسير</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: barrels -->
+  <Gun_Minigun_Unique.tools.barrels.label>مواسير</Gun_Minigun_Unique.tools.barrels.label>
+  <!-- EN: unique minigun -->
+  <Gun_Minigun_Unique.verbs.Verb_Shoot.label>مينيغان فريد</Gun_Minigun_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique revolver -->
+  <Gun_Revolver_Unique.label>مسدس دوار فريد</Gun_Revolver_Unique.label>
+  <!-- EN: A revolver with customized parts. -->
+  <Gun_Revolver_Unique.description>مسدس دوار بأجزاء مخصصة.</Gun_Revolver_Unique.description>
+  <!-- EN: charge -->
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: revolver -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>مسدس دوار</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: six-shooter -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>مسدس سداسي الطلقات</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: iron -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>الحديدة</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: hammer -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>مطرقة</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: grip -->
+  <Gun_Revolver_Unique.tools.grip.label>قبضة</Gun_Revolver_Unique.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_Revolver_Unique.tools.barrel.label>ماسورة</Gun_Revolver_Unique.tools.barrel.label>
+  <!-- EN: unique revolver -->
+  <Gun_Revolver_Unique.verbs.Verb_Shoot.label>مسدس دوار فريد</Gun_Revolver_Unique.verbs.Verb_Shoot.label>
+  
+  <!-- EN: unique sniper rifle -->
+  <Gun_SniperRifle_Unique.label>بندقية قنص فريدة</Gun_SniperRifle_Unique.label>
+  <!-- EN: A sniper rifle with customized parts. -->
+  <Gun_SniperRifle_Unique.description>بندقية قنص بأجزاء مخصصة.</Gun_SniperRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>شحنة</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>في فترة انتظار</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: sniper rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>بندقية قنص</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: precision rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>بندقية دقيقة</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: marksman rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>بندقية رماية</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: sniper -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>قناصة</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: headshotter -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>صيادة الرؤوس</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: snipegun -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>مسدس قنص</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stalker -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>متربصة</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <!-- EN: assassinator -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>قاتلة</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>
+  <!-- EN: stock -->
+  <Gun_SniperRifle_Unique.tools.stock.label>أخمص</Gun_SniperRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_SniperRifle_Unique.tools.barrel.label>ماسورة</Gun_SniperRifle_Unique.tools.barrel.label>
+  <!-- EN: unique sniper rifle -->
+  <Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>بندقية قنص فريدة</Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>
+  
+</LanguageData>

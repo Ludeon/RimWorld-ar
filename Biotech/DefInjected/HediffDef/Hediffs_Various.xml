@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bio-starvation -->
+  <BioStarvation.label>تضوّر حيوي</BioStarvation.label>
+  <!-- EN: This person was in a growth vat which wasn't functioning properly due to lack of power or nutrition feedstock. This has left their body in a state of bio-starvation. -->
+  <BioStarvation.description>كان هذا الشخص في حوض نمو لا يعمل كما ينبغي بسبب نقص الطاقة أو مواد التغذية. وقد ترك ذلك جسمه في حالة تضوّر حيوي.</BioStarvation.description>
+  
+  <!-- EN: deathresting -->
+  <Deathrest.label>في سبات الموت</Deathrest.label>
+  <!-- EN: A deep coma-like sleep that lasts several days and restores the body's resources. Certain genes create a need for deathrest. Deathrest can also be enhanced with various support buildings that give special bonuses to the deathrester. -->
+  <Deathrest.description>نوم عميق يشبه الغيبوبة، يستمر عدة أيام ويستعيد موارد الجسم. وتفرض مورثات معينة الحاجة إلى سبات الموت. ويمكن أيضاً تعزيز سبات الموت بمبانٍ داعمة متنوعة تمنح من يدخل فيه مكافآت خاصة.</Deathrest.description>
+  
+  <!-- EN: deathrest exhaustion -->
+  <DeathrestExhaustion.label>إرهاق سبات الموت</DeathrestExhaustion.label>
+  <!-- EN: This person desperately needs to deathrest to rebalance their metabolism. -->
+  <DeathrestExhaustion.description>يحتاج هذا الشخص بشدة إلى الدخول في سبات الموت لإعادة توازن أيضه.</DeathrestExhaustion.description>
+  
+  <!-- EN: chemical dependency -->
+  <GeneticDrugNeed.label>اعتماد كيميائي</GeneticDrugNeed.label>
+  <!-- EN: This person has a genetically-induced biochemical dependency on a specific drug. Without regular doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.\n\nTakes effect after age: 13. -->
+  <GeneticDrugNeed.description>لدى هذا الشخص اعتماد كيميائي حيوي على عقار معين، سببه عامل وراثي. ومن دون جرعات منتظمة من العقار، لا يستطيع جسمه الحفاظ على حالة صحية سليمة، فتتدهور صحته ومزاجه حتى يموت.\n\nيسري المفعول بعد سن: 13.</GeneticDrugNeed.description>
+  <!-- EN: deficiency -->
+  <GeneticDrugNeed.stages.deficiency.label>نقص</GeneticDrugNeed.stages.deficiency.label>
+  <GeneticDrugNeed.stages.deficiency.overrideLabel>نقص</GeneticDrugNeed.stages.deficiency.overrideLabel>
+  <!-- EN: deficiency coma -->
+  <GeneticDrugNeed.stages.3.overrideLabel>غيبوبة النقص</GeneticDrugNeed.stages.3.overrideLabel>
+  
+  <!-- EN: hemogen craving -->
+  <HemogenCraving.label>اشتهاء الهيموجين</HemogenCraving.label>
+  <!-- EN: Due to a lack of hemogen, this person's body is breaking down hemogen reserves in their bone marrow. This causes disorientation and a painful craving for human blood. -->
+  <HemogenCraving.description>بسبب نقص الهيموجين، يستنفد جسم هذا الشخص مخزون الهيموجين في نخاع عظامه، فيسبب ذلك تشوشاً واشتهاءً مؤلماً للدم البشري.</HemogenCraving.description>
+  <!-- EN: minor -->
+  <HemogenCraving.stages.minor.label>طفيف</HemogenCraving.stages.minor.label>
+  <!-- EN: moderate -->
+  <HemogenCraving.stages.moderate.label>متوسط</HemogenCraving.stages.moderate.label>
+  <!-- EN: major -->
+  <HemogenCraving.stages.major.label>كبير</HemogenCraving.stages.major.label>
+  
+  <!-- EN: interrupted deathrest -->
+  <InterruptedDeathrest.label>سبات الموت المقطوع</InterruptedDeathrest.label>
+  <!-- EN: Deathrest was interrupted while this person's metabolism was still out of balance. They will be sick for days while regaining equilibrium. -->
+  <InterruptedDeathrest.description>قوطع سبات الموت وأيض هذا الشخص لا يزال مختل التوازن. وسيظل مريضاً أياماً حتى يستعيد توازنه.</InterruptedDeathrest.description>
+  
+  <!-- EN: psychic bond -->
+  <PsychicBond.label>رابطة نفسية</PsychicBond.label>
+  <!-- EN: This person has a psychic bond with another person based on the psychic bonding gene. The bond itself grants some limited psychic awareness, allowing it to connect even with the psychically deaf. -->
+  <PsychicBond.description>لهذا الشخص رابطة نفسية مع شخص آخر بفضل مورثة الترابط النفسي. وتمنح الرابطة نفسها قدراً محدوداً من الوعي النفسي، ما يتيح لها الاتصال حتى بالصمّ نفسياً.</PsychicBond.description>
+  <!-- EN: This person's bonded individual is nearby. -->
+  <PsychicBond.stages.0.extraTooltip>الفرد المرتبط بهذا الشخص قريب منه.</PsychicBond.stages.0.extraTooltip>
+  <!-- EN: psychic bond -->
+  <PsychicBond.stages.0.overrideLabel>رابطة نفسية</PsychicBond.stages.0.overrideLabel>
+  <!-- EN: This person feels separated from their bonded individual. -->
+  <PsychicBond.stages.1.extraTooltip>يشعر هذا الشخص بالانفصال عن الفرد المرتبط به.</PsychicBond.stages.1.extraTooltip>
+  <!-- EN: psychic bond distance -->
+  <PsychicBond.stages.1.overrideLabel>بُعد الرابطة النفسية</PsychicBond.stages.1.overrideLabel>
+  
+  <!-- EN: psychic bond torn -->
+  <PsychicBondTorn.label>رابطة نفسية ممزقة</PsychicBondTorn.label>
+  <!-- EN: This person had a psychic bond with another, but the bond was torn when their partner died. -->
+  <PsychicBondTorn.description>كانت لهذا الشخص رابطة نفسية مع آخر، لكنها تمزقت حين مات الطرف الآخر.</PsychicBondTorn.description>
+  
+  <!-- EN: regeneration coma -->
+  <RegenerationComa.label>غيبوبة التجدد</RegenerationComa.label>
+  <!-- EN: Had this person not been genetically deathless, they would have already died from their health conditions. Instead, they have fallen into a regeneration coma, during which they will regenerate their body. -->
+  <RegenerationComa.description>لولا حمله مورثة الخلود، لكان هذا الشخص قد مات بالفعل بسبب حالاته الصحية. وبدلاً من ذلك، دخل في غيبوبة التجدد، وسيجدد جسمه خلالها.</RegenerationComa.description>
+  
+  <!-- EN: Scanning sickness -->
+  <ScanningSickness.label>مرض المسح</ScanningSickness.label>
+  <!-- EN: This person was scanned by a softscanner to produce a mechanoid subcore. The high-energy scanning device has caused disturbances in their brain chemistry which will take time to resolve themselves. There won't be any long-term damage. -->
+  <ScanningSickness.description>خضع هذا الشخص للمسح بواسطة ماسح النواة الفرعية الناعم لإنتاج نواة فرعية ميكانويدية. وقد أحدث جهاز المسح عالي الطاقة اضطرابات في كيمياء دماغه ستزول من تلقاء نفسها مع الوقت. ولن يكون هناك أي ضرر طويل الأمد.</ScanningSickness.description>
+  
+  <!-- EN: vat growing -->
+  <VatGrowing.label>نمو في الحوض</VatGrowing.label>
+  <!-- EN: The growth vat is stimulating this person's body to increase the rate of cell division and aging. -->
+  <VatGrowing.description>يحفّز حوض النمو جسم هذا الشخص لرفع معدل انقسام الخلايا والشيخوخة.</VatGrowing.description>
+  
+  <!-- EN: vat learning -->
+  <VatLearning.label>تعلم في الحوض</VatLearning.label>
+  <!-- EN: The growth vat is electrically stimulating this person's brain to induce skill development. This process is not very effective, and will only partially replace the skills missed from not growing in the outside world. -->
+  <VatLearning.description>يحفّز حوض النمو دماغ هذا الشخص كهربائياً لحثّه على تطوير المهارات. وهذه العملية ليست فعالة جداً، ولن تعوّض إلا جزئياً عن المهارات الفائتة نتيجة عدم النمو في العالم الخارجي.</VatLearning.description>
+  
+  <!-- EN: xenogermination coma -->
+  <XenogerminationComa.label>غيبوبة إنبات الزينوجرم</XenogerminationComa.label>
+  <!-- EN: A xenogerm was implanted in this person. The xenogerm needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the xenogerm keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a xenogerm with better medical facilities and more skilled doctors. -->
+  <XenogerminationComa.description>زُرع زينوجرم في هذا الشخص. ويحتاج الزينوجرم إلى وقت ليندمج في المضيف ويعدّل مورثات الأنسجة المختلفة وكيمياءها في أنحاء الجسم. وخلال هذه المدة لا يستطيع الشخص الاستيقاظ بأمان، لذا يُبقيه الزينوجرم في غيبوبة.\n\nويمكن تقصير مدة هذه الغيبوبة بزرع الزينوجرم في مرافق طبية أفضل على أيدي أطباء أكثر مهارة.</XenogerminationComa.description>
+  
+  <!-- EN: gene loss shock -->
+  <XenogermLossShock.label>صدمة فقدان المورثات</XenogermLossShock.label>
+  <!-- EN: This person's genes were recently removed or expelled. This has destabilized the person's metabolism and hormones, leaving them temporarily weak and drowsy, with a weakened immune system. -->
+  <XenogermLossShock.description>أُزيلت مورثات هذا الشخص أو طُردت مؤخراً. وقد زعزع ذلك استقرار أيضه وهرموناته، فأصبح ضعيفاً ونعساناً بصورة مؤقتة، مع ضعف في جهازه المناعي.</XenogermLossShock.description>
+  
+  <!-- EN: genes regrowing -->
+  <XenogermReplicating.label>إعادة نمو المورثات</XenogermReplicating.label>
+  <!-- EN: This person's genetic material is regrowing. This process doesn't have any direct health effects. However, extracting their genes while they are regrowing will kill them. -->
+  <XenogermReplicating.description>المادة الوراثية لهذا الشخص تعاود النمو. ولا تترتب على هذه العملية أي آثار صحية مباشرة. غير أن استخراج مورثاته أثناء معاودتها النمو سيقتله.</XenogermReplicating.description>
+  <!-- EN: {PAWN_nameDef}'s genes have finished regrowing. -->
+  <XenogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>اكتملت معاودة نمو مورثات {PAWN_nameDef}.</XenogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>
+  
+</LanguageData>

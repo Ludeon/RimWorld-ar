@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psychite tea -->
+  <PsychiteTea.label>شاي السايكيت</PsychiteTea.label>
+  <!-- EN: A fragrant tea infused with leaves of the psychoid plant. Drinking it induces a subtle psychite euphoria. This tea is easy to produce at cooking facilities, but can produce psychite addiction if consumed too often.\n\nMany tribes use psychoid tea, both as a daily energizer and as part of social and religious rituals. -->
+  <PsychiteTea.description>شاي معطر منقوع بأوراق نبات السايكويد. شربه يحفز نشوة سايكيت خفيفة. هذا الشاي سهل الإنتاج في مرافق الطهي، لكنه يمكن أن يسبب إدمان السايكيت إذا تم تناوله كثيراً.\n\nتستخدم العديد من القبائل شاي السايكويد، كمنشط يومي وكجزء من الطقوس الاجتماعية والدينية.</PsychiteTea.description>
+  <!-- EN: Drink {0} -->
+  <PsychiteTea.ingestible.ingestCommandString>اشرب {0}</PsychiteTea.ingestible.ingestCommandString>
+  <!-- EN: Drinking {0}. -->
+  <PsychiteTea.ingestible.ingestReportString>يشرب {0}.</PsychiteTea.ingestible.ingestReportString>
+  
+</LanguageData>

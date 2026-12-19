@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drop pod -->
+  <ActiveDropPodAncient.label>كبسولة إسقاط</ActiveDropPodAncient.label>
+  
+  <!-- EN: ancient blast door -->
+  <AncientBlastDoor.label>باب انفجاري قديم</AncientBlastDoor.label>
+  <!-- EN: A heavily-reinforced door made of an ultratech polymer. Hack the door to open it. -->
+  <AncientBlastDoor.description>باب شديد التحصين مصنوع من بوليمر فائق التقنية. اخترقه لفتحه.</AncientBlastDoor.description>
+  <!-- EN: Unlocked. -->
+  <AncientBlastDoor.comps.CompHackable.hackedInspectString>مفتوح.</AncientBlastDoor.comps.CompHackable.hackedInspectString>
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <AncientBlastDoor.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientBlastDoor.comps.CompHackable.hackedMessage>
+  <!-- EN: Hack to open. -->
+  <AncientBlastDoor.comps.CompHackable.notHackedInspectString>اخترق للفتح.</AncientBlastDoor.comps.CompHackable.notHackedInspectString>
+  
+  <!-- EN: ancient explosives crate -->
+  <AncientExplosivesCrate.label>صندوق متفجرات قديم</AncientExplosivesCrate.label>
+  <!-- EN: A container of ancient mining charges. It will explode if damaged. -->
+  <AncientExplosivesCrate.description>حاوية لشحنات تعدين قديمة. ستنفجر إذا تضررت.</AncientExplosivesCrate.description>
+  
+  <!-- EN: fortified wall -->
+  <AncientFortifiedWall.label>جدار محصن</AncientFortifiedWall.label>
+  <!-- EN: A heavily-reinforced wall made of an ultratech polymer. -->
+  <AncientFortifiedWall.description>جدار شديد التحصين مصنوع من بوليمر فائق التقنية.</AncientFortifiedWall.description>
+  
+  <!-- EN: ancient grav engine -->
+  <AncientGravEngine.label>محرك جاذبية قديم</AncientGravEngine.label>
+  <!-- EN: An ultratech engine used to bring large structures and ships into orbit. While it has been nonfunctional for many years, it contains a functional gravcore. -->
+  <AncientGravEngine.description>محرك فائق التقنية كان يُستخدم لرفع الهياكل والسفن الكبيرة إلى المدار. ورغم أنه معطل منذ سنوات عديدة، فإنه لا يزال يحتوي على نواة جاذبية صالحة للعمل.</AncientGravEngine.description>
+  <!-- EN: Contains: Gravcore -->
+  <AncientGravEngine.comps.CompInspectString.inspectString>يحتوي على: نواة الجاذبية</AncientGravEngine.comps.CompInspectString.inspectString>
+  
+  <!-- EN: ancient grav reactor -->
+  <AncientGravReactor.label>مفاعل جاذبية قديم</AncientGravReactor.label>
+  <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
+  <AncientGravReactor.description>مولد قديم يعمل بنواة جاذبية. كان قادراً ذات يوم على إنتاج كميات هائلة من الطاقة، لكنه تهالك الآن. ودرع احتواء المفاعل يتسرب، فيغطي التساقط السام المنطقة بأكملها.\n\nاخترق المفاعل أو دمّره للحصول على نواة جاذبية. وكن حذراً، فقد ينفجر إذا تضرر.</AncientGravReactor.description>
+  <!-- EN: Gravcore obtained -->
+  <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>الحصول على نواة جاذبية</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
+  <!-- EN: You've obtained a gravcore from the ancient reactor.\n\nThe reactor is shutting down and the toxic fallout is already beginning to clear. -->
+  <AncientGravReactor.comps.CompHackable.destroyedLetterText>حصلت على نواة جاذبية من المفاعل القديم.\n\nيتوقف المفاعل عن العمل، وقد بدأ التساقط السام بالانقشاع بالفعل.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
+  <!-- EN: Gravcore obtained -->
+  <AncientGravReactor.comps.CompHackable.hackedLetterLabel>الحصول على نواة جاذبية</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
+  <!-- EN: You've obtained a gravcore from the ancient reactor.\n\nThe reactor is shutting down and the toxic fallout is already beginning to clear. -->
+  <AncientGravReactor.comps.CompHackable.hackedLetterText>حصلت على نواة جاذبية من المفاعل القديم.\n\nيتوقف المفاعل عن العمل، وقد بدأ التساقط السام بالانقشاع بالفعل.</AncientGravReactor.comps.CompHackable.hackedLetterText>
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_definite}. -->
+  <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_definite}.</AncientGravReactor.comps.CompHackable.hackedMessage>
+  <!-- EN: Hack to obtain gravcore. -->
+  <AncientGravReactor.comps.CompHackable.notHackedInspectString>اخترق للحصول على نواة الجاذبية.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
+  <!-- EN: Ancient reactor -->
+  <AncientGravReactor.comps.CompLetterOnRevealed.label>مفاعل قديم</AncientGravReactor.comps.CompLetterOnRevealed.label>
+  <!-- EN: You've discovered the ancient grav reactor. Hack it or destroy it to obtain a gravcore and end the toxic fallout.\n\nBe warned, it may explode if damaged. -->
+  <AncientGravReactor.comps.CompLetterOnRevealed.text>اكتشفت مفاعل الجاذبية القديم. اخترقه أو دمّره للحصول على نواة جاذبية وإنهاء التساقط السام.\n\nكن حذراً، فقد ينفجر إذا تضرر.</AncientGravReactor.comps.CompLetterOnRevealed.text>
+  
+  <!-- EN: ancient stockpile entrance -->
+  <AncientHatch.label>مدخل مخزون قديم</AncientHatch.label>
+  <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
+  <AncientHatch.description>مدخل إلى منشأة تحت الأرض مهجورة منذ فترة طويلة. اخترقه لفتح الفتحة.</AncientHatch.description>
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <AncientHatch.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientHatch.comps.CompHackable.hackedMessage>
+  <!-- EN: Hack to open. -->
+  <AncientHatch.comps.CompHackable.notHackedInspectString>اخترق للفتح.</AncientHatch.comps.CompHackable.notHackedInspectString>
+  
+  <!-- EN: ancient stockpile exit -->
+  <AncientHatchExit.label>مخرج مخزون قديم</AncientHatchExit.label>
+  <!-- EN: A ladder which links to the surface hatch above. -->
+  <AncientHatchExit.description>سلم يصل إلى الفتحة السطحية أعلاه.</AncientHatchExit.description>
+  
+  <!-- EN: ancient mining charge -->
+  <AncientMiningCharge.label>شحنة تعدين قديمة</AncientMiningCharge.label>
+  <!-- EN: An explosive device used to quickly blast through rock. It is made from refined chemfuel. The explosive is old, but still ready to detonate. -->
+  <AncientMiningCharge.description>جهاز متفجر يستخدم لتفجير الصخور بسرعة. إنه مصنوع من وقود كيميائي مكرر. المتفجرات قديمة، لكنها لا تزال جاهزة للانفجار.</AncientMiningCharge.description>
+  
+  <!-- EN: ancient security terminal -->
+  <AncientSecurityTerminal.label>محطة أمنية قديمة</AncientSecurityTerminal.label>
+  <!-- EN: An ancient terminal. Hack it to disable nearby security systems. -->
+  <AncientSecurityTerminal.description>محطة قديمة. اخترقها لتعطيل أنظمة الأمن القريبة.</AncientSecurityTerminal.description>
+  <!-- EN: Blast door opened -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>فُتح الباب الانفجاري</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedLabel>
+  <!-- EN: {HACKER_nameDef} used the ancient security terminal to open a blast door. -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لفتح باب انفجاري.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterDoorOpenedText>
+  <!-- EN: Turret disabled -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>عُطّل البرج</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledLabel>
+  <!-- EN: {HACKER_nameDef} used the ancient security terminal to disable a turret. -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لتعطيل برج.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretDisabledText>
+  <!-- EN: Turret reprogrammed -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>أُعيدت برمجة البرج</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedLabel>
+  <!-- EN: {HACKER_nameDef} used the ancient security terminal to reprogram a turret. The turret will now only target hostiles. -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>{HACKER_gender ? استخدم : استخدمت} {HACKER_nameDef} المحطة الأمنية القديمة لإعادة برمجة برج. سيستهدف البرج الآن المعادين فقط.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.letterTurretHackedText>
+  <!-- EN: {HACKER_nameDef} couldn't find any security systems using the ancient security terminal. -->
+  <AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>{HACKER_gender ? لم يتمكن : لم تتمكن} {HACKER_nameDef} من العثور على أي أنظمة أمنية باستخدام المحطة الأمنية القديمة.</AncientSecurityTerminal.comps.CompAncientSecurityTerminal.messageNoValidTarget>
+  
+  <!-- EN: ancient terraformer -->
+  <AncientTerraformer.label>مُشكّل بيئي قديم</AncientTerraformer.label>
+  <!-- EN: An ancient terraforming device powered by a gravcore. It has begun to malfunction, causing temperatures to plummet.\n\nDestroy the terraformer to obtain a gravcore. -->
+  <AncientTerraformer.description>جهاز تشكيل بيئي قديم يعمل بنواة الجاذبية. بدأ يتعطل، مما تسبب في انخفاض حاد في درجات الحرارة.\n\nدمّر المُشكّل للحصول على نواة الجاذبية.</AncientTerraformer.description>
+  <!-- EN: Contains: Gravcore -->
+  <AncientTerraformer.comps.CompInspectString.inspectString>يحتوي على: نواة الجاذبية</AncientTerraformer.comps.CompInspectString.inspectString>
+  <!-- EN: Ancient terraformer -->
+  <AncientTerraformer.comps.CompLetterOnRevealed.label>مُشكّل بيئي قديم</AncientTerraformer.comps.CompLetterOnRevealed.label>
+  <!-- EN: You've discovered the malfunctioning terraformer. Destroy it to obtain a gravcore and end the deep freeze. -->
+  <AncientTerraformer.comps.CompLetterOnRevealed.text>لقد اكتشفت المُشكّل البيئي المعطل. دمره للحصول على نواة الجاذبية وإنهاء التجميد العميق.</AncientTerraformer.comps.CompLetterOnRevealed.text>
+  
+  <!-- EN: ancient transport pod -->
+  <AncientTransportPod.label>كبسولة نقل قديمة</AncientTransportPod.label>
+  <!-- EN: An ancient cargo pod capable of carrying people, animals, and items. It's still in working condition. -->
+  <AncientTransportPod.description>كبسولة شحن قديمة قادرة على حمل الأشخاص والحيوانات والعناصر. لا تزال في حالة عمل.</AncientTransportPod.description>
+  
+  <!-- EN: ancient uplink -->
+  <AncientUplink.label>وصلة صاعدة قديمة</AncientUplink.label>
+  <!-- EN: An ancient transmitter used for secure communications between the surface and orbit. Hack it to determine the last location it transmitted to. -->
+  <AncientUplink.description>جهاز إرسال قديم يُستخدم للاتصالات الآمنة بين السطح والمدار. اخترقه لتحديد آخر موقع أرسل إليه.</AncientUplink.description>
+  <!-- EN: Hacked. -->
+  <AncientUplink.comps.CompHackable.hackedInspectString>مخترق.</AncientUplink.comps.CompHackable.hackedInspectString>
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <AncientUplink.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</AncientUplink.comps.CompHackable.hackedMessage>
+  <!-- EN: Hack for information. -->
+  <AncientUplink.comps.CompHackable.notHackedInspectString>اخترق للحصول على معلومات.</AncientUplink.comps.CompHackable.notHackedInspectString>
+  
+  <!-- EN: anticraft beam -->
+  <AnticraftBeam.label>شعاع مضاد للمركبات</AnticraftBeam.label>
+  <!-- EN: A massive anti-ship beam weapon. This weapon is intended to destroy flying craft, so it can't aim low enough to hit ground targets.\n\nShips using ultratech signal jammers are capable of evading these weapons. -->
+  <AnticraftBeam.description>سلاح شعاع ضخم مضاد للسفن. هذا السلاح مخصص لتدمير المركبات الطائرة، لذا لا يمكنه التصويب على مستوى منخفض بما يكفي لإصابة الأهداف الأرضية.\n\nالسفن المزودة بمشوّشات إشارات فائقة التقنية قادرة على تفادي هذه الأسلحة.</AnticraftBeam.description>
+  
+  <!-- EN: cerebrex core -->
+  <CerebrexCore.label>نواة سيريبريكس</CerebrexCore.label>
+  <!-- EN: The thinking mind of the mechanoid swarm. The cerebrex core commands mechanoids across the entire planet.\n\nAt its heart is an AI persona core that knows, thinks, and believes that it must kill every human on this planet. In one sense, this impulse is a command programmed by a human military leader aeons ago. In another sense, it is cold seething hatred. Either way, if you liberate the AI persona you can reset its desire and use it for other purposes.\n\nThe structure is protected by nearby stabilizers. Destroy all cerebrex stabilizers to access it. -->
+  <CerebrexCore.description>العقل المفكر لسرب الميكانويدات. تقود نواة السيريبريكس الميكانويدات في أنحاء الكوكب بأكمله.\n\nفي قلبها نواة شخصية ذكاء اصطناعي تعرف وتفكر وتؤمن بأن عليها قتل كل إنسان على هذا الكوكب. فهذا الدافع هو من جهة أمر برمجه قائد عسكري بشري منذ دهور، ومن جهة أخرى كراهية باردة مشتعلة. وفي الحالتين، إذا حررت شخصية الذكاء الاصطناعي، فيمكنك إعادة ضبط رغبتها واستخدامها لأغراض أخرى.\n\nالهيكل محمي بمثبتات قريبة. دمّر جميع مثبتات السيريبريكس للوصول إليه.</CerebrexCore.description>
+  <!-- EN: Inspect the core. -->
+  <CerebrexCore.comps.CompCerebrexCore.activateDescString>افحص النواة.</CerebrexCore.comps.CompCerebrexCore.activateDescString>
+  <!-- EN: Inspect... -->
+  <CerebrexCore.comps.CompCerebrexCore.activateLabelString>افحص...</CerebrexCore.comps.CompCerebrexCore.activateLabelString>
+  <!-- EN: inspecting core: {1}s -->
+  <CerebrexCore.comps.CompCerebrexCore.activatingString>جاري فحص النواة: {1} ث</CerebrexCore.comps.CompCerebrexCore.activatingString>
+  <!-- EN: inspecting core -->
+  <CerebrexCore.comps.CompCerebrexCore.activatingStringPending>جاري فحص النواة</CerebrexCore.comps.CompCerebrexCore.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <CerebrexCore.comps.CompCerebrexCore.guiLabelString>اختر من سيفعل هذا</CerebrexCore.comps.CompCerebrexCore.guiLabelString>
+  <!-- EN: inspect core -->
+  <CerebrexCore.comps.CompCerebrexCore.jobString>افحص النواة</CerebrexCore.comps.CompCerebrexCore.jobString>
+  
+  <!-- EN: destroyed cerebrex core -->
+  <CerebrexCore_Destroyed.label>نواة سيريبريكس مدمرة</CerebrexCore_Destroyed.label>
+  <!-- EN: The smashed neural nexus of the mechanoid swarm that once commanded mechanoids around the planet. -->
+  <CerebrexCore_Destroyed.description>المركز العصبي المحطم لسرب الميكانويدات، الذي كان يقود الميكانويدات حول الكوكب.</CerebrexCore_Destroyed.description>
+  <!-- EN: Destroy for valuable resources. -->
+  <CerebrexCore_Destroyed.comps.CompInspectString.inspectString>دمّرها للحصول على موارد قيّمة.</CerebrexCore_Destroyed.comps.CompInspectString.inspectString>
+  
+  <!-- EN: cerebrex stabilizer -->
+  <CerebrexStabilizer.label>مثبت سيريبريكس</CerebrexStabilizer.label>
+  <!-- EN: A remote shield generator that makes the nearby cerebrex core nearly invincible. Destroying all stabilizers will allow direct access to the cerebrex core.\n\nBe careful, destroying a stabilizer will prompt a defensive response. -->
+  <CerebrexStabilizer.description>مولد درع عن بعد يجعل نواة السيريبريكس القريبة شبه منيعة. سيتيح تدمير جميع المثبتات الوصول المباشر إلى النواة.\n\nكن حذراً، فتدمير مثبت سيستدعي استجابة دفاعية.</CerebrexStabilizer.description>
+  
+  <!-- EN: locust cocoon -->
+  <CocoonLocust.label>شرنقة جراد</CocoonLocust.label>
+  <!-- EN: A stasis cocoon containing a locust.\n\nWhen conditions are inhospitable, insects sometimes form stasis cocoons and burrow underground. These cocoons keep insects safe from fire, extreme temperatures, and other threats for years.\n\nPollutants can stimulate cocoons and cause them to resurface, and strong pollutants can attract cocoons from great distances.\n\nCocoons do nothing if they are not disturbed. If a cocoon is disturbed or destroyed, the insect within will awaken and attack, triggering other nearby cocoons in the process. -->
+  <CocoonLocust.description>شرنقة سبات تحتوي على جرادة.\n\nعندما تكون الظروف غير ملائمة، تشكل الحشرات أحياناً شرانق سبات وتحفر تحت الأرض. تحمي هذه الشرانق الحشرات من النار ودرجات الحرارة الشديدة والتهديدات الأخرى لسنوات.\n\nيمكن للملوثات تحفيز الشرانق وجعلها تظهر على السطح، ويمكن للملوثات القوية جذب الشرانق من مسافات بعيدة.\n\nلا تفعل الشرانق شيئاً ما لم تُزعج. وإذا أُزعجت شرنقة أو دُمّرت، ستستيقظ الحشرة بداخلها وتهاجم، موقظةً في أثناء ذلك الشرانق الأخرى القريبة.</CocoonLocust.description>
+  
+  <!-- EN: egg sac -->
+  <EggSac.label>كيس بيض</EggSac.label>
+  <!-- EN: A slimy sac containing an insect larva. The larval gestation process generates a faint bioluminescent glow. -->
+  <EggSac.description>كيس لزج يحتوي على يرقة حشرة. تُولّد فترة حمل اليرقة توهجاً حيوياً خافتاً.</EggSac.description>
+  
+  <!-- EN: gauss cannon -->
+  <GaussCannon.label>مدفع غاوس</GaussCannon.label>
+  <!-- EN: A massive anti-ship cannon that uses electromagnets to launch large metallic darts at extreme velocities. The cannon is intended to destroy incoming ships or shuttles, so it can't aim at ground targets.\n\nShips using ultratech signal jammers are capable of evading these weapons. -->
+  <GaussCannon.description>مدفع ضخم مضاد للسفن يستخدم مغناطيسات كهربائية لإطلاق سهام معدنية كبيرة بسرعات فائقة. المدفع مخصص لتدمير السفن أو المكوكات القادمة، لذا لا يمكنه التصويب على أهداف أرضية.\n\nالسفن المزودة بمشوّشات إشارات فائقة التقنية قادرة على تفادي هذه الأسلحة.</GaussCannon.description>
+  
+  <!-- EN: mechanoid drop pod -->
+  <MechanoidDropPod.label>كبسولة إسقاط ميكانويدات</MechanoidDropPod.label>
+  <!-- EN: A launchable cargo pod intended to carry mechanoids. It is also usable for people, animals, and items. -->
+  <MechanoidDropPod.description>كبسولة شحن قابلة للإطلاق مخصصة لحمل الميكانويدات. ويمكن استخدامها أيضاً للأشخاص والحيوانات والعناصر.</MechanoidDropPod.description>
+  
+  <!-- EN: mechanoid processor -->
+  <MechanoidProcessor.label>معالج ميكانويد</MechanoidProcessor.label>
+  <!-- EN: A powerful mechanoid computer. -->
+  <MechanoidProcessor.description>حاسوب ميكانويد قوي.</MechanoidProcessor.description>
+  
+  <!-- EN: mechhive birther -->
+  <MechhiveAssembler.label>مُنتج خلية الميكانويدات</MechhiveAssembler.label>
+  <!-- EN: An automated mechanoid factory. It periodically births fresh mechanoids. -->
+  <MechhiveAssembler.description>مصنع ميكانويد آلي. يولد ميكانويدات جديدة بشكل دوري.</MechhiveAssembler.description>
+  
+  <!-- EN: mech pylon -->
+  <MechPylon.label>دعامة ميكانويد</MechPylon.label>
+  <!-- EN: A node in a distributed mechanoid computation network. -->
+  <MechPylon.description>عقدة في شبكة حوسبة ميكانويد موزعة.</MechPylon.description>
+  
+  <!-- EN: mechanoid relay -->
+  <MechRelay.label>مرحّل ميكانويد</MechRelay.label>
+  <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
+  <MechRelay.description>عقدة تنسق الإشارات عبر شبكة اتصالات ميكانويد على مستوى الكوكب. تنشأ إشارات الأوامر في خلية الميكانويدات - مركز ذكاء الميكانويد.</MechRelay.description>
+  <!-- EN: Hack or destroy relay stabilizers to obtain gravcore. -->
+  <MechRelay.comps.CompMechRelay.activeInspectString>اخترق أو دمر مثبتات المرحّل للحصول على نواة الجاذبية.</MechRelay.comps.CompMechRelay.activeInspectString>
+  <!-- EN: Relay crash -->
+  <MechRelay.comps.CompMechRelay.crashedLetterLabel>تحطم المرحّل</MechRelay.comps.CompMechRelay.crashedLetterLabel>
+  <!-- EN: The mechanoid relay has crashed to the ground. Destroy it to obtain a gravcore.\n\nBe warned, hostile mechanoids will soon arrive in response to the relay going offline. -->
+  <MechRelay.comps.CompMechRelay.crashedLetterText>لقد تحطم مرحّل الميكانويد على الأرض. دمره للحصول على نواة الجاذبية.\n\nكن حذراً، ستصل ميكانويدات معادية قريباً رداً على توقف المرحّل عن العمل.</MechRelay.comps.CompMechRelay.crashedLetterText>
+  <!-- EN: Destabilizing -->
+  <MechRelay.comps.CompMechRelay.destabilizationInspectString>جارٍ زعزعة الاستقرار</MechRelay.comps.CompMechRelay.destabilizationInspectString>
+  <!-- EN: The mechanoid relay has begun to destabilize. -->
+  <MechRelay.comps.CompMechRelay.destabilizationMessage>بدأ مرحّل الميكانويد يفقد استقراره.</MechRelay.comps.CompMechRelay.destabilizationMessage>
+  
+  <!-- EN: crashed mechanoid relay -->
+  <MechRelay_Crashed.label>مرحّل ميكانويد محطم</MechRelay_Crashed.label>
+  <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
+  <MechRelay_Crashed.description>عقدة تنسق الإشارات عبر شبكة اتصالات ميكانويد على مستوى الكوكب. تنشأ إشارات الأوامر في خلية الميكانويدات - مركز ذكاء الميكانويد.</MechRelay_Crashed.description>
+  <!-- EN: Contains: Gravcore -->
+  <MechRelay_Crashed.comps.CompInspectString.inspectString>يحتوي على: نواة الجاذبية</MechRelay_Crashed.comps.CompInspectString.inspectString>
+  
+  <!-- EN: relay stabilizer -->
+  <MechStabilizer.label>مثبت المرحّل</MechStabilizer.label>
+  <!-- EN: A shield projecter that protects a nearby mechanoid relay. All stabilizers must be hacked or destroyed to deactivate the shield.\n\nDestroying a stabilizer will prompt a defensive response. Hacking is a slower but safer option. -->
+  <MechStabilizer.description>جهاز إسقاط درع يحمي مرحّل الميكانويد القريب. يجب اختراق جميع المثبتات أو تدميرها لتعطيل الدرع.\n\nسيستدعي تدمير مثبت استجابة دفاعية. أما الاختراق فهو خيار أبطأ لكنه أكثر أماناً.</MechStabilizer.description>
+  <!-- EN: Deactivated. -->
+  <MechStabilizer.comps.CompHackable.hackedInspectString>معطل.</MechStabilizer.comps.CompHackable.hackedInspectString>
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <MechStabilizer.comps.CompHackable.hackedMessage>{HACKER_gender ? انتهى : انتهت} {HACKER_labelShort} من اختراق {SUBJECT_labelNoParenthesisDef}.</MechStabilizer.comps.CompHackable.hackedMessage>
+  <!-- EN: Hack to disable stabilizer. -->
+  <MechStabilizer.comps.CompHackable.notHackedInspectString>اخترق لتعطيل المثبت.</MechStabilizer.comps.CompHackable.notHackedInspectString>
+  
+  <!-- EN: fortified wall -->
+  <OrbitalAncientFortifiedWall.label>جدار محصن</OrbitalAncientFortifiedWall.label>
+  <!-- EN: A heavily-reinforced wall made of an ultratech polymer. -->
+  <OrbitalAncientFortifiedWall.description>جدار شديد التحصين مصنوع من بوليمر فائق التقنية.</OrbitalAncientFortifiedWall.description>
+  
+  <!-- EN: passenger shuttle -->
+  <PassengerShuttle.label>مكوك ركاب</PassengerShuttle.label>
+  <!-- EN: A chemfuel-powered shuttle designed for long-distance travel. It is capable of reaching orbital locations. -->
+  <PassengerShuttle.description>مكوك يعمل بالوقود الكيميائي مصمم للسفر لمسافات طويلة. قادر على الوصول إلى المواقع المدارية.</PassengerShuttle.description>
+  <!-- EN: {0} is ready to launch again. -->
+  <PassengerShuttle.comps.CompLaunchable.cooldownEndedMessage>{0} جاهز للإطلاق مرة أخرى.</PassengerShuttle.comps.CompLaunchable.cooldownEndedMessage>
+  <!-- EN: Chemfuel -->
+  <PassengerShuttle.comps.CompRefuelable.fuelGizmoLabel>وقود كيميائي</PassengerShuttle.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Chemfuel -->
+  <PassengerShuttle.comps.CompRefuelable.fuelLabel>وقود كيميائي</PassengerShuttle.comps.CompRefuelable.fuelLabel>
+  
+  <!-- EN: surveying scanner -->
+  <SurveyScanner.label>ماسح استطلاعي</SurveyScanner.label>
+  <!-- EN: A wideband sensor unit that can detect and map various features in a local area. -->
+  <SurveyScanner.description>وحدة استشعار واسعة النطاق قادرة على رصد معالم مختلفة في منطقة محلية ورسم خريطة لها.</SurveyScanner.description>
+  <!-- EN: Scanning local area: {DURATION} -->
+  <SurveyScanner.comps.CompCountdown.label>جارٍ استطلاع المنطقة المحلية: {DURATION}</SurveyScanner.comps.CompCountdown.label>
+
+  <!-- EN: Sealed -->
+  <AncientHatch.comps.CompSealable.cannotEnterLabel>مختوم</AncientHatch.comps.CompSealable.cannotEnterLabel>
+  <!-- EN: Cannot seal -->
+  <AncientHatch.comps.CompSealable.cannotSealLabel>لا يمكن الختم</AncientHatch.comps.CompSealable.cannotSealLabel>
+  <!-- EN: Sealing the ancient stockpile entrance is permanent. Anything or anyone left below will be lost forever.{0}\n\nAre you sure you want to continue? -->
+  <AncientHatch.comps.CompSealable.confirmSealText>ختم مدخل المخزون القديم دائم. أي شيء أو أي شخص يُترك بالأسفل سيُفقد إلى الأبد.{0}\n\nهل أنت متأكد من رغبتك في المتابعة؟</AncientHatch.comps.CompSealable.confirmSealText>
+  <!-- EN: Choose a colonist to permanently seal the entrance. Anything or anyone left below will be lost forever. -->
+  <AncientHatch.comps.CompSealable.sealCommandDesc>اختر مستعمِراً لختم المدخل بشكل دائم. أي شيء أو أي شخص يُترك بالأسفل سيُفقد إلى الأبد.</AncientHatch.comps.CompSealable.sealCommandDesc>
+  <!-- EN: Seal entrance -->
+  <AncientHatch.comps.CompSealable.sealCommandLabel>ختم المدخل</AncientHatch.comps.CompSealable.sealCommandLabel>
+  <!-- EN: Permanently sealed. -->
+  <AncientHatch.comps.CompSealable.sealedInspectString>مختوم بشكل دائم.</AncientHatch.comps.CompSealable.sealedInspectString>
+  
+</LanguageData>

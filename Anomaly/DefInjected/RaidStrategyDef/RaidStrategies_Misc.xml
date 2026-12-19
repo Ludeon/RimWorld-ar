@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: They intend to perform {RITUAL_definite} ritual. Interrupt them before they can complete it. If they aren't stopped they may invoke the ritual multiple times. -->
+  <PsychicRitualSiege.arrivalTextEnemy>ينوون أداء طقس {RITUAL_definite}. قاطعهم قبل أن يتمكنوا من إكماله. إذا لم يتم إيقافهم، فقد يستدعون الطقس عدة مرات.</PsychicRitualSiege.arrivalTextEnemy>
+  <!-- EN: Raid: Horax cultists -->
+  <PsychicRitualSiege.letterLabelEnemy>غارة: أتباع هوراكس</PsychicRitualSiege.letterLabelEnemy>
+  
+  <!-- EN: Some unnatural force is animating these lifeless corpses. They are intent on attacking your colony. As they exhaust their strange energy, they will begin to collapse within hours. -->
+  <ShamblerAssault.arrivalTextEnemy>قوة غير طبيعية تحرك هذه الجثث الهامدة. إنهم عازمون على مهاجمة مستعمرتك. عندما يستنفدون طاقتهم الغريبة، سيبدأون في الانهيار خلال ساعات.</ShamblerAssault.arrivalTextEnemy>
+  <!-- EN: Shambler assault -->
+  <ShamblerAssault.letterLabelEnemy>هجوم المترنحين</ShamblerAssault.letterLabelEnemy>
+  
+</LanguageData>

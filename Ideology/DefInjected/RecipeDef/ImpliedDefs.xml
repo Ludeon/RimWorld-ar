@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: make blindfold -->
+  <Make_Apparel_Blindfold.label>صنع عصابة العينين</Make_Apparel_Blindfold.label>
+  <!-- EN: Make blindfold. -->
+  <Make_Apparel_Blindfold.description>صنع عصابة العينين</Make_Apparel_Blindfold.description>
+  <!-- EN: Making blindfold. -->
+  <Make_Apparel_Blindfold.jobString>يصنع عصابة العينين</Make_Apparel_Blindfold.jobString>
+  
+  <!-- EN: make flophat -->
+  <Make_Apparel_Flophat.label>صنع قبعة جوربية</Make_Apparel_Flophat.label>
+  <!-- EN: Make flophat. -->
+  <Make_Apparel_Flophat.description>صنع قبعة جوربية</Make_Apparel_Flophat.description>
+  <!-- EN: Making flophat. -->
+  <Make_Apparel_Flophat.jobString>يصنع قبعة جوربية</Make_Apparel_Flophat.jobString>
+  
+  <!-- EN: make shadecone -->
+  <Make_Apparel_Shadecone.label>صنع قبعة مخروطية الظل</Make_Apparel_Shadecone.label>
+  <!-- EN: Make shadecone. -->
+  <Make_Apparel_Shadecone.description>صنع قبعة مخروطية الظل</Make_Apparel_Shadecone.description>
+  <!-- EN: Making shadecone. -->
+  <Make_Apparel_Shadecone.jobString>يصنع قبعة مخروطية الظل</Make_Apparel_Shadecone.jobString>
+  
+  <!-- EN: make tailcap -->
+  <Make_Apparel_Tailcap.label>صنع قبعة بذيل</Make_Apparel_Tailcap.label>
+  <!-- EN: Make tailcap. -->
+  <Make_Apparel_Tailcap.description>صنع قبعة بذيل</Make_Apparel_Tailcap.description>
+  <!-- EN: Making tailcap. -->
+  <Make_Apparel_Tailcap.jobString>يصنع قبعة بذيل</Make_Apparel_Tailcap.jobString>
+  
+  <!-- EN: make torture crown -->
+  <Make_Apparel_TortureCrown.label>صنع تاج شوك</Make_Apparel_TortureCrown.label>
+  <!-- EN: Make torture crown. -->
+  <Make_Apparel_TortureCrown.description>صنع تاج شوك</Make_Apparel_TortureCrown.description>
+  <!-- EN: Making torture crown. -->
+  <Make_Apparel_TortureCrown.jobString>يصنع تاج شوك</Make_Apparel_TortureCrown.jobString>
+  
+</LanguageData>

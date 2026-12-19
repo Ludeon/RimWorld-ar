@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ancient cryptosleep pod -->
+  <AncientCryptosleepPod.label>حافظة سبات قديمة</AncientCryptosleepPod.label>
+  <!-- EN: A single-use pod for preserving one person in a state of suspended animation. Unlike cryptosleep caskets, cryptosleep pods can only be used once. -->
+  <AncientCryptosleepPod.description>حافظة أحادية الاستخدام لحفظ شخص واحد في حالة من الحركة المعلقة. على عكس توابيت السبات، لا يمكن استخدام حافظات السبات إلا مرة واحدة.</AncientCryptosleepPod.description>
+  
+  <!-- EN: ancient unstable fuel node -->
+  <AncientFuelNode.label>عقدة وقود قديمة غير مستقرة</AncientFuelNode.label>
+  <!-- EN: An ancient, unstable fuel node once used to charge machines with fuel. It has become unstable over the years due to lack of maintenance. -->
+  <AncientFuelNode.description>عقدة وقود قديمة وغير مستقرة كانت تستخدم لشحن الآلات بالوقود. أصبحت غير مستقرة على مر السنين بسبب نقص الصيانة.</AncientFuelNode.description>
+  
+  <!-- EN: hermetic crate -->
+  <AncientHermeticCrate.label>صندوق محكم الإغلاق</AncientHermeticCrate.label>
+  <!-- EN: A self-powered hermetically-sealed crate for preserving valuable items. These can preserve their contents for a long time. -->
+  <AncientHermeticCrate.description>صندوق ذاتي الطاقة ومحكم الإغلاق لحفظ العناصر القيمة. يمكنه الحفاظ على محتوياته لفترة طويلة.</AncientHermeticCrate.description>
+  
+</LanguageData>

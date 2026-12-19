@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.label>مُستهدف عنقود ميكانويدات مداري</OrbitalTargeterMechCluster.label>
+  <!-- EN: An ancient military targeting device. It signals an orbital platform to drop a mechanoid combat cluster at the targeted point. The cluster may include any mixture of mechanoids and mech defense structures.\n\nThough they may have once had some allegiance to the ancient army that created this unit, any mechs dropped now will indiscriminately attack any human they see - including the one that summoned them.\n\nThe unit only contains one usage code, so it can only be used once. -->
+  <OrbitalTargeterMechCluster.description>جهاز توجيه عسكري أثري. يشير إلى منصة مدارية لإسقاط عنقود ميكانويدات قتالي على النقطة المستهدفة. قد يتضمن العنقود أي مزيج من الميكانويدات وهياكل دفاع الميكانويدات.\n\nورغم أنها ربما كانت تدين بشيء من الولاء للجيش القديم الذي صنع هذه الوحدة، فإن أي ميكانويدات تُسقَط الآن ستهاجم أي إنسان تراه دون تمييز - بما في ذلك من استدعاها.\n\nتحتوي الوحدة على رمز استخدام واحد فقط، لذا لا يمكن استخدامها إلا مرة واحدة.</OrbitalTargeterMechCluster.description>
+  <!-- EN: charge -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>شحنة</OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>في فترة انتظار</OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>مُستهدف عنقود ميكانويدات مداري</OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>
+  
+</LanguageData>

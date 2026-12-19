@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: ancient bridge -->
+  <AncientBridge.label>جسر عتيق</AncientBridge.label>
+  <!-- EN: An ancient bridge made of wood. You can build light structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well. -->
+  <AncientBridge.description>جسر خشبي عتيق. يمكنك بناء منشآت خفيفة على الجسور، لكن كن حذراً - فالجسور هشة. وإذا انهار جسر، فستنهار المباني التي فوقه أيضاً.</AncientBridge.description>
+  
+  <!-- EN: ancient heavy bridge -->
+  <AncientHeavyBridge.label>جسر ثقيل عتيق</AncientHeavyBridge.label>
+  <!-- EN: An ancient bridge which supports heavy structures on top. You can build a whole colony on water with this. -->
+  <AncientHeavyBridge.description>جسر عتيق يتحمل المنشآت الثقيلة فوقه. يمكنك بناء مستعمرة كاملة على الماء بواسطته.</AncientHeavyBridge.description>
+  
+  <!-- EN: heavy bridge -->
+  <HeavyBridge.label>جسر ثقيل</HeavyBridge.label>
+  <!-- EN: A stronger version of the basic bridge which supports heavy structures on top. You can build a whole colony on water with this. -->
+  <HeavyBridge.description>نسخة أقوى من الجسر الأساسي تتحمل المنشآت الثقيلة فوقها. يمكنك بناء مستعمرة كاملة على الماء بواسطتها.</HeavyBridge.description>
+  
+  <!-- EN: gravship substructure -->
+  <Substructure.label>بنية تحتية لسفينة الجاذبية</Substructure.label>
+  <!-- EN: A lightweight truss structure with flooring on top that forms the deck of a gravship. Only things on top of this substructure can be lifted by the grav engine's levitation field. This floor must be constructed within range of a grav engine.\n\nGravship substructure can be removed using the 'remove foundation' designator. -->
+  <Substructure.description>هيكل خفيف من الجمالونات تعلوه أرضية، يشكل سطح سفينة الجاذبية. لا يمكن لمجال الرفع في محرك الجاذبية أن يرفع إلا ما يوجد فوق هذه البنية التحتية. يجب بناء هذه الأرضية ضمن نطاق محرك الجاذبية.\n\nيمكن إزالة البنية التحتية لسفينة الجاذبية باستخدام أداة "إزالة الأساس".</Substructure.description>
+  
+</LanguageData>

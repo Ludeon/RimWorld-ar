@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: horrible -->
+  <Blinding_Horrible.label>مريع</Blinding_Horrible.label>
+  <!-- EN: Blinding people for ideoligious reasons is horrible. -->
+  <Blinding_Horrible.description>تعمية الناس لأسباب عقائدية أمر مريع.</Blinding_Horrible.description>
+  <!-- EN: someone got blinded -->
+  <Blinding_Horrible.comps.0.description>أصيب شخص بالعمى</Blinding_Horrible.comps.0.description>
+  
+  <!-- EN: elevated -->
+  <Blindness_Elevated.label>رفيع</Blindness_Elevated.label>
+  <!-- EN: The blind stand pure above the sighted. -->
+  <Blindness_Elevated.description>العميان يقفون أنقياء فوق المبصرين.</Blindness_Elevated.description>
+  <!-- EN: blinded someone -->
+  <Blindness_Elevated.comps.8.eventLabel>أعمى شخصاً</Blindness_Elevated.comps.8.eventLabel>
+  
+  <!-- EN: respected -->
+  <Blindness_Respected.label>محترم</Blindness_Respected.label>
+  <!-- EN: To be blind is a moral thing worthy of respect. -->
+  <Blindness_Respected.description>أن تكون أعمى هو أمر أخلاقي يستحق الاحترام.</Blindness_Respected.description>
+  <!-- EN: blinded someone -->
+  <Blindness_Respected.comps.5.eventLabel>أعمى شخصاً</Blindness_Respected.comps.5.eventLabel>
+  
+  <!-- EN: sublime -->
+  <Blindness_Sublime.label>سامٍ</Blindness_Sublime.label>
+  <!-- EN: Only the blind can be truly noble, for the sighted find their minds clouded by physical vision. -->
+  <Blindness_Sublime.description>فقط العميان يمكنهم أن يكونوا نبلاء حقاً، لأن عقول المبصرين تكون مشوشة بالرؤية الجسدية.</Blindness_Sublime.description>
+  <!-- EN: blinded someone -->
+  <Blindness_Sublime.comps.8.eventLabel>أعمى شخصاً</Blindness_Sublime.comps.8.eventLabel>
+  
+</LanguageData>

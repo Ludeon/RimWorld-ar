@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: band node -->
+  <BandNode.label>عقدة نطاق</BandNode.label>
+  <!-- EN: A mechanoid-band signal amplifier. Band nodes must be tuned to a specific mechanitor. This will add 1 bandwidth to that mechanitor's total bandwidth, allowing them to control more mechanoids.\n\nOnce a band node is constructed, it can be quickly tuned to a mechanitor. However, retuning a band node to a different mechanitor takes significantly longer. -->
+  <BandNode.description>مضخم إشارة لنطاق الميكانويدات. يجب ضبط عقد النطاق على ميكانيتور محدد. وسيضيف ذلك 1 إلى إجمالي عرض نطاق ذلك الميكانيتور، مما يتيح له التحكم في المزيد من الميكانويدات.\n\nبعد بناء عقدة النطاق، يمكن ضبطها بسرعة على ميكانيتور. أما إعادة ضبطها على ميكانيتور مختلف فتستغرق وقتاً أطول بكثير.</BandNode.description>
+  
+  <!-- EN: mechband antenna -->
+  <BurnoutMechlinkBooster.label>هوائي نطاق الميكانويدات</BurnoutMechlinkBooster.label>
+  <!-- EN: A mech-band signaling device. When activated, it puts out a powerful mech signal pulse, which will attract an ultra-heavy feral mechanoid to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the transmitter, so this building can only be used once. -->
+  <BurnoutMechlinkBooster.description>جهاز إشارة لنطاق الميكانويدات. عند تفعيله يبث نبضة إشارة ميكانويدية قوية تجذب ميكانويداً متوحشاً بالغ الثقل ليهاجمك مع مرافقيه. وإن تمكنت من هزيمته، يمكنك جمع تقنيات خاصة من جثته. تحرق نبضة الإشارة المرسل، لذا لا يمكن استخدام هذا المبنى إلا مرة واحدة.</BurnoutMechlinkBooster.description>
+  <!-- EN: Summon warqueen threat -->
+  <BurnoutMechlinkBooster.comps.CompUsable.useLabel>استدعاء تهديد ملكة الحرب</BurnoutMechlinkBooster.comps.CompUsable.useLabel>
+  
+  <!-- EN: gene assembler -->
+  <GeneAssembler.label>مجمّع المورثات</GeneAssembler.label>
+  <!-- EN: A workbench for creating implantable xenogerms from genepacks stored in nearby gene banks. Genepacks are not consumed in this process and can be reused. -->
+  <GeneAssembler.description>طاولة عمل لإنشاء زينوجرمات قابلة للزرع من حزم المورثات المخزنة في بنوك المورثات القريبة. لا تُستهلك حزم المورثات في هذه العملية ويمكن إعادة استخدامها.</GeneAssembler.description>
+  
+  <!-- EN: gene bank -->
+  <GeneBank.label>بنك المورثات</GeneBank.label>
+  <!-- EN: This building can store genepacks and make them usable to create new xenogerms, when placed near a gene assembler. Large gene libraries require many gene banks.\n\nWhen powered, gene banks prevent genepacks from deteriorating and will slowly repair deterioration. -->
+  <GeneBank.description>يستطيع هذا المبنى تخزين حزم المورثات وجعلها صالحة للاستخدام في إنشاء زينوجرمات جديدة عند وضعه قرب مجمّع المورثات. وتتطلب مكتبات المورثات الكبيرة عدة بنوك مورثات.\n\nوعند تزويد بنوك المورثات بالطاقة، فإنها تمنع تلف حزم المورثات وتصلح ما تلف منها ببطء.</GeneBank.description>
+  
+  <!-- EN: gene extractor -->
+  <GeneExtractor.label>مستخرج المورثات</GeneExtractor.label>
+  <!-- EN: An automated surgery machine that can extract a person's genes and create a genepack from them. The extracted genes will be randomly selected from the person's xenogenes and germline genes. You can force someone into the machine, but they won't like it.\n\nExtracting a person's genes while their genes are currently regrowing will kill them. Otherwise, gene extraction causes no lasting harm.\n\nGenes that require archite capsules are too complex to be extracted. -->
+  <GeneExtractor.description>آلة جراحية آلية تستطيع استخراج مورثات الشخص وصنع حزمة مورثات منها. تُختار المورثات المستخرجة عشوائياً من المورثات الدخيلة والمورثات السلالية لدى الشخص. يمكنك إجبار أي شخص على دخول الآلة، لكنه لن يستسيغ ذلك.\n\nيؤدي استخراج مورثات الشخص أثناء إعادة نمو مورثاته إلى قتله. وفيما عدا ذلك، لا يسبب استخراج المورثات أي ضرر دائم.\n\nالمورثات التي تتطلب كبسولات آركايت شديدة التعقيد بحيث يتعذر استخراجها.</GeneExtractor.description>
+  
+  <!-- EN: gene processor -->
+  <GeneProcessor.label>معالج المورثات</GeneProcessor.label>
+  <!-- EN: A genetic analysis and processing system. Placed near a gene assembler, it increases the maximum genetic complexity of the xenogerms you can assemble. Building multiple gene processors will increase the genetic complexity limit further. -->
+  <GeneProcessor.description>نظام للتحليل والمعالجة الوراثية. يزيد، عند وضعه قرب مجمّع المورثات، الحد الأقصى للتعقيد الوراثي للزينوجرمات التي يمكنك تجميعها. وكلما بنيت معالجات مورثات إضافية ارتفع حد التعقيد الوراثي أكثر.</GeneProcessor.description>
+  <!-- EN: Gene complexity increase -->
+  <GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>زيادة تعقيد المورثات</GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>
+  
+  <!-- EN: growth vat -->
+  <GrowthVat.label>حوض النمو</GrowthVat.label>
+  <!-- EN: A vat of fluid which can gestate an embryo or accelerate a child's growth.\n\nWhile growing or gestating, the vat must be fed with a constant supply of nutrition to provide the feedstock for growth. Gestating an embryo takes twice the nutrition of accelerating a child's growth.\n\nEmbryos are gestated for 9 days before a baby is formed. There is a risk of health complications.\n\nChild growth can only be accelerated up to age 18, but not beyond. While growing, a child's skills will slowly increase. Children raised in growth vats will have lower skills and gain fewer passions than normal.\n\nThe device uses chemical injections, electrical stimulation, and simple mechanite treatments to push the body to grow. Growth vats are often used to quickly manufacture engineered workers or warriors. -->
+  <GrowthVat.description>حوض مملوء بسائل يستطيع حمل جنين أو تسريع نمو طفل.\n\nأثناء النمو أو الحمل، يجب تزويد الحوض بإمداد مستمر من الغذاء ليكون مادة خام للنمو. ويستهلك حمل جنين ضعف ما يستهلكه تسريع نمو طفل من الغذاء.\n\nيستمر حمل الأجنة 9 أيام قبل أن يتكوّن الرضيع، وهناك خطر حدوث مضاعفات صحية.\n\nلا يمكن تسريع نمو الطفل إلا حتى سن 18، وليس بعدها. وأثناء النمو تزداد مهارات الطفل ببطء. أما الأطفال الذين يُنشَّؤون في أحواض النمو فتكون مهاراتهم أدنى، ويكتسبون أوجه شغف أقل من المعتاد.\n\nيستخدم الجهاز الحقن الكيميائية والتحفيز الكهربائي وعلاجات الميكانيت البسيطة لدفع الجسم إلى النمو. وغالباً ما تُستخدم أحواض النمو لتصنيع عمال أو محاربين مهندَسين وراثياً بسرعة.</GrowthVat.description>
+  
+  <!-- EN: mechband dish -->
+  <MechbandDish.label>طبق نطاق الميكانويدات</MechbandDish.label>
+  <!-- EN: A mech-band signaling device more powerful than the normal mechband antenna. When activated, it puts out an ultra-powerful mech signal pulse, which will attract a mechanoid commander to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the dish, so this building can only be used once. -->
+  <MechbandDish.description>جهاز إشارة لنطاق الميكانويدات أقوى من هوائي نطاق الميكانويدات العادي. عند تفعيله يبث نبضة إشارة ميكانويدية فائقة القوة تجذب قائد ميكانويدات ليهاجمك مع مرافقيه. وإن تمكنت من هزيمته، يمكنك جمع تقنيات خاصة من جثته. تحرق نبضة الإشارة الطبق، لذا لا يمكن استخدام هذا المبنى إلا مرة واحدة.</MechbandDish.description>
+  <!-- EN: Summon apocriton threat -->
+  <MechbandDish.comps.CompUsable.useLabel>استدعاء تهديد الأبوكريتون</MechbandDish.comps.CompUsable.useLabel>
+  
+  <!-- EN: mech booster -->
+  <MechBooster.label>معزز الميكانويدات</MechBooster.label>
+  <!-- EN: A remote energy and computation enhancement device. Any friendly mechanoids in its effect radius will move and work faster. -->
+  <MechBooster.description>جهاز عن بعد لتعزيز الطاقة والحوسبة. ستتحرك أي ميكانويدات صديقة ضمن نطاق تأثيره وتعمل بسرعة أكبر.</MechBooster.description>
+  
+  <!-- EN: pollution pump -->
+  <PollutionPump.label>مضخة التلوث</PollutionPump.label>
+  <!-- EN: A groundwater-filtering pump which slowly cleans polluted terrain. The extracted pollution is formed into toxic wastepacks which must be hauled away. -->
+  <PollutionPump.description>مضخة ترشيح للمياه الجوفية تنظف الأرض الملوثة ببطء. ويتحول التلوث المستخرج إلى حزم نفايات سامة يجب نقلها بعيداً.</PollutionPump.description>
+  
+  <!-- EN: blood torch -->
+  <SanguphageMeetingTorch.label>شعلة الدم</SanguphageMeetingTorch.label>
+  <!-- EN: A specially-treated wooden torch that produces a red light over a large area. Sanguophages gather around torches like these during their ceremonial meetings. The sanguine glow is particularly pleasing to individuals with the bloodfeeder gene. It can be automatically refueled with wood, and produces a small amount of heat. -->
+  <SanguphageMeetingTorch.description>شعلة خشبية معالجة بطريقة خاصة تنشر ضوءاً أحمر على مساحة واسعة. يجتمع السانغوفاج حول شعلات كهذه خلال اجتماعاتهم الاحتفالية. ويروق التوهج الدموي بوجه خاص للأفراد حاملي مورثة التغذي على الدم. يمكن إعادة تزويدها بالخشب تلقائياً، وتنتج قدراً ضئيلاً من الحرارة.</SanguphageMeetingTorch.description>
+  
+  <!-- EN: crashed shuttle -->
+  <ShuttleCrashed_Exitable.label>مكوك متحطم</ShuttleCrashed_Exitable.label>
+  <!-- EN: A spacer-tech uranium-powered shuttle designed for transit between surface and orbit, or between moons of a planetary system. To prevent unsanctioned use, the shuttle is locked to the pilot's bio-signature. Destroying the shuttle will yield a shuttle engine and other valuable resources. -->
+  <ShuttleCrashed_Exitable.description>مكوك فضائي يعمل باليورانيوم، صُمم للتنقل بين السطح والمدار أو بين أقمار نظام كوكبي واحد. ولمنع الاستخدام غير المصرح به، يُقفل المكوك على البصمة الحيوية للطيار. وسيمنحك تدمير المكوك محرك مكوك وموارد قيّمة أخرى.</ShuttleCrashed_Exitable.description>
+  
+  <!-- EN: crashed mechanitor ship -->
+  <ShuttleCrashed_Exitable_Mechanitor.label>سفينة ميكانيتور متحطمة</ShuttleCrashed_Exitable_Mechanitor.label>
+  <!-- EN: A short-range ship used by a mechanitor to transport mechs for low-orbit or planetary travel. -->
+  <ShuttleCrashed_Exitable_Mechanitor.description>سفينة قصيرة المدى يستخدمها الميكانيتور لنقل الميكانويدات في الرحلات المدارية المنخفضة أو الكوكبية.</ShuttleCrashed_Exitable_Mechanitor.description>
+  
+  <!-- EN: toxifier generator -->
+  <ToxifierGenerator.label>مولّد السموم</ToxifierGenerator.label>
+  <!-- EN: This electrical generator very slowly pollutes the terrain in a radius around it while producing energy. If all terrain in the radius is polluted, the generator will shut down. -->
+  <ToxifierGenerator.description>يلوّث هذا المولد الكهربائي الأرض المحيطة به ضمن نطاق معين ببطء شديد أثناء إنتاجه الطاقة. وإذا تلوثت كل الأرض ضمن هذا النطاق توقف المولد عن العمل.</ToxifierGenerator.description>
+  
+  <!-- EN: IED tox trap -->
+  <TrapIED_ToxGas.label>فخ غاز سام</TrapIED_ToxGas.label>
+  <!-- EN: A pair of tox gas shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_ToxGas.description>زوج من قذائف الغاز السام متصل بزناد ينفجر عند اللمس أو ارتطام الرصاص. ولأنه مخفي في التضاريس المحيطة، لا يمكن وضعه بجوار أفخاخ أخرى. يمكن للحيوانات استشعاره عندما تكون هادئة.</TrapIED_ToxGas.description>
+  
+  <!-- EN: wastepack atomizer -->
+  <WastepackAtomizer.label>مذرر حزم النفايات</WastepackAtomizer.label>
+  <!-- EN: A glittertech device that deconstructs toxic wastepacks into inert gases using advanced molecular processes. The process requires considerable amounts of power. -->
+  <WastepackAtomizer.description>جهاز بتقنية العالم اللامع يفكك حزم النفايات السامة إلى غازات خاملة عبر عمليات جزيئية متقدمة. وتتطلب العملية قدراً كبيراً من الطاقة.</WastepackAtomizer.description>
+  
+</LanguageData>

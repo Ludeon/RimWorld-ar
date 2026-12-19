@@ -1,6 +1,7 @@
-// Validates the translation files under Data/ without modifying or building
-// a release. Ported from RimWorld-ru's check scripts, adapted to this repo's
-// single Data/ tree (recursive scan, same as build.ts's getAllFiles).
+// Validates the translation files of the packs (Core, Royalty, ...: the folders of
+// the repo root that have a Keyed/ or DefInjected/ folder) without modifying or building
+// a release. Ported from RimWorld-ru's check scripts, adapted to this repo
+// (recursive scan, same as build.ts's getAllFiles).
 //
 // Checks:
 //   1. Every .xml/.txt file is valid UTF-8.
@@ -33,18 +34,34 @@ function getAllFiles(dir: string): string[] {
   return results;
 }
 
-const dataDir = path.resolve(import.meta.dirname, '../Data');
-const targetFiles = getAllFiles(dataDir).filter((f) => {
+const root = path.resolve(import.meta.dirname, '..');
+
+// The packs: folders of the repo root that have a Keyed/ or a DefInjected/ folder (the pack folder is the language folder
+// itself, like in RimWorld-ru). Same rule as Scripts/packs.ts (this script is run by Node directly, so it keeps its own
+// copy instead of importing it).
+const NOT_PACKS = new Set(['node_modules', 'dist', 'dist-ts', 'Mods', 'Scripts', 'Images', 'LanguageWorker_Arabic']);
+const packs = fs.readdirSync(root, { withFileTypes: true })
+  .filter((e) => e.isDirectory() && !e.name.startsWith('.') && !NOT_PACKS.has(e.name)
+    && (fs.existsSync(path.join(root, e.name, 'Keyed')) || fs.existsSync(path.join(root, e.name, 'DefInjected'))))
+  .map((e) => e.name)
+  .sort();
+
+if (packs.length === 0) {
+  console.log('❌ No translation pack found (a pack is a folder of the repo root with a Keyed/ or DefInjected/ folder, e.g. Core/Keyed).');
+  process.exit(1);
+}
+
+const targetFiles = packs.flatMap((pack) => getAllFiles(path.join(root, pack))).filter((f) => {
   const ext = path.extname(f).toLowerCase();
   return ext === '.xml' || ext === '.txt';
 });
 
-console.log(`Checking ${targetFiles.length} translation file(s) under Data/...\n`);
+console.log(`Checking ${targetFiles.length} translation file(s) in ${packs.length} pack(s): ${packs.join(', ')}...\n`);
 
 const issues: Issue[] = [];
 
 for (const file of targetFiles) {
-  const rel = path.relative(dataDir, file);
+  const rel = path.relative(root, file);
   const buffer = fs.readFileSync(file);
 
   // 1. UTF-8 validity

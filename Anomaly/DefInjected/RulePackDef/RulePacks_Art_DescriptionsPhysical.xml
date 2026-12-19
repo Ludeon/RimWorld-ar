@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_art_description->This [cubeWork] [cubeDepicts] [aCube]. [cube_style_group]</li>
+    <li>cube_style_group(p=2)->[cubeDescSentence]. [cubeExtraSentence].</li>
+    <li>cube_style_group(p=3)->[cubeDescSentence].</li>
+    <li>cube_style_group-></li>
+    <li>cubeDescSentence(p=3)->[cubeLocation], [aPawn] [worshipsTheCube]</li>
+    <li>cubeDescSentence(p=3)->[cubeLocation], [pawnsPlural] are [worshippingTheCube]</li>
+    <li>cubeDescSentence->The [cubeWork] invites the viewer to begin [worshippingTheCube]</li>
+    <li>cubeDescSentence->Figures [worshippingTheCube] from the center of this [cubeWork]</li>
+    <li>cubeWork->work</li>
+    <li>cubeWork->sculpture</li>
+    <li>cubeWork->artwork</li>
+    <li>cubeWork->piece</li>
+    <li>aCube->an abstract cube</li>
+    <li>aCube->a perfect cube</li>
+    <li>aCube->a wonky cube</li>
+    <li>aCube->a stylised cube</li>
+    <li>aCube->a multiplying cube</li>
+    <li>aCube->a crude cube</li>
+    <li>aCube->a distorted cube</li>
+    <li>aCube->a terrifying cube</li>
+    <li>aCube->a dark cube</li>
+    <li>cubeLocation->near the center</li>
+    <li>cubeLocation->on each cube face</li>
+    <li>cubeLocation->at the face centers</li>
+    <li>cubeLocation->on top of the main figure</li>
+    <li>cubeLocation->under the main figure</li>
+    <li>cubeLocation->behind the main figure</li>
+    <li>cubeLocation->near the edges</li>
+    <li>cubeLocation->along the edges</li>
+    <li>cubeLocation->along the edges</li>
+    <li>cubeDepicts->depicts</li>
+    <li>cubeDepicts->shows</li>
+    <li>cubeDepicts->displays</li>
+    <li>cubeDepicts->portrays</li>
+    <li>aPawn->a self-portrait of the artist</li>
+    <li>aPawn->a thrumbo</li>
+    <li>aPawn->an emaciated human figure with too many eyes</li>
+    <li>aPawn->one of your colonists</li>
+    <li>aPawn->a neanderthal</li>
+    <li>aPawn->a glitterworld leader</li>
+    <li>aPawn->an indistinct figure</li>
+    <li>aPawn->a tribal shaman</li>
+    <li>aPawn->a hooded sanguophage</li>
+    <li>aPawn->a medieval princess</li>
+    <li>aPawn->the leader of a distant [Community]</li>
+    <li>aPawn->a [Weapon]-wielding woman</li>
+    <li>aPawn->a robed procession</li>
+    <li>pawnsPlural->your colonists</li>
+    <li>pawnsPlural->a group of raiders</li>
+    <li>pawnsPlural->a tribal congregation</li>
+    <li>pawnsPlural->a mechanoid swarm</li>
+    <li>pawnsPlural->a pirate gang</li>
+    <li>pawnsPlural->rustic farmers</li>
+    <li>pawnsPlural->a [AnimalGroup] of [Animal]s</li>
+    <li>pawnsPlural->a group from a nearby [Community]</li>
+    <li>pawnsPlural->[Quantity_adjphrase] people</li>
+    <li>worshippingTheCube->worshipping the cube</li>
+    <li>worshippingTheCube->bowing to cube</li>
+    <li>worshippingTheCube->kneeling before cube</li>
+    <li>worshippingTheCube->circling the cube</li>
+    <li>worshippingTheCube->praising the cube</li>
+    <li>worshippingTheCube->trembling in awe of the cube</li>
+    <li>worshippingTheCube->pleading with the cube</li>
+    <li>worshippingTheCube->crying before the cube</li>
+    <li>worshippingTheCube->playing with the cube</li>
+    <li>worshippingTheCube->befriending the cube</li>
+    <li>worshippingTheCube->observing the cube</li>
+    <li>worshippingTheCube->obsessing over the cube</li>
+    <li>worshippingTheCube->sacrificing to the cube</li>
+    <li>worshippingTheCube->making offerings to the cube</li>
+    <li>worshippingTheCube->railing against the cube</li>
+    <li>worshippingTheCube->respecting the cube</li>
+    <li>worshippingTheCube->burying the cube</li>
+    <li>worshippingTheCube->placing the cube on a pedestal</li>
+    <li>worshippingTheCube->copying the cube</li>
+    <li>worshippingTheCube->taking the cube to another world</li>
+    <li>worshipsTheCube->worships the cube</li>
+    <li>worshipsTheCube->bows to the cube</li>
+    <li>worshipsTheCube->kneels before the cube</li>
+    <li>worshipsTheCube->circles the cube</li>
+    <li>worshipsTheCube->praises the cube</li>
+    <li>worshipsTheCube->trembles in awe of the cube</li>
+    <li>worshipsTheCube->pleads with the cube</li>
+    <li>worshipsTheCube->cries before the cube</li>
+    <li>worshipsTheCube->plays with the cube</li>
+    <li>worshipsTheCube->befriends the cube</li>
+    <li>worshipsTheCube->observes the cube</li>
+    <li>worshipsTheCube->obsesses over the cube</li>
+    <li>worshipsTheCube->sacrifices to the cube</li>
+    <li>worshipsTheCube->makes offerings to the cube</li>
+    <li>worshipsTheCube->rails against the cube</li>
+    <li>worshipsTheCube->attacks the cube</li>
+    <li>worshipsTheCube->buries the cube</li>
+    <li>worshipsTheCube->places the cube on a pedestal</li>
+    <li>worshipsTheCube->copies the cube</li>
+    <li>worshipsTheCube->takes the cube to another world</li>
+    <li>cubeExtraSentence->The cube seems [cubeEmotion] by this</li>
+    <li>cubeExtraSentence->[pawnsPlural] are approaching to do the same</li>
+    <li>cubeExtraSentence->[aPawn] approaches to do the same</li>
+    <li>cubeExtraSentence->[aPawn] gazes mournfully at the scene</li>
+    <li>cubeExtraSentence->[pawnsPlural] are trying to steal the cube</li>
+    <li>cubeExtraSentence->The cube seems to shimmer softly</li>
+    <li>cubeEmotion->unfazed</li>
+    <li>cubeEmotion->pleased</li>
+    <li>cubeEmotion->upset</li>
+    <li>cubeEmotion->unmoved</li>
+    <li>cubeEmotion->enraged</li>
+    <li>cubeEmotion->charmed</li>
+    <li>cubeEmotion->aggravated</li>
+  -->
+  <ArtDescription_CubeSculpture.rulePack.rulesStrings>
+    <li>r_art_description(p=0.5)->هذا [cubeWorkM] [cubeDepicts] [aCube]. [cube_style_group]</li>
+    <li>r_art_description(p=0.5)->هذه [cubeWorkF] [cubeDepictsF] [aCube]. [cube_style_group]</li>
+    <li>cube_style_group(p=2)->[cubeDescSentence]. [cubeExtraSentence].</li>
+    <li>cube_style_group(p=3)->[cubeDescSentence].</li>
+    <li>cube_style_group-></li>
+    <li>cubeDescSentence(p=3)->[cubeLocation]، [aPawn] [worshipsTheCube]</li>
+    <li>cubeDescSentence(p=3)->[cubeLocation]، [pawnsPlural] يقومون بـ[worshippingTheCube]</li>
+    <li>cubeDescSentence->الـ[cubeWorkM] يدعو المشاهد للبدء في [worshippingTheCube]</li>
+    <li>cubeDescSentence->شخصيات تقوم بـ[worshippingTheCube] من مركز هذا الـ[cubeWorkM]</li>
+    <li>cubeWork->عمل</li>
+    <li>cubeWork->منحوتة</li>
+    <li>cubeWork->عمل فني</li>
+    <li>cubeWork->قطعة</li>
+    <li>aCube->مكعب تجريدي</li>
+    <li>aCube->مكعب مثالي</li>
+    <li>aCube->مكعب متذبذب</li>
+    <li>aCube->مكعب منمق</li>
+    <li>aCube->مكعب متضاعف</li>
+    <li>aCube->مكعب غير متقن</li>
+    <li>aCube->مكعب مشوه</li>
+    <li>aCube->مكعب مرعب</li>
+    <li>aCube->مكعب مظلم</li>
+    <li>cubeLocation->قرب المركز</li>
+    <li>cubeLocation->على كل وجه من أوجه المكعب</li>
+    <li>cubeLocation->في مراكز الأوجه</li>
+    <li>cubeLocation->فوق الشكل الرئيسي</li>
+    <li>cubeLocation->تحت الشكل الرئيسي</li>
+    <li>cubeLocation->خلف الشكل الرئيسي</li>
+    <li>cubeLocation->قرب الحواف</li>
+    <li>cubeLocation->على طول الحواف</li>
+    <li>cubeLocation->على طول الحواف</li>
+    <li>cubeDepicts->يصور</li>
+    <li>cubeDepicts->يُظهر</li>
+    <li>cubeDepicts->يعرض</li>
+    <li>cubeDepicts->يجسد</li>
+    <li>aPawn->بورتريه ذاتي للفنان</li>
+    <li>aPawn->ثرامبو</li>
+    <li>aPawn->شكل بشري هزيل بعيون كثيرة جداً</li>
+    <li>aPawn->أحد مستعمريك</li>
+    <li>aPawn->نياندرتال</li>
+    <li>aPawn->قائد من العالم اللامع</li>
+    <li>aPawn->شكل غير واضح</li>
+    <li>aPawn->شامان قبلي</li>
+    <li>aPawn->سانغوفاج بقلنسوة</li>
+    <li>aPawn->أميرة من العصور الوسطى</li>
+    <li>aPawn->قائد [Community] بعيد</li>
+    <li>aPawn->امرأة تحمل [Weapon]</li>
+    <li>aPawn->موكب برداء</li>
+    <li>pawnsPlural->مستعمروك</li>
+    <li>pawnsPlural->مجموعة من الغزاة</li>
+    <li>pawnsPlural->جماعة قبلية</li>
+    <li>pawnsPlural->سرب ميكانويدات</li>
+    <li>pawnsPlural->عصابة قراصنة</li>
+    <li>pawnsPlural->مزارعون ريفيون</li>
+    <li>pawnsPlural->[AnimalGroup] من [AnimalPlural]</li>
+    <li>pawnsPlural->مجموعة من [Community] قريبة</li>
+    <li>pawnsPlural->[Quantity_of] الناس</li>
+    <li>worshippingTheCube->عبادة المكعب</li>
+    <li>worshippingTheCube->الانحناء للمكعب</li>
+    <li>worshippingTheCube->الركوع أمام المكعب</li>
+    <li>worshippingTheCube->الطواف حول المكعب</li>
+    <li>worshippingTheCube->تمجيد المكعب</li>
+    <li>worshippingTheCube->الارتعاد هيبةً للمكعب</li>
+    <li>worshippingTheCube->التوسل للمكعب</li>
+    <li>worshippingTheCube->البكاء أمام المكعب</li>
+    <li>worshippingTheCube->اللعب مع المكعب</li>
+    <li>worshippingTheCube->مصادقة المكعب</li>
+    <li>worshippingTheCube->مراقبة المكعب</li>
+    <li>worshippingTheCube->الهوس بالمكعب</li>
+    <li>worshippingTheCube->التضحية للمكعب</li>
+    <li>worshippingTheCube->تقديم القرابين للمكعب</li>
+    <li>worshippingTheCube->معاداة المكعب</li>
+    <li>worshippingTheCube->احترام المكعب</li>
+    <li>worshippingTheCube->دفن المكعب</li>
+    <li>worshippingTheCube->وضع المكعب على قاعدة</li>
+    <li>worshippingTheCube->نسخ المكعب</li>
+    <li>worshippingTheCube->أخذ المكعب إلى عالم آخر</li>
+    <li>worshipsTheCube->يعبد المكعب</li>
+    <li>worshipsTheCube->ينحني للمكعب</li>
+    <li>worshipsTheCube->يركع أمام المكعب</li>
+    <li>worshipsTheCube->يطوف حول المكعب</li>
+    <li>worshipsTheCube->يمجد المكعب</li>
+    <li>worshipsTheCube->يرتعد هيبةً للمكعب</li>
+    <li>worshipsTheCube->يتوسل للمكعب</li>
+    <li>worshipsTheCube->يبكي أمام المكعب</li>
+    <li>worshipsTheCube->يلعب مع المكعب</li>
+    <li>worshipsTheCube->يصادق المكعب</li>
+    <li>worshipsTheCube->يراقب المكعب</li>
+    <li>worshipsTheCube->يهوس بالمكعب</li>
+    <li>worshipsTheCube->يضحي للمكعب</li>
+    <li>worshipsTheCube->يقدم القرابين للمكعب</li>
+    <li>worshipsTheCube->يعادي المكعب</li>
+    <li>worshipsTheCube->يهاجم المكعب</li>
+    <li>worshipsTheCube->يدفن المكعب</li>
+    <li>worshipsTheCube->يضع المكعب على قاعدة</li>
+    <li>worshipsTheCube->ينسخ المكعب</li>
+    <li>worshipsTheCube->يأخذ المكعب إلى عالم آخر</li>
+    <li>cubeExtraSentence->يبدو المكعب [cubeEmotion] بسبب هذا</li>
+    <li>cubeExtraSentence->[pawnsPlural] يقتربون لفعل الشيء نفسه</li>
+    <li>cubeExtraSentence->[aPawn] يقترب لفعل الشيء نفسه</li>
+    <li>cubeExtraSentence->[aPawn] يحدق بحزن إلى المشهد</li>
+    <li>cubeExtraSentence->[pawnsPlural] يحاولون سرقة المكعب</li>
+    <li>cubeExtraSentence->يبدو المكعب وكأنه يومض بهدوء</li>
+    <li>cubeEmotion->غير متأثر</li>
+    <li>cubeEmotion->مسرور</li>
+    <li>cubeEmotion->منزعج</li>
+    <li>cubeEmotion->غير متأثر</li>
+    <li>cubeEmotion->غاضب</li>
+    <li>cubeEmotion->مفتون</li>
+    <li>cubeEmotion->مستاء</li>
+    <li>cubeWorkM->عمل</li>
+    <li>cubeWorkM->عمل فني</li>
+    <li>cubeWorkF->منحوتة</li>
+    <li>cubeWorkF->قطعة</li>
+    <li>cubeDepictsF->تصور</li>
+    <li>cubeDepictsF->تُظهر</li>
+    <li>cubeDepictsF->تعرض</li>
+    <li>cubeDepictsF->تجسد</li>
+ </ArtDescription_CubeSculpture.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_art_description->This [voidStrange] sculpture [voidVerbphrase]. [voidDesc]</li>
+    <li>voidStrange->strange</li>
+    <li>voidStrange->disturbing</li>
+    <li>voidStrange->unsettling</li>
+    <li>voidStrange->frightening</li>
+    <li>voidStrange->twisted</li>
+    <li>voidStrange->misshapen</li>
+    <li>voidStrange->inhuman</li>
+    <li>voidStrange->weird</li>
+    <li>voidVerbphrase->curls in a disturbing shape</li>
+    <li>voidVerbphrase->twists as though trying to harm the viewer</li>
+    <li>voidVerbphrase->seems to shift under the viewer's gaze</li>
+    <li>voidVerbphrase->emanates a sense of rage</li>
+    <li>voidVerbphrase->emanates a sense of depression and sadness</li>
+    <li>voidVerbphrase->provokes feelings of dread and self-doubt</li>
+    <li>voidVerbphrase->expands randomly in different directions in fits and starts</li>
+    <li>voidVerbphrase->seems to quiver until you look straight at it</li>
+    <li>voidVerbphrase->almost looks like it is breathing</li>
+    <li>voidVerbphrase->doesn't resemble any living creature</li>
+    <li>voidVerbphrase->appears to be a metaphor for suffering</li>
+    <li>voidDesc->Dozens of finger-like appendages painfully grip a central figure.</li>
+    <li>voidDesc->Globes of material crush and squeeze each other into stretched-out shapes.</li>
+    <li>voidDesc->Bladelike segments are bent together to resemble a face screaming in terror.</li>
+    <li>voidDesc->Arm-like protrusions squeeze each other, as though trying to destroy themselves.</li>
+    <li>voidDesc->Needles protruding from the surface look ready to shoot out and skewer anyone who moves nearby.</li>
+    <li>voidDesc->The surface whorls and roils, shifting from organic-like texture to machinelike edges and blades.</li>
+    <li>voidDesc->It looks as though it has sheared itself into pieces with great force, yet somehow still hangs together.</li>
+    <li>voidDesc->A hand-like appendage waits as though ready to reach out and attack.</li>
+    <li>voidDesc->A pair of figures each seem to penetrate and torture the other with curled, jagged fingers.</li>
+    <li>voidDesc->A complex shape emerges from the mouth of a screaming face.</li>
+    <li>voidDesc->An abstracted shape resembling an animal appears to rip off one of its own limbs.</li>
+    <li>voidDesc->Hundreds of tiny abstract figure-like objects swarm over a large distorted globe.</li>
+  -->
+  <ArtDescription_VoidSculpture.rulePack.rulesStrings>
+    <li>r_art_description->هذه المنحوتة الـ[voidStrange] [voidVerbphrase]. [voidDesc]</li>
+    <li>voidStrange->غريبة</li>
+    <li>voidStrange->مزعجة</li>
+    <li>voidStrange->مقلقة</li>
+    <li>voidStrange->مرعبة</li>
+    <li>voidStrange->ملتوية</li>
+    <li>voidStrange->مشوهة</li>
+    <li>voidStrange->غير إنسانية</li>
+    <li>voidStrange->عجيبة</li>
+    <li>voidVerbphrase->تلتوي بشكل مزعج</li>
+    <li>voidVerbphrase->تلتوي وكأنها تحاول إيذاء المشاهد</li>
+    <li>voidVerbphrase->تبدو وكأنها تتغير تحت نظرة المشاهد</li>
+    <li>voidVerbphrase->تبعث إحساساً بالغضب</li>
+    <li>voidVerbphrase->تبعث إحساساً بالاكتئاب والحزن</li>
+    <li>voidVerbphrase->تثير مشاعر الرهبة والشك الذاتي</li>
+    <li>voidVerbphrase->تتمدد عشوائياً في اتجاهات مختلفة على دفعات</li>
+    <li>voidVerbphrase->تبدو وكأنها ترتجف حتى تنظر إليها مباشرة</li>
+    <li>voidVerbphrase->تكاد تبدو وكأنها تتنفس</li>
+    <li>voidVerbphrase->لا تشبه أي مخلوق حي</li>
+    <li>voidVerbphrase->تبدو كاستعارة للمعاناة</li>
+    <li>voidDesc->عشرات الزوائد الشبيهة بالأصابع تقبض بألم على شكل مركزي.</li>
+    <li>voidDesc->كرات من المادة تسحق وتضغط بعضها البعض إلى أشكال ممطوطة.</li>
+    <li>voidDesc->قطع تشبه الشفرات مثنية معاً لتشبه وجهاً يصرخ في رعب.</li>
+    <li>voidDesc->نتوءات تشبه الأذرع تضغط على بعضها البعض، وكأنها تحاول تدمير نفسها.</li>
+    <li>voidDesc->إبر بارزة من السطح تبدو مستعدة للانطلاق واختراق أي شخص يتحرك بالقرب.</li>
+    <li>voidDesc->السطح يتموج ويهتاج، متحولاً من ملمس شبه عضوي إلى حواف وشفرات آلية.</li>
+    <li>voidDesc->تبدو وكأنها مزقت نفسها إلى قطع بقوة هائلة، لكنها لا تزال متماسكة بطريقة ما.</li>
+    <li>voidDesc->زائدة تشبه اليد تنتظر وكأنها مستعدة للانقضاض والهجوم.</li>
+    <li>voidDesc->زوج من الشخصيات يبدو كل منهما وكأنه يخترق ويعذب الآخر بأصابع ملتوية ومسننة.</li>
+    <li>voidDesc->شكل معقد يخرج من فم وجه يصرخ.</li>
+    <li>voidDesc->شكل تجريدي يشبه حيواناً يبدو وكأنه يمزق أحد أطرافه.</li>
+    <li>voidDesc->مئات الأجسام الصغيرة الشبيهة بالأشكال التجريدية تحتشد فوق كرة كبيرة مشوهة.</li>
+ </ArtDescription_VoidSculpture.rulePack.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: jaw -->
+  <AnimalJaw.label>فك</AnimalJaw.label>
+  
+  <!-- EN: antenna -->
+  <Antenna.label>هوائي</Antenna.label>
+  
+  <!-- EN: beak -->
+  <Beak.label>منقار</Beak.label>
+  
+  <!-- EN: body -->
+  <Body.label>جسم</Body.label>
+  
+  <!-- EN: elytra -->
+  <Elytra.label>غمد</Elytra.label>
+  
+  <!-- EN: front claw -->
+  <FrontClaw.label>مخلب أمامي</FrontClaw.label>
+  <!-- EN: claw -->
+  <FrontClaw.labelShort>مخلب</FrontClaw.labelShort>
+  
+  <!-- EN: head claw -->
+  <HeadClaw.label>مخلب الرأس</HeadClaw.label>
+  
+  <!-- EN: head -->
+  <HeadWithEarHoles.label>رأس</HeadWithEarHoles.label>
+  
+  <!-- EN: hoof -->
+  <Hoof.label>حافر</Hoof.label>
+  
+  <!-- EN: horn -->
+  <Horn.label>قرن</Horn.label>
+  
+  <!-- EN: hump -->
+  <Hump.label>سنام</Hump.label>
+  
+  <!-- EN: head -->
+  <InsectHead.label>رأس</InsectHead.label>
+  
+  <!-- EN: heart -->
+  <InsectHeart.label>قلب</InsectHeart.label>
+  
+  <!-- EN: leg -->
+  <InsectLeg.label>ساق</InsectLeg.label>
+  
+  <!-- EN: mouth -->
+  <InsectMouth.label>فم</InsectMouth.label>
+  
+  <!-- EN: nostril -->
+  <InsectNostril.label>منخر</InsectNostril.label>
+  
+  <!-- EN: jowl -->
+  <Jowl.label>فك</Jowl.label>
+  
+  <!-- EN: paw -->
+  <Paw.label>كف</Paw.label>
+  
+  <!-- EN: plastron -->
+  <Plastron.label>درقة بطنية</Plastron.label>
+  
+  <!-- EN: pronotum -->
+  <Pronotum.label>صدر</Pronotum.label>
+  
+  <!-- EN: rear claw -->
+  <RearClaw.label>مخلب خلفي</RearClaw.label>
+  <!-- EN: claw -->
+  <RearClaw.labelShort>مخلب</RearClaw.labelShort>
+  
+  <!-- EN: shell -->
+  <Shell.label>صدفة</Shell.label>
+  
+  <!-- EN: body -->
+  <SnakeBody.label>جسم</SnakeBody.label>
+  
+  <!-- EN: head -->
+  <SnakeHead.label>رأس</SnakeHead.label>
+  
+  <!-- EN: mouth -->
+  <SnakeMouth.label>فم</SnakeMouth.label>
+  
+  <!-- EN: tail -->
+  <Tail.label>ذيل</Tail.label>
+  
+  <!-- EN: trunk -->
+  <Trunk.label>خرطوم</Trunk.label>
+  
+  <!-- EN: beak -->
+  <TurtleBeak.label>منقار</TurtleBeak.label>
+  
+  <!-- EN: shell -->
+  <TurtleShell.label>صدفة</TurtleShell.label>
+  
+  <!-- EN: tusk -->
+  <Tusk.label>ناب</Tusk.label>
+  
+</LanguageData>

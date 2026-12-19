@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- outcomeChances.*.label is used in OutcomeLetterLabel, RitualAttachedOutcomesInfo, RitualAttachedApplliesForOutcomes, RitualAttachedApplliesForOutcome, and also in the lists after RitualDevelopmentPointRewards, RitualOutcomeChances -->
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <AttendedFuneral.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</AttendedFuneral.description>
+  <!-- EN: moral guide present -->
+  <AttendedFuneral.comps.0.label>وجود المرشد الأخلاقي</AttendedFuneral.comps.0.label>
+  <!-- EN: participant count -->
+  <AttendedFuneral.comps.1.label>عدد المشاركين</AttendedFuneral.comps.1.label>
+  <!-- EN: Terrible -->
+  <AttendedFuneral.outcomeChances.0.label>مروع</AttendedFuneral.outcomeChances.0.label>
+  <!-- EN: The {0} was a terrible! Everyone felt insulted for having had to endure it. -->
+  <AttendedFuneral.outcomeChances.0.description>كان {0} فظيعاً! شعر الجميع بالإهانة لاضطرارهم لتحمله.</AttendedFuneral.outcomeChances.0.description>
+  <!-- EN: Lackluster -->
+  <AttendedFuneral.outcomeChances.1.label>باهت</AttendedFuneral.outcomeChances.1.label>
+  <!-- EN: The {0} was lackluster. The speech was long-winded and failed to resolve any emotions. -->
+  <AttendedFuneral.outcomeChances.1.description>كان {0} باهتاً. كان الخطاب مطولاً وفشل في حل أي مشاعر.</AttendedFuneral.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <AttendedFuneral.outcomeChances.2.label>جيد</AttendedFuneral.outcomeChances.2.label>
+  <!-- EN: The {0} was good. The speaker's final words provided a path for everyone move on. -->
+  <AttendedFuneral.outcomeChances.2.description>كان {0} جيداً. وفرت كلمات المتحدث الأخيرة طريقاً للجميع للمضي قدماً.</AttendedFuneral.outcomeChances.2.description>
+  <!-- EN: Heartwarming -->
+  <AttendedFuneral.outcomeChances.3.label>مؤثر</AttendedFuneral.outcomeChances.3.label>
+  <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. -->
+  <AttendedFuneral.outcomeChances.3.description>كان {0} مؤثراً. كان الخطاب جذاباً وصادقاً، وغادر الجميع مركزين على الذكريات الجيدة.</AttendedFuneral.outcomeChances.3.description>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <AttendedFuneralNoCorpse.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</AttendedFuneralNoCorpse.description>
+  <!-- EN: moral guide present -->
+  <AttendedFuneralNoCorpse.comps.0.label>وجود المرشد الأخلاقي</AttendedFuneralNoCorpse.comps.0.label>
+  <!-- EN: participant count -->
+  <AttendedFuneralNoCorpse.comps.1.label>عدد المشاركين</AttendedFuneralNoCorpse.comps.1.label>
+  <!-- EN: Terrible -->
+  <AttendedFuneralNoCorpse.outcomeChances.0.label>مروع</AttendedFuneralNoCorpse.outcomeChances.0.label>
+  <!-- EN: The {0} was a terrible! Everyone felt insulted for having had to endure it. -->
+  <AttendedFuneralNoCorpse.outcomeChances.0.description>كان {0} فظيعاً! شعر الجميع بالإهانة لاضطرارهم لتحمله.</AttendedFuneralNoCorpse.outcomeChances.0.description>
+  <!-- EN: Lackluster -->
+  <AttendedFuneralNoCorpse.outcomeChances.1.label>باهت</AttendedFuneralNoCorpse.outcomeChances.1.label>
+  <!-- EN: The {0} was lackluster. The speech was long-winded and failed to resolve any emotions. -->
+  <AttendedFuneralNoCorpse.outcomeChances.1.description>كان {0} باهتاً. كان الخطاب مطولاً وفشل في حل أي مشاعر.</AttendedFuneralNoCorpse.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <AttendedFuneralNoCorpse.outcomeChances.2.label>جيد</AttendedFuneralNoCorpse.outcomeChances.2.label>
+  <!-- EN: The {0} was good. The speaker's final words provided a path for everyone move on. -->
+  <AttendedFuneralNoCorpse.outcomeChances.2.description>كان {0} جيداً. وفرت كلمات المتحدث الأخيرة طريقاً للجميع للمضي قدماً.</AttendedFuneralNoCorpse.outcomeChances.2.description>
+  <!-- EN: Heartwarming -->
+  <AttendedFuneralNoCorpse.outcomeChances.3.label>مؤثر</AttendedFuneralNoCorpse.outcomeChances.3.label>
+  <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. -->
+  <AttendedFuneralNoCorpse.outcomeChances.3.description>كان {0} مؤثراً. كان الخطاب جذاباً وصادقاً، وغادر الجميع مركزين على الذكريات الجيدة.</AttendedFuneralNoCorpse.outcomeChances.3.description>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <BlindingCeremony.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</BlindingCeremony.description>
+  <!-- EN: moral guide present -->
+  <BlindingCeremony.comps.2.label>وجود المرشد الأخلاقي</BlindingCeremony.comps.2.label>
+  <!-- EN: participant count -->
+  <BlindingCeremony.comps.3.label>عدد المشاركين</BlindingCeremony.comps.3.label>
+  <!-- EN: started at altar -->
+  <BlindingCeremony.comps.4.label>بدأ عند المذبح</BlindingCeremony.comps.4.label>
+  <!-- EN: an altar -->
+  <BlindingCeremony.comps.4.expectedThingLabelTip>مذبح</BlindingCeremony.comps.4.expectedThingLabelTip>
+  <!-- EN: If the {0} is satisfying, the blinded person might get a psylink upgrade or unlock new psychic powers. -->
+  <BlindingCeremony.extraPredictedOutcomeDescriptions.0>إذا كان {0} مرضياً، فقد يحصل الشخص المُعمى على ترقية وصلة نفسية أو يفتح قدرات نفسية جديدة.</BlindingCeremony.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <BlindingCeremony.outcomeChances.0.label>مروع</BlindingCeremony.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent. The blinding technique was botched. Everyone was waiting for it to end. -->
+  <BlindingCeremony.outcomeChances.0.description>كان {0} فظيعاً! كان الخطاب متلعثماً وغير مترابط. أُفسدت تقنية التعمية. كان الجميع ينتظرون انتهاءه.</BlindingCeremony.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <BlindingCeremony.outcomeChances.1.label>ممل</BlindingCeremony.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the blinding technique was noticeably flawed. It just didn't feel dignified. -->
+  <BlindingCeremony.outcomeChances.1.description>كان {0} مملاً. كان الخطاب متكرراً وكانت تقنية التعمية معيبة بشكل ملحوظ. لم يبدُ الأمر وقوراً على الإطلاق.</BlindingCeremony.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <BlindingCeremony.outcomeChances.2.label>مرضٍ</BlindingCeremony.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the blinding technique was precise and dignified. -->
+  <BlindingCeremony.outcomeChances.2.description>كان {0} مرضياً. شعر الجميع بأن للخطاب معنى، وكانت تقنية التعمية دقيقة ووقورة.</BlindingCeremony.outcomeChances.2.description>
+  <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
+  <BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>سيحصل الشخص المُعمى على ترقية وصلة نفسية أو يفتح قدرة نفسية جديدة.</BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Spectacular -->
+  <BlindingCeremony.outcomeChances.3.label>مذهل</BlindingCeremony.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy just as the eye came out with a satisfying wet noise. -->
+  <BlindingCeremony.outcomeChances.3.description>كان {0} مذهلاً! أوصل الخطاب الجميع إلى حافة الهياج تماماً كما خرجت العين بصوت رطب مُرضٍ.</BlindingCeremony.outcomeChances.3.description>
+  <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
+  <BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>سيحصل الشخص المُعمى على ترقية وصلة نفسية أو يفتح قدرة نفسية جديدة.</BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebratedDate.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</CelebratedDate.description>
+  <!-- EN: leader present -->
+  <CelebratedDate.comps.2.label>وجود القائد</CelebratedDate.comps.2.label>
+  <!-- EN: participant count -->
+  <CelebratedDate.comps.3.label>عدد المشاركين</CelebratedDate.comps.3.label>
+  <!-- EN: started at altar -->
+  <CelebratedDate.comps.4.label>بدأ عند المذبح</CelebratedDate.comps.4.label>
+  <!-- EN: an altar -->
+  <CelebratedDate.comps.4.expectedThingLabelTip>مذبح</CelebratedDate.comps.4.expectedThingLabelTip>
+  <!-- EN: Terrible -->
+  <CelebratedDate.outcomeChances.0.label>مروع</CelebratedDate.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <CelebratedDate.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</CelebratedDate.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebratedDate.outcomeChances.1.label>ممل</CelebratedDate.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <CelebratedDate.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</CelebratedDate.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebratedDate.outcomeChances.2.label>ممتع</CelebratedDate.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone appreciated the chance to relax and have fun together. -->
+  <CelebratedDate.outcomeChances.2.description>كان {0} ممتعاً. قدر الجميع فرصة الاسترخاء والمرح معاً.</CelebratedDate.outcomeChances.2.description>
+  <!-- EN: Unforgettable -->
+  <CelebratedDate.outcomeChances.3.label>لا يُنسى</CelebratedDate.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <CelebratedDate.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</CelebratedDate.outcomeChances.3.description>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebratedDate_Consumable.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</CelebratedDate_Consumable.description>
+  <!-- EN: participant count -->
+  <CelebratedDate_Consumable.comps.0.label>عدد المشاركين</CelebratedDate_Consumable.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebratedDate_Consumable.comps.1.label>فخامة الغرفة</CelebratedDate_Consumable.comps.1.label>
+  <!-- EN: If the {0} is satisfying, one participant might gain an inspiration. -->
+  <CelebratedDate_Consumable.extraPredictedOutcomeDescriptions.0>إذا كان {0} مرضياً، قد يحصل أحد المشاركين على إلهام.</CelebratedDate_Consumable.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebratedDate_Consumable.outcomeChances.0.label>مروع</CelebratedDate_Consumable.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <CelebratedDate_Consumable.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</CelebratedDate_Consumable.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebratedDate_Consumable.outcomeChances.1.label>ممل</CelebratedDate_Consumable.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <CelebratedDate_Consumable.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</CelebratedDate_Consumable.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebratedDate_Consumable.outcomeChances.2.label>ممتع</CelebratedDate_Consumable.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <CelebratedDate_Consumable.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</CelebratedDate_Consumable.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <CelebratedDate_Consumable.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</CelebratedDate_Consumable.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebratedDate_Consumable.outcomeChances.3.label>لا يُنسى</CelebratedDate_Consumable.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <CelebratedDate_Consumable.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</CelebratedDate_Consumable.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <CelebratedDate_Consumable.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</CelebratedDate_Consumable.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationPartyDanceDrum.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</CelebrationPartyDanceDrum.description>
+  <!-- EN: participant count -->
+  <CelebrationPartyDanceDrum.comps.0.label>عدد المشاركين</CelebrationPartyDanceDrum.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebrationPartyDanceDrum.comps.1.label>فخامة الغرفة</CelebrationPartyDanceDrum.comps.1.label>
+  <!-- EN: played drum count -->
+  <CelebrationPartyDanceDrum.comps.2.label>عدد الطبول المعزوفة</CelebrationPartyDanceDrum.comps.2.label>
+  <!-- EN: started at campfire -->
+  <CelebrationPartyDanceDrum.comps.3.label>بدأ عند نار المخيم</CelebrationPartyDanceDrum.comps.3.label>
+  <!-- EN: a campfire -->
+  <CelebrationPartyDanceDrum.comps.3.expectedThingLabelTip>نار مخيم</CelebrationPartyDanceDrum.comps.3.expectedThingLabelTip>
+  <!-- EN: If the {0} is fun or unforgettable, participants may gain increased work speed for a while. -->
+  <CelebrationPartyDanceDrum.extraPredictedOutcomeDescriptions.0>إذا كان {0} ممتعاً أو لا يُنسى، فقد يحصل المشاركون على سرعة عمل متزايدة لفترة.</CelebrationPartyDanceDrum.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationPartyDanceDrum.outcomeChances.0.label>مروع</CelebrationPartyDanceDrum.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Awkward conversation, bad jokes, atrocious dancing, and dull music. -->
+  <CelebrationPartyDanceDrum.outcomeChances.0.description>كان {0} فظيعاً! محادثة محرجة، نكات سيئة، رقص بشع، وموسيقى مملة.</CelebrationPartyDanceDrum.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebrationPartyDanceDrum.outcomeChances.1.label>ممل</CelebrationPartyDanceDrum.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Bad dancing and so-so music made the whole thing feel like a waste of time. -->
+  <CelebrationPartyDanceDrum.outcomeChances.1.description>كان {0} مملاً. الرقص السيء والموسيقى المتوسطة جعلت الأمر برمته يبدو مضيعة للوقت.</CelebrationPartyDanceDrum.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.label>ممتع</CelebrationPartyDanceDrum.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone enjoyed the break from everyday life and got in some good dancing together. -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.description>كان {0} ممتعاً. استمتع الجميع بالاستراحة من الحياة اليومية ورقصوا معاً رقصاً جيداً.</CelebrationPartyDanceDrum.outcomeChances.2.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.potentialExtraOutcomeDesc>شعر الجميع بالانتعاش بعد تجربة الرقص الشبيهة بالنشوة. سيعمل المشاركون بسرعة أكبر لفترة.</CelebrationPartyDanceDrum.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.label>لا يُنسى</CelebrationPartyDanceDrum.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! The dancers forgot themselves in the music, and the experience brought everyone together. -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.description>كان {0} لا يُنسى! نسي الراقصون أنفسهم في الموسيقى، وجمعت التجربة الجميع معاً.</CelebrationPartyDanceDrum.outcomeChances.3.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.potentialExtraOutcomeDesc>شعر الجميع بالانتعاش بعد تجربة الرقص الشبيهة بالنشوة. سيعمل المشاركون بسرعة أكبر لفترة.</CelebrationPartyDanceDrum.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationPartyDanceTech.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</CelebrationPartyDanceTech.description>
+  <!-- EN: participant count -->
+  <CelebrationPartyDanceTech.comps.0.label>عدد المشاركين</CelebrationPartyDanceTech.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebrationPartyDanceTech.comps.1.label>فخامة الغرفة</CelebrationPartyDanceTech.comps.1.label>
+  <!-- EN: active speaker count -->
+  <CelebrationPartyDanceTech.comps.2.label>عدد مكبرات الصوت النشطة</CelebrationPartyDanceTech.comps.2.label>
+  <!-- EN: started at lightball -->
+  <CelebrationPartyDanceTech.comps.3.label>بدأ عند كرة الضوء</CelebrationPartyDanceTech.comps.3.label>
+  <!-- EN: a lightball -->
+  <CelebrationPartyDanceTech.comps.3.expectedThingLabelTip>كرة ضوء</CelebrationPartyDanceTech.comps.3.expectedThingLabelTip>
+  <!-- EN: If the {0} is fun or unforgettable, participants may gain increased work speed for a while. -->
+  <CelebrationPartyDanceTech.extraPredictedOutcomeDescriptions.0>إذا كان {0} ممتعاً أو لا يُنسى، فقد يحصل المشاركون على سرعة عمل متزايدة لفترة.</CelebrationPartyDanceTech.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationPartyDanceTech.outcomeChances.0.label>مروع</CelebrationPartyDanceTech.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Awkward conversation, bad jokes, atrocious dancing, and dull music. -->
+  <CelebrationPartyDanceTech.outcomeChances.0.description>كان {0} فظيعاً! محادثة محرجة، نكات سيئة، رقص بشع، وموسيقى مملة.</CelebrationPartyDanceTech.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebrationPartyDanceTech.outcomeChances.1.label>ممل</CelebrationPartyDanceTech.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Bad dancing and so-so music made the whole thing feel like a waste of time. -->
+  <CelebrationPartyDanceTech.outcomeChances.1.description>كان {0} مملاً. الرقص السيء والموسيقى المتوسطة جعلت الأمر برمته يبدو مضيعة للوقت.</CelebrationPartyDanceTech.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebrationPartyDanceTech.outcomeChances.2.label>ممتع</CelebrationPartyDanceTech.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone enjoyed the break from everyday life and got in some good dancing together. -->
+  <CelebrationPartyDanceTech.outcomeChances.2.description>كان {0} ممتعاً. استمتع الجميع بالاستراحة من الحياة اليومية ورقصوا معاً رقصاً جيداً.</CelebrationPartyDanceTech.outcomeChances.2.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceTech.outcomeChances.2.potentialExtraOutcomeDesc>شعر الجميع بالانتعاش بعد تجربة الرقص الشبيهة بالنشوة. سيعمل المشاركون بسرعة أكبر لفترة.</CelebrationPartyDanceTech.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationPartyDanceTech.outcomeChances.3.label>لا يُنسى</CelebrationPartyDanceTech.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! The dancers forgot themselves in the music, and the experience brought everyone together. -->
+  <CelebrationPartyDanceTech.outcomeChances.3.description>كان {0} لا يُنسى! نسي الراقصون أنفسهم في الموسيقى، وجمعت التجربة الجميع معاً.</CelebrationPartyDanceTech.outcomeChances.3.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceTech.outcomeChances.3.potentialExtraOutcomeDesc>شعر الجميع بالانتعاش بعد تجربة الرقص الشبيهة بالنشوة. سيعمل المشاركون بسرعة أكبر لفترة.</CelebrationPartyDanceTech.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationSkyLanterns.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</CelebrationSkyLanterns.description>
+  <!-- EN: participant count -->
+  <CelebrationSkyLanterns.comps.0.label>عدد المشاركين</CelebrationSkyLanterns.comps.0.label>
+  <!-- EN: Each participant will make a lantern out of 4 wood. -->
+  <CelebrationSkyLanterns.extraInfoLines.0>سيصنع كل مشارك فانوساً من 4 وحدات من الخشب.</CelebrationSkyLanterns.extraInfoLines.0>
+  <!-- EN: If the {0} is beautiful or unforgettable, the skylanterns might attract a group of friendly visitors. -->
+  <CelebrationSkyLanterns.extraPredictedOutcomeDescriptions.0>إذا كان {0} جميلاً أو لا يُنسى، فقد تجذب الفوانيس السماوية مجموعة من الزوار الودودين.</CelebrationSkyLanterns.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationSkyLanterns.outcomeChances.0.label>مروع</CelebrationSkyLanterns.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! People kept getting annoyed making the lanterns and they looked like garbage on the wind. -->
+  <CelebrationSkyLanterns.outcomeChances.0.description>كان {0} فظيعاً! ظل الناس ينزعجون أثناء صنع الفوانيس وبدت كالقمامة في مهب الريح.</CelebrationSkyLanterns.outcomeChances.0.description>
+  <!-- EN: Unimpressive -->
+  <CelebrationSkyLanterns.outcomeChances.1.label>غير مؤثر</CelebrationSkyLanterns.outcomeChances.1.label>
+  <!-- EN: The {0} was unimpressive. Lantern-making took too long and it all felt rather pointless. -->
+  <CelebrationSkyLanterns.outcomeChances.1.description>كان {0} غير مثير للإعجاب. استغرق صنع الفوانيس وقتاً طويلاً وشعر الجميع بأنه بلا جدوى.</CelebrationSkyLanterns.outcomeChances.1.description>
+  <!-- EN: Beautiful -->
+  <CelebrationSkyLanterns.outcomeChances.2.label>جميل</CelebrationSkyLanterns.outcomeChances.2.label>
+  <!-- EN: The {0} was beautiful. The drifting lanterns made everyone feel at peace. -->
+  <CelebrationSkyLanterns.outcomeChances.2.description>كان {0} جميلاً. جعلت الفوانيس المنجرفة الجميع يشعرون بالسلام.</CelebrationSkyLanterns.outcomeChances.2.description>
+  <!-- EN: The skylanterns lifted high and bright. Friendly visitors might see them and arrive with a gift. -->
+  <CelebrationSkyLanterns.outcomeChances.2.potentialExtraOutcomeDesc>ارتفعت الفوانيس السماوية عالياً ومشرقة. قد يراها زوار ودودون ويصلون بهدية.</CelebrationSkyLanterns.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationSkyLanterns.outcomeChances.3.label>لا يُنسى</CelebrationSkyLanterns.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Making the lanterns was a time of laughter, and everyone's spirits rose with them. -->
+  <CelebrationSkyLanterns.outcomeChances.3.description>كان {0} لا يُنسى! كان صنع الفوانيس وقتاً للضحك، وارتفعت معنويات الجميع معها.</CelebrationSkyLanterns.outcomeChances.3.description>
+  <!-- EN: The skylanterns lifted high and bright. Friendly visitors might see them and arrive with a gift. -->
+  <CelebrationSkyLanterns.outcomeChances.3.potentialExtraOutcomeDesc>ارتفعت الفوانيس السماوية عالياً ومشرقة. قد يراها زوار ودودون ويصلون بهدية.</CelebrationSkyLanterns.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: The connector will connect to the tree. -->
+  <ConnectToTree.description>سيتصل الموصل بالشجرة.</ConnectToTree.description>
+  <!-- EN: participant count -->
+  <ConnectToTree.comps.0.label>عدد المشاركين</ConnectToTree.comps.0.label>
+  <!-- EN: The connector will start with 25-45% connection strength, depending on ritual quality. -->
+  <ConnectToTree.extraPredictedOutcomeDescriptions.0>سيبدأ الموصل بقوة اتصال تتراوح بين 25-45%، اعتماداً على جودة الطقس.</ConnectToTree.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Every 2% increase in quality will grow a patch of Gauranlen moss around the tree, beautifying the area. -->
+  <ConnectToTree.extraPredictedOutcomeDescriptions.1>كل زيادة بنسبة 2% في الجودة ستنمو رقعة من طحلب غورانلين حول الشجرة، مما يجمل المنطقة.</ConnectToTree.extraPredictedOutcomeDescriptions.1>
+  
+  <!-- EN: If it goes well, target's ideoligion certainty will be reduced or they will convert. If it goes badly, they will gain certainty in their old beliefs. -->
+  <Conversion.description>إذا سارت الأمور على ما يرام، سيقل يقين الهدف في عقيدته أو سيتحول. إذا ساءت الأمور، سيزداد يقينه بمعتقداته القديمة.</Conversion.description>
+  <!-- EN: room impressiveness -->
+  <Conversion.comps.0.label>فخامة الغرفة</Conversion.comps.0.label>
+  <!-- EN: participant count -->
+  <Conversion.comps.1.label>عدد المشاركين</Conversion.comps.1.label>
+  <!-- EN: {PAWN_labelShort}'s social impact -->
+  <Conversion.comps.2.label>الأثر الاجتماعي لـ{PAWN_labelShort}</Conversion.comps.2.label>
+  <!-- EN: speaker's social impact -->
+  <Conversion.comps.2.labelAbstract>الأثر الاجتماعي للمتحدث</Conversion.comps.2.labelAbstract>
+  <!-- EN: {PAWN_labelShort}'s expectations -->
+  <Conversion.comps.3.label>توقعات {PAWN_labelShort}</Conversion.comps.3.label>
+  <!-- EN: convertee's expectations -->
+  <Conversion.comps.3.labelAbstract>توقعات الشخص المُحوَّل</Conversion.comps.3.labelAbstract>
+  <!-- EN: Terrible -->
+  <Conversion.outcomeChances.0.label>مروع</Conversion.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! From the first word, it was a fruitless back-and-forth argument. It dragged on for a cringe-inducingly long time. -->
+  <Conversion.outcomeChances.0.description>كان {0} فظيعاً! منذ الكلمة الأولى، كان جدالاً عقيماً ذهاباً وإياباً. استمر لوقت طويل مثير للإحراج.</Conversion.outcomeChances.0.description>
+  <!-- EN: Ineffective -->
+  <Conversion.outcomeChances.1.label>غير فعال</Conversion.outcomeChances.1.label>
+  <!-- EN: The {0} was ineffective. Most of the arguments were unclear, and the convertee countered those that made sense. -->
+  <Conversion.outcomeChances.1.description>كان {0} غير فعال. كانت معظم الحجج غير واضحة، وتصدى الشخص المُحوَّل لتلك التي كانت منطقية.</Conversion.outcomeChances.1.description>
+  <!-- EN: Effective -->
+  <Conversion.outcomeChances.2.label>فعال</Conversion.outcomeChances.2.label>
+  <!-- EN: The {0} was effective. The speech not only delivered solid arguments and visibly swayed the convertee's thoughts, but kept the crowd entertained as well. -->
+  <Conversion.outcomeChances.2.description>كان {0} فعالاً. لم يقدم الخطاب حججاً قوية وأثر بشكل واضح على أفكار الشخص المُحوَّل فحسب، بل أبقى الجمهور مستمتعاً أيضاً.</Conversion.outcomeChances.2.description>
+  <!-- EN: Masterful -->
+  <Conversion.outcomeChances.3.label>متقن</Conversion.outcomeChances.3.label>
+  <!-- EN: The {0} was masterful! Old beliefs seemed to dissolve effortlessly and inevitably, and our true knowledge was accepted. -->
+  <Conversion.outcomeChances.3.description>كان {0} متقناً! بدت المعتقدات القديمة وكأنها تذوب بلا عناء وبشكل حتمي، وقُبلت معرفتنا الحقيقية.</Conversion.outcomeChances.3.description>
+  
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding.description>سيُدمَّر هدف الطقس.</DestroyConsumableBuilding.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding.comps.0.label>عدد المشاركين</DestroyConsumableBuilding.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding.comps.1.label>فخامة الغرفة</DestroyConsumableBuilding.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding.outcomeChances.0.label>مروع</DestroyConsumableBuilding.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</DestroyConsumableBuilding.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding.outcomeChances.1.label>ممل</DestroyConsumableBuilding.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</DestroyConsumableBuilding.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding.outcomeChances.2.label>ممتع</DestroyConsumableBuilding.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</DestroyConsumableBuilding.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding.outcomeChances.3.label>لا يُنسى</DestroyConsumableBuilding.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</DestroyConsumableBuilding.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_Burnbong.description>سيُدمَّر هدف الطقس.</DestroyConsumableBuilding_Burnbong.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_Burnbong.comps.0.label>عدد المشاركين</DestroyConsumableBuilding_Burnbong.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_Burnbong.comps.1.label>فخامة الغرفة</DestroyConsumableBuilding_Burnbong.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.0.label>مروع</DestroyConsumableBuilding_Burnbong.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</DestroyConsumableBuilding_Burnbong.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.1.label>ممل</DestroyConsumableBuilding_Burnbong.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</DestroyConsumableBuilding_Burnbong.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.label>ممتع</DestroyConsumableBuilding_Burnbong.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</DestroyConsumableBuilding_Burnbong.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_Burnbong.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.label>لا يُنسى</DestroyConsumableBuilding_Burnbong.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</DestroyConsumableBuilding_Burnbong.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_Burnbong.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_CannibalPlatter.description>سيُدمَّر هدف الطقس.</DestroyConsumableBuilding_CannibalPlatter.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_CannibalPlatter.comps.0.label>عدد المشاركين</DestroyConsumableBuilding_CannibalPlatter.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_CannibalPlatter.comps.1.label>فخامة الغرفة</DestroyConsumableBuilding_CannibalPlatter.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.label>مروع</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.label>ممل</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.label>ممتع</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.label>لا يُنسى</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_ChristmasTree.description>سيُدمَّر هدف الطقس.</DestroyConsumableBuilding_ChristmasTree.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_ChristmasTree.comps.0.label>عدد المشاركين</DestroyConsumableBuilding_ChristmasTree.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_ChristmasTree.comps.1.label>فخامة الغرفة</DestroyConsumableBuilding_ChristmasTree.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.label>مروع</DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.label>ممل</DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.label>ممتع</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.label>لا يُنسى</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_Pyre.description>سيُدمَّر هدف الطقس.</DestroyConsumableBuilding_Pyre.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_Pyre.comps.0.label>عدد المشاركين</DestroyConsumableBuilding_Pyre.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_Pyre.comps.1.label>فخامة الغرفة</DestroyConsumableBuilding_Pyre.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.0.label>مروع</DestroyConsumableBuilding_Pyre.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.0.description>كان {0} فظيعاً! تحمل المشاركون ساعات من الثرثرة المملة بينما ينتظرون انتهاءه.</DestroyConsumableBuilding_Pyre.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.1.label>ممل</DestroyConsumableBuilding_Pyre.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.1.description>كان {0} مملاً. شعر الجميع بالحرج الشديد للانفتاح والضحك.</DestroyConsumableBuilding_Pyre.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.label>ممتع</DestroyConsumableBuilding_Pyre.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.description>كان {0} جيداً. قدر الجميع فرصة الاسترخاء والمرح معاً.</DestroyConsumableBuilding_Pyre.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_Pyre.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.label>لا يُنسى</DestroyConsumableBuilding_Pyre.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.description>كان {0} لا يُنسى! تعلم الجميع عن بعضهم البعض وشعروا كأنهم عائلة.</DestroyConsumableBuilding_Pyre.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</DestroyConsumableBuilding_Pyre.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Spectating slaves will be 100% suppressed. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <Execution.description>سيرتفع قمع العبيد المتفرجين إلى 100%. وبحسب جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</Execution.description>
+  <!-- EN: participant count -->
+  <Execution.comps.0.label>عدد المشاركين</Execution.comps.0.label>
+  <!-- EN: started at altar or ideogram -->
+  <Execution.comps.1.label>بدأ عند المذبح أو الإيديوغرام</Execution.comps.1.label>
+  <!-- EN: an altar or an ideogram -->
+  <Execution.comps.1.expectedThingLabelTip>مذبح أو إيديوغرام</Execution.comps.1.expectedThingLabelTip>
+  <!-- EN: Awkward -->
+  <Execution.outcomeChances.0.label>محرج</Execution.outcomeChances.0.label>
+  <!-- EN: The {0} was awkward. The speech dragged on and when it came time to strike, the executioner slipped and barely recovered. None of it felt justified. -->
+  <Execution.outcomeChances.0.description>كان {0} محرجاً. استمر الخطاب طويلاً وعندما حان وقت الضرب، انزلق منفذ الإعدام وبالكاد أنقذ الموقف. لم يشعر أحد بأن ذلك له ما يبرره.</Execution.outcomeChances.0.description>
+  <!-- EN: Satisfying -->
+  <Execution.outcomeChances.1.label>مرضٍ</Execution.outcomeChances.1.label>
+  <!-- EN: The {0} was satisfying. Everyone could feel that justice was being upheld. -->
+  <Execution.outcomeChances.1.description>كان {0} مرضياً. شعر الجميع بأن العدالة تُنفذ.</Execution.outcomeChances.1.description>
+  <!-- EN: Spectacular -->
+  <Execution.outcomeChances.2.label>مذهل</Execution.outcomeChances.2.label>
+  <!-- EN: The {0} was spectacular! One smooth strike was all it took, and everyone felt a rush of justice and power. -->
+  <Execution.outcomeChances.2.description>كان {0} مذهلاً! ضربة واحدة سلسة كانت كل ما احتاجه الأمر، وشعر الجميع بتدفق العدالة والقوة.</Execution.outcomeChances.2.description>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <GladiatorDuel.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</GladiatorDuel.description>
+  <!-- EN: participant count -->
+  <GladiatorDuel.comps.0.label>عدد المشاركين</GladiatorDuel.comps.0.label>
+  <!-- EN: leader present -->
+  <GladiatorDuel.comps.1.label>وجود القائد</GladiatorDuel.comps.1.label>
+  <!-- EN: duelist dies -->
+  <GladiatorDuel.comps.2.label>موت المتبارز</GladiatorDuel.comps.2.label>
+  <!-- EN: weapon used -->
+  <GladiatorDuel.comps.3.label>السلاح المستخدم</GladiatorDuel.comps.3.label>
+  <!-- EN: Duelists and viewers will gain melee combat experience. -->
+  <GladiatorDuel.extraPredictedOutcomeDescriptions.0>سيكتسب المتبارزون والمشاهدون خبرة في قتال الاشتباك.</GladiatorDuel.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Spectators will gain a mood boost and fill their recreation bars. -->
+  <GladiatorDuel.extraPredictedOutcomeDescriptions.1>سيحصل المتفرجون على دفعة مزاجية ويملؤون مستويات الترفيه.</GladiatorDuel.extraPredictedOutcomeDescriptions.1>
+  <!-- EN: Terrible -->
+  <GladiatorDuel.outcomeChances.0.label>مروع</GladiatorDuel.outcomeChances.0.label>
+  <!-- EN: The duel was terrible! The fighters bumbled around, ineptly avoiding each other in a extended display of cowardice and weakness. Watching it just made people sad. -->
+  <GladiatorDuel.outcomeChances.0.description>كانت المبارزة فظيعة! تخبط المقاتلون في الأرجاء، متجنبين بعضهم البعض بشكل أخرق في عرض ممتد للجبن والضعف. مجرد مشاهدتها أحزن الناس.</GladiatorDuel.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <GladiatorDuel.outcomeChances.1.label>ممل</GladiatorDuel.outcomeChances.1.label>
+  <!-- EN: The duel was boring. The fighters wouldn't commit, so there were no exciting moments. -->
+  <GladiatorDuel.outcomeChances.1.description>كانت المبارزة مملة. لم يلتزم المقاتلون، لذا لم تكن هناك لحظات مثيرة.</GladiatorDuel.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <GladiatorDuel.outcomeChances.2.label>جيد</GladiatorDuel.outcomeChances.2.label>
+  <!-- EN: The duel was good. The fighters went for blood and showed real heart. -->
+  <GladiatorDuel.outcomeChances.2.description>كانت المبارزة جيدة. سعى المقاتلون للدماء وأظهروا شجاعة حقيقية.</GladiatorDuel.outcomeChances.2.description>
+  <!-- EN: Unforgettable -->
+  <GladiatorDuel.outcomeChances.3.label>لا تُنسى</GladiatorDuel.outcomeChances.3.label>
+  <!-- EN: The duel was unforgettable! Both fighters gave all they had, and the death showed their dedication. -->
+  <GladiatorDuel.outcomeChances.3.description>كانت المبارزة لا تُنسى! قدم كلا المقاتلين كل ما لديهما، وأظهر الموت تفانيهما.</GladiatorDuel.outcomeChances.3.description>
+  
+  <!-- EN: A new role will be assigned to a colonist. -->
+  <RoleChange.description>سيُعيَّن دور جديد لأحد المستعمرين.</RoleChange.description>
+  <!-- EN: required spectator count -->
+  <RoleChange.comps.0.label>عدد المتفرجين المطلوب</RoleChange.comps.0.label>
+  <!-- EN: The required number of spectators must attend for the role change to apply. -->
+  <RoleChange.extraPredictedOutcomeDescriptions.0>يجب أن يحضر العدد المطلوب من المتفرجين لتفعيل تغيير الدور.</RoleChange.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Failed -->
+  <RoleChange.outcomeChances.0.label>فشل</RoleChange.outcomeChances.0.label>
+  <!-- EN: The role change was not attended by enough {IDEO_memberNamePlural}. -->
+  <RoleChange.outcomeChances.0.description>لم يحضر تغيير الدور عدد كافٍ من {IDEO_memberNamePlural}.</RoleChange.outcomeChances.0.description>
+  <!-- EN: Successful -->
+  <RoleChange.outcomeChances.1.label>ناجح</RoleChange.outcomeChances.1.label>
+  <!-- EN: The role change ritual was completed. -->
+  <RoleChange.outcomeChances.1.description>اكتمل طقس تغيير الدور.</RoleChange.outcomeChances.1.description>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <Sacrifice.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</Sacrifice.description>
+  <!-- EN: moral guide present -->
+  <Sacrifice.comps.2.label>وجود المرشد الأخلاقي</Sacrifice.comps.2.label>
+  <!-- EN: participant count -->
+  <Sacrifice.comps.3.label>عدد المشاركين</Sacrifice.comps.3.label>
+  <!-- EN: started at altar -->
+  <Sacrifice.comps.4.label>بدأ عند المذبح</Sacrifice.comps.4.label>
+  <!-- EN: an altar -->
+  <Sacrifice.comps.4.expectedThingLabelTip>مذبح</Sacrifice.comps.4.expectedThingLabelTip>
+  <!-- EN: If the {0} is satisfying, one of the participants might gain an inspiration. -->
+  <Sacrifice.extraPredictedOutcomeDescriptions.0>إذا كان {0} مرضياً، قد يحصل أحد المشاركين على إلهام.</Sacrifice.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <Sacrifice.outcomeChances.0.label>مروع</Sacrifice.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the killing technique was botched. The victim took far too long to die - everyone was waiting for it to end. -->
+  <Sacrifice.outcomeChances.0.description>كان {0} فظيعاً! كان الخطاب متلعثماً وغير مترابط، وأُفسدت تقنية القتل. استغرقت الضحية وقتاً طويلاً جداً لتموت - كان الجميع ينتظرون انتهاءه.</Sacrifice.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <Sacrifice.outcomeChances.1.label>ممل</Sacrifice.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the killing technique was noticeably flawed. It just didn't feel dignified. -->
+  <Sacrifice.outcomeChances.1.description>كان {0} مملاً. كان الخطاب متكرراً وكانت تقنية القتل معيبة بشكل ملحوظ. لم يبدُ الأمر وقوراً على الإطلاق.</Sacrifice.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <Sacrifice.outcomeChances.2.label>مرضٍ</Sacrifice.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the killing technique was precise and dignified. -->
+  <Sacrifice.outcomeChances.2.description>كان {0} مرضياً. شعر الجميع بأن للخطاب معنى، وكانت تقنية القتل دقيقة ووقورة.</Sacrifice.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gets an inspiration. -->
+  <Sacrifice.outcomeChances.2.potentialExtraOutcomeDesc>هناك فرصة 5% أن يحصل مشارك عشوائي على إلهام.</Sacrifice.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Spectacular -->
+  <Sacrifice.outcomeChances.3.label>مذهل</Sacrifice.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy just as the blade came down perfectly, and the spurting blood was like cleansing waters for the spirit. -->
+  <Sacrifice.outcomeChances.3.description>كان {0} مذهلاً! أوصل الخطاب الجميع إلى حافة الهياج تماماً كما انقض النصل بشكل مثالي، وكان الدم المتدفق كأنه مياه تطهير للروح.</Sacrifice.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance that a random participant gets an inspiration. -->
+  <Sacrifice.outcomeChances.3.potentialExtraOutcomeDesc>هناك فرصة 10% أن يحصل مشارك عشوائي على إلهام.</Sacrifice.outcomeChances.3.potentialExtraOutcomeDesc>
+  
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <ScarificationCeremony.description>اعتماداً على جودة الطقس، سيحصل المشاركون على مزاج يتراوح بين {MINMOOD} و{MAXMOOD} لمدة {MOODDAYS} من الأيام.</ScarificationCeremony.description>
+  <!-- EN: moral guide present -->
+  <ScarificationCeremony.comps.2.label>وجود المرشد الأخلاقي</ScarificationCeremony.comps.2.label>
+  <!-- EN: participant count -->
+  <ScarificationCeremony.comps.3.label>عدد المشاركين</ScarificationCeremony.comps.3.label>
+  <!-- EN: started at altar -->
+  <ScarificationCeremony.comps.4.label>بدأ عند المذبح</ScarificationCeremony.comps.4.label>
+  <!-- EN: an altar -->
+  <ScarificationCeremony.comps.4.expectedThingLabelTip>مذبح</ScarificationCeremony.comps.4.expectedThingLabelTip>
+  <!-- EN: Terrible -->
+  <ScarificationCeremony.outcomeChances.0.label>مروع</ScarificationCeremony.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the scarification technique was botched. Everyone was waiting for it to end. -->
+  <ScarificationCeremony.outcomeChances.0.description>كان {0} فظيعاً! كان الخطاب متلعثماً وغير مترابط، وأُفسدت تقنية الخدش الشعائري. كان الجميع ينتظرون انتهاءه.</ScarificationCeremony.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <ScarificationCeremony.outcomeChances.1.label>ممل</ScarificationCeremony.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the scarification technique was noticeably flawed. It just didn't feel dignified. -->
+  <ScarificationCeremony.outcomeChances.1.description>كان {0} مملاً. كان الخطاب متكرراً وكانت تقنية الخدش الشعائري معيبة بشكل ملحوظ. لم يبدُ الأمر وقوراً على الإطلاق.</ScarificationCeremony.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <ScarificationCeremony.outcomeChances.2.label>مرضٍ</ScarificationCeremony.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the scarification technique was precise and dignified. -->
+  <ScarificationCeremony.outcomeChances.2.description>كان {0} مرضياً. شعر الجميع بأن للخطاب معنى، وكانت تقنية الخدش الشعائري دقيقة ووقورة.</ScarificationCeremony.outcomeChances.2.description>
+  <!-- EN: Spectacular -->
+  <ScarificationCeremony.outcomeChances.3.label>مذهل</ScarificationCeremony.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy as the bladeholder artfully rended living flesh. -->
+  <ScarificationCeremony.outcomeChances.3.description>كان {0} مذهلاً! أوصل الخطاب الجميع إلى حافة الهياج بينما مزق ممسك النصل اللحم الحي بشكل فني.</ScarificationCeremony.outcomeChances.3.description>
+  
+  <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
+  <Trial.description>جودة المحاكمة تحدد فرصة إدانة المدعى عليه.</Trial.description>
+  <!-- EN: participant count -->
+  <Trial.comps.0.label>عدد المشاركين</Trial.comps.0.label>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <Trial.comps.1.label>قدرة {PAWN_labelShort} على التفاوض</Trial.comps.1.label>
+  <!-- EN: Leader's negotiation ability -->
+  <Trial.comps.1.labelAbstract>قدرة القائد على التفاوض</Trial.comps.1.labelAbstract>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <Trial.comps.2.label>قدرة {PAWN_labelShort} على التفاوض</Trial.comps.2.label>
+  <!-- EN: Defendant's negotiation ability -->
+  <Trial.comps.2.labelAbstract>قدرة المدعى عليه على التفاوض</Trial.comps.2.labelAbstract>
+  <!-- EN: exonerated -->
+  <Trial.outcomeChances.0.label>تبرئة</Trial.outcomeChances.0.label>
+  <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
+  <Trial.outcomeChances.0.description>فشلت حجج {PROSECUTOR_gender ? المدعي العام : المدعية العامة} {PROSECUTOR_labelShort} في إقناع أحد. {PAWN_gender ? بُرِّئ : بُرِّئت} {PAWN_labelShort}.</Trial.outcomeChances.0.description>
+  <!-- EN: convicted -->
+  <Trial.outcomeChances.1.label>إدانة</Trial.outcomeChances.1.label>
+  <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
+  <Trial.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. {PAWN_gender ? أُدين : أُدينت} {PAWN_labelShort} ويمكن الآن معاقبتـ{PAWN_objective}. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</Trial.outcomeChances.1.description>
+  
+  <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
+  <TrialMentalState.description>جودة المحاكمة تحدد فرصة إدانة المدعى عليه.</TrialMentalState.description>
+  <!-- EN: participant count -->
+  <TrialMentalState.comps.0.label>عدد المشاركين</TrialMentalState.comps.0.label>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <TrialMentalState.comps.1.label>قدرة {PAWN_labelShort} على التفاوض</TrialMentalState.comps.1.label>
+  <!-- EN: Leader's negotiation ability -->
+  <TrialMentalState.comps.1.labelAbstract>قدرة القائد على التفاوض</TrialMentalState.comps.1.labelAbstract>
+  <!-- EN: exonerated -->
+  <TrialMentalState.outcomeChances.0.label>تبرئة</TrialMentalState.outcomeChances.0.label>
+  <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
+  <TrialMentalState.outcomeChances.0.description>فشلت حجج {PROSECUTOR_gender ? المدعي العام : المدعية العامة} {PROSECUTOR_labelShort} في إقناع أحد. {PAWN_gender ? بُرِّئ : بُرِّئت} {PAWN_labelShort}.</TrialMentalState.outcomeChances.0.description>
+  <!-- EN: convicted -->
+  <TrialMentalState.outcomeChances.1.label>إدانة</TrialMentalState.outcomeChances.1.label>
+  <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
+  <TrialMentalState.outcomeChances.1.description>أقنع الادعاء الجميع بذنب {PAWN_labelShort}. {PAWN_gender ? أُدين : أُدينت} {PAWN_labelShort} ويمكن الآن معاقبتـ{PAWN_objective}. يمكنك إعدام أو نفيـ{PAWN_objective} ولن يمانع أحد.</TrialMentalState.outcomeChances.1.description>
+  
+</LanguageData>

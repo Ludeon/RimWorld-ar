@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: warg -->
+  <Warg.label>وارغ</Warg.label>
+  <Warg.labelMale>وارغ</Warg.labelMale>
+  <Warg.labelMalePlural>وارغات</Warg.labelMalePlural>
+  <Warg.labelPlural>وارغات</Warg.labelPlural>
+  <!-- EN: warg puppy -->
+  <Warg.lifeStages.warg_puppy.label>جرو الوارغ</Warg.lifeStages.warg_puppy.label>
+  <Warg.lifeStages.warg_puppy.labelMale>جرو الوارغ</Warg.lifeStages.warg_puppy.labelMale>
+  <Warg.lifeStages.warg_puppy.labelMalePlural>جراء الوارغ</Warg.lifeStages.warg_puppy.labelMalePlural>
+  <!-- EN: warg puppies -->
+  <Warg.lifeStages.warg_puppy.labelPlural>جراء الوارغ</Warg.lifeStages.warg_puppy.labelPlural>
+  <Warg.lifeStages.1.label>وارغ يافع</Warg.lifeStages.1.label>
+  <Warg.lifeStages.1.labelMale>وارغ يافع</Warg.lifeStages.1.labelMale>
+  <Warg.lifeStages.1.labelMalePlural>وارغات يافعة</Warg.lifeStages.1.labelMalePlural>
+  <Warg.lifeStages.1.labelPlural>وارغات يافعة</Warg.lifeStages.1.labelPlural>
+  <Warg.lifeStages.2.label>وارغ</Warg.lifeStages.2.label>
+  <Warg.lifeStages.2.labelMale>وارغ</Warg.lifeStages.2.labelMale>
+  <Warg.lifeStages.2.labelMalePlural>وارغات</Warg.lifeStages.2.labelMalePlural>
+  <Warg.lifeStages.2.labelPlural>وارغات</Warg.lifeStages.2.labelPlural>
+  
+</LanguageData>

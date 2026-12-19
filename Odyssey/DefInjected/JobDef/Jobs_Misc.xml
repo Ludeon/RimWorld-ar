@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: deactivated. -->
+  <Deactivated.reportString>معطَّل.</Deactivated.reportString>
+  
+  <!-- EN: fishing. -->
+  <Fish.reportString>صيد السمك.</Fish.reportString>
+  
+  <!-- EN: fishing. -->
+  <FishAnimal.reportString>صيد السمك.</FishAnimal.reportString>
+  
+  <!-- EN: foraging for food. -->
+  <Forage.reportString>يبحث عن الطعام.</Forage.reportString>
+  
+  <!-- EN: seeking oxygen. -->
+  <GotoOxygenatedArea.reportString>يبحث عن الأكسجين.</GotoOxygenatedArea.reportString>
+  
+  <!-- EN: patrolling. -->
+  <GotoPatrolDest.reportString>يؤدي دورية.</GotoPatrolDest.reportString>
+  
+  <!-- EN: going to ship. -->
+  <GotoShip.reportString>متجه إلى السفينة.</GotoShip.reportString>
+  
+  <!-- EN: inspecting TargetA. -->
+  <InspectGravEngine.reportString>يفحص TargetA.</InspectGravEngine.reportString>
+  
+  <!-- EN: leaving ship. -->
+  <LeaveShip.reportString>يغادر السفينة.</LeaveShip.reportString>
+  
+  <!-- EN: operating TargetA. -->
+  <PilotConsole.reportString>يشغّل TargetA.</PilotConsole.reportString>
+  
+  <!-- EN: putting TargetA on TargetB. -->
+  <PutApparelOnOutfitStand.reportString>يضع TargetA على TargetB.</PutApparelOnOutfitStand.reportString>
+  
+  <!-- EN: sealing TargetA. -->
+  <Seal.reportString>يغلق TargetA بإحكام.</Seal.reportString>
+  
+  <!-- EN: swapping outfit with TargetA. -->
+  <UseOutfitStand.reportString>يتبادل الملابس مع TargetA.</UseOutfitStand.reportString>
+  
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: gravship launch -->
+  <GravshipLaunch.label>إطلاق سفينة الجاذبية</GravshipLaunch.label>
+  <!-- EN: Travel to a remote destination using your gravship. Unless you build a grav anchor, your current map and anything not on gravship substructure will be permanently lost. You won't be able to return. -->
+  <GravshipLaunch.description>السفر إلى وجهة بعيدة بسفينة الجاذبية. ما لم تبنِ مرساة جاذبية، ستفقد خريطتك الحالية وكل ما ليس على البنية التحتية لسفينة الجاذبية إلى الأبد، ولن تتمكن من العودة.</GravshipLaunch.description>
+  
+</LanguageData>

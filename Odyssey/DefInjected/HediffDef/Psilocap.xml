@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: psilocap hallucinations -->
+  <PsilocapHigh.label>هلوسات السايلوكاب</PsilocapHigh.label>
+  <!-- EN: Chemicals from psilocap spores, possibly inhaled from the air, are causing this person to experience subtle hallucinations that distort their perception of reality. -->
+  <PsilocapHigh.description>مواد كيميائية من أبواغ السايلوكاب، ربما استُنشقت من الهواء، تسبب لهذا الشخص هلوسات خفيفة تشوّه إدراكه للواقع.</PsilocapHigh.description>
+  <!-- EN: minor -->
+  <PsilocapHigh.stages.minor.label>طفيف</PsilocapHigh.stages.minor.label>
+  <!-- EN: moderate -->
+  <PsilocapHigh.stages.moderate.label>متوسط</PsilocapHigh.stages.moderate.label>
+  <!-- EN: extreme -->
+  <PsilocapHigh.stages.extreme.label>شديد</PsilocapHigh.stages.extreme.label>
+  
+  <!-- EN: psilocap tolerance -->
+  <PsilocapTolerance.label>تحمل السايلوكاب</PsilocapTolerance.label>
+  <!-- EN: An acquired tolerance to psilocap. The more severe this tolerance is, the more psilocap it takes to get the same effect. -->
+  <PsilocapTolerance.description>تحمل مكتسب للسايلوكاب. كلما اشتد هذا التحمل، تطلب الأمر كمية أكبر من السايلوكاب للحصول على التأثير نفسه.</PsilocapTolerance.description>
+  <!-- EN: small -->
+  <PsilocapTolerance.stages.small.label>صغير</PsilocapTolerance.stages.small.label>
+  <!-- EN: large -->
+  <PsilocapTolerance.stages.large.label>كبير</PsilocapTolerance.stages.large.label>
+  <!-- EN: massive -->
+  <PsilocapTolerance.stages.massive.label>هائل</PsilocapTolerance.stages.massive.label>
+  
+</LanguageData>

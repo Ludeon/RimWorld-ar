@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: age -->
+  <Age.label>العمر</Age.label>
+  
+  <!-- EN: allowed area -->
+  <AllowedArea.label>المنطقة المسموح بها</AllowedArea.label>
+  
+  <!-- EN: allowed area -->
+  <AllowedAreaWide.label>المنطقة المسموح بها</AllowedAreaWide.label>
+  
+  <!-- EN: carry -->
+  <Carry.label>الحمل</Carry.label>
+  
+  <!-- EN: drug policy -->
+  <DrugPolicy.label>سياسة العقاقير</DrugPolicy.label>
+  
+  <!-- EN: food policy -->
+  <FoodRestriction.label>سياسة الطعام</FoodRestriction.label>
+  
+  <!-- EN: Hostility response -->
+  <HostilityResponse.headerTip>استجابة العداء</HostilityResponse.headerTip>
+  
+  <!-- EN: name -->
+  <Label.label>الاسم</Label.label>
+  <!-- EN: Name -->
+  <Label.headerTip>الاسم</Label.headerTip>
+  
+  <!-- EN: name -->
+  <LabelShortWithIcon.label>الاسم</LabelShortWithIcon.label>
+  <!-- EN: Name -->
+  <LabelShortWithIcon.headerTip>الاسم</LabelShortWithIcon.headerTip>
+  
+  <!-- EN: name -->
+  <LabelWithIcon.label>الاسم</LabelWithIcon.label>
+  <!-- EN: Name -->
+  <LabelWithIcon.headerTip>الاسم</LabelWithIcon.headerTip>
+  
+  <!-- EN: master -->
+  <Master.label>السيد</Master.label>
+  
+  <!-- EN: Medical care -->
+  <MedicalCare.headerTip>الرعاية الطبية</MedicalCare.headerTip>
+  
+  <!-- EN: apparel policy -->
+  <Outfit.label>سياسة الملابس</Outfit.label>
+  
+  <!-- EN: reading policy -->
+  <Reading.label>سياسة القراءة</Reading.label>
+  
+</LanguageData>

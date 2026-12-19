@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- Much of this is copy-pasted from /Ideology/Core/ThoughtDef/Thoughts_Memory_Death.xml -->
+
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: justified execution of colonist -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.justified_execution_of_colonist.label>إعدام مبرر لمستعمر</ExecutedColonist_Know_Abhorrent_Mood.stages.justified_execution_of_colonist.label>
+  <!-- EN: A guilty colonist was executed. It was justified, but still sad. -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.justified_execution_of_colonist.description>أُعدم مستعمر مذنب. كان ذلك مبرراً، لكنه ما زال محزناً.</ExecutedColonist_Know_Abhorrent_Mood.stages.justified_execution_of_colonist.description>
+  <!-- EN: colonist euthanized -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_euthanized.label>قتل مستعمر قتلاً رحيماً</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_euthanized.label>
+  <!-- EN: A colonist was euthanized. It was humane, but still sad. -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_euthanized.description>قُتل مستعمر قتلاً رحيماً. كان ذلك إنسانياً، لكنه ما زال محزناً.</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_euthanized.description>
+  <!-- EN: colonist executed -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_executed.label>إعدام مستعمر</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_executed.label>
+  <!-- EN: A colonist was killed in cold blood. It seemed a bit evil. -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_executed.description>قُتل مستعمر بدم بارد. بدا الأمر شريراً نوعاً ما.</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_executed.description>
+  <!-- EN: colonist organ-harvested -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_organharvested.label>حصاد أعضاء مستعمر</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_organharvested.label>
+  <!-- EN: A colonist died because someone took body parts from them. It's horrible. -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_organharvested.description>مات مستعمر لأن أحداً أخذ أجزاء من جسمه. إنه مريع.</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_organharvested.description>
+  <!-- EN: colonist ripscanned -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_ripscanned.label>مسح دماغ مستعمر</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_ripscanned.label>
+  <!-- EN: A colonist died in our ripscanner, their brain burned to ash to feed the machine. It's horrifying. -->
+  <ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_ripscanned.description>مات مستعمر في الماسح الممزق لدينا، احترق دماغه إلى رماد لإطعام الآلة. إنه مرعب.</ExecutedColonist_Know_Abhorrent_Mood.stages.colonist_ripscanned.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: justified execution -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.justified_execution.label>إعدام مبرر</ExecutedGuest_Know_Abhorrent_Mood.stages.justified_execution.label>
+  <!-- EN: A guilty prisoner or guest was executed. It was justified, but still sad. -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.justified_execution.description>أُعدم سجين أو ضيف مذنب. كان ذلك مبرراً، لكنه ما زال محزناً.</ExecutedGuest_Know_Abhorrent_Mood.stages.justified_execution.description>
+  <!-- EN: someone was euthanized -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_euthanized.label>قتل شخص ما قتلاً رحيماً</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_euthanized.label>
+  <!-- EN: A prisoner or guest was euthanized. It was humane, but still sad. -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_euthanized.description>قُتل سجين أو ضيف قتلاً رحيماً. كان ذلك إنسانياً، لكنه ما زال محزناً.</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_euthanized.description>
+  <!-- EN: someone was executed -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_executed.label>إعدام شخص ما</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_executed.label>
+  <!-- EN: A prisoner or guest was killed in cold blood. It seemed a bit evil. -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_executed.description>قُتل سجين أو ضيف بدم بارد. بدا الأمر شريراً نوعاً ما.</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_executed.description>
+  <!-- EN: someone was organ-murdered -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_organmurdered.label>قتل شخص ما لأخذ أعضائه</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_organmurdered.label>
+  <!-- EN: A prisoner or guest died because the colony took body parts from them. It's horrible. -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_organmurdered.description>مات سجين أو ضيف لأن المستعمرة أخذت أجزاء من جسمه. إنه مريع.</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_organmurdered.description>
+  <!-- EN: someone was ripscanned -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_ripscanned.label>مسح دماغ شخص ما</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_ripscanned.label>
+  <!-- EN: A prisoner died in our ripscanner, their brain burned to ash to feed the machine. It's horrifying. -->
+  <ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_ripscanned.description>مات سجين في الماسح الممزق لدينا، احترق دماغه إلى رماد لإطعام الآلة. إنه مرعب.</ExecutedGuest_Know_Abhorrent_Mood.stages.someone_was_ripscanned.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: executed prisoner -->
+  <ExecutedPrisoner_Horrible.stages.executed_prisoner.label>إعدام سجين</ExecutedPrisoner_Horrible.stages.executed_prisoner.label>
+  <!-- EN: I had to execute a prisoner. It's a horrible offense against my beliefs. -->
+  <ExecutedPrisoner_Horrible.stages.executed_prisoner.description>اضطررت إلى إعدام سجين. إنها إساءة مريعة لمعتقداتي.</ExecutedPrisoner_Horrible.stages.executed_prisoner.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: executed prisoner -->
+  <ExecutedPrisoner_Know_Abhorrent.stages.executed_prisoner.label>إعدام سجين</ExecutedPrisoner_Know_Abhorrent.stages.executed_prisoner.label>
+  <!-- EN: executed prisoner (social) -->
+  <ExecutedPrisoner_Know_Abhorrent.stages.executed_prisoner.labelSocial>إعدام سجين</ExecutedPrisoner_Know_Abhorrent.stages.executed_prisoner.labelSocial>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: executed prisoner -->
+  <ExecutedPrisoner_Know_Horrible.stages.executed_prisoner.label>إعدام سجين</ExecutedPrisoner_Know_Horrible.stages.executed_prisoner.label>
+  <!-- EN: executed prisoner (social) -->
+  <ExecutedPrisoner_Know_Horrible.stages.executed_prisoner.labelSocial>إعدام سجين</ExecutedPrisoner_Know_Horrible.stages.executed_prisoner.labelSocial>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: executed prisoner -->
+  <ExecutedPrisoner_Know_Respected.stages.executed_prisoner.label>إعدام سجين</ExecutedPrisoner_Know_Respected.stages.executed_prisoner.label>
+  <!-- EN: executed prisoner (social) -->
+  <ExecutedPrisoner_Know_Respected.stages.executed_prisoner.labelSocial>إعدام سجين</ExecutedPrisoner_Know_Respected.stages.executed_prisoner.labelSocial>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: executed prisoner -->
+  <ExecutedPrisoner_Respected.stages.executed_prisoner.label>إعدام سجين</ExecutedPrisoner_Respected.stages.executed_prisoner.label>
+  <!-- EN: I executed a prisoner. Victory has consequences. -->
+  <ExecutedPrisoner_Respected.stages.executed_prisoner.description>أعدمت سجيناً. النصر له عواقب.</ExecutedPrisoner_Respected.stages.executed_prisoner.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: executed guilty prisoner -->
+  <ExecutedPrisonerGuilty_Know_Respected.stages.executed_guilty_prisoner.label>إعدام سجين مذنب</ExecutedPrisonerGuilty_Know_Respected.stages.executed_guilty_prisoner.label>
+  <!-- EN: executed guilty prisoner (social) -->
+  <ExecutedPrisonerGuilty_Know_Respected.stages.executed_guilty_prisoner.labelSocial>إعدام سجين مذنب</ExecutedPrisonerGuilty_Know_Respected.stages.executed_guilty_prisoner.labelSocial>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: guilty prisoner executed -->
+  <ExecutedPrisonerGuilty_Know_Respected_Mood.stages.guilty_prisoner_executed.label>إعدام سجين مذنب</ExecutedPrisonerGuilty_Know_Respected_Mood.stages.guilty_prisoner_executed.label>
+  <!-- EN: We executed a guilty prisoner. Justice has been served! -->
+  <ExecutedPrisonerGuilty_Know_Respected_Mood.stages.guilty_prisoner_executed.description>أعدمنا سجيناً مذنباً. لقد تحققت العدالة!</ExecutedPrisonerGuilty_Know_Respected_Mood.stages.guilty_prisoner_executed.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: executed guilty prisoner -->
+  <ExecutedPrisonerGuilty_Respected.stages.executed_guilty_prisoner.label>إعدام سجين مذنب</ExecutedPrisonerGuilty_Respected.stages.executed_guilty_prisoner.label>
+  <!-- EN: I executed a guilty prisoner. Justice has been served! -->
+  <ExecutedPrisonerGuilty_Respected.stages.executed_guilty_prisoner.description>أعدمت سجيناً مذنباً. لقد تحققت العدالة!</ExecutedPrisonerGuilty_Respected.stages.executed_guilty_prisoner.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: executed innocent prisoner -->
+  <ExecutedPrisonerInnocent_Horrible.stages.executed_innocent_prisoner.label>إعدام سجين بريء</ExecutedPrisonerInnocent_Horrible.stages.executed_innocent_prisoner.label>
+  <!-- EN: I had to execute an innocent prisoner. It's a horrible offense against my beliefs. -->
+  <ExecutedPrisonerInnocent_Horrible.stages.executed_innocent_prisoner.description>اضطررت إلى إعدام سجين بريء. إنها إساءة مريعة لمعتقداتي.</ExecutedPrisonerInnocent_Horrible.stages.executed_innocent_prisoner.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: executed innocent prisoner -->
+  <ExecutedPrisonerInnocent_Know_Horrible.stages.executed_innocent_prisoner.label>إعدام سجين بريء</ExecutedPrisonerInnocent_Know_Horrible.stages.executed_innocent_prisoner.label>
+  <!-- EN: executed innocent prisoner (social) -->
+  <ExecutedPrisonerInnocent_Know_Horrible.stages.executed_innocent_prisoner.labelSocial>إعدام سجين بريء</ExecutedPrisonerInnocent_Know_Horrible.stages.executed_innocent_prisoner.labelSocial>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: execution -->
+  <Execution_Know_Respected_Mood.stages.execution.label>إعدام</Execution_Know_Respected_Mood.stages.execution.label>
+  <!-- EN: We executed a prisoner or guest. Our dominance is clear! -->
+  <Execution_Know_Respected_Mood.stages.execution.description>أعدمنا سجيناً أو ضيفاً. هيمنتنا واضحة!</Execution_Know_Respected_Mood.stages.execution.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: responsible for the death of a prisoner -->
+  <GuiltyPrisonerDied_Know_Respected.stages.responsible_for_the_death_of_a_prisoner.label>مسؤول عن موت سجين</GuiltyPrisonerDied_Know_Respected.stages.responsible_for_the_death_of_a_prisoner.label>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: guilty prisoner died (responsible) -->
+  <GuiltyPrisonerDied_Respected.stages.guilty_prisoner_died_responsible.label>مات سجين مذنب ({PAWN_gender ? مسؤول : مسؤولة})</GuiltyPrisonerDied_Respected.stages.guilty_prisoner_died_responsible.label>
+  <!-- EN: I caused the death of a guilty prisoner. Let justice be served. -->
+  <GuiltyPrisonerDied_Respected.stages.guilty_prisoner_died_responsible.description>تسببت في موت سجين مذنب. فلتأخذ العدالة مجراها.</GuiltyPrisonerDied_Respected.stages.guilty_prisoner_died_responsible.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: innocent prisoner died (responsible) -->
+  <InnocentPrisonerDied_Abhorrent.stages.innocent_prisoner_died_responsible.label>مات سجين بريء ({PAWN_gender ? مسؤول : مسؤولة})</InnocentPrisonerDied_Abhorrent.stages.innocent_prisoner_died_responsible.label>
+  <!-- EN: I was responsible for the death of a prisoner. I must be truly evil. -->
+  <InnocentPrisonerDied_Abhorrent.stages.innocent_prisoner_died_responsible.description>كنت {PAWN_gender ? مسؤولاً : مسؤولةً} عن موت سجين. لا بد أنني شرير حقاً.</InnocentPrisonerDied_Abhorrent.stages.innocent_prisoner_died_responsible.description>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: innocent prisoner died (responsible) -->
+  <InnocentPrisonerDied_Horrible.stages.innocent_prisoner_died_responsible.label>مات سجين بريء ({PAWN_gender ? مسؤول : مسؤولة})</InnocentPrisonerDied_Horrible.stages.innocent_prisoner_died_responsible.label>
+  <!-- EN: I was responsible for the death of a prisoner. Am I not a terrible person? -->
+  <InnocentPrisonerDied_Horrible.stages.innocent_prisoner_died_responsible.description>كنت {PAWN_gender ? مسؤولاً : مسؤولةً} عن موت سجين. ألست شخصاً فظيعاً؟</InnocentPrisonerDied_Horrible.stages.innocent_prisoner_died_responsible.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: responsible for the death of a prisoner -->
+  <InnocentPrisonerDied_Know_Abhorrent.stages.responsible_for_the_death_of_a_prisoner.label>مسؤول عن موت سجين</InnocentPrisonerDied_Know_Abhorrent.stages.responsible_for_the_death_of_a_prisoner.label>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: innocent prisoner died -->
+  <InnocentPrisonerDied_Know_Abhorrent_Mood.stages.innocent_prisoner_died.label>مات سجين بريء</InnocentPrisonerDied_Know_Abhorrent_Mood.stages.innocent_prisoner_died.label>
+  <!-- EN: One of our prisoners died despite being harmless. We should be able to take care of our prisoners. If we wanted them dead, we could have at least conducted an orderly execution rather than permit that barbarism. -->
+  <InnocentPrisonerDied_Know_Abhorrent_Mood.stages.innocent_prisoner_died.description>مات أحد سجنائنا رغم كونه غير مؤذٍ. يجب أن نكون قادرين على الاعتناء بسجنائنا. إذا كنا نريدهم ميتين، لكان بإمكاننا على الأقل إجراء إعدام منظم بدلاً من السماح بهذه الهمجية.</InnocentPrisonerDied_Know_Abhorrent_Mood.stages.innocent_prisoner_died.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: responsible for the death of a prisoner -->
+  <InnocentPrisonerDied_Know_Horrible.stages.responsible_for_the_death_of_a_prisoner.label>مسؤول عن موت سجين</InnocentPrisonerDied_Know_Horrible.stages.responsible_for_the_death_of_a_prisoner.label>
+  
+  <!-- Thought_Situational, ThoughtWorker_Precept_NoRecentExecution. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: no execution -->
+  <NoRecentExecution.stages.no_execution.label>لا إعدام</NoRecentExecution.stages.no_execution.label>
+  <!-- EN: It has been too long since we executed a prisoner. Are we so weak as to take no life? -->
+  <NoRecentExecution.stages.no_execution.description>لقد مضى وقت طويل منذ أن أعدمنا سجيناً. هل نحن ضعفاء لدرجة ألا نزهق روحاً؟</NoRecentExecution.stages.no_execution.description>
+  
+  <!-- Thought_MemorySocial, null. Label: {0}(otherPawn.LabelShort), {1}(otherPawn). LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN}  -->
+  <!-- EN: responsible for the death of a prisoner -->
+  <PrisonerDied_Know_Respected.stages.responsible_for_the_death_of_a_prisoner.label>مسؤول عن موت سجين</PrisonerDied_Know_Respected.stages.responsible_for_the_death_of_a_prisoner.label>
+  
+  <!-- Thought_Memory, null. Label: {PAWN}. Description: {PAWN} -->
+  <!-- EN: prisoner died (responsible) -->
+  <PrisonerDied_Respected.stages.prisoner_died_responsible.label>مات سجين ({PAWN_gender ? مسؤول : مسؤولة})</PrisonerDied_Respected.stages.prisoner_died_responsible.label>
+  <!-- EN: I was responsible for the death of a prisoner! Now they'll all respect me. -->
+  <PrisonerDied_Respected.stages.prisoner_died_responsible.description>كنت {PAWN_gender ? مسؤولاً : مسؤولةً} عن موت سجين! الآن سيحترمونني جميعاً.</PrisonerDied_Respected.stages.prisoner_died_responsible.description>
+  
+</LanguageData>

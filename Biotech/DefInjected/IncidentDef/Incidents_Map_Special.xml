@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.label>مجمع ميكانيتور قديم</GiveQuest_AncientComplex_Mechanitor.label>
+  <!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.letterLabel>مجمع ميكانيتور قديم</GiveQuest_AncientComplex_Mechanitor.letterLabel>
+  
+  <!-- EN: polux tree -->
+  <PoluxTreeSpawn.label>شجرة بولوكس</PoluxTreeSpawn.label>
+  <!-- EN: Polux tree sprout -->
+  <PoluxTreeSpawn.letterLabel>نبتة شجرة بولوكس</PoluxTreeSpawn.letterLabel>
+  <!-- EN: A polux tree has sprouted nearby!\n\nPolux trees slowly absorb pollution from the terrain around them. Unlike most methods of clearing polluted terrain, polux trees do not generate toxic wastepacks. -->
+  <PoluxTreeSpawn.letterText>نبتت شجرة بولوكس في مكان قريب!\n\nتمتص أشجار بولوكس التلوث ببطء من الأرض المحيطة بها. وعلى خلاف معظم طرق تطهير الأرض الملوثة، لا تنتج أشجار بولوكس حزم نفايات سامة.</PoluxTreeSpawn.letterText>
+  
+  <!-- EN: transport pod crash -->
+  <RefugeePodCrash_Baby.label>تحطم كبسولة نقل</RefugeePodCrash_Baby.label>
+  
+</LanguageData>

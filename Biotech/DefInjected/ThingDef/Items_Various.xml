@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: archite capsule -->
+  <ArchiteCapsule.label>كبسولة آركايت</ArchiteCapsule.label>
+  <!-- EN: A small capsule containing archites - microscopic machines produced by a superintelligent archotech. These devices are capable of physical and psychic feats which seem impossible to human scientists. As with all archotechnology, no human can create one. We can only try to scavenge the ones that archotechs create for their own unfathomable reasons.\n\nThis capsule is useless by itself, but it can be spent at a gene assembler to create a new archite-powered xenogerm. This requires researching archogenetics and a genepack that contains an archite gene. Archite genepacks can be obtained from traders. -->
+  <ArchiteCapsule.description>كبسولة صغيرة تحتوي على آركايتات، وهي آلات مجهرية تنتجها آركوتيك فائقة الذكاء. تستطيع هذه الأجهزة تحقيق إنجازات جسدية ونفسية تبدو مستحيلة في نظر علماء البشر. وكما هو الحال مع كل تقنية آركوتيكية، لا يستطيع أي إنسان صنع واحدة منها؛ فكل ما نقدر عليه هو محاولة جمع ما تصنعه الآركوتيكات لأسبابها العصية على الفهم.\n\nهذه الكبسولة عديمة الفائدة بمفردها، لكن يمكن استهلاكها في مجمّع المورثات لإنشاء زينوجرم جديد مدعوم بالآركايت. ويتطلب ذلك إتمام بحث علم المورثات الآركايتية، وحزمة مورثات تحتوي على مورثة آركايت. ويمكن الحصول على حزم مورثات الآركايت من التجار.</ArchiteCapsule.description>
+  
+  <!-- EN: genepack -->
+  <Genepack.label>حزمة مورثات</Genepack.label>
+  <!-- EN: A small capsule containing a package of genetic information. To use a genepack, it must be placed in a gene bank near a gene assembler and combined into an implantable xenogerm.\n\nIf not kept in a powered gene bank, this genepack will slowly deteriorate. -->
+  <Genepack.description>كبسولة صغيرة تحتوي على حزمة من المعلومات الوراثية. ولاستخدام حزمة المورثات، ينبغي وضعها في بنك المورثات قرب مجمّع المورثات ثم دمجها في زينوجرم قابل للزرع.\n\nوإذا لم تُحفظ في بنك مورثات يعمل بالطاقة، فستتدهور حزمة المورثات هذه ببطء.</Genepack.description>
+  
+  <!-- EN: embryo -->
+  <HumanEmbryo.label>جنين</HumanEmbryo.label>
+  <!-- EN: A human embryo which can be implanted in a mother to create a pregnancy. -->
+  <HumanEmbryo.description>جنين بشري يمكن زرعه في أم لبدء الحمل.</HumanEmbryo.description>
+  
+  <!-- EN: ovum -->
+  <HumanOvum.label>بويضة</HumanOvum.label>
+  <!-- EN: An extracted, unfertilized human ovum cell stored in a protective capsule. Once fertilized by a male, it becomes an embryo which can then be implanted into a human mother or growth vat. -->
+  <HumanOvum.description>خلية بويضة بشرية مستخرجة وغير مخصَّبة، محفوظة في كبسولة واقية. وإذا خصّبها ذكر، تحولت إلى جنين يمكن زرعه بعد ذلك في أم بشرية أو في حوض النمو.</HumanOvum.description>
+  
+  <!-- EN: mechanoid transponder -->
+  <MechanoidTransponder.label>مرسال ميكانويد</MechanoidTransponder.label>
+  <!-- EN: A transponder micro-organ that connects a mechanitor to a mechanoid, even over a great distance. Mechanitors are capable of controlling many mechanoids using a mix of psychic and electromagnetic signals.\n\nDecrypting the transponder will allow you to pinpoint the location of the last mechanitor who controlled the mechanoid. -->
+  <MechanoidTransponder.description>عضو مجهري مرسال يربط الميكانيتور بالميكانويد، حتى عبر مسافات شاسعة. يستطيع الميكانيتوريون التحكم في عدة ميكانويدات عبر مزيج من الإشارات النفسية والكهرومغناطيسية.\n\nوفك تشفير المرسال يتيح لك تحديد موقع آخر ميكانيتور سيطر على الميكانويد.</MechanoidTransponder.description>
+  <!-- EN: Decrypt transponder -->
+  <MechanoidTransponder.comps.CompUseableDatacore.useLabel>فك تشفير المرسال</MechanoidTransponder.comps.CompUseableDatacore.useLabel>
+  <!-- EN: Can be decrypted at a research bench.\nSelect a colonist and right-click this to decrypt it. -->
+  <MechanoidTransponder.comps.CompInspectString.inspectString>يمكن فك تشفيره على طاولة الأبحاث.\nاختر مستعمراً وانقر بزر الفأرة الأيمن على المرسال لفك تشفيره.</MechanoidTransponder.comps.CompInspectString.inspectString>
+  
+  <!-- EN: xenogerm -->
+  <Xenogerm.label>زينوجرم</Xenogerm.label>
+  <!-- EN: A self-contained biological organ containing one or more implantable xenogenes.\n\nOnce implanted inside a host's body, the xenogerm modifies the host's genes, gene expression, and phenotypic development using viruses, hormones, bio-synthesized drugs, and possibly mechanites. Depending on the xenogerm, the host will develop any of a wide variety of exotic traits and abilities, transforming them into a different human xenotype.\n\nXenogerm implantation is a traumatic process. Once implanted with a xenogerm, a person will be bedridden for days as the transformation sets in.\n\nDuring storage and transport, xenogerms are kept safe in sealed containers. -->
+  <Xenogerm.description>عضو بيولوجي قائم بذاته يحتوي على مورثة دخيلة واحدة أو أكثر قابلة للزرع.\n\nبمجرد زرع الزينوجرم داخل جسم المضيف، يعدّل مورثات المضيف وتعبيرها الوراثي وتطوره المظهري باستخدام الفيروسات والهرمونات والعقاقير المصنّعة حيوياً، وربما الميكانيتات. وبحسب الزينوجرم، تظهر على المضيف طائفة واسعة من السمات والقدرات الغريبة، فيتحول إلى نمط جيني بشري مختلف.\n\nوزرع الزينوجرم عملية قاسية على الجسم؛ فبعد زرعه سيظل الشخص طريح الفراش أياماً ريثما يترسخ التحول.\n\nوتُحفظ الزينوجرمات أثناء التخزين والنقل داخل حاويات محكمة الإغلاق.</Xenogerm.description>
+  
+</LanguageData>

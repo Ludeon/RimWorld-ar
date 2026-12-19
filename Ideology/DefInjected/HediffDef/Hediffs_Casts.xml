@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: berserk trance -->
+  <BerserkTrance.label>نشوة هياج</BerserkTrance.label>
+  <!-- EN: Driven by fierce moral certainty and stories of ideoligious grievance, this person has driven him or herself into a rage. Every muscle is at peak performance, but it's hard to shut down the anger. -->
+  <BerserkTrance.description>مدفوعاً باليقين الأخلاقي الشرس وقصص المظالم العقائدية، دفع هذا الشخص نفسه إلى نوبة غضب. كل عضلة في ذروة أدائها، لكن من الصعب إخماد الغضب.</BerserkTrance.description>
+  
+  <!-- EN: combat command -->
+  <CombatCommand.label>أمر القتال</CombatCommand.label>
+  <!-- EN: By encouraging and commanding nearby allies, this person can enhance their focus in combat and thus their battle performance. -->
+  <CombatCommand.description>من خلال تشجيع الحلفاء القريبين وقيادتهم، يمكن لهذا الشخص تعزيز تركيزهم في القتال وبالتالي أدائهم القتالي.</CombatCommand.description>
+  
+  <!-- EN: combat command -->
+  <CombatCommandBuff.label>أمر القتال</CombatCommandBuff.label>
+  <!-- EN: Combat abilities are boosted thanks to being near someone who is using the combat command ability. -->
+  <CombatCommandBuff.description>تتعزز قدرات القتال بفضل القرب من شخص يستخدم قدرة أمر القتال.</CombatCommandBuff.description>
+  
+  <!-- EN: farming command -->
+  <FarmingCommand.label>أمر الزراعة</FarmingCommand.label>
+  <!-- EN: This person is offering guidance on farming techniques, boosting the farming abilities for everyone nearby. -->
+  <FarmingCommand.description>يقدم هذا الشخص إرشادات حول تقنيات الزراعة، مما يعزز قدرات الزراعة لجميع القريبين.</FarmingCommand.description>
+  
+  <!-- EN: farming command -->
+  <FarmingCommandBuff.label>أمر الزراعة</FarmingCommandBuff.label>
+  <!-- EN: This person's farming abilities are boosted thanks to being near someone who is using the farming command ability. -->
+  <FarmingCommandBuff.description>تتعزز قدرات الزراعة لدى هذا الشخص بفضل القرب من شخص يستخدم قدرة أمر الزراعة.</FarmingCommandBuff.description>
+  
+  <!-- EN: immunity drive -->
+  <ImmunityDrive.label>دفع المناعة</ImmunityDrive.label>
+  <!-- EN: This person has received moral support of an ideoligious nature. Their mental certainty has energized their body and boosted their immune system. -->
+  <ImmunityDrive.description>تلقى هذا الشخص دعماً معنوياً ذا طبيعة عقائدية. لقد نشط يقينه العقلي جسمه وعزز جهازه المناعي.</ImmunityDrive.description>
+  
+  <!-- EN: marksman command -->
+  <MarksmanCommand.label>أمر القناص</MarksmanCommand.label>
+  <!-- EN: This person is using a special ability to call out shots. Everyone within an effect radius gains shooting bonuses. -->
+  <MarksmanCommand.description>يستخدم هذا الشخص قدرة خاصة لتوجيه التسديدات. كل من داخل نطاق التأثير يحصل على مكافآت رماية.</MarksmanCommand.description>
+  
+  <!-- EN: marksman command -->
+  <MarksmanCommandBuff.label>أمر القناص</MarksmanCommandBuff.label>
+  <!-- EN: Someone is using the marksman command ability nearby, boosting this person's shooting abilities. -->
+  <MarksmanCommandBuff.description>شخص ما يستخدم قدرة أمر القناص بالقرب، مما يعزز قدرات الرماية لهذا الشخص.</MarksmanCommandBuff.description>
+  
+  <!-- EN: mining command -->
+  <MiningCommand.label>أمر التعدين</MiningCommand.label>
+  <!-- EN: This person is offering guidance on mining techniques, boosting the mining speed for everyone nearby. -->
+  <MiningCommand.description>يقدم هذا الشخص إرشادات حول تقنيات التعدين، مما يعزز سرعة التعدين لجميع القريبين.</MiningCommand.description>
+  
+  <!-- EN: mining command -->
+  <MiningCommandBuff.label>أمر التعدين</MiningCommandBuff.label>
+  <!-- EN: This person's mining speed is boosted thanks to being near someone who is using the mining command ability. -->
+  <MiningCommandBuff.description>تزداد سرعة التعدين لدى هذا الشخص بفضل القرب من شخص يستخدم قدرة أمر التعدين.</MiningCommandBuff.description>
+  
+  <!-- EN: preach health -->
+  <PreachHealth.label>الوعظ بالصحة</PreachHealth.label>
+  <!-- EN: This person's will to survive was reinforced by a talk with a moral guide of their ideoligion. That moral certainty has improved their healing and immunization gain rates. -->
+  <PreachHealth.description>تعززت إرادة هذا الشخص في البقاء بحديث مع مرشد أخلاقي من عقيدته. وقد حسّن هذا اليقين الأخلاقي معدلات شفائه واكتسابه المناعة.</PreachHealth.description>
+  
+  <!-- EN: production command -->
+  <ProductionCommand.label>أمر الإنتاج</ProductionCommand.label>
+  <!-- EN: This person is offering guidance on construction techniques, boosting construction and crafting abilities for everyone nearby. -->
+  <ProductionCommand.description>يقدم هذا الشخص إرشادات حول تقنيات البناء، مما يعزز قدرات البناء والحرفية لجميع القريبين.</ProductionCommand.description>
+  
+  <!-- EN: production command -->
+  <ProductionCommandBuff.label>أمر الإنتاج</ProductionCommandBuff.label>
+  <!-- EN: This person's construction and crafting speeds are boosted thanks to being near someone who is using the production command ability. -->
+  <ProductionCommandBuff.description>تزداد سرعتا البناء والحرفية لدى هذا الشخص بفضل القرب من شخص يستخدم قدرة أمر الإنتاج.</ProductionCommandBuff.description>
+  
+  <!-- EN: research command -->
+  <ResearchCommand.label>أمر البحث</ResearchCommand.label>
+  <!-- EN: This person is using a special ability to provide suggestions and mental support, boosting the research speed of everyone nearby. -->
+  <ResearchCommand.description>يستخدم هذا الشخص قدرة خاصة لتقديم اقتراحات ودعم عقلي، مما يعزز سرعة البحث لجميع القريبين.</ResearchCommand.description>
+  
+  <!-- EN: research command -->
+  <ResearchCommandBuff.label>أمر البحث</ResearchCommandBuff.label>
+  <!-- EN: This person's research speed is boosted because they are near someone who is using the research command ability. -->
+  <ResearchCommandBuff.description>تزداد سرعة البحث لدى هذا الشخص لأنه قريب من شخص يستخدم قدرة أمر البحث.</ResearchCommandBuff.description>
+  
+  <!-- EN: work drive -->
+  <WorkDrive.label>حافز العمل</WorkDrive.label>
+  <!-- EN: The sense of being called upon by a leader to work harder. -->
+  <WorkDrive.description>الإحساس بأن قائداً قد طلب منه العمل بجد.</WorkDrive.description>
+  
+</LanguageData>
