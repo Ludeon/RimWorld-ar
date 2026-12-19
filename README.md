@@ -8,9 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.nexusmods.com/rimworld/mods/757">
-    <img src="https://img.shields.io/badge/Nexus%20Mods-Download-yellow?style=flat-square" alt="Nexus Mods">
-  </a>
   <img src="https://img.shields.io/badge/Language-Arabic-orange?style=flat-square" alt="Arabic">
   <img src="https://img.shields.io/badge/Game-RimWorld-blue?style=flat-square" alt="RimWorld">
   <img src="https://img.shields.io/badge/DLCs-All-green?style=flat-square" alt="All DLCs">
@@ -76,11 +73,15 @@
   <strong>Mushussu Babylon</strong>
 </p>
 
----
+### المترجمون السابقون
 
-## التعريب في Nexus Mods
-
-[زيارة صفحة التعريب](https://www.nexusmods.com/rimworld/mods/757)
+- Abdulhadi Mohammed "Mr Ant" (2023)
+- IHERO97
+- msabsabee
+- mjkubba
+- Blitzilla
+- mtimoustafa
+- CGUltimateno
 
 ---
 
@@ -93,6 +94,13 @@
 - **صورة توضيحية:** لقطة من داخل اللعبة توضح موضع النص.
 
 تُراجع الاقتراحات وتُدرج التعديلات المناسبة في التحديثات الدورية. يُبنى إصدار جديد ويُنشر تلقائياً كل يوم جمعة، أو يدوياً عند الحاجة.
+
+---
+
+## المنتديات
+
+- [منتديات الترجمة الرسمية للعبة RimWorld](https://ludeon.com/forums/index.php?board=17.0)
+- [منتدى الترجمة العربية](https://ludeon.com/forums/index.php?topic=49509.0)
 
 ---
 
@@ -145,11 +153,15 @@ A comprehensive Arabic translation for **RimWorld**, covering the base game and 
   <strong>Mushussu Babylon</strong>
 </p>
 
----
+### Previous Translators
 
-## Find the Translation on Nexus Mods
-
-[Visit the Nexus Mods page](https://www.nexusmods.com/rimworld/mods/757)
+- Abdulhadi Mohammed "Mr Ant" (2023)
+- IHERO97
+- msabsabee
+- mjkubba
+- Blitzilla
+- mtimoustafa
+- CGUltimateno
 
 ---
 
@@ -162,6 +174,13 @@ To help improve the translation, open an Issue or submit a Pull Request with:
 - **Screenshot:** An in-game image showing the text.
 
 Suggestions are reviewed and suitable changes are included in future updates. New releases are automatically built and published every Friday or manually when needed.
+
+---
+
+## Forums
+
+- [Official RimWorld translation forums](https://ludeon.com/forums/index.php?board=17.0)
+- [Arabic translation forum](https://ludeon.com/forums/index.php?topic=49509.0)
 
 ---
 

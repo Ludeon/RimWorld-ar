@@ -1,7 +1,12 @@
-# The one and only build of this repo. It always produces dist/ArabicSupport.zip:
-#   - every Friday 00:00 Iraq time (Thursday 21:00 UTC) it builds, publishes the GitHub release and uploads to NexusMods
-#   - "Run workflow" by hand builds the same zip; it is only published when "publish" is ticked,
-#     otherwise the zip is just kept as a downloadable test artifact of the run.
+# The one and only build of this repo. It always produces two zips in dist/:
+#   - ArabicSupport.zip  the ready-to-play mod (Mods/ArabicSupport + Mods/ArabicAutoTranslation)
+#   - Data.zip           the repo's Data/ folder in the same layout (Data/Core/Languages/Arabic, Data/Royalty/..., ...) with
+#                        the same Arabic reshaping + bidi-js as ArabicSupport.zip, so the official translation can be
+#                        shipped by extracting it into the RimWorld folder
+#   - every Friday 00:00 Iraq time (Thursday 21:00 UTC) it builds, publishes the GitHub release (both zips) and uploads
+#     ArabicSupport.zip to NexusMods
+#   - "Run workflow" by hand builds the same zips; they are only published when "publish" is ticked,
+#     otherwise the zips are just kept as downloadable test artifacts of the run.
 
 name: Build ArabicSupport
 
@@ -11,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: 'Also publish ArabicSupport.zip to GitHub Releases and NexusMods (leave off for a test build)'
+        description: 'Also publish ArabicSupport.zip + Data.zip to GitHub Releases and ArabicSupport.zip to NexusMods (leave off for a test build)'
         type: boolean
         default: false
 
@@ -45,6 +50,7 @@ jobs:
         run: npm install
 
       # Data/ (Core + DLC) -> Mods/ArabicSupport/Languages/Arabic, plus About.xml and the Arabic Languages/ folders of every mod in Mods/
+      # Data/ (Core + DLC) -> dist/Data, the same files in the same folders, reshaped + bidi-js (zipped as Data.zip below)
       - name: Build ArabicSupport
         run: npm run build
 
@@ -54,16 +60,49 @@ jobs:
           zip -qr ../ArabicSupport.zip Mods
           ls -lh ../ArabicSupport.zip
 
+      # Data.zip is dist/Data, which "npm run build" makes from the repo's Data/ folder: the same files in the same
+      # folders (Data/Core/Languages/Arabic, Data/Royalty/Languages/Arabic, ...) with the SAME Arabic reshaping + bidi-js
+      # as ArabicSupport.zip. Data/ is the zip root, so extracting it into the RimWorld folder merges it into
+      # RimWorld/Data, which is where the game keeps its official translations.
+      - name: Create Data.zip
+        run: |
+          test -d dist/Data
+          rm -f dist/Data.zip
+          (cd dist && zip -qrX Data.zip Data)
+          ls -lh dist/Data.zip
+          # same file list as the repo's Data/ (nothing lost, renamed or merged)
+          diff <(cd Data && find . -type f | sort) <(cd dist/Data && find . -type f | sort)
+          expected=$(find Data -type f | wc -l)
+          actual=$(unzip -Z1 dist/Data.zip | grep -vc '/$' || true)
+          outside=$(unzip -Z1 dist/Data.zip | grep -vc '^Data/' || true)
+          echo "Data.zip: $actual file(s) (Data/ has $expected), $outside entry(ies) outside Data/"
+          test "$expected" -gt 0
+          test "$actual" -eq "$expected"
+          test "$outside" -eq 0
+          # the text must really have been reshaped + bidi-js: a Data.zip identical to the repo's Data/ means the processing did not run
+          changed=$(diff -rq Data dist/Data | grep -c '^Files .* differ' || true)
+          echo "Data.zip: $changed file(s) reshaped + bidi-js (differ from the repo's Data/)"
+          test "$changed" -gt 0
+
       - name: Show ZIP contents
         run: |
           echo "Files per mod folder in ArabicSupport.zip:"
           unzip -Z1 dist/ArabicSupport.zip | grep -v '/$' | cut -d/ -f1-2 | sort | uniq -c
+          echo "Files per pack in Data.zip:"
+          unzip -Z1 dist/Data.zip | grep -v '/$' | cut -d/ -f1-2 | sort | uniq -c
 
       - name: Upload ArabicSupport artifact
         uses: actions/upload-artifact@v7.0.2
         with:
           name: ArabicSupport
           path: dist/ArabicSupport.zip
+          if-no-files-found: error
+
+      - name: Upload Data artifact
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: Data
+          path: dist/Data.zip
           if-no-files-found: error
 
       - name: Get current date (Iraq time)
@@ -87,7 +126,9 @@ jobs:
 
           ## تعريب ريمورلد — آخر تحديث: <bdi dir="ltr">__DATE__</bdi>
 
-          يأتي التعريب في ملف واحد باسم <bdi dir="ltr">ArabicSupport.zip</bdi>، ويحتوي على مودين:
+          يأتي التعريب في ملفين: <bdi dir="ltr">ArabicSupport.zip</bdi> للاستخدام المباشر داخل اللعبة، و<bdi dir="ltr">Data.zip</bdi> لملفات الترجمة الرسمية.
+
+          يحتوي ملف <bdi dir="ltr">ArabicSupport.zip</bdi> على مودين:
 
           1. **ArabicSupport:** يوفّر ترجمة اللعبة الأساسية وجميع الإضافات (DLCs)، مع وصل الحروف العربية وعرض النصوص من الأعلى إلى الأسفل بطول طبيعي.
 
@@ -125,13 +166,22 @@ jobs:
           <code>C:\GOG Games\RimWorld\</code>
           </div>
 
+          ---
+
+          ### 📦 ملف الترجمة الرسمية (<bdi dir="ltr">Data.zip</bdi>)
+
+          يحتوي <bdi dir="ltr">Data.zip</bdi> على ملفات الترجمة العربية للعبة الأساسية وجميع الإضافات، وبنفس بنية مجلد <bdi dir="ltr">Data</bdi> في المستودع واللعبة، مثل <bdi dir="ltr">Data/Core/Languages/Arabic</bdi>، وبنفس معالجة وصل الحروف وترتيب الاتجاه (<bdi dir="ltr">bidi</bdi>) المطبّقة في <bdi dir="ltr">ArabicSupport.zip</bdi>.
+
+          عند فك ضغطه داخل مجلد اللعبة الرئيسي تُدمج الملفات مباشرة مع مجلد <bdi dir="ltr">Data</bdi> الخاص باللعبة، وهو مخصص لتضمين الترجمة الرسمية مع اللعبة. للاستخدام العادي داخل اللعبة استخدم <bdi dir="ltr">ArabicSupport.zip</bdi>.
+
           </div>
           NOTES
           sed -i "s/__DATE__/${{ steps.date.outputs.DATE }}/" release-notes.md
           gh release create latest-release \
             --title "Arabic Translation — Updated ${{ steps.date.outputs.DATE }}" \
             --notes-file release-notes.md \
-            dist/ArabicSupport.zip
+            dist/ArabicSupport.zip \
+            dist/Data.zip
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
