@@ -25,8 +25,8 @@
   <CameraDolly.label>تحريك الكاميرا</CameraDolly.label>
   <!-- EN: Move the camera by clicking and dragging the MOUSE BUTTON 3 (middle button) or with the {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right} keys. -->
   <CameraDolly.helpText>حرك الكاميرا بالنقر والسحب باستخدام زر الماوس الثالث (الزر الأوسط) أو باستخدام المفاتيح {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
-  <!-- EN: Move the camera by using the D-pad. -->
-  <CameraDolly.helpTextController>حرك الكاميرا باستخدام لوحة الاتجاهات (D-pad).</CameraDolly.helpTextController>
+  <!-- EN: Move the camera by using the left joystick. -->
+  <CameraDolly.helpTextController>حرك الكاميرا باستخدام عصا التحكم اليسرى.</CameraDolly.helpTextController>
   
   <!-- EN: Camera zoom -->
   <CameraZoom.label>تقريب الكاميرا</CameraZoom.label>

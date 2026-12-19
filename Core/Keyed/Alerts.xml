@@ -26,7 +26,7 @@
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
   <ColonistsNeedRescueDesc>هؤلاء المستعمرون طريحو الأرض:\n{0}\nأرسل مستعمراً آخر لإنقاذهم وحملهم إلى السرير.\n\n(للإنقاذ، اختر مستعمراً آخر، ثم انقر بزر الماوس الأيمن على المصاب واختر إنقاذ.)</ColonistsNeedRescueDesc>
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
-  <ColonistsNeedRescueDescController>هؤلاء المستعمرون طريحو الأرض:\n{0}\n\nأرسل مستعمراً آخر لإنقاذهم وحملهم إلى السرير.\n\n(للإنقاذ، اختر مستعمراً آخر، ثم اضغط على زر الماوس الأيسر على المصاب واختر إنقاذ.)</ColonistsNeedRescueDescController>
+  <ColonistsNeedRescueDescController>هؤلاء المستعمرون طريحو الأرض:\n{0}\n\nأرسل مستعمراً آخر لإنقاذهم وحملهم إلى السرير.\n\n(للإنقاذ، اختر مستعمراً آخر، ثم اضغط على زر الزناد الأيسر على المصاب واختر إنقاذ.)</ColonistsNeedRescueDescController>
 
   <!-- EN: Need defenses -->
   <NeedDefenses>بحاجة إلى دفاعات</NeedDefenses>
