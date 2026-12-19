@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: meditation plant growth offset -->
-  <MeditationPlantGrowthOffset.label>تعديل نمو نبات التأمل</MeditationPlantGrowthOffset.label>
-  <!-- EN: An offset applied to the growth rate of plants, like anima grass, from meditation. This value can change based on the number of artificial buildings nearby. -->
-  <MeditationPlantGrowthOffset.description>تعديل يُطبق على معدل نمو النباتات، مثل عشب الأنيما، الناتج عن التأمل. يمكن أن تتغير هذه القيمة بناءً على عدد المباني الاصطناعية القريبة.</MeditationPlantGrowthOffset.description>
-  
-</LanguageData>

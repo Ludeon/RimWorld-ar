@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-
-  <!-- EN: Royal tribute collector -->
-  <LetterLabelTributeCollectorArrival>جامع الجزية الإمبراطوري</LetterLabelTributeCollectorArrival>
-  <!-- EN: A royal tribute collector from {FACTION_name} is approaching.\n\nThey will accept any prisoners and gold you offer as tribute. The one who gives over the tribute will receive {FACTION_royalFavorLabel} for fulfilling the tradition and supporting the upper houses.\n\nYou can expect a tribute collector to arrive roughly twice per year as long as you are not enemies with {FACTION_name}. -->
-  <LetterTributeCollectorArrival>يقترب جامع جزية إمبراطوري من {FACTION_name}.\n\nسيقبل أي سجناء وذهب تقدمه كجزية. سيحصل من يسلم الجزية على {FACTION_royalFavorLabel} لإتمام التقليد ودعم المنازل العليا.\n\nيمكنك توقع وصول جامع الجزية مرتين تقريباً في السنة طالما لست عدواً لـ{FACTION_name}.</LetterTributeCollectorArrival>
-  
-</LanguageData>

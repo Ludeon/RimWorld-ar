@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: heavy shield unit -->
-  <Apparel_HeavyShield.label>وحدة درع ثقيلة</Apparel_HeavyShield.label>
-  <!-- EN: A mechanoid-built projectile-repulsion device. The user can shoot out, but the shield will block shots coming in. This shield only protects the user, not those around them. It does nothing against melee attacks or heat. The shield will break instantly if hit by EMP. -->
-  <Apparel_HeavyShield.description>جهاز لصد المقذوفات من صنع الميكانويدات. يستطيع المستخدم إطلاق النار من خلاله إلى الخارج، بينما يصد الدرع الطلقات القادمة نحوه. يحمي هذا الدرع المستخدم وحده دون من حوله، ولا يوفر أي حماية ضد هجمات الاشتباك أو الحرارة. وينهار الدرع فوراً إذا أصابته نبضة كهرومغناطيسية.</Apparel_HeavyShield.description>
-  
-</LanguageData>
